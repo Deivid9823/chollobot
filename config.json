@@ -1,0 +1,131 @@
+{
+  "retention_days": 14,
+  "max_alerts_per_run": 15,
+  "shortener_timeout_sec": 4.0,
+  "health": {
+    "fail_threshold": 3
+  },
+  "night_quiet": {
+    "tz": "Europe/Madrid",
+    "start": "00:30",
+    "end": "08:00",
+    "price_error_pct": 70
+  },
+  "sources": {
+    "chollometro_rss": [
+      "https://www.chollometro.com/rss/subiendo",
+      "https://www.chollometro.com/rss/nuevos"
+    ],
+    "chollometro_directo": [
+      "<URL_HILO_DIRECTO>"
+    ],
+    "telegram_channels": [
+      "tuschollos",
+      "koimoroo",
+      "Cholloterapia",
+      "ChollosConAura",
+      "chollos_espana",
+      "cholloschina",
+      "chollos100x100",
+      "ofertas_espana",
+      "viajesbaratos",
+      "holidayguru"
+    ]
+  },
+  "shorteners": [
+    "amzn.to",
+    "amzlink.to",
+    "btz.es",
+    "chz.to",
+    "bit.ly",
+    "t.co",
+    "tinyurl.com",
+    "cutt.ly",
+    "s.click.aliexpress.com",
+    "a.aliexpress.com",
+    "chollometro.com/visit"
+  ],
+  "profiles": {
+    "ropa": {
+      "min_discount": 45,
+      "max_price_known_brand": 35.0,
+      "keywords": [
+        "pantalon", "pantalón", "pantalones", "vaquero", "vaqueros", "jeans",
+        "jogger", "joggers", "chino", "chinos", "cargo", "chandal", "chándal",
+        "levi", "501", "502", "511", "512", "jack & jones", "dockers",
+        "carhartt", "nike", "adidas", "puma", "under armour"
+      ],
+      "trouser_terms": [
+        "pantalon", "pantalones", "vaquero", "vaqueros", "jeans",
+        "jogger", "joggers", "chino", "chinos", "cargo", "chandal",
+        "501", "502", "511", "512"
+      ],
+      "known_brands": [
+        "levi", "jack & jones", "dockers", "carhartt", "nike", "adidas", "puma", "under armour"
+      ],
+      "priority_sizes": ["l", "xl", "w34", "w36", "l32", "l34"],
+      "blacklist": [
+        "mujer", "woman", "women", "only", "onlblush", "vero moda", "flared",
+        "tiro alto", "push up", "leggings", "falda", "vestido", "niña",
+        "niño", "infantil", "bebé", "bebe", "junior", "kids"
+      ]
+    },
+    "vip": {
+      "min_discount": 25,
+      "smartwatch_max_price": 150.0,
+      "smartwatches": [
+        "amazfit active 2", "amazfit bip 6", "amazfit gtr 4",
+        "xiaomi watch s3", "xiaomi watch s1", "mibro gs pro"
+      ],
+      "consolas": [
+        "switch 2", "nintendo switch 2", "ps5", "playstation 5",
+        "eshop", "psn", "dualsense", "mando ps5", "mando switch",
+        "mando pro", "pro controller", "mario kart", "nba 2k",
+        "fc 25", "fc 26", "it takes two", "split fiction", "cooperativo"
+      ],
+      "audio_semi_inear": [
+        "airpods", "redmi buds active", "redmi buds 6 active",
+        "freebuds se", "freebuds 5", "semi in-ear", "semi-in-ear", "semi in ear"
+      ],
+      "audio_blacklist": [
+        "in-ear", "in ear", "almohadillas", "silicona"
+      ],
+      "deporte_grabacion": [
+        "zapatillas baloncesto", "zapatillas de baloncesto", "basketball",
+        "creatina", "proteina", "proteína", "microsd", "gopro",
+        "tripode", "trípode", "power bank", "powerbank"
+      ]
+    },
+    "suscripciones": {
+      "keywords": [
+        "game pass", "ps plus", "playstation plus", "spotify", "youtube premium",
+        "icloud", "google one", "nordvpn", "surfshark", "crunchyroll", "dazn",
+        "prime video", "prime gaming", "prime student", "amazon prime",
+        "movistar", "disney+", "filmin", "skyshowtime", "hbo max",
+        "apple tv", "switch online", "suscripcion", "suscripción"
+      ],
+      "exclude": [
+        "cuenta compartida", "perfil compartido", "compartir cuenta",
+        "cuentas compartidas", "7 dias gratis", "prueba de 7 dias", "solo fibra"
+      ]
+    },
+    "electronica": {
+      "min_discount": 35,
+      "min_temp": 200,
+      "keywords": [
+        "monitor", "portatil", "portátil", "ssd", "nvme", "tablet", "ipad",
+        "oled", "teclado", "raton", "ratón", "router", "cargador gan",
+        "camara", "cámara", "altavoz", "auriculares", "tarjeta grafica",
+        "procesador", "smartwatch", "television", "televisor"
+      ]
+    },
+    "viajes": {
+      "min_discount": 25,
+      "min_temp": 150,
+      "keywords": [
+        "vuelo", "vuelos", "hotel", "hoteles", "crucero", "cruceros",
+        "escapada", "viaje", "viajes", "barcelona", "bcn"
+      ]
+    }
+  }
+}

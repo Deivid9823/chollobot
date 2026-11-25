@@ -1,0 +1,16 @@
+[Unit]
+Description=CholloBot (Telegram 24/7)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/chollobot
+EnvironmentFile=/opt/chollobot/.env
+ExecStart=/opt/chollobot/.venv/bin/python bot.py
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target

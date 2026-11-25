@@ -1,0 +1,9 @@
+python-telegram-bot[job-queue]>=21
+python-dotenv
+tzdata
+playwright>=1.48
+pillow>=10.1
+httpx
+requests
+beautifulsoup4
+curl_cffi
