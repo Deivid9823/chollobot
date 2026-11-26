@@ -1,0 +1,12 @@
+name = "chollobot-cron"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[vars]
+GH_OWNER = "Deivid9823"
+GH_REPO = "chollobot"
+GH_WORKFLOW = "chollobot.yml"
+GH_REF = "main"

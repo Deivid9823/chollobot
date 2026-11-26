@@ -2,8 +2,8 @@ name: CholloBot 24/7
 
 on:
   schedule:
-    # Minutos fuera de pico (:00/:10/:30) para evitar recortes del scheduler de GitHub Actions
-    - cron: '4,19,34,49 * * * *'
+    # Respaldo cada 3 horas (el disparo principal cada 10 min lo hace el Cloudflare Worker chollobot-cron)
+    - cron: '17 */3 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
