@@ -198,5 +198,10 @@
     "min_price": 13.99,
     "ts": "2026-11-26T18:31:09+00:00",
     "title": "HP Classic"
+  },
+  "asin:B0HHNBGJSS": {
+    "min_price": 9.99,
+    "ts": "2026-11-26T18:51:12+00:00",
+    "title": "Belkin Localizador SureFind Spot, Buscar Apple y Localizador Google - Negro"
   }
 }
