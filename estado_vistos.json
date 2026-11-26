@@ -122,7 +122,9 @@
     "id:cm:2083047|316.11": "2026-11-26T20:01:12+00:00",
     "asin:B0GTQLV63W|765.54": "2026-11-26T20:01:12+00:00",
     "id:cm:2089983|379.00": "2026-11-26T20:11:11+00:00",
-    "asin:B09Y8ZXMVD|17.93": "2026-11-26T20:11:11+00:00"
+    "asin:B09Y8ZXMVD|17.93": "2026-11-26T20:11:11+00:00",
+    "id:cm:2092007|149.01": "2026-11-26T20:21:11+00:00",
+    "id:cm:2092107|35.94": "2026-11-26T20:21:11+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -236,7 +238,9 @@
     "rtx 3070 8gb vram gddr6 256 bits pcie4.0x16 soyo": "2026-11-26T20:01:12+00:00",
     "pny tarjeta grafica geforce rtx 5070 12gb slim dual fan": "2026-11-26T20:01:12+00:00",
     "iphone 18 pro 256gb": "2026-11-26T20:11:11+00:00",
-    "jack & jones jpstmarco bowie noos - jpstmarco bowie noos hombre": "2026-11-26T20:11:11+00:00"
+    "jack & jones jpstmarco bowie noos - jpstmarco bowie noos hombre": "2026-11-26T20:11:11+00:00",
+    "monitor gaming lenovo legion 27q-18 de 27\" qhd, ips a 240 hz, 0,5 ms, freesync premium y compatible con g-sync": "2026-11-26T20:21:11+00:00",
+    "menu degustacion en el restaurante tamara de barcelona para 2 personas: coctel, delicias gourmet, arroz caldoso de bogavante, cava y mas": "2026-11-26T20:21:11+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -582,6 +586,8 @@
     "9daff78d2fa9e15b": "2026-11-26T19:51:10+00:00",
     "8e92c90fe8137c08": "2026-11-26T19:51:10+00:00",
     "dfdf911e9da996b6": "2026-11-26T20:01:12+00:00",
-    "b5c6845eda66c793": "2026-11-26T20:01:12+00:00"
+    "b5c6845eda66c793": "2026-11-26T20:01:12+00:00",
+    "c3c85fc472ea5315": "2026-11-26T20:21:11+00:00",
+    "adf22e9b7f906bb2": "2026-11-26T20:21:11+00:00"
   }
 }
