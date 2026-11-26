@@ -2,7 +2,8 @@ name: CholloBot 24/7
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    # Minutos fuera de pico (:00/:10/:30) para evitar recortes del scheduler de GitHub Actions
+    - cron: '4,19,34,49 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -21,6 +22,7 @@ permissions:
 jobs:
   radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout codigo
         uses: actions/checkout@v4

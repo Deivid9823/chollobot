@@ -122,7 +122,7 @@ def has_term(text_norm: str, term: str) -> bool:
     t = norm(term)
     if not t:
         return False
-    if re.fullmatch(r"[a-z0-9]{1,5}", t):
+    if re.fullmatch(r"[a-z0-9]{1,8}", t):
         return re.search(rf"(?<![a-z0-9]){re.escape(t)}(?![a-z0-9])", text_norm) is not None
     return t in text_norm
 
@@ -358,43 +358,88 @@ def parse_chollometro_rss(xml_text: str, source_name: str = "chollometro_rss") -
     return offers
 
 
+def _directo_offer_from_fragment(
+    frag_html: str, page_url: str, seen_hashes: dict[str, Any]
+) -> tuple[Offer | None, str | None]:
+    soup = BeautifulSoup(frag_html, "html.parser")
+    txt = re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).strip()
+    if len(txt) < 15:
+        return None, None
+    a = soup.find("a", href=True)
+    if not a:
+        return None, None
+    href = (a.get("href") or "").strip()
+    if not href or href.startswith("#") or href.startswith("javascript:"):
+        return None, None
+    if href.startswith("/"):
+        parsed = urlparse(page_url)
+        href = f"{parsed.scheme}://{parsed.netloc}{href}"
+    link_txt = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+    title = link_txt if len(link_txt) >= 10 else txt
+    title = re.sub(r"\s*→\s*[\d.,]+\s*€.*$", "", title).strip()[:180]
+    m_temp = re.search(r"\b(\d{1,6})\s*[°º]", txt)
+    temp = int(m_temp.group(1)) if m_temp else 0
+    price = parse_price_from_text(txt)
+    disc = parse_discount_from_text(txt)
+    if price is None and disc == 0 and temp == 0:
+        return None, None
+    img = soup.find("img", src=True)
+    image = img["src"].strip() if img else ""
+    h = hashlib.sha256(f"{norm(title)}|{href}".encode("utf-8")).hexdigest()[:16]
+    if h in seen_hashes:
+        return None, None
+    did_m = CHOLLOMETRO_OFFER_ID_RE.search(href)
+    oid = f"cm:{did_m.group(1)}" if did_m else f"directo:{h}"
+    return (
+        Offer(
+            id=oid,
+            title=title,
+            url=href,
+            source="directo:chollometro",
+            price=price,
+            discount=disc,
+            temp=temp,
+            image=image,
+            text=txt[:600],
+        ),
+        h,
+    )
+
+
 def parse_directo_html(html_text: str, page_url: str, seen_hashes: dict[str, Any]) -> tuple[list[Offer], list[str]]:
+    offers: list[Offer] = []
+    new_hashes: list[str] = []
+    local_seen = set(seen_hashes.keys())
+
+    # 1) Chollometro incrusta el cuerpo del megapost en JSON ("preparedHtmlDescription") separado por <br />
+    prep_matches = re.findall(r'"preparedHtmlDescription":"((?:[^"\\]|\\.)*)"', html_text)
+    if prep_matches:
+        for raw_json_str in prep_matches:
+            try:
+                decoded = json.loads('"' + raw_json_str + '"')
+            except ValueError:
+                continue
+            for seg in re.split(r"<br\s*/?>|</p>|</li>", decoded, flags=re.I):
+                offer, h = _directo_offer_from_fragment(seg, page_url, seen_hashes)
+                if offer and h and h not in local_seen:
+                    local_seen.add(h)
+                    new_hashes.append(h)
+                    offers.append(offer)
+        if offers or prep_matches:
+            return offers, new_hashes
+
+    # 2) Respaldo HTML plano (bloques article / li / p)
     soup = BeautifulSoup(html_text, "html.parser")
     blocks = soup.select("article, .commentList-item, .threadUpdate, .userHtml li, .userHtml p")
     if not blocks:
         blocks = soup.find_all(["li", "p"])
 
-    offers: list[Offer] = []
-    new_hashes: list[str] = []
     for blk in blocks:
-        txt = re.sub(r"\s+", " ", blk.get_text(" ", strip=True)).strip()
-        if len(txt) < 20:
-            continue
-        a = blk.find("a", href=True)
-        href = a["href"].strip() if a else page_url
-        if href.startswith("/"):
-            parsed = urlparse(page_url)
-            href = f"{parsed.scheme}://{parsed.netloc}{href}"
-        img = blk.find("img", src=True)
-        image = img["src"].strip() if img else ""
-        price = parse_price_from_text(txt)
-        disc = parse_discount_from_text(txt)
-        if price is None and disc == 0 and a is None:
-            continue
-        h = hashlib.sha256(f"{norm(txt[:220])}|{href}".encode("utf-8")).hexdigest()[:16]
-        if h in seen_hashes:
-            continue
-        new_hashes.append(h)
-        offers.append(Offer(
-            id=f"directo:{h}",
-            title=txt[:180],
-            url=href,
-            source="directo:chollometro",
-            price=price,
-            discount=disc,
-            image=image,
-            text=txt[:600],
-        ))
+        offer, h = _directo_offer_from_fragment(str(blk), page_url, seen_hashes)
+        if offer and h and h not in local_seen:
+            local_seen.add(h)
+            new_hashes.append(h)
+            offers.append(offer)
     return offers, new_hashes
 
 
@@ -754,7 +799,8 @@ def generate_card_image(offer: Offer) -> bytes | None:
         return None
 
 
-def format_alert(offer: Offer, now: datetime | None = None) -> str:
+def format_alert(offer: Offer, now: datetime | None = None, max_len: int = 1000) -> str:
+    """Construye caption HTML válido garantizado <= max_len (evita cortar etiquetas <b>/<i> en sendPhoto)."""
     tz = ZoneInfo("Europe/Madrid")
     seen_at = (now or datetime.now(tz)).astimezone(tz).strftime("Visto a las %H:%M del %d/%m")
 
@@ -774,30 +820,36 @@ def format_alert(offer: Offer, now: datetime | None = None) -> str:
         head = f"{emo} <b>{rib}</b> · {origin}"
 
     disc_txt = f" (-{offer.discount}%)" if offer.discount else ""
-    cat_txt = f" · 📂 {escape(offer.category)}" if offer.category else ""
-    why_txt = f" ({escape(', '.join(offer.reasons))})" if offer.reasons else ""
+    cat_txt = f" · 📂 {escape(offer.category[:60])}" if offer.category else ""
+    reasons_raw = ", ".join(offer.reasons)[:160]
+    why_txt = f" ({escape(reasons_raw)})" if reasons_raw else ""
     prof_txt = f"\n🎯 Perfil: {escape(offer.profile)}{why_txt}" if offer.profile else ""
+    footer = f"<i>{seen_at}. El precio puede cambiar.</i>"
+    meta = f"💶 <b>{fmt_price(offer.price)}</b>{disc_txt} · 🏬 {escape((offer.merchant or '¿?')[:50])}{cat_txt}{prof_txt}"
 
-    return (
-        f"{head}\n\n"
-        f"🛍️ <b>{escape(offer.title[:280])}</b>\n\n"
-        f"💶 <b>{fmt_price(offer.price)}</b>{disc_txt} · 🏬 {escape(offer.merchant or '¿?')}"
-        f"{cat_txt}{prof_txt}\n\n"
-        f"<i>{seen_at}. El precio puede cambiar.</i>"
-    )
+    title_raw = (offer.title or "").strip()[:280]
+    while True:
+        body = f"{head}\n\n🛍️ <b>{escape(title_raw)}</b>\n\n{meta}\n\n{footer}"
+        if len(body) <= max_len or len(title_raw) <= 40:
+            break
+        title_raw = title_raw[: max(40, len(title_raw) - 40)].rstrip() + "…"
+    if len(body) > max_len:
+        body = f"{head}\n\n🛍️ <b>{escape(title_raw[:120])}</b>\n\n💶 <b>{fmt_price(offer.price)}</b>{disc_txt}\n\n{footer}"
+    return body[:max_len]
 
 
 def send_telegram_message(
     token: str, chat_id: str, text: str, reply_markup: dict[str, Any] | None = None,
-    disable_notification: bool = False,
+    disable_notification: bool = False, parse_mode: str | None = "HTML",
 ) -> bool:
     payload: dict[str, Any] = {
         "chat_id": chat_id,
         "text": text[:4096],
-        "parse_mode": "HTML",
         "disable_web_page_preview": False,
         "disable_notification": disable_notification,
     }
+    if parse_mode:
+        payload["parse_mode"] = parse_mode
     if reply_markup:
         payload["reply_markup"] = reply_markup
     r = requests.post(
@@ -820,7 +872,7 @@ def send_telegram_alert(
     if image_bytes:
         data: dict[str, Any] = {
             "chat_id": chat_id,
-            "caption": caption[:1024],
+            "caption": caption[:1000],
             "parse_mode": "HTML",
             "disable_notification": "true" if disable_notification else "false",
         }
@@ -837,9 +889,16 @@ def send_telegram_alert(
             return True
         except Exception as e:
             log.warning("sendPhoto falló (%s), fallback a sendMessage", e)
-    return send_telegram_message(
-        token, chat_id, caption, reply_markup=reply_markup, disable_notification=disable_notification
-    )
+    try:
+        return send_telegram_message(
+            token, chat_id, caption, reply_markup=reply_markup, disable_notification=disable_notification, parse_mode="HTML"
+        )
+    except Exception as e:
+        log.warning("sendMessage HTML falló (%s), reintento texto plano", e)
+        plain = re.sub(r"<[^>]+>", "", caption)
+        return send_telegram_message(
+            token, chat_id, plain, reply_markup=reply_markup, disable_notification=disable_notification, parse_mode=None
+        )
 
 
 def resolve_telegram_credentials() -> tuple[str, str]:
@@ -935,20 +994,23 @@ def run_once(
 
     matched: list[Offer] = []
     for offer in raw_offers:
-        asin0, cid0 = extract_canonical_id(offer.url)
-        offer.asin, offer.canonical_id = asin0, cid0
-        if MYSTERY_RE.search(f"{offer.title} {offer.text}") and offer.discount >= 50 and not cid0:
-            enrich_offer_url(offer, timeout=short_timeout, shorteners=shorteners)
-        profile, reasons = classify_offer(offer, cfg, historico)
-        if not profile:
-            continue
-        if not offer.final_url:
-            enrich_offer_url(offer, timeout=short_timeout, shorteners=shorteners)
-        offer.profile = profile
-        offer.reasons = reasons
-        if is_duplicate(offer, vistos):
-            continue
-        matched.append(offer)
+        try:
+            asin0, cid0 = extract_canonical_id(offer.url)
+            offer.asin, offer.canonical_id = asin0, cid0
+            if MYSTERY_RE.search(f"{offer.title} {offer.text}") and offer.discount >= 50 and not cid0:
+                enrich_offer_url(offer, timeout=short_timeout, shorteners=shorteners)
+            profile, reasons = classify_offer(offer, cfg, historico)
+            if not profile:
+                continue
+            if not offer.final_url:
+                enrich_offer_url(offer, timeout=short_timeout, shorteners=shorteners)
+            offer.profile = profile
+            offer.reasons = reasons
+            if is_duplicate(offer, vistos):
+                continue
+            matched.append(offer)
+        except Exception as e:
+            log.warning("Error procesando oferta %s: %s", getattr(offer, "id", "?"), e)
 
     matched.sort(key=lambda o: (0 if o.profile == "vip" else 1, -o.discount, -o.temp))
     to_send = matched[:max_alerts]
@@ -956,29 +1018,30 @@ def run_once(
     sent_count = 0
     cards_ok = 0
     for offer in to_send:
-        silent = should_silence(offer.profile, offer.discount, now=now_utc, config=cfg)
-        kb = build_inline_keyboard(offer, interactive=interactive)
-        caption = format_alert(offer, now=now_utc)
-        card_bytes = generate_card_image(offer)
-        if card_bytes:
-            cards_ok += 1
-        if dry_run:
-            log.info(
-                "[DRY-RUN] (%s, silent=%s, card=%dB, asin=%s) %s | %s",
-                offer.profile, silent, len(card_bytes or b""), offer.asin or "-",
-                offer.title[:70], offer.final_url or offer.url,
-            )
-        else:
-            try:
+        try:
+            if is_duplicate(offer, vistos):
+                continue
+            silent = should_silence(offer.profile, offer.discount, now=now_utc, config=cfg)
+            kb = build_inline_keyboard(offer, interactive=interactive)
+            caption = format_alert(offer, now=now_utc)
+            card_bytes = generate_card_image(offer)
+            if card_bytes:
+                cards_ok += 1
+            if dry_run:
+                log.info(
+                    "[DRY-RUN] (%s, silent=%s, card=%dB, asin=%s) %s | %s",
+                    offer.profile, silent, len(card_bytes or b""), offer.asin or "-",
+                    offer.title[:70], offer.final_url or offer.url,
+                )
+            else:
                 send_telegram_alert(
                     token, chat_id, caption, image_bytes=card_bytes, reply_markup=kb, disable_notification=silent
                 )
                 sent_count += 1
-            except Exception as e:
-                log.warning("Error enviando alerta %s: %s", offer.id, e)
-                continue
-        mark_seen(offer, vistos, now_utc)
-        update_historico(offer, historico, now_utc)
+            mark_seen(offer, vistos, now_utc)
+            update_historico(offer, historico, now_utc)
+        except Exception as e:
+            log.warning("Error enviando alerta %s (se continúa con el resto): %s", offer.id, e)
 
     for hmsg in health_alerts:
         if dry_run:

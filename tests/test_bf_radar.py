@@ -277,6 +277,88 @@ class TestCholloBot(unittest.TestCase):
                 r_dup = bf_radar.run_once(dry_run=False, data_dir=data_dir, config_path=cfg_path)
                 self.assertEqual(r_dup["sent"], 0)
 
+    def test_parser_directo_prepared_html_description_y_dedup_hash(self):
+        inner = (
+            '⭐ <strong>13883º </strong>'
+            '<a href="https://www.chollometro.com/ofertas/movistar-plus-2085248">Movistar Plus+: 2 € durante 2 meses → 2€</a><br />'
+            '⭐ <strong>7785º </strong>'
+            '<a href="https://www.chollometro.com/ofertas/switch2-zelda-2070404">Switch 2 Zelda -30% → 49,99€</a><br />'
+        )
+        page = f'<script>window.__DATA__={{"preparedHtmlDescription":{json.dumps(inner)}}};</script>'
+        seen: dict = {}
+        offers1, hashes1 = bf_radar.parse_directo_html(page, "https://www.chollometro.com/ofertas/directo-2089312", seen)
+        self.assertEqual(len(offers1), 2)
+        self.assertEqual(offers1[0].temp, 13883)
+        self.assertEqual(offers1[0].price, 2.0)
+        self.assertEqual(offers1[1].id, "cm:2070404")
+        for h in hashes1:
+            seen[h] = "2026-11-26T10:00:00+00:00"
+        offers2, hashes2 = bf_radar.parse_directo_html(page, "https://www.chollometro.com/ofertas/directo-2089312", seen)
+        self.assertEqual(len(offers2), 0)
+        self.assertEqual(len(hashes2), 0)
+
+    def test_caption_seguro_html_bajo_1000_y_aislamiento_por_oferta(self):
+        largo = bf_radar.Offer(
+            id="l1",
+            title="A" * 1200 + " <script>&",
+            url="https://www.amazon.es/dp/B09G9FPHY6",
+            source="rss:subiendo",
+            merchant="Amazon",
+            category="Electrónica",
+            price=99.0,
+            temp=500,
+            profile="vip",
+            reasons=["Motivo " * 40],
+        )
+        cap = bf_radar.format_alert(largo, max_len=1000)
+        self.assertLessEqual(len(cap), 1000)
+        self.assertEqual(cap.count("<b>"), cap.count("</b>"))
+        self.assertEqual(cap.count("<i>"), cap.count("</i>"))
+        self.assertIn("El precio puede cambiar.</i>", cap)
+
+        # Fallback sendPhoto -> sendMessage si sendPhoto falla
+        with mock.patch.object(bf_radar.requests, "post") as m_post:
+            resp_ok = mock.MagicMock()
+            resp_ok.raise_for_status.return_value = None
+            m_post.side_effect = [RuntimeError("photo 400"), resp_ok]
+            ok = bf_radar.send_telegram_alert("tok", "123", cap, image_bytes=b"\xff\xd8\xff")
+            self.assertTrue(ok)
+            self.assertEqual(m_post.call_count, 2)
+            self.assertIn("/sendPhoto", m_post.call_args_list[0].args[0])
+            self.assertIn("/sendMessage", m_post.call_args_list[1].args[0])
+
+        # Una oferta defectuosa no impide enviar el resto ni guardar estado
+        rss_two = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0" xmlns:pepper="http://www.pepper.com/rss">
+          <channel>
+            <item>
+              <title>600° - Amazfit Active 2 Smartwatch 5ATM -35%</title>
+              <link>https://www.amazon.es/dp/B000000001</link>
+              <category>Electrónica</category>
+              <pepper:merchant name="Amazon" price="99,00 €"/>
+            </item>
+            <item>
+              <title>500° - Xiaomi Watch S3 Smartwatch 5ATM -35%</title>
+              <link>https://www.amazon.es/dp/B000000002</link>
+              <category>Electrónica</category>
+              <pepper:merchant name="Amazon" price="89,00 €"/>
+            </item>
+          </channel>
+        </rss>"""
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp) / "data"
+            cfg_path = Path(tmp) / "config.json"
+            cfg_min = {**self.cfg, "sources": {"chollometro_rss": ["https://www.chollometro.com/rss/subiendo"], "chollometro_directo": [], "telegram_channels": []}}
+            cfg_path.write_text(json.dumps(cfg_min), encoding="utf-8")
+            with mock.patch.object(bf_radar, "fetch_html", return_value=rss_two), \
+                 mock.patch.object(bf_radar, "resolve_telegram_credentials", return_value=("tok", "123")), \
+                 mock.patch.object(bf_radar, "generate_card_image", return_value=b"\xff\xd8\xff"), \
+                 mock.patch.object(bf_radar, "send_telegram_alert", side_effect=[RuntimeError("fallo oferta 1"), True]):
+                res = bf_radar.run_once(dry_run=False, data_dir=data_dir, config_path=cfg_path)
+                self.assertEqual(res["selected"], 2)
+                self.assertEqual(res["sent"], 1)
+                self.assertTrue((data_dir / "estado_vistos.json").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
