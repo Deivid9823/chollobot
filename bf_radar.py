@@ -6,14 +6,16 @@ Motor Black Friday 24/7 para CholloBot (--once / --dry-run y reutilizable en mod
   2) Hilos en directo de Chollometro ("Black Friday en DIRECTO") con curl_cffi -> requests
   3) Canales públicos de Telegram (https://t.me/s/<canal>) con BeautifulSoup
 - Vigilancia de salud (aviso único tras 3 fallos seguidos hasta recuperación)
-- Perfiles: vip, ropa (pantalones hombre), suscripciones, electronica, viajes + filtro misterio
-- Deduplicación canónica (acortadores -> ASIN/AliExpress + precio; respaldo por similitud de título)
-- Botones inline (Ver oferta + Keepa; sin callbacks en modo --once) y silencio nocturno Europe/Madrid
+- Perfiles: vip, ropa (pantalones hombre), suscripciones, electronica (con blacklist), viajes + filtro misterio
+- Deduplicación canónica (acortadores y enlaces Amazon de Chollometro -> ASIN/AliExpress + precio; respaldo por título)
+- Tarjeta visual original en Pillow (visual.radar_card con termómetro 0°–1000°+ y cajas Temperatura/Categoría/Perfil)
+- Botones inline URL (Ver oferta + Keepa + Comparar tiendas; sin callbacks en modo --once) y silencio nocturno Europe/Madrid
 - Persistencia centralizada en data/ (estado_vistos.json, historico.json, salud_fuentes.json) con poda > 14 días
 """
 from __future__ import annotations
 
 import argparse
+import asyncio
 import difflib
 import hashlib
 import json
@@ -29,12 +31,14 @@ from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import quote_plus, urlparse
 from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
+
+import visual
 
 try:
     from curl_cffi import requests as cffi_requests
@@ -55,6 +59,7 @@ BROWSER_HEADERS = {
 }
 
 log = logging.getLogger("chollobot.bf")
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 GLOBAL_EXCLUDE = (
     "cuenta compartida", "perfil compartido", "compartir cuenta", "cuentas compartidas",
@@ -63,6 +68,12 @@ MYSTERY_RE = re.compile(
     r"adivinas?\s+qu[eé]\s+es|producto\s+sorpresa|chollo\s+misterio|oferta\s+misterio", re.I
 )
 PRICE_RE = re.compile(r"(?:€\s*)?(\d{1,4}(?:[.,]\d{1,2})?)\s*€|€\s*(\d{1,4}(?:[.,]\d{1,2})?)")
+DISC_PRICE_BEFORE_RE = re.compile(
+    r"\b(?:descuento|dto|ahorro|ahorra|ahorras|menos|cupon|rebaja)(?:\s+(?:de|del|en|por|adicional))?\s*$"
+)
+DISC_PRICE_AFTER_RE = re.compile(
+    r"^(?:de\s+|del\s+|en\s+|por\s+)?(?:descuento|dto\b|ahorro|menos|cupon|rebaja)\b"
+)
 DISC_RE = re.compile(
     r"(?:-\s*(\d{1,2})\s*%|(\d{1,2})\s*%\s*(?:dto|descuento|menos|off|rebaja)|baj[ao]\s+un\s+(\d{1,2})\s*%)",
     re.I,
@@ -73,6 +84,9 @@ ASIN_RE = re.compile(
 )
 ALI_RE = re.compile(r"aliexpress\.[^/\s]+/item/(\d+)\.html", re.I)
 URL_RE = re.compile(r"https?://[^\s<>\"'()]+")
+IMG_EXT_RE = re.compile(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", re.I)
+BG_IMG_RE = re.compile(r"background-image\s*:\s*url\(['\"]?(https?://[^'\")]+)['\"]?\)", re.I)
+CHOLLOMETRO_OFFER_ID_RE = re.compile(r"chollometro\.com/ofertas/[^?\s]*-(\d+)/?(?:[?#]|$)", re.I)
 MIN_HIST_RE = re.compile(r"m[ií]nimo\s+hist[oó]rico|precio\s+m[ií]nimo|error\s+de\s+precio|chollazo", re.I)
 
 
@@ -87,6 +101,7 @@ class Offer:
     temp: int = 0
     merchant: str = ""
     category: str = ""
+    image: str = ""
     text: str = ""
     final_url: str = ""
     asin: str = ""
@@ -112,22 +127,45 @@ def has_term(text_norm: str, term: str) -> bool:
     return t in text_norm
 
 
+def fmt_price(p: float | None) -> str:
+    if p is None:
+        return "—"
+    if p == 0:
+        return "GRATIS"
+    return f"{p:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _is_discount_amount_context(text: str, start: int, end: int) -> bool:
+    raw_before = text[max(0, start - 35):start]
+    if raw_before.rstrip().endswith("-"):
+        return True
+    before = norm(raw_before)
+    after = norm(text[end:min(len(text), end + 35)])
+    if DISC_PRICE_BEFORE_RE.search(before):
+        return True
+    if DISC_PRICE_AFTER_RE.search(after):
+        return True
+    return False
+
+
 def parse_price_from_text(text: str) -> float | None:
     if not text:
         return None
-    if re.search(r"\bgratis\b", text, re.I):
+    if re.search(r"\bgratis\b", text, re.I) and not re.search(r"env[ií]o\s+gratis", text, re.I):
         return 0.0
-    m = PRICE_RE.search(text)
-    if not m:
-        return None
-    raw = (m.group(1) or m.group(2) or "").strip()
-    if "," in raw:
-        raw = raw.replace(".", "").replace(",", ".")
-    try:
-        val = float(raw)
-        return val if 0 <= val < 50000 else None
-    except ValueError:
-        return None
+    for m in PRICE_RE.finditer(text):
+        if _is_discount_amount_context(text, m.start(), m.end()):
+            continue
+        raw = (m.group(1) or m.group(2) or "").strip()
+        if "," in raw:
+            raw = raw.replace(".", "").replace(",", ".")
+        try:
+            val = float(raw)
+            if 0 <= val < 50000:
+                return val
+        except ValueError:
+            continue
+    return None
 
 
 def parse_discount_from_text(text: str) -> int:
@@ -185,7 +223,7 @@ def prune_old_entries(mapping: dict[str, Any], max_days: int = 14, now: datetime
     return out
 
 
-# ───────────────────────── HTTP y acortadores ─────────────────────────
+# ───────────────────────── HTTP, acortadores y ASIN Chollometro ─────────────────────────
 
 def fetch_html(url: str, timeout: float = 15.0, use_cffi: bool = True) -> str:
     if use_cffi and cffi_requests is not None:
@@ -212,6 +250,16 @@ def is_shortener(url: str, shorteners: list[str] | None = None) -> bool:
     return any(h in low for h in hosts)
 
 
+def _follow_redirect(url: str, timeout: float = 3.5) -> str:
+    try:
+        r = requests.get(url, headers=BROWSER_HEADERS, allow_redirects=True, timeout=timeout, stream=True)
+        final = r.url or url
+        r.close()
+        return final
+    except Exception:
+        return url
+
+
 def resolve_url(url: str, timeout: float = 4.0, shorteners: list[str] | None = None) -> str:
     if not url or not is_shortener(url, shorteners):
         return url
@@ -219,12 +267,24 @@ def resolve_url(url: str, timeout: float = 4.0, shorteners: list[str] | None = N
         r = requests.head(url, headers=BROWSER_HEADERS, allow_redirects=True, timeout=timeout)
         if r.url and r.url != url and not is_shortener(r.url, shorteners):
             return r.url
-        r2 = requests.get(url, headers=BROWSER_HEADERS, allow_redirects=True, timeout=timeout, stream=True)
-        final = r2.url or url
-        r2.close()
-        return final
+        return _follow_redirect(url, timeout=timeout)
     except Exception:
         return url
+
+
+def resolve_chollometro_outbound(url: str, timeout: float = 3.5) -> str:
+    """Resuelve el enlace de salida de una oferta de Chollometro (/ofertas/...-ID o /visit/...)."""
+    if not url:
+        return url
+    if "chollometro.com/visit/" in url.lower():
+        return _follow_redirect(url, timeout=timeout)
+    m = CHOLLOMETRO_OFFER_ID_RE.search(url)
+    if m:
+        visit_url = f"https://www.chollometro.com/visit/threadmain/{m.group(1)}"
+        resolved = _follow_redirect(visit_url, timeout=timeout)
+        if resolved and "chollometro.com" not in resolved.lower():
+            return resolved
+    return url
 
 
 def extract_canonical_id(url: str) -> tuple[str, str]:
@@ -243,6 +303,11 @@ def extract_canonical_id(url: str) -> tuple[str, str]:
 
 def enrich_offer_url(offer: Offer, timeout: float = 4.0, shorteners: list[str] | None = None) -> Offer:
     final = resolve_url(offer.url, timeout=timeout, shorteners=shorteners)
+    is_amz_hint = "amazon" in norm(f"{offer.merchant} {offer.title}")
+    if is_amz_hint and "chollometro.com/" in final.lower():
+        outbound = resolve_chollometro_outbound(final, timeout=min(timeout, 3.5))
+        if outbound and outbound != final:
+            final = outbound
     offer.final_url = final
     asin, cid = extract_canonical_id(final)
     if not cid:
@@ -268,7 +333,9 @@ def parse_chollometro_rss(xml_text: str, source_name: str = "chollometro_rss") -
         link = (item.findtext("link") or "").strip()
         desc = BeautifulSoup(item.findtext("description") or "", "html.parser").get_text(" ", strip=True)
         merchant_el = item.find("pepper:merchant", NS)
+        img_el = item.find("media:content", NS)
         merchant = (merchant_el.get("name") if merchant_el is not None else "") or ""
+        image = (img_el.get("url") if img_el is not None else "") or ""
         price = parse_price_from_text(merchant_el.get("price") if merchant_el is not None else "")
         if price is None:
             price = parse_price_from_text(title) or parse_price_from_text(desc[:250])
@@ -285,6 +352,7 @@ def parse_chollometro_rss(xml_text: str, source_name: str = "chollometro_rss") -
             temp=temp,
             merchant=merchant,
             category=(item.findtext("category") or "").strip(),
+            image=image,
             text=desc[:800],
         ))
     return offers
@@ -307,6 +375,8 @@ def parse_directo_html(html_text: str, page_url: str, seen_hashes: dict[str, Any
         if href.startswith("/"):
             parsed = urlparse(page_url)
             href = f"{parsed.scheme}://{parsed.netloc}{href}"
+        img = blk.find("img", src=True)
+        image = img["src"].strip() if img else ""
         price = parse_price_from_text(txt)
         disc = parse_discount_from_text(txt)
         if price is None and disc == 0 and a is None:
@@ -319,9 +389,10 @@ def parse_directo_html(html_text: str, page_url: str, seen_hashes: dict[str, Any
             id=f"directo:{h}",
             title=txt[:180],
             url=href,
-            source=f"directo:{page_url}",
+            source="directo:chollometro",
             price=price,
             discount=disc,
+            image=image,
             text=txt[:600],
         ))
     return offers, new_hashes
@@ -347,19 +418,27 @@ def parse_telegram_html(html_text: str, channel: str) -> list[Offer]:
         if len(txt) < 12:
             continue
 
+        image = ""
+        photo_wrap = msg.select_one(".tgme_widget_message_photo_wrap[style]")
+        if photo_wrap:
+            m_bg = BG_IMG_RE.search(photo_wrap.get("style") or "")
+            if m_bg:
+                image = m_bg.group(1)
+
         links: list[str] = []
         for a in msg.select("a[href]"):
             href = (a.get("href") or "").strip()
-            if (
-                href.startswith("http")
-                and "t.me/" not in href.lower()
-                and not re.search(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", href, re.I)
-            ):
-                links.append(href)
+            if not href.startswith("http") or "t.me/" in href.lower():
+                continue
+            if IMG_EXT_RE.search(href):
+                if not image:
+                    image = href
+                continue
+            links.append(href)
         if not links:
             links = [
                 u for u in URL_RE.findall(txt)
-                if "t.me/" not in u.lower() and not re.search(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", u, re.I)
+                if "t.me/" not in u.lower() and not IMG_EXT_RE.search(u)
             ]
         post_id = msg.get("data-post") or f"{channel}/{hashlib.sha1(txt.encode()).hexdigest()[:10]}"
         url = links[0] if links else f"https://t.me/{post_id}"
@@ -373,6 +452,7 @@ def parse_telegram_html(html_text: str, channel: str) -> list[Offer]:
             source=f"tg:{channel}",
             price=parse_price_from_text(txt),
             discount=parse_discount_from_text(txt),
+            image=image,
             text=txt[:900],
         ))
     return offers
@@ -426,7 +506,6 @@ def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, An
         if offer.discount < 50 or not has_amz_keepa:
             return None, []
 
-    # Comprobar mínimo histórico / error de precio
     hist_entry = (historico or {}).get(offer.canonical_id) if offer.canonical_id else None
     hist_min = hist_entry.get("min_price") if isinstance(hist_entry, dict) else None
     is_hist_low = bool(
@@ -498,7 +577,7 @@ def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, An
                     r.append("Mínimo histórico")
                 return "ropa", r
 
-    # 3) Suscripciones digitales (buscamos en el título para evitar falsos positivos por "envío con Prime")
+    # 3) Suscripciones digitales (título para evitar falsos positivos por "envío con Prime")
     subs = profs.get("suscripciones", {})
     t_title = norm(offer.title)
     if any(has_term(t_title, kw) for kw in subs.get("keywords", [])):
@@ -515,8 +594,10 @@ def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, An
         if (has_bcn and (relevant_disc or offer.price is not None)) or (has_stay and relevant_disc):
             return "viajes", ["Viajes BCN / hoteles / cruceros"]
 
-    # 5) Electrónica (respetando exclusión in-ear en auriculares)
+    # 5) Electrónica (con blacklist propia + exclusión in-ear en auriculares)
     elec = profs.get("electronica", {})
+    if any(has_term(t, bad) for bad in elec.get("blacklist", [])):
+        return None, []
     if any(has_term(t, kw) for kw in elec.get("keywords", [])) or norm(offer.category) in ("electronica", "informatica", "gaming", "telefonia"):
         if "auriculares" in t or "buds" in t or "airpods" in t:
             if _is_audio_blacklisted(t, vip.get("audio_blacklist", [])):
@@ -577,7 +658,7 @@ def update_historico(offer: Offer, historico: dict[str, Any], now: datetime | No
         cur["ts"] = ts
 
 
-# ───────────────────────── modo noche y formato Telegram ─────────────────────────
+# ───────────────────────── modo noche, tarjeta visual y Telegram ─────────────────────────
 
 def is_night_quiet(now: datetime | None = None, config: dict[str, Any] | None = None) -> bool:
     nq = (config or {}).get("night_quiet", {})
@@ -600,12 +681,21 @@ def should_silence(profile: str, discount: int, now: datetime | None = None, con
     return is_night_quiet(now=now, config=config)
 
 
+def comparison_search_url(title: str) -> str:
+    clean = re.sub(r"-\s*\d{1,2}\s*%", " ", title or "")
+    clean = PRICE_RE.sub(" ", clean)
+    words = [w for w in re.findall(r"[0-9A-Za-zÀ-ÿ][\w\-+.]*", clean) if len(w) > 1]
+    q = " ".join(words[:8]) or (title or "oferta")[:60]
+    return f"https://www.google.com/search?tbm=shop&hl=es&gl=es&q={quote_plus(q)}"
+
+
 def build_inline_keyboard(offer: Offer, interactive: bool = False) -> dict[str, Any]:
     url = offer.final_url or offer.url
     row1 = [{"text": "🛒 Ver oferta", "url": url}]
     if offer.asin:
         row1.append({"text": "📊 Keepa", "url": f"https://keepa.com/#!product/9-{offer.asin}"})
-    rows = [row1]
+    row2 = [{"text": "🔍 Comparar tiendas", "url": comparison_search_url(offer.title)}]
+    rows = [row1, row2]
     if interactive:
         rows.append([
             {"text": "🔇 Silenciar", "callback_data": f"mute:{offer.profile[:20]}"},
@@ -614,33 +704,87 @@ def build_inline_keyboard(offer: Offer, interactive: bool = False) -> dict[str, 
     return {"inline_keyboard": rows}
 
 
-def format_alert(offer: Offer) -> str:
-    badges = {
-        "vip": "⭐ <b>VIP</b>",
-        "ropa": "👖 <b>ROPA HOMBRE</b>",
-        "suscripciones": "🎟️ <b>SUSCRIPCIÓN</b>",
-        "electronica": "⚡ <b>ELECTRÓNICA</b>",
-        "viajes": "✈️ <b>VIAJES</b>",
-    }
-    head = badges.get(offer.profile, "🔥 <b>CHOLLO</b>")
-    meta_parts = []
-    if offer.price is not None:
-        p_txt = "GRATIS" if offer.price == 0 else f"{offer.price:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
-        meta_parts.append(f"💶 <b>{p_txt}</b>")
-    if offer.discount:
-        meta_parts.append(f"🏷️ <b>-{offer.discount}%</b>")
-    if offer.merchant:
-        meta_parts.append(f"🏬 {escape(offer.merchant)}")
-    if offer.temp:
-        meta_parts.append(f"🔥 {offer.temp}°")
-    meta = " · ".join(meta_parts)
-    why = f"\n🎯 {escape(' · '.join(offer.reasons))}" if offer.reasons else ""
+def _signal_for_offer(offer: Offer) -> str:
+    if offer.profile == "suscripciones":
+        return "promo"
+    if offer.discount >= 70:
+        return "error"
+    if offer.temp >= 800 or offer.profile == "vip" or offer.discount >= 50:
+        return "fuerte"
+    if offer.temp >= 300 or offer.discount >= 35:
+        return "compra"
+    if offer.temp >= 100 or offer.discount >= 25:
+        return "vigilar"
+    return "neutral"
+
+
+def generate_card_image(offer: Offer) -> bytes | None:
+    """Genera la tarjeta visual original con termómetro 0°–1000°+ y cajas usando visual.radar_card (Pillow)."""
+    store = offer.merchant or ("Chollometro" if offer.source.startswith(("rss:", "directo:")) else "Telegram")
+    source_lbl = (
+        "vía Chollometro"
+        if offer.source.startswith(("rss:", "directo:"))
+        else f"vía Telegram ({offer.source.removeprefix('tg:')})"
+    )
+    temp_for_bar = offer.temp if offer.source.startswith("rss:") else (offer.discount * 10 if offer.discount else 150)
+    change_pct = float(offer.discount) if (not offer.temp and offer.discount) else None
+    temp_stat = f"{offer.temp}°" if offer.temp else (f"-{offer.discount}%" if offer.discount else "—")
+    cat_stat = offer.category or offer.source.removeprefix("tg:")
+    stats = [
+        ("Temperatura", temp_stat),
+        ("Categoría", cat_stat[:22] or "—"),
+        ("Perfil", offer.profile or "—"),
+    ]
+    try:
+        return asyncio.run(
+            visual.radar_card(
+                image_url=offer.image,
+                title=offer.title,
+                price=fmt_price(offer.price),
+                store=store,
+                signal=_signal_for_offer(offer),
+                change_pct=change_pct,
+                temp=temp_for_bar,
+                source=source_lbl,
+                stats=stats,
+            )
+        )
+    except Exception as e:
+        log.warning("Error generando tarjeta Pillow para %s: %s", offer.id, e)
+        return None
+
+
+def format_alert(offer: Offer, now: datetime | None = None) -> str:
+    tz = ZoneInfo("Europe/Madrid")
+    seen_at = (now or datetime.now(tz)).astimezone(tz).strftime("Visto a las %H:%M del %d/%m")
+
+    if offer.temp >= 500 or offer.discount >= 50:
+        rib, emo = "CHOLLAZO", "🔥"
+    elif offer.temp >= 200 or offer.discount >= 35:
+        rib, emo = "PRECIAZO", "🎯"
+    else:
+        rib, emo = "OFERTA", "💸"
+
+    origin = f"{offer.temp}° en Chollometro" if offer.temp else escape(offer.source)
+    if offer.profile == "suscripciones":
+        head = f"🎟️ <b>PROMO / SUSCRIPCIÓN</b> · {origin}"
+    elif offer.profile == "vip":
+        head = f"⭐ <b>VIP · {rib}</b> · {origin}"
+    else:
+        head = f"{emo} <b>{rib}</b> · {origin}"
+
+    disc_txt = f" (-{offer.discount}%)" if offer.discount else ""
+    cat_txt = f" · 📂 {escape(offer.category)}" if offer.category else ""
+    why_txt = f" ({escape(', '.join(offer.reasons))})" if offer.reasons else ""
+    prof_txt = f"\n🎯 Perfil: {escape(offer.profile)}{why_txt}" if offer.profile else ""
+
     return (
-        f"{head} · <i>{escape(offer.source)}</i>\n\n"
-        f"<b>{escape(offer.title[:260])}</b>\n"
-        + (f"{meta}\n" if meta else "")
-        + f"{why}"
-    ).strip()
+        f"{head}\n\n"
+        f"🛍️ <b>{escape(offer.title[:280])}</b>\n\n"
+        f"💶 <b>{fmt_price(offer.price)}</b>{disc_txt} · 🏬 {escape(offer.merchant or '¿?')}"
+        f"{cat_txt}{prof_txt}\n\n"
+        f"<i>{seen_at}. El precio puede cambiar.</i>"
+    )
 
 
 def send_telegram_message(
@@ -663,6 +807,39 @@ def send_telegram_message(
     )
     r.raise_for_status()
     return True
+
+
+def send_telegram_alert(
+    token: str,
+    chat_id: str,
+    caption: str,
+    image_bytes: bytes | None = None,
+    reply_markup: dict[str, Any] | None = None,
+    disable_notification: bool = False,
+) -> bool:
+    if image_bytes:
+        data: dict[str, Any] = {
+            "chat_id": chat_id,
+            "caption": caption[:1024],
+            "parse_mode": "HTML",
+            "disable_notification": "true" if disable_notification else "false",
+        }
+        if reply_markup:
+            data["reply_markup"] = json.dumps(reply_markup, ensure_ascii=False)
+        try:
+            r = requests.post(
+                f"https://api.telegram.org/bot{token}/sendPhoto",
+                data=data,
+                files={"photo": ("radar.jpg", image_bytes, "image/jpeg")},
+                timeout=20,
+            )
+            r.raise_for_status()
+            return True
+        except Exception as e:
+            log.warning("sendPhoto falló (%s), fallback a sendMessage", e)
+    return send_telegram_message(
+        token, chat_id, caption, reply_markup=reply_markup, disable_notification=disable_notification
+    )
 
 
 def resolve_telegram_credentials() -> tuple[str, str]:
@@ -758,7 +935,6 @@ def run_once(
 
     matched: list[Offer] = []
     for offer in raw_offers:
-        # Extrae ASIN/AliExpress directo sin HTTP; solo resuelve acortadores si es misterio >=50% o si pasa filtro
         asin0, cid0 = extract_canonical_id(offer.url)
         offer.asin, offer.canonical_id = asin0, cid0
         if MYSTERY_RE.search(f"{offer.title} {offer.text}") and offer.discount >= 50 and not cid0:
@@ -774,20 +950,29 @@ def run_once(
             continue
         matched.append(offer)
 
-    # Prioridad: VIP primero, luego mayor descuento y temperatura
     matched.sort(key=lambda o: (0 if o.profile == "vip" else 1, -o.discount, -o.temp))
     to_send = matched[:max_alerts]
 
     sent_count = 0
+    cards_ok = 0
     for offer in to_send:
         silent = should_silence(offer.profile, offer.discount, now=now_utc, config=cfg)
         kb = build_inline_keyboard(offer, interactive=interactive)
-        text = format_alert(offer)
+        caption = format_alert(offer, now=now_utc)
+        card_bytes = generate_card_image(offer)
+        if card_bytes:
+            cards_ok += 1
         if dry_run:
-            log.info("[DRY-RUN] (%s, silent=%s) %s | %s", offer.profile, silent, offer.title[:80], offer.final_url or offer.url)
+            log.info(
+                "[DRY-RUN] (%s, silent=%s, card=%dB, asin=%s) %s | %s",
+                offer.profile, silent, len(card_bytes or b""), offer.asin or "-",
+                offer.title[:70], offer.final_url or offer.url,
+            )
         else:
             try:
-                send_telegram_message(token, chat_id, text, reply_markup=kb, disable_notification=silent)
+                send_telegram_alert(
+                    token, chat_id, caption, image_bytes=card_bytes, reply_markup=kb, disable_notification=silent
+                )
                 sent_count += 1
             except Exception as e:
                 log.warning("Error enviando alerta %s: %s", offer.id, e)
@@ -813,6 +998,7 @@ def run_once(
         "raw": len(raw_offers),
         "matched": len(matched),
         "selected": len(to_send),
+        "cards_generated": cards_ok,
         "sent": sent_count,
         "health_alerts": len(health_alerts),
         "dry_run": dry_run,

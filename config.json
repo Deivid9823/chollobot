@@ -117,6 +117,10 @@
         "oled", "teclado", "raton", "ratón", "router", "cargador gan",
         "camara", "cámara", "altavoz", "auriculares", "tarjeta grafica",
         "procesador", "smartwatch", "television", "televisor"
+      ],
+      "blacklist": [
+        "play store", "app store", "plugin", "vst", "xbox",
+        "recopilación ofertas", "recopilacion ofertas"
       ]
     },
     "viajes": {

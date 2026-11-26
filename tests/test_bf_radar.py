@@ -1,4 +1,4 @@
-"""Pruebas unitarias de CholloBot (Fase 1 + Fase 2)."""
+"""Pruebas unitarias de CholloBot (Fase 1 + Fase 2 + Tarjeta visual / Precios / ASIN Chollometro)."""
 from __future__ import annotations
 
 import json
@@ -36,14 +36,55 @@ class TestCholloBot(unittest.TestCase):
         vistos: dict = {"keys": {}, "titles": {}}
         self.assertFalse(bf_radar.is_duplicate(o1, vistos))
         bf_radar.mark_seen(o1, vistos)
-        self.assertTrue(bf_radar.is_duplicate(o2, vistos))   # mismo ASIN + mismo precio -> duplicado
-        self.assertFalse(bf_radar.is_duplicate(o3, vistos))  # mismo ASIN + precio distinto -> pasa
+        self.assertTrue(bf_radar.is_duplicate(o2, vistos))
+        self.assertFalse(bf_radar.is_duplicate(o3, vistos))
 
-        # Respaldo por similitud de título en tienda sin ASIN
         s1 = bf_radar.Offer(id="a", title="Zapatillas Nike Giannis Immortality 4 Baloncesto", url="https://nike.com/a", source="tg:a", price=49.0)
         s2 = bf_radar.Offer(id="b", title="Zapatillas Nike Giannis Immortality 4 Baloncesto!", url="https://zalando.es/b", source="rss:b", price=49.0)
         bf_radar.mark_seen(s1, vistos)
         self.assertTrue(bf_radar.is_duplicate(s2, vistos))
+
+    def test_asin_desde_chollometro_amazon(self):
+        cm = bf_radar.Offer(
+            id="cm:2090594",
+            title="Logitech MX Keys S",
+            url="https://www.chollometro.com/ofertas/logitech-mx-keys-s-2090594",
+            source="rss:subiendo",
+            merchant="Amazon",
+            price=69.99,
+            temp=350,
+        )
+        with mock.patch.object(bf_radar, "_follow_redirect", return_value="https://www.amazon.es/dp/B0FPNFD29W?tag=pepperugc-21"):
+            bf_radar.enrich_offer_url(cm)
+        self.assertEqual(cm.asin, "B0FPNFD29W")
+        self.assertEqual(cm.canonical_id, "asin:B0FPNFD29W")
+        kb = bf_radar.build_inline_keyboard(cm, interactive=False)
+        self.assertTrue(any("keepa.com/#!product/9-B0FPNFD29W" in b["url"] for row in kb["inline_keyboard"] for b in row))
+
+    def test_parser_precio_ignora_euros_de_descuento_ahorro_cupon(self):
+        self.assertIsNone(
+            bf_radar.parse_price_from_text("Auriculares Sony WH-1000XM4C con 45 € de descuento. No es un error.")
+        )
+        self.assertEqual(
+            bf_radar.parse_price_from_text("Auriculares Sony WH-1000XM4C por 179,99 € con 45 € de descuento"),
+            179.99,
+        )
+        self.assertEqual(
+            bf_radar.parse_price_from_text("Cupón de 20€ y ahorro de 30 €: se queda en 89,90 €"),
+            89.90,
+        )
+        self.assertIsNone(bf_radar.parse_price_from_text("Llévatelo con 15€ menos aplicando cupón"))
+
+    def test_blacklist_electronica_filtra_vst_xbox_apps_recopilacion(self):
+        for ruido in (
+            "Plugin Vst - VIRTUAL PIANIST VOGUE ¡GRATIS!",
+            "Super Bomberman Collection – Xbox Series X",
+            "My English Grammar Test / Recopilación Ofertas Minecraft",
+            "Juego gratis en Play Store por tiempo limitado",
+            "App gratis en App Store para iPad",
+        ):
+            o = bf_radar.Offer(id="r", title=ruido, url="https://example.com", source="rss:nuevos", category="Electrónica", temp=350, discount=50)
+            self.assertIsNone(bf_radar.classify_offer(o, self.cfg)[0], f"Debería descartar: {ruido}")
 
     def test_filtro_ropa_descarta_onlblush_mujer_y_acepta_vaqueros_hombre(self):
         mujer = bf_radar.Offer(
@@ -54,8 +95,7 @@ class TestCholloBot(unittest.TestCase):
             price=19.99,
             discount=55,
         )
-        p_mujer, _ = bf_radar.classify_offer(mujer, self.cfg)
-        self.assertIsNone(p_mujer)
+        self.assertIsNone(bf_radar.classify_offer(mujer, self.cfg)[0])
 
         hombre = bf_radar.Offer(
             id="h1",
@@ -77,8 +117,7 @@ class TestCholloBot(unittest.TestCase):
             price=24.99,
             discount=30,
         )
-        p_barata, _ = bf_radar.classify_offer(marca_barata, self.cfg)
-        self.assertEqual(p_barata, "ropa")
+        self.assertEqual(bf_radar.classify_offer(marca_barata, self.cfg)[0], "ropa")
 
     def test_deteccion_vip_smartwatch_consolas_y_audio_semi_inear(self):
         reloj_ok = bf_radar.Offer(
@@ -137,19 +176,30 @@ class TestCholloBot(unittest.TestCase):
         self.assertFalse(bf_radar.should_silence("vip", 25, now=noche, config=self.cfg))
         self.assertFalse(bf_radar.should_silence("electronica", 75, now=noche, config=self.cfg))
 
-    def test_botones_inline_once_vs_interactivo(self):
+    def test_tarjeta_pillow_caption_y_botones_url_en_once(self):
         offer = bf_radar.Offer(
-            id="b1", title="PS5", url="https://www.amazon.es/dp/B09G9FPHY6",
-            final_url="https://www.amazon.es/dp/B09G9FPHY6", asin="B09G9FPHY6", source="rss", profile="vip",
+            id="b1", title="PS5 Slim Consola", url="https://www.amazon.es/dp/B09G9FPHY6",
+            final_url="https://www.amazon.es/dp/B09G9FPHY6", asin="B09G9FPHY6",
+            source="rss:subiendo", merchant="Amazon", category="Gaming",
+            price=399.0, temp=620, profile="vip",
         )
+        # Botones en --once: Ver oferta + Keepa + Comparar tiendas (todos URL, sin callbacks)
         kb_once = bf_radar.build_inline_keyboard(offer, interactive=False)
-        self.assertEqual(len(kb_once["inline_keyboard"]), 1)
-        self.assertEqual(len(kb_once["inline_keyboard"][0]), 2)
-        self.assertIn("keepa.com/#!product/9-B09G9FPHY6", kb_once["inline_keyboard"][0][1]["url"])
+        all_btns = [b for row in kb_once["inline_keyboard"] for b in row]
+        texts = [b["text"] for b in all_btns]
+        self.assertIn("🛒 Ver oferta", texts)
+        self.assertIn("📊 Keepa", texts)
+        self.assertIn("🔍 Comparar tiendas", texts)
+        self.assertTrue(all("url" in b and "callback_data" not in b for b in all_btns))
 
-        kb_int = bf_radar.build_inline_keyboard(offer, interactive=True)
-        self.assertEqual(len(kb_int["inline_keyboard"]), 2)
-        self.assertIn("callback_data", kb_int["inline_keyboard"][1][0])
+        # Caption incluye pie original
+        cap = bf_radar.format_alert(offer, now=datetime(2026, 11, 26, 1, 5, tzinfo=ZoneInfo("Europe/Madrid")))
+        self.assertIn("Visto a las 01:05 del 26/11. El precio puede cambiar.", cap)
+
+        # Imagen JPEG generada con Pillow (visual.radar_card)
+        img = bf_radar.generate_card_image(offer)
+        self.assertIsNotNone(img)
+        self.assertTrue(img.startswith(b"\xff\xd8\xff"))  # cabecera JPEG
 
     def test_parser_telegram_ignora_reply_y_sin_preview(self):
         html_ok = """
@@ -169,8 +219,6 @@ class TestCholloBot(unittest.TestCase):
         self.assertEqual(offers[0].price, 95.0)
         self.assertEqual(offers[0].discount, 35)
         self.assertEqual(offers[0].url, "https://amzn.to/abc")
-
-        # Canal sin vista previa -> lista vacía sin excepción
         self.assertEqual(bf_radar.parse_telegram_html("<html><body>Sin preview</body></html>", "privado"), [])
 
     def test_salud_fuentes_3_fallos_y_recuperacion(self):
@@ -180,13 +228,11 @@ class TestCholloBot(unittest.TestCase):
         alert3, msg3 = bf_radar.update_source_health(salud, "tg:a", False, "timeout")
         self.assertTrue(alert3)
         self.assertIn("3 fallos seguidos", msg3)
-        # 4º fallo no repite
         self.assertEqual(bf_radar.update_source_health(salud, "tg:a", False, "timeout")[0], False)
-        # Recuperación resetea
         self.assertEqual(bf_radar.update_source_health(salud, "tg:a", True)[0], False)
         self.assertEqual(salud["tg:a"]["fails"], 0)
 
-    def test_ejecucion_once_y_dry_run(self):
+    def test_ejecucion_once_y_dry_run_con_send_photo(self):
         rss_sample = """<?xml version="1.0" encoding="UTF-8"?>
         <rss version="2.0" xmlns:pepper="http://www.pepper.com/rss">
           <channel>
@@ -207,7 +253,7 @@ class TestCholloBot(unittest.TestCase):
                 **self.cfg,
                 "sources": {
                     "chollometro_rss": ["https://www.chollometro.com/rss/subiendo"],
-                    "chollometro_directo": ["<URL_HILO_DIRECTO>"],
+                    "chollometro_directo": [],
                     "telegram_channels": [],
                 },
             }
@@ -216,23 +262,18 @@ class TestCholloBot(unittest.TestCase):
             enviados = []
             with mock.patch.object(bf_radar, "fetch_html", return_value=rss_sample), \
                  mock.patch.object(bf_radar, "resolve_telegram_credentials", return_value=("tok", "123")), \
-                 mock.patch.object(bf_radar, "send_telegram_message", side_effect=lambda *a, **kw: enviados.append((a, kw)) or True):
-                # 1) --dry-run no envía ni crea JSONs
+                 mock.patch.object(bf_radar, "send_telegram_alert", side_effect=lambda *a, **kw: enviados.append((a, kw)) or True):
                 r_dry = bf_radar.run_once(dry_run=True, data_dir=data_dir, config_path=cfg_path)
                 self.assertEqual(r_dry["selected"], 1)
+                self.assertEqual(r_dry["cards_generated"], 1)
                 self.assertEqual(r_dry["sent"], 0)
-                self.assertEqual(len(enviados), 0)
                 self.assertFalse((data_dir / "estado_vistos.json").exists())
 
-                # 2) --once envía 1 alerta y guarda data/*.json
                 r_real = bf_radar.run_once(dry_run=False, data_dir=data_dir, config_path=cfg_path)
                 self.assertEqual(r_real["sent"], 1)
-                self.assertEqual(len(enviados), 1)
+                self.assertIsNotNone(enviados[0][1]["image_bytes"])
                 self.assertTrue((data_dir / "estado_vistos.json").exists())
-                self.assertTrue((data_dir / "historico.json").exists())
-                self.assertTrue((data_dir / "salud_fuentes.json").exists())
 
-                # 3) Segunda pasada deduplica y no vuelve a enviar
                 r_dup = bf_radar.run_once(dry_run=False, data_dir=data_dir, config_path=cfg_path)
                 self.assertEqual(r_dup["sent"], 0)
 

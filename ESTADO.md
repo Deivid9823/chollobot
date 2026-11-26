@@ -1,10 +1,11 @@
 # ESTADO · CholloBot
-Actualizado: 2026-11-26 00:53 · Antigravity
+Actualizado: 2026-11-26 01:10 · Antigravity
 
 ## Hecho
-- Fase 1 (`bf_radar.py`, `config.json`): fuentes aisladas (Chollometro RSS, hilo en directo Black Friday `2089312` con `curl_cffi`→`requests`, 10 canales `t.me/s/` con `BeautifulSoup`), vigilancia de salud (aviso único tras 3 fallos), perfiles (`vip`, `ropa` hombre sin mujer/infantil, `suscripciones`, `electronica`, `viajes`, filtro misterio), deduplicación ASIN/AliExpress + similitud de título, botones inline (`Ver oferta` + `Keepa`, sin callbacks en `--once`) y silencio nocturno (`Europe/Madrid` 00:30–08:00, salvo `vip` y errores >= 70 %).
-- Fase 2 (`bot.py --once [--dry-run]`, `.github/workflows/chollobot.yml`, `deploy/`, `.gitignore`, `requirements.txt`, `tests/test_bf_radar.py` 9/9 OK): persistencia en `data/` con poda > 14 días y rama huérfana `bot-state`.
-- Publicado en GitHub privado `https://github.com/Deivid9823/chollobot` con secrets `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`; `chollobot.yml` en verde (`dry_run=true` y `dry_run=false`), rama `bot-state` creada y `CholloBot.vbs` eliminado de `shell:startup`.
+- Fase 1 y 2 (`bf_radar.py`, `bot.py --once [--dry-run]`, `config.json`, `.github/workflows/chollobot.yml`, `deploy/`): rastreo 24/7 en GitHub Actions cada 10 min con estado en rama huérfana `bot-state`.
+- Recuperada interfaz visual original en `--once`: tarjeta Pillow `visual.radar_card` (`sendPhoto`, termómetro `0°–1000°+` y cajas `Temperatura`/`Categoría`/`Perfil`), pie `"Visto a las HH:MM del DD/MM. El precio puede cambiar."` y botones URL (`Ver oferta`, `Keepa`, `Comparar tiendas`).
+- Corregido parser de precios frente a importes de rebaja/cupón (`"con 45 € de descuento"`), extracción de ASIN de Amazon desde enlaces de Chollometro (`/visit/threadmain/<id>`) y lista negra en `electronica` (`play store`, `app store`, `plugin`, `vst`, `xbox`, `recopilación ofertas`).
+- Tests unitarios en verde (`12/12 OK`) y `CholloBot.vbs` eliminado de `shell:startup`.
 
 ## En curso
 
@@ -13,4 +14,4 @@ Actualizado: 2026-11-26 00:53 · Antigravity
 
 ## No tocar
 - `.env` (token de Telegram): nunca leer, imprimir ni commitear.
-- No ejecutar dos instancias con el mismo token a la vez (en Windows no hay proceso local activo).
+- No ejecutar dos instancias con el mismo token a la vez.
