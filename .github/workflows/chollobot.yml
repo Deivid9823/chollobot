@@ -72,9 +72,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          git worktree prune
+          rm -rf /tmp/bot-state
+
           if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
-            git fetch origin bot-state:bot-state --depth=1
-            git worktree add /tmp/bot-state bot-state
+            git fetch origin bot-state:refs/remotes/origin/bot-state --depth=1
+            git worktree add -B bot-state /tmp/bot-state origin/bot-state
           else
             git worktree add --orphan -b bot-state /tmp/bot-state
           fi
@@ -84,7 +87,11 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore(state): actualizar estado chollobot"
-            git push origin bot-state
+            if ! git push origin bot-state; then
+              git fetch origin bot-state --depth=1
+              git rebase -X theirs origin/bot-state
+              git push origin bot-state
+            fi
           else
             echo "Sin cambios en data/*.json; se omite push a bot-state."
           fi
