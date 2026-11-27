@@ -361,7 +361,10 @@
     "id:cm:2093521|23.13": "2026-11-27T13:11:15+00:00",
     "asin:B0D9C3P46P|115.91": "2026-11-27T13:11:15+00:00",
     "id:cm:2093524|12.49": "2026-11-27T13:21:10+00:00",
-    "id:cm:2093455|134.10": "2026-11-27T13:21:10+00:00"
+    "id:cm:2093455|134.10": "2026-11-27T13:21:10+00:00",
+    "id:cm:2093517|34.99": "2026-11-27T13:31:08+00:00",
+    "id:cm:2090330|929.00": "2026-11-27T13:31:08+00:00",
+    "id:cm:2093512|305.10": "2026-11-27T13:31:08+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -700,7 +703,10 @@
     "mouse raton logitech g502 hero optico usb gaming": "2026-11-27T13:11:15+00:00",
     "corsair rm1000x fuente de alimentacion atx": "2026-11-27T13:11:15+00:00",
     "powerbank belkin boostcharge 20.000 mah, 15 w, usb-c + 2 usb-a, carga 3 dispositivos a la vez, azul": "2026-11-27T13:21:10+00:00",
-    "monitor gaming - aoc c32g42ze, 31.5\" full-hd, 260hz, 0.3 ms mprt, va, curvatura 1500r, g-menu, wled, hdr10, adaptive sync, negro": "2026-11-27T13:21:10+00:00"
+    "monitor gaming - aoc c32g42ze, 31.5\" full-hd, 260hz, 0.3 ms mprt, va, curvatura 1500r, g-menu, wled, hdr10, adaptive sync, negro": "2026-11-27T13:21:10+00:00",
+    "promo altavoz inteligente amazon echo dot / spot / dot max / show + camara blink mini pan-tilt 360 de regalo (34€)": "2026-11-27T13:31:08+00:00",
+    "portatil acer nitro v 16 anv16-42-r2kx 16\" amd ryzen 7 8845hs 16gb 512gb ssd rtx 5050 sin sistema operativo": "2026-11-27T13:31:08+00:00",
+    "monitor gaming - philips evnia 27m2n6501l, 26.5\" qhd, 240 hz, 0.03 ms gtg, qd oled, altura ajustable, hdr10, blanco": "2026-11-27T13:31:08+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -1467,6 +1473,7 @@
     "011550b3e5b2f3e0": "2026-11-27T13:11:15+00:00",
     "1e2c1446eac32e09": "2026-11-27T13:21:10+00:00",
     "6157f7318564769e": "2026-11-27T13:21:10+00:00",
-    "202ad136e38d4d49": "2026-11-27T13:21:10+00:00"
+    "202ad136e38d4d49": "2026-11-27T13:21:10+00:00",
+    "b436ff03de8d4b9d": "2026-11-27T13:31:08+00:00"
   }
 }
