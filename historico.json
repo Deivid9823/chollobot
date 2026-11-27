@@ -408,5 +408,15 @@
     "min_price": 351.1,
     "ts": "2026-11-27T01:11:09+00:00",
     "title": "[PRECIO MÍNIMO] Xiaomi Pad 8 Pro 8GB/256GB por 351,1€"
+  },
+  "asin:B0CTR1BCB3": {
+    "min_price": 39.95,
+    "ts": "2026-11-27T05:41:11+00:00",
+    "title": "Stellar Blade (PS5)"
+  },
+  "ali:1005012221794446": {
+    "min_price": 248.63,
+    "ts": "2026-11-27T05:41:11+00:00",
+    "title": "CHOLLAZO DRON DJI NEO2 4K"
   }
 }
