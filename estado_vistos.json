@@ -340,7 +340,10 @@
     "id:cm:2093398|299.00": "2026-11-27T12:11:07+00:00",
     "id:cm:2069805|469.00": "2026-11-27T12:21:13+00:00",
     "id:cm:2093471|369.00": "2026-11-27T12:21:13+00:00",
-    "ali:1005009051236007|241.90": "2026-11-27T12:21:13+00:00"
+    "ali:1005009051236007|241.90": "2026-11-27T12:21:13+00:00",
+    "id:cm:2093298|89.11": "2026-11-27T12:31:12+00:00",
+    "id:cm:2093463|622.24": "2026-11-27T12:31:12+00:00",
+    "id:cm:2093223|62.10": "2026-11-27T12:31:12+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -658,7 +661,10 @@
     "ebook - amazon kindle paperwhite, 7 \", 16 gb, 1264 x 1680, sin publicidad, 300 ppp, luz frontal autorregulable, autonomia de semanas, negro": "2026-11-27T12:11:07+00:00",
     "carrefour (app) - samsung tv 55” tu55m73hauxxc - uhd 4k, mini led processor 4k, smart tv,full ai, negro": "2026-11-27T12:11:07+00:00",
     "aspiradora sin cable dyson v12 detect slim + kit de limpieza a fondo + estacion de carga portatil (valorada en 130€)": "2026-11-27T12:21:13+00:00",
-    "apple iphone 17 pro max 256gb - plata": "2026-11-27T12:21:13+00:00"
+    "apple iphone 17 pro max 256gb - plata": "2026-11-27T12:21:13+00:00",
+    "amd ryzen 7 5700x": "2026-11-27T12:31:12+00:00",
+    "macbook neo 13\" a18 pro 8gb + 256gb por 622,24€": "2026-11-27T12:31:12+00:00",
+    "monitor portatil - aoc 16t20e2, 15.6 \" full-hd, 60 hz, 4 ms, ips, altavoces integrados, low blue light, flicker-free": "2026-11-27T12:31:12+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -1405,6 +1411,13 @@
     "d67a5eb2b86beee6": "2026-11-27T12:11:07+00:00",
     "ba00f4dcb8742ba7": "2026-11-27T12:11:07+00:00",
     "f5bc396cddf8605b": "2026-11-27T12:11:07+00:00",
-    "4b29db1bba714f21": "2026-11-27T12:21:13+00:00"
+    "4b29db1bba714f21": "2026-11-27T12:21:13+00:00",
+    "036dc4c6a653f2fb": "2026-11-27T12:31:12+00:00",
+    "7347bc575bbc2d34": "2026-11-27T12:31:12+00:00",
+    "c0885ce6b2c259d8": "2026-11-27T12:31:12+00:00",
+    "005258212df411dd": "2026-11-27T12:31:12+00:00",
+    "6c1aa1eac8e2520c": "2026-11-27T12:31:12+00:00",
+    "0b9975e1accd3ac1": "2026-11-27T12:31:12+00:00",
+    "7783a5ac92af1f51": "2026-11-27T12:31:12+00:00"
   }
 }
