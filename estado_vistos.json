@@ -311,7 +311,10 @@
     "asin:B07R77S618|19.89": "2026-11-27T10:11:11+00:00",
     "id:cm:2092992|278.26": "2026-11-27T10:31:10+00:00",
     "id:cm:2093042|186.30": "2026-11-27T10:31:10+00:00",
-    "id:cm:2093035|879.00": "2026-11-27T10:31:10+00:00"
+    "id:cm:2093035|879.00": "2026-11-27T10:31:10+00:00",
+    "id:cm:2092759|499.00": "2026-11-27T10:41:12+00:00",
+    "id:cm:2093037|166.50": "2026-11-27T10:41:12+00:00",
+    "id:cm:2093243|262.00": "2026-11-27T10:41:12+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -601,7 +604,10 @@
     "uncharted collection hits - version 17 & bloodborne hits": "2026-11-27T10:11:11+00:00",
     "procesador amd ryzen 7 9800x3d am5, 8 nucleos, 5.2 ghz": "2026-11-27T10:31:10+00:00",
     "amd ryzen 7 7800x3d procesador": "2026-11-27T10:31:10+00:00",
-    "portatil gaming - lenovo loq essential 15arp11, 15.6\" full-hd, amd ryzen 7 170, 16gb ram, 512gb ssd, geforce rtx 5050, sin sistema, gris": "2026-11-27T10:31:10+00:00"
+    "portatil gaming - lenovo loq essential 15arp11, 15.6\" full-hd, amd ryzen 7 170, 16gb ram, 512gb ssd, geforce rtx 5050, sin sistema, gris": "2026-11-27T10:31:10+00:00",
+    "samsung galaxy s25 por 499€ en carrefour (club carrefour + app)": "2026-11-27T10:41:12+00:00",
+    "monitor gaming aoc cu34g4 34\" uwqhd 180hz curvo 1500r fast va (1ms gtg, 0.5ms mprt, adaptive sync, hdr10)": "2026-11-27T10:41:12+00:00",
+    "camara deportiva dji osmo action 6 pack estandar por 262,63€ (envio local gratis)": "2026-11-27T10:41:12+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -1274,6 +1280,9 @@
     "0cbc703095ce50f8": "2026-11-27T10:11:11+00:00",
     "b6539532719922d3": "2026-11-27T10:31:10+00:00",
     "e43379ba9d3779de": "2026-11-27T10:31:10+00:00",
-    "a1c941c2d1702dca": "2026-11-27T10:31:10+00:00"
+    "a1c941c2d1702dca": "2026-11-27T10:31:10+00:00",
+    "42ba296458e8dad2": "2026-11-27T10:41:12+00:00",
+    "fdd6020eea69509b": "2026-11-27T10:41:12+00:00",
+    "550b3ac8b88741bb": "2026-11-27T10:41:12+00:00"
   }
 }
