@@ -499,7 +499,9 @@
     "id:cm:2093354|30.23": "2026-11-27T23:41:15+00:00",
     "asin:B0DX7HL4HX|30.31": "2026-11-27T23:51:17+00:00",
     "asin:B08B28B4WY|24.99": "2026-11-28T00:11:10+00:00",
-    "asin:B09B2S8WKD|64.99": "2026-11-28T00:21:11+00:00"
+    "asin:B09B2S8WKD|64.99": "2026-11-28T00:21:11+00:00",
+    "asin:B07MFF116V|33.93": "2026-11-28T02:11:10+00:00",
+    "id:cm:2094402|50.59": "2026-11-28T02:11:10+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -970,7 +972,9 @@
     "version global realme watch 5 smartwatch brujula y gps independiente con 5 gnss pantalla amoled de 1,97 pulgadas negro": "2026-11-27T23:41:15+00:00",
     "hunter x hunter nen x impact limited edition ps5": "2026-11-27T23:51:17+00:00",
     "horizon forbidden west ps5 - edicion estandar": "2026-11-28T00:11:10+00:00",
-    "echo show 5 (ultima generacion": "2026-11-28T00:21:11+00:00"
+    "echo show 5 (ultima generacion": "2026-11-28T00:21:11+00:00",
+    "audibax pr-52 black pareja altavoces 100w stereo con soporte": "2026-11-28T02:11:10+00:00",
+    "corsair frame 4000d rs wood blanco/roble": "2026-11-28T02:11:10+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -1985,6 +1989,11 @@
     "bfcfaf47d5798dba": "2026-11-28T01:21:11+00:00",
     "3f73a8e588b29adc": "2026-11-28T01:31:16+00:00",
     "5020d5e1847d06b2": "2026-11-28T01:31:16+00:00",
-    "66377e41c5277144": "2026-11-28T01:51:09+00:00"
+    "66377e41c5277144": "2026-11-28T01:51:09+00:00",
+    "d7d02aa357f69aa3": "2026-11-28T02:11:10+00:00",
+    "a71bd0cdd533fe4a": "2026-11-28T02:11:10+00:00",
+    "78b9585508c3f723": "2026-11-28T02:11:10+00:00",
+    "1dfb895a0732ccd9": "2026-11-28T02:11:10+00:00",
+    "bbb44d733cd42dcf": "2026-11-28T02:11:10+00:00"
   }
 }
