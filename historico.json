@@ -1093,5 +1093,15 @@
     "min_price": 99.99,
     "ts": "2026-11-28T17:31:10+00:00",
     "title": "¡Chollazo!"
+  },
+  "asin:B0D9H9ZRBL": {
+    "min_price": 9.73,
+    "ts": "2026-11-28T18:01:09+00:00",
+    "title": "UGREEN 5 Puertos Switch Ethernet Gigabit Conmutador RJ45 10 100 1000Mbps"
+  },
+  "asin:B0DD3RZWR3": {
+    "min_price": 10.44,
+    "ts": "2026-11-28T18:01:09+00:00",
+    "title": "TOZO E2 Auriculares Inalámbricos Bluetooth 5.3, ORIGX Acústico, modo juego baja latencia,ENC llamada"
   }
 }
