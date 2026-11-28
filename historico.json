@@ -1148,5 +1148,10 @@
     "min_price": 229.99,
     "ts": "2026-11-28T20:11:10+00:00",
     "title": "AMAZON ALEXA TABLET"
+  },
+  "asin:B0CBCPB2T1": {
+    "min_price": 79.99,
+    "ts": "2026-11-28T21:11:12+00:00",
+    "title": "RAZER VIPER V3 HYPERSPEED"
   }
 }
