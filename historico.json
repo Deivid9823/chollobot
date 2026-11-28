@@ -521,7 +521,7 @@
   },
   "asin:B0FJFTN4XV": {
     "min_price": 34.9,
-    "ts": "2026-11-27T11:31:08+00:00",
+    "ts": "2026-11-28T19:41:09+00:00",
     "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl Day One Edition - PS5"
   },
   "ali:3256808864921255": {
@@ -1133,5 +1133,10 @@
     "min_price": 24.69,
     "ts": "2026-11-28T19:31:07+00:00",
     "title": "Dymatize Creatine Monohydrate Unflavoured Powder 500g - 100% Creapure Creatine - Aminoácidos - Creat"
+  },
+  "asin:B0HFVLTQCW": {
+    "min_price": 968.0,
+    "ts": "2026-11-28T19:41:09+00:00",
+    "title": "AFERIY 1800W RÁPIDA"
   }
 }
