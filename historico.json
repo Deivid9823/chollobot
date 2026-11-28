@@ -1183,5 +1183,15 @@
     "min_price": 169.0,
     "ts": "2026-11-28T23:31:13+00:00",
     "title": "¡Súper oferta!"
+  },
+  "asin:B0HLQ6NN4G": {
+    "min_price": 139.99,
+    "ts": "2026-11-28T23:51:08+00:00",
+    "title": "Pack Amazon Echo Show 8 (última gen.) + Cámara exterior Ring 2K con batería (Blanco) en Amazon"
+  },
+  "asin:B0HHJLZPNH": {
+    "min_price": 89.0,
+    "ts": "2026-11-28T23:51:08+00:00",
+    "title": "Philips Hue Play Screen Sync"
   }
 }
