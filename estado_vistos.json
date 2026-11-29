@@ -694,7 +694,9 @@
     "asin:B0HDC7ST1G|169.00": "2026-11-29T12:31:07+00:00",
     "asin:B0GHNZR95V|19.90": "2026-11-29T12:31:07+00:00",
     "id:tg:cholloschina/194442|37.90": "2026-11-29T12:41:11+00:00",
-    "asin:B09NB39P2P|19.95": "2026-11-29T13:01:16+00:00"
+    "asin:B09NB39P2P|19.95": "2026-11-29T13:01:16+00:00",
+    "id:cm:2095868|1.99": "2026-11-29T14:01:09+00:00",
+    "id:cm:2096353|12.10": "2026-11-29T14:01:09+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -1356,7 +1358,9 @@
     "tcl s65k barra de sonido 5.1ch, dolby atmos, subwoofer y altavoces traseros + posible descuento de 30€": "2026-11-29T12:31:07+00:00",
     "2x sonoff airguard th snzb-02dr2 sensor zigbee temperatura y humedad, pantalla lcd de 3,6 pulgadas": "2026-11-29T12:31:07+00:00",
     "[chollazo] dragon quest vii reimagined para ps5 por 37,9€": "2026-11-29T12:41:11+00:00",
-    "videojuego uncharted: legacy of thieves collection ps5 (incluye uncharted 4 + el legado perdido, 4k/60fps y 120fps)": "2026-11-29T13:01:16+00:00"
+    "videojuego uncharted: legacy of thieves collection ps5 (incluye uncharted 4 + el legado perdido, 4k/60fps y 120fps)": "2026-11-29T13:01:16+00:00",
+    "golf with your friends - nintendo switch": "2026-11-29T14:01:09+00:00",
+    "soporte tv - vogels ma2040c1 2, 19\" - 43\", 200 x 200 mm, 2 brazos, inclinable, negro": "2026-11-29T14:01:09+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -2998,6 +3002,15 @@
     "83320e0487ac2b99": "2026-11-29T13:31:10+00:00",
     "f221ed00789645c7": "2026-11-29T13:51:10+00:00",
     "551e1d42c3c81f92": "2026-11-29T13:51:10+00:00",
-    "54fd9a2336bd2f88": "2026-11-29T13:51:10+00:00"
+    "54fd9a2336bd2f88": "2026-11-29T13:51:10+00:00",
+    "f6e0377ade1f67e4": "2026-11-29T14:01:09+00:00",
+    "14547b02a9c2645a": "2026-11-29T14:01:09+00:00",
+    "a426356820f238b2": "2026-11-29T14:01:09+00:00",
+    "aebf61b1a6bb46bc": "2026-11-29T14:01:09+00:00",
+    "810b6afcaa51c617": "2026-11-29T14:01:09+00:00",
+    "59abdeb9c60ba96a": "2026-11-29T14:01:09+00:00",
+    "bc0cde4fd0feae10": "2026-11-29T14:01:09+00:00",
+    "ff1a4126c61e08dd": "2026-11-29T14:01:09+00:00",
+    "5b5548d6809107b3": "2026-11-29T14:01:09+00:00"
   }
 }
