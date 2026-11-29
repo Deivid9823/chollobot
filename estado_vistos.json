@@ -657,7 +657,8 @@
     "asin:B0G56QWSSZ|11.04": "2026-11-29T00:11:12+00:00",
     "id:cm:2095796|135.95": "2026-11-29T00:41:08+00:00",
     "id:cm:2095764|11.99": "2026-11-29T02:31:07+00:00",
-    "asin:B0DBRDZB7J|134.00": "2026-11-29T03:51:09+00:00"
+    "asin:B0DBRDZB7J|134.00": "2026-11-29T03:51:09+00:00",
+    "id:cm:2095822|0.85": "2026-11-29T04:51:10+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -1282,7 +1283,8 @@
     "sonoff airguard th snzb-02dr2 sensor zigbee temperatura y humedad": "2026-11-29T00:11:12+00:00",
     "mando dualsense edge ps5": "2026-11-29T00:41:08+00:00",
     "the diofield chronicle para nintendo switch": "2026-11-29T02:31:07+00:00",
-    "bowers & wilkins pi6 auriculares inalambricos true wireless con bluetooth, aptx, cancelacion de ruido activa y microfonos integrados": "2026-11-29T03:51:09+00:00"
+    "bowers & wilkins pi6 auriculares inalambricos true wireless con bluetooth, aptx, cancelacion de ruido activa y microfonos integrados": "2026-11-29T03:51:09+00:00",
+    "theme hospital": "2026-11-29T04:51:10+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -2784,6 +2786,12 @@
     "46be45d3117b50bc": "2026-11-29T04:41:10+00:00",
     "6486c4fd0a524556": "2026-11-29T04:41:10+00:00",
     "d694455fc00c3dc6": "2026-11-29T04:41:10+00:00",
-    "aa250b778599bbb5": "2026-11-29T04:41:10+00:00"
+    "aa250b778599bbb5": "2026-11-29T04:41:10+00:00",
+    "6c49a0d9b1eaf51a": "2026-11-29T04:51:10+00:00",
+    "9f60b1407922dc2e": "2026-11-29T04:51:10+00:00",
+    "16ba789a6a611907": "2026-11-29T04:51:10+00:00",
+    "c4750ed2b1a0827f": "2026-11-29T04:51:10+00:00",
+    "d4638b8a4a1c478f": "2026-11-29T04:51:10+00:00",
+    "1d5191834a61666f": "2026-11-29T04:51:10+00:00"
   }
 }
