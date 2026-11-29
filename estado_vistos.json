@@ -689,7 +689,10 @@
     "id:cm:2096224|3.99": "2026-11-29T11:31:13+00:00",
     "id:cm:2096193|22.99": "2026-11-29T11:31:13+00:00",
     "id:cm:2089548|35.00": "2026-11-29T11:51:12+00:00",
-    "id:cm:2095735|1.00": "2026-11-29T12:21:11+00:00"
+    "id:cm:2095735|1.00": "2026-11-29T12:21:11+00:00",
+    "id:cm:2096254|12.49": "2026-11-29T12:31:07+00:00",
+    "asin:B0HDC7ST1G|169.00": "2026-11-29T12:31:07+00:00",
+    "asin:B0GHNZR95V|19.90": "2026-11-29T12:31:07+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -1346,7 +1349,10 @@
     "tretakt enchufe zigbee ikea": "2026-11-29T11:31:13+00:00",
     "pack raton gaming inalambrico logitech g305 + alfombrilla logitech g240": "2026-11-29T11:31:13+00:00",
     "¡a un paso de sevilla y de todo su encanto! hotel 3*+desayuno en santiponce (dic-feb)": "2026-11-29T11:51:12+00:00",
-    "[pc steam] killing floor + red orchestra 2: heroes of stalingrad para 1€ / + fbc firebreak gratis": "2026-11-29T12:21:11+00:00"
+    "[pc steam] killing floor + red orchestra 2: heroes of stalingrad para 1€ / + fbc firebreak gratis": "2026-11-29T12:21:11+00:00",
+    "sonic x shadow generations nintendo switch 2": "2026-11-29T12:31:07+00:00",
+    "tcl s65k barra de sonido 5.1ch, dolby atmos, subwoofer y altavoces traseros + posible descuento de 30€": "2026-11-29T12:31:07+00:00",
+    "2x sonoff airguard th snzb-02dr2 sensor zigbee temperatura y humedad, pantalla lcd de 3,6 pulgadas": "2026-11-29T12:31:07+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -2965,6 +2971,10 @@
     "93d7dfe26ea03e44": "2026-11-29T11:51:12+00:00",
     "62379c5177b488d5": "2026-11-29T11:51:12+00:00",
     "30c06aca7dde5dd9": "2026-11-29T11:51:12+00:00",
-    "90d25cbe795899de": "2026-11-29T11:51:12+00:00"
+    "90d25cbe795899de": "2026-11-29T11:51:12+00:00",
+    "566dcd29942b769c": "2026-11-29T12:31:07+00:00",
+    "709b2402be557a3d": "2026-11-29T12:31:07+00:00",
+    "ec81a1aca51a0b05": "2026-11-29T12:31:07+00:00",
+    "def0e83bdf68d8a7": "2026-11-29T12:31:07+00:00"
   }
 }

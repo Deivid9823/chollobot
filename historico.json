@@ -1258,5 +1258,15 @@
     "min_price": 84.95,
     "ts": "2026-11-29T11:01:11+00:00",
     "title": "CORSAIR RM850e Blanca (2025) Fuente de Alimentación ATX modular"
+  },
+  "asin:B0HDC7ST1G": {
+    "min_price": 169.0,
+    "ts": "2026-11-29T12:31:07+00:00",
+    "title": "TCL S65K Barra de Sonido 5.1ch, Dolby Atmos, Subwoofer y Altavoces Traseros + POSIBLE DESCUENTO DE 3"
+  },
+  "asin:B0GHNZR95V": {
+    "min_price": 19.9,
+    "ts": "2026-11-29T12:31:07+00:00",
+    "title": "2x SONOFF AirGuard TH SNZB-02DR2 Sensor Zigbee Temperatura y Humedad, Pantalla LCD de 3,6 Pulgadas"
   }
 }
