@@ -1748,5 +1748,15 @@
     "min_price": 137.71,
     "ts": "2026-11-30T17:31:14+00:00",
     "title": "Sony WF-1000XM5 Cuffie Wireless con Noise Cancelling"
+  },
+  "asin:B0CX25Z6SM": {
+    "min_price": 19.9,
+    "ts": "2026-11-30T18:21:10+00:00",
+    "title": "Cargador Oficial Apple Dual USB-C 35 W Blanco (2 Puertos USB-C, Carga Simultánea iPhone/iPad/Watch/M"
+  },
+  "asin:B09KXTCMSC": {
+    "min_price": 21.0,
+    "ts": "2026-11-30T18:21:10+00:00",
+    "title": "SONOFF Universal Zigbee 3.0 USB Dongle Plus (ZBDongle-P)"
   }
 }
