@@ -780,7 +780,9 @@
     "asin:B0G92M3TC7|26.99": "2026-11-30T06:31:13+00:00",
     "id:cm:2097111|14.90": "2026-11-30T06:41:07+00:00",
     "asin:B09B33GMS4|259.89": "2026-11-30T06:41:07+00:00",
-    "asin:B0FFMZ9NT9|79.99": "2026-11-30T06:41:07+00:00"
+    "asin:B0FFMZ9NT9|79.99": "2026-11-30T06:41:07+00:00",
+    "id:cm:2097096|12.00": "2026-11-30T06:51:09+00:00",
+    "asin:B0HJ8VKG12|39.99": "2026-11-30T06:51:09+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -1524,7 +1526,9 @@
     "hub usb-c ugreen revodok pro 9 en 1, 2 hdmi 4k60hz, pd 100w, usb 5gbps y lector sd/tf por 28,49 €": "2026-11-30T06:31:13+00:00",
     "localizador inteligente apple airtag": "2026-11-30T06:41:07+00:00",
     "asus chromebook cm1505-15.6\" laptop full hd (mediatek kompanio 540, 4gb ram, raton y funda +3 meses google ai pro youtube premium lite y 5tb": "2026-11-30T06:41:07+00:00",
-    "gigabyte ud1000gm pg5 v2 - fuente de alimentacion 1000w atx 3.1, pcie 5.1, 80+ gold, full modular": "2026-11-30T06:41:07+00:00"
+    "gigabyte ud1000gm pg5 v2 - fuente de alimentacion 1000w atx 3.1, pcie 5.1, 80+ gold, full modular": "2026-11-30T06:41:07+00:00",
+    "mando hori turbo para switch y switch 2 - negro": "2026-11-30T06:51:09+00:00",
+    "stellar blade complete edition - switch 2": "2026-11-30T06:51:09+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -3405,6 +3409,10 @@
     "d0816f63080842ef": "2026-11-30T06:21:10+00:00",
     "972eb109f715f40b": "2026-11-30T06:21:10+00:00",
     "498db3ddabb09c7b": "2026-11-30T06:21:10+00:00",
-    "8facbfe9921ecb69": "2026-11-30T06:21:10+00:00"
+    "8facbfe9921ecb69": "2026-11-30T06:21:10+00:00",
+    "3cfcbae88ce6baba": "2026-11-30T06:51:09+00:00",
+    "258c334bc070e529": "2026-11-30T06:51:09+00:00",
+    "babc47992690926b": "2026-11-30T06:51:09+00:00",
+    "02fd7d6182d73e72": "2026-11-30T06:51:09+00:00"
   }
 }
