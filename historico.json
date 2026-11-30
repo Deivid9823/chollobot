@@ -1623,5 +1623,20 @@
     "min_price": 6.33,
     "ts": "2026-11-30T14:11:07+00:00",
     "title": "Ventilador NZXT F120 RGB RF-R12SF-W1 - Iluminación RGB y refrigeración silenciosa - Individual"
+  },
+  "asin:B09T9629T5": {
+    "min_price": 293.99,
+    "ts": "2026-11-30T14:21:10+00:00",
+    "title": "ASUS ZenWiFi BT8 pack de 2 unidades, sistema mesh WiFi 7, por 293,99€"
+  },
+  "asin:B0DLGNT4V3": {
+    "min_price": 29.99,
+    "ts": "2026-11-30T14:21:10+00:00",
+    "title": "Clair Obscur: Expedition 33"
+  },
+  "asin:B0FSNSHK5X": {
+    "min_price": 86.78,
+    "ts": "2026-11-30T14:21:10+00:00",
+    "title": "GIGABYTE GS25F2A Monitor Gaming 25\" FHD - 1920 x 1080, 240Hz, 1ms, 300 CD/m², Display HDR 10, HDMI 2"
   }
 }

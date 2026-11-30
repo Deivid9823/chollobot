@@ -875,7 +875,12 @@
     "asin:B0CTRXPJMC|549.00": "2026-11-30T14:01:22+00:00",
     "id:cm:2097826|40.86": "2026-11-30T14:01:22+00:00",
     "asin:B0B1LY84DW|6.33": "2026-11-30T14:11:07+00:00",
-    "id:cm:2097852|149.00": "2026-11-30T14:11:07+00:00"
+    "id:cm:2097852|149.00": "2026-11-30T14:11:07+00:00",
+    "asin:B09T9629T5|293.99": "2026-11-30T14:21:10+00:00",
+    "asin:B0DLGNT4V3|29.99": "2026-11-30T14:21:10+00:00",
+    "asin:B0FSNSHK5X|86.78": "2026-11-30T14:21:10+00:00",
+    "id:cm:2095818|287.10": "2026-11-30T14:21:10+00:00",
+    "id:cm:2097883|175.99": "2026-11-30T14:21:10+00:00"
   },
   "titles": {
     "chollazo ps5 alan wake ii edicion deluxe": "2026-11-25T23:48:01+00:00",
@@ -1710,7 +1715,12 @@
     "death stranding 2: on the beach para ps5 pal alemania": "2026-11-30T14:01:22+00:00",
     "tp-link archer be230 – router wi-fi 7 be3600 doble banda, 2x puertos 2.5g, mlo, 4k-qam, usb 3.0, easymesh, vpn wireguard": "2026-11-30T14:01:22+00:00",
     "ventilador nzxt f120 rgb rf-r12sf-w1 - iluminacion rgb y refrigeracion silenciosa - individual": "2026-11-30T14:11:07+00:00",
-    "tv oled 65\" - lg oled65c65la, oled evo 4k, procesador inteligente α11 ai processor 4k gen3, dvb-t2 (h.265) || 150€ de reembolso inlcuidos": "2026-11-30T14:11:07+00:00"
+    "tv oled 65\" - lg oled65c65la, oled evo 4k, procesador inteligente α11 ai processor 4k gen3, dvb-t2 (h.265) || 150€ de reembolso inlcuidos": "2026-11-30T14:11:07+00:00",
+    "asus zenwifi bt8 pack de 2 unidades, sistema mesh wifi 7, por 293,99€": "2026-11-30T14:21:10+00:00",
+    "clair obscur: expedition 33": "2026-11-30T14:21:10+00:00",
+    "gigabyte gs25f2a monitor gaming 25\" fhd - 1920 x 1080, 240hz, 1ms, 300 cd/m2, display hdr 10, hdmi 2.0, displayport 1.4": "2026-11-30T14:21:10+00:00",
+    "tv qled 43\" - philips 43pqs7801/12, uhd 4k, pixel precise ultra hd, smart tv, dvb-t2, hdr10+, dolby atmos y dts:x, negro": "2026-11-30T14:21:10+00:00",
+    "fiio k7 dac y amplificador de auriculares de escritorio (salida balanceada 4,4 mm) – 175,99€": "2026-11-30T14:21:10+00:00"
   },
   "directo_hashes": {
     "34d19772b35a2298": "2026-11-26T10:55:31+00:00",
@@ -3705,6 +3715,8 @@
     "580f209a041f763e": "2026-11-30T13:51:11+00:00",
     "4175dca4a14520c5": "2026-11-30T14:01:22+00:00",
     "224574622845dffd": "2026-11-30T14:01:22+00:00",
-    "2c91ee9bc2de1322": "2026-11-30T14:01:22+00:00"
+    "2c91ee9bc2de1322": "2026-11-30T14:01:22+00:00",
+    "fa83f4d4d064d423": "2026-11-30T14:21:10+00:00",
+    "64ad88d0ba7e0314": "2026-11-30T14:21:10+00:00"
   }
 }
