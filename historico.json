@@ -1723,5 +1723,15 @@
     "min_price": 23.83,
     "ts": "2026-11-30T16:51:12+00:00",
     "title": "Yale Mirilla Electrónica Digital"
+  },
+  "asin:B095CLQ1PT": {
+    "min_price": 39.9,
+    "ts": "2026-11-30T17:01:10+00:00",
+    "title": "TAPO C210 360º INTELIGENTE"
+  },
+  "asin:B0CQTF3F5R": {
+    "min_price": 8.76,
+    "ts": "2026-11-30T17:01:10+00:00",
+    "title": "Sniokco 10K 8K 4K Cable HDMI 2.1 48Gbps 1.5 Metros Certificado Cable HDMI"
   }
 }
