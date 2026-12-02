@@ -1,5 +1,5 @@
 @echo off
-rem Despliega el Cloudflare Worker chollobot-cron (Cron Trigger cada 10 min).
+rem Despliega el Cloudflare Worker chollobot-cron (Cron Trigger cada 30 min).
 cd /d "%~dp0"
 set CLOUDFLARE_API_TOKEN=
 set CLOUDFLARE_ACCOUNT_ID=
