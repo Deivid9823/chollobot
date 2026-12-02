@@ -1,5 +1,5 @@
 # ESTADO · CholloBot
-Actualizado: 2026-11-29 13:45 · Claude
+Actualizado: 2026-12-02 00:57 · Antigravity
 
 ## Hecho
 - Fase 1 y 2 (`bf_radar.py`, `bot.py --once [--dry-run]`, `config.json`, `.github/workflows/chollobot.yml`, `deploy/`): rastreo 24/7 en GitHub Actions con estado en rama huérfana `bot-state`.
@@ -10,8 +10,7 @@ Actualizado: 2026-11-29 13:45 · Claude
 ## En curso
 
 ## Siguiente
-- Tras Cyber Monday (1 dic), bajar el cron de `deploy/cf-cron/wrangler.toml` a `*/30 * * * *` y redesplegar (`desplegar.bat`).
-- El 2/12, junto con el cron: quitar o cambiar en config.json `chollometro_directo` (hilo de Black Friday, queda viejo)
+- 02/12: bajar el cron de `deploy/cf-cron/wrangler.toml` a `*/30 * * * *`, redesplegar (`desplegar.bat`) y quitar o cambiar `chollometro_directo` en `config.json` (hilo de Black Friday, queda viejo)
 
 ## No tocar
 - `.env` (token de Telegram): nunca leer, imprimir ni commitear.
