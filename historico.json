@@ -210,9 +210,9 @@
     "title": "adidas Men's Pantalón Corto Entrada26 tallas S M y L y alguna mas"
   },
   "ali:1005013386940490": {
-    "min_price": 19.99,
-    "ts": "2026-11-26T19:31:12+00:00",
-    "title": "CHOLLO TABLET LCD ESCRITURA SENSIBLE"
+    "min_price": 12.3,
+    "ts": "2026-12-02T19:01:11+00:00",
+    "title": "[CHOLLAZO] Tableta de escritura LCD Xiaomi Mi 13.5 por 12,3€"
   },
   "asin:B0GVJY419C": {
     "min_price": 139.0,
@@ -2433,5 +2433,10 @@
     "min_price": 59.99,
     "ts": "2026-12-02T18:31:12+00:00",
     "title": "PNY CS900 500GB SSD interno SATA III 2,5\" (hasta 550 MB/s) por 59,99€ en Amazon"
+  },
+  "asin:B0C813CQ2Y": {
+    "min_price": 29.99,
+    "ts": "2026-12-02T19:01:11+00:00",
+    "title": "Soporte Auriculares y Soporte Mando PS5, Mano Zombi"
   }
 }
