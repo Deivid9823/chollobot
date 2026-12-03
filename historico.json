@@ -2528,5 +2528,15 @@
     "min_price": 18.04,
     "ts": "2026-12-03T08:11:11+00:00",
     "title": "Microscopio para Niños"
+  },
+  "asin:B0DTKD4KNR": {
+    "min_price": 19.99,
+    "ts": "2026-12-03T08:31:10+00:00",
+    "title": "Umurangi Generation (PS5) (PSVR2 Compatible)"
+  },
+  "asin:B0GZ4JMN1L": {
+    "min_price": 44.9,
+    "ts": "2026-12-03T08:31:10+00:00",
+    "title": "Star Wars Galactic Racer XSRX"
   }
 }
