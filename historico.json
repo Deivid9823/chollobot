@@ -2330,8 +2330,8 @@
     "title": "A MITAD DE PRECIO LENOVO GM2 PRO TWS INALÁMBRICOS"
   },
   "asin:B0CGVPR2PT": {
-    "min_price": 19.94,
-    "ts": "2026-12-02T10:41:14+00:00",
+    "min_price": 17.95,
+    "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
   "asin:B0F8HQ5SBX": {
@@ -2733,5 +2733,15 @@
     "min_price": 19.99,
     "ts": "2026-12-03T22:41:12+00:00",
     "title": "Belkin SoundForm Mini 2 Auriculares Inalámbricos Supraaurales Niños - Negro"
+  },
+  "asin:B0DXKJR81C": {
+    "min_price": 89.9,
+    "ts": "2026-12-03T23:21:13+00:00",
+    "title": "JBL Flip 7 (varios colores)"
+  },
+  "asin:B002ZCZ0F6": {
+    "min_price": 4.99,
+    "ts": "2026-12-03T23:21:13+00:00",
+    "title": "Hot Wheels Pack de 5 Coches a Escala 1:64 (Ref. 01806, +3 Años) | Modelos Aleatorios | Envío y Devol"
   }
 }
