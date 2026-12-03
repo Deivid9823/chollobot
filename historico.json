@@ -2538,5 +2538,15 @@
     "min_price": 44.9,
     "ts": "2026-12-03T08:31:10+00:00",
     "title": "Star Wars Galactic Racer XSRX"
+  },
+  "asin:B0GTZRJMX9": {
+    "min_price": 999.0,
+    "ts": "2026-12-03T09:41:12+00:00",
+    "title": "Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)"
+  },
+  "ali:3256812406726908": {
+    "min_price": 74.39,
+    "ts": "2026-12-03T09:41:12+00:00",
+    "title": "¡Chollazo!"
   }
 }
