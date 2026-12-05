@@ -2586,7 +2586,7 @@
   },
   "asin:B0DB899XLS": {
     "min_price": 19.99,
-    "ts": "2026-12-03T12:01:11+00:00",
+    "ts": "2026-12-05T18:31:11+00:00",
     "title": "Trust Yuno Ratón Vertical Inalámbrico, Ratón Ergonómico Recargable"
   },
   "ali:1005013196602141": {
@@ -3013,5 +3013,15 @@
     "min_price": 4.08,
     "ts": "2026-12-05T18:21:09+00:00",
     "title": "Funda para Samsung Galaxy S26 Ultra"
+  },
+  "asin:B09B9PMN4X": {
+    "min_price": 17.19,
+    "ts": "2026-12-05T18:31:11+00:00",
+    "title": "YONK Soporte de almacenamiento para caja de tarjetas de juego. TP5-0519. Para PS5-PS4, puede almacen"
+  },
+  "asin:B0F45835F8": {
+    "min_price": 316.01,
+    "ts": "2026-12-05T18:31:11+00:00",
+    "title": "XIAOMI TV F Pro 50 Pulgadas (127 cm), 4K UHD QLED Smart Fire TV, L50MB-FPEU"
   }
 }
