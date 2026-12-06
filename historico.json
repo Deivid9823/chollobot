@@ -3308,5 +3308,15 @@
     "min_price": 29.9,
     "ts": "2026-12-06T18:21:09+00:00",
     "title": "ASUS TUF Gaming A1 - Carcasa SSD, USB-C 3.2, 10 Gbps, IP68"
+  },
+  "asin:B0G6ZJHHSS": {
+    "min_price": 37.95,
+    "ts": "2026-12-06T19:11:11+00:00",
+    "title": "mag Forge M120R Airflow - Mini Tower PC Case"
+  },
+  "asin:B015CH1PJU": {
+    "min_price": 18.13,
+    "ts": "2026-12-06T19:11:11+00:00",
+    "title": "SANDISK Ultra Flair Memoria USB-A, 128 GB, lectura hasta 150 MB/s"
   }
 }
