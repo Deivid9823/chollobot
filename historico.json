@@ -3388,5 +3388,20 @@
     "min_price": 298.3,
     "ts": "2026-12-06T23:21:10+00:00",
     "title": "CHOLLAZO XIAOMI REDMI PAD 2 PRO"
+  },
+  "ali:1005012594194767": {
+    "min_price": 530.58,
+    "ts": "2026-12-06T23:31:12+00:00",
+    "title": "CHOLLAZO NINTENDO SWITCH 2 BÁSICO"
+  },
+  "ali:1005012540924809": {
+    "min_price": 298.3,
+    "ts": "2026-12-06T23:31:12+00:00",
+    "title": "CHOLLAZO XIAOMI REDMI PAD 2 PRO"
+  },
+  "ali:1005013351929212": {
+    "min_price": 439.29,
+    "ts": "2026-12-06T23:31:12+00:00",
+    "title": "CHOLLAZO PROCESADOR AMD RYZEN 7 9800X3D"
   }
 }
