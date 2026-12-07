@@ -3683,5 +3683,15 @@
     "min_price": 167.9,
     "ts": "2026-12-07T13:31:13+00:00",
     "title": "GALAXY TAB A11 LTE"
+  },
+  "asin:B0G48NSKDK": {
+    "min_price": 599.0,
+    "ts": "2026-12-07T13:41:10+00:00",
+    "title": "HUAWEI MATEPAD 11.5"
+  },
+  "ali:1005013642910926": {
+    "min_price": 103.84,
+    "ts": "2026-12-07T13:41:10+00:00",
+    "title": "¡Chollazo!"
   }
 }
