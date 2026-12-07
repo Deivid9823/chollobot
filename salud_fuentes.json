@@ -2,79 +2,79 @@
   "rss:subiendo": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "rss:nuevos": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:tuschollos": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:koimoroo": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:Cholloterapia": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:ChollosConAura": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:chollos_espana": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:cholloschina": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:chollos100x100": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:ofertas_espana": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:viajesbaratos": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "tg:holidayguru": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   },
   "directo:5fcdc031": {
     "fails": 0,
     "alerted": false,
-    "last_ok": "2026-12-07T22:51:12+00:00",
+    "last_ok": "2026-12-07T22:52:43+00:00",
     "last_error": ""
   }
 }
