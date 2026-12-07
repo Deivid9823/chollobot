@@ -351,7 +351,7 @@
   },
   "ali:1005012959379104": {
     "min_price": 473.84,
-    "ts": "2026-11-26T23:31:09+00:00",
+    "ts": "2026-12-07T17:31:13+00:00",
     "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
   },
   "asin:B0H2W67C3R": {
@@ -3763,5 +3763,15 @@
     "min_price": 22.52,
     "ts": "2026-12-07T17:21:11+00:00",
     "title": "OFERTA COMPRESOR DE AIRE PORTÁTIL EAFC"
+  },
+  "ali:1005013158596173": {
+    "min_price": 22.52,
+    "ts": "2026-12-07T17:31:13+00:00",
+    "title": "OFERTA COMPRESOR DE AIRE PORTÁTIL EAFC"
+  },
+  "asin:B0GVSKN7K6": {
+    "min_price": 332.1,
+    "ts": "2026-12-07T17:31:13+00:00",
+    "title": "RingConn Gen 3, Primer Anillo Inteligente del Mundo con Tendencias Vasculares, Sin Suscripción. Toda"
   }
 }
