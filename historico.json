@@ -3633,5 +3633,15 @@
     "min_price": 13.2,
     "ts": "2026-12-07T11:01:11+00:00",
     "title": "Interruptor Zigbee SONOFF ZBMINIR2"
+  },
+  "ali:1005013363858305": {
+    "min_price": 429.93,
+    "ts": "2026-12-07T11:11:17+00:00",
+    "title": "CHOLLAZO REDMI NOTE 17 PRO 5G"
+  },
+  "asin:B0F2GGYGH4": {
+    "min_price": 829.0,
+    "ts": "2026-12-07T11:11:17+00:00",
+    "title": "LG 86NANO81A6A - TV 86\", 4K NanoCell, Smart TV, LED IA, WebOS 25, Super Upscaling, Dolby Digital Plu"
   }
 }
