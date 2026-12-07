@@ -3713,5 +3713,15 @@
     "min_price": 103.84,
     "ts": "2026-12-07T14:01:15+00:00",
     "title": "¡Chollazo!"
+  },
+  "asin:B0D5YWHLDJ": {
+    "min_price": 15.2,
+    "ts": "2026-12-07T14:11:11+00:00",
+    "title": "Amazon Echo Dot + Ring Intercom (Devolviendo Ring Intercom)"
+  },
+  "asin:B0D7VBRWWC": {
+    "min_price": 15.99,
+    "ts": "2026-12-07T14:11:11+00:00",
+    "title": "QUOLIX Walkie Talkie Niños Recargable, Largo Alcance con Batería Li-Ion 8 Canales y 99 códigos - con"
   }
 }
