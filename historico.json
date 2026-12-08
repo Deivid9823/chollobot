@@ -3963,5 +3963,15 @@
     "min_price": 16.99,
     "ts": "2026-12-08T08:41:16+00:00",
     "title": "Little Nightmares III"
+  },
+  "asin:B0H8BJ69F3": {
+    "min_price": 22.94,
+    "ts": "2026-12-08T09:01:09+00:00",
+    "title": "INIU para MagSafe Qi2.2 25W Power Bank, Compacto 10000mAh Bateria Portatil"
+  },
+  "asin:B0FYPW8TG7": {
+    "min_price": 64.99,
+    "ts": "2026-12-08T09:01:09+00:00",
+    "title": "UGREEN Nexode Pro 160W Cargador USB C Carga Rápida Pantalla TFT PD 3.1 5 Puertos Compatible con iPho"
   }
 }
