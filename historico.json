@@ -1,24 +1,4 @@
 {
-  "asin:B09X7C2GBC": {
-    "min_price": 100.0,
-    "ts": "2026-11-25T23:48:01+00:00",
-    "title": "¡Súper oferta!"
-  },
-  "ali:3256811984636151": {
-    "min_price": 29.99,
-    "ts": "2026-11-25T23:48:01+00:00",
-    "title": "OFERTÓN XIAOMI LCD WRITING TABLET 13,5"
-  },
-  "asin:B0CG19QXWD": {
-    "min_price": 429.0,
-    "ts": "2026-11-25T23:48:01+00:00",
-    "title": "DJI OSMO POCKET 3 REBAJADA"
-  },
-  "asin:B0H9L3LKM5": {
-    "min_price": 104.49,
-    "ts": "2026-11-25T23:48:01+00:00",
-    "title": "NUEVO CUPÓN"
-  },
   "asin:B0HBXHB1TQ": {
     "min_price": 45.0,
     "ts": "2026-11-26T05:31:54+00:00",
@@ -4628,5 +4608,10 @@
     "min_price": 29.92,
     "ts": "2026-12-09T22:11:12+00:00",
     "title": "L'OR Espresso Colombia Café en Grano | 4x500g (2kg) por 29,92€ con cupón y suscripción (35,91€ sin c"
+  },
+  "asin:B0FF5897RY": {
+    "min_price": 13.49,
+    "ts": "2026-12-09T23:51:11+00:00",
+    "title": "Reebok Brooklyn Colors Mochila para portátil"
   }
 }
