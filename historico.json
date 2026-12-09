@@ -4056,7 +4056,7 @@
   },
   "asin:B09B13XFGY": {
     "min_price": 296.66,
-    "ts": "2026-12-08T12:41:09+00:00",
+    "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
   "asin:B09XMW37N4": {
@@ -4523,5 +4523,15 @@
     "min_price": 52.99,
     "ts": "2026-12-09T13:11:12+00:00",
     "title": "MASAJEADOR 4D SHIATSU"
+  },
+  "asin:B0GFDQ7CPV": {
+    "min_price": 265.05,
+    "ts": "2026-12-09T13:21:12+00:00",
+    "title": "YAMAHA PSR-E483 Teclado Portátil Moderno, Negro"
+  },
+  "asin:B0GVPH8FHJ": {
+    "min_price": 12.79,
+    "ts": "2026-12-09T13:21:12+00:00",
+    "title": "My Wall Adaptador de Viaje rápido GAN 65 W MQ5L USB C y USB A"
   }
 }
