@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2078781|na": "2026-11-26T16:21:09+00:00",
-    "id:cm:2091535|1.30": "2026-11-26T16:21:09+00:00",
-    "asin:B0DGHYDYJL|122.55": "2026-11-26T16:21:09+00:00",
     "id:cm:2085349|583.20": "2026-11-26T16:31:06+00:00",
     "asin:B0B3R46285|19.00": "2026-11-26T16:31:06+00:00",
     "id:cm:2073638|54.15": "2026-11-26T16:41:07+00:00",
@@ -2189,12 +2186,11 @@
     "asin:B0BYP2PVXK|799.00": "2026-12-10T16:01:13+00:00",
     "asin:B0DWWQYGG7|13.29": "2026-12-10T16:01:13+00:00",
     "id:cm:2110761|39.99": "2026-12-10T16:01:13+00:00",
-    "id:cm:2110700|na": "2026-12-10T16:11:13+00:00"
+    "id:cm:2110700|na": "2026-12-10T16:11:13+00:00",
+    "id:cm:2110322|39.00": "2026-12-10T16:21:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "epic games regala bread & fred / pack premium para firestone – idle clicker online rpg (pc/android/ios) [jueves 26]": "2026-11-26T16:21:09+00:00",
-    "blade runner, the witcher 3, rollercoaster tycoon, system shock, star wars: dark forces, disney afternoon, mortal kombat, slay the spire": "2026-11-26T16:21:09+00:00",
     "samsung odyssey oled g8 27\" 4k 240hz gaming": "2026-11-26T16:31:06+00:00",
     "nzxt f140 rgb twin pack - 2x ventiladores rgb pwm 140mm + hub - blanco": "2026-11-26T16:31:06+00:00",
     "grand theft auto vi edicion estandar ps5": "2026-11-26T16:41:07+00:00",
@@ -4245,7 +4241,8 @@
     "chollazo sony bravia kd65x75wl 65''": "2026-12-10T16:01:13+00:00",
     "30w cargador carga rapida , 2 pack usb c carregador rapido 2m cable unidad 6'64": "2026-12-10T16:01:13+00:00",
     "raton gaming con cable razer cobra minecraft edition - verde": "2026-12-10T16:01:13+00:00",
-    "epic games regala horn [android/ios, jueves 10 17:00]": "2026-12-10T16:11:13+00:00"
+    "epic games regala horn [android/ios, jueves 10 17:00]": "2026-12-10T16:11:13+00:00",
+    "hotel villa augusta ¿un poco de relax en valladolid? hotel 4* con desayuno+1 acceso al spa en un entorno ideal para desconectar(hasta abril)": "2026-12-10T16:21:13+00:00"
   },
   "directo_hashes": {
     "ea1de925b52f9642": "2026-11-26T16:31:06+00:00",
