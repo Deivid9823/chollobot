@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2085266|29.99": "2026-11-26T15:51:18+00:00",
-    "asin:B0HJ6HL34N|22.23": "2026-11-26T15:51:18+00:00",
-    "asin:B0FGK4RTC1|17.99": "2026-11-26T15:51:18+00:00",
-    "asin:B0H349PPRV|269.99": "2026-11-26T15:51:18+00:00",
-    "asin:B0D1VN2VB7|77.99": "2026-11-26T15:51:18+00:00",
-    "id:tg:chollos100x100/763|499.00": "2026-11-26T15:51:18+00:00",
     "id:cm:2078781|na": "2026-11-26T16:21:09+00:00",
     "id:cm:2091535|1.30": "2026-11-26T16:21:09+00:00",
     "asin:B0DGHYDYJL|122.55": "2026-11-26T16:21:09+00:00",
@@ -2190,15 +2184,14 @@
     "id:cm:2070967|na": "2026-12-10T15:41:12+00:00",
     "id:cm:2110695|33.00": "2026-12-10T15:41:12+00:00",
     "asin:B0CMCWXPFX|66.49": "2026-12-10T15:41:12+00:00",
-    "id:cm:2110756|99.99": "2026-12-10T15:51:11+00:00"
+    "id:cm:2110756|99.99": "2026-12-10T15:51:11+00:00",
+    "id:cm:2110521|10.00": "2026-12-10T16:01:13+00:00",
+    "asin:B0BYP2PVXK|799.00": "2026-12-10T16:01:13+00:00",
+    "asin:B0DWWQYGG7|13.29": "2026-12-10T16:01:13+00:00",
+    "id:cm:2110761|39.99": "2026-12-10T16:01:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "dragon quest i&ii hd-2d: ps5/switch 29.99, xbox series s 19.99": "2026-11-26T15:51:18+00:00",
-    "videojuego it takes two para nintendo switch 2 en cartucho gkc(aventura cooperativa 2 jugadores, castellano)": "2026-11-26T15:51:18+00:00",
-    "asmodee take time, juego de mesa cooperativo de deduccion y estrategia": "2026-11-26T15:51:18+00:00",
-    "philips 43pus8001/12 tv led 4k ambilight 43 pulgadas ambilight en 3 lados, pixel precise ultra hd, hdr10+, dolby atmos y dts:x, titan os,": "2026-11-26T15:51:18+00:00",
-    "chollazo portatil lenovo": "2026-11-26T15:51:18+00:00",
     "epic games regala bread & fred / pack premium para firestone – idle clicker online rpg (pc/android/ios) [jueves 26]": "2026-11-26T16:21:09+00:00",
     "blade runner, the witcher 3, rollercoaster tycoon, system shock, star wars: dark forces, disney afternoon, mortal kombat, slay the spire": "2026-11-26T16:21:09+00:00",
     "samsung odyssey oled g8 27\" 4k 240hz gaming": "2026-11-26T16:31:06+00:00",
@@ -4246,14 +4239,13 @@
     "videojuegos rebajados el corte ingles: ps5, ps4, switch 2, xbox": "2026-12-10T15:41:12+00:00",
     "navarra, tafalla. hotel 3* + desayuno + spa + piscinas climatizadas + gimnasio. desde 33€ pp. fechas hasta marzo": "2026-12-10T15:41:12+00:00",
     "tapo c425 - camara de vigilancia wifi exterior, bateria 10000mah, 2k qhd": "2026-12-10T15:41:12+00:00",
-    "raton inalambrico gaming razer basilisk v3 pro - negro": "2026-12-10T15:51:11+00:00"
+    "raton inalambrico gaming razer basilisk v3 pro - negro": "2026-12-10T15:51:11+00:00",
+    "recopilacion ropa y calzado deportivo en prive by zalando: nike, puma y adidas (hasta -77 %, desde 10 €)": "2026-12-10T16:01:13+00:00",
+    "chollazo sony bravia kd65x75wl 65''": "2026-12-10T16:01:13+00:00",
+    "30w cargador carga rapida , 2 pack usb c carregador rapido 2m cable unidad 6'64": "2026-12-10T16:01:13+00:00",
+    "raton gaming con cable razer cobra minecraft edition - verde": "2026-12-10T16:01:13+00:00"
   },
   "directo_hashes": {
-    "1cd34f58e55f3c25": "2026-11-26T15:51:18+00:00",
-    "627f28b644b23170": "2026-11-26T15:51:18+00:00",
-    "d99bdd7760155786": "2026-11-26T15:51:18+00:00",
-    "f9f1c06fb8b825ed": "2026-11-26T15:51:18+00:00",
-    "b612d907d3d25591": "2026-11-26T15:51:18+00:00",
     "483a3f2897f81d5f": "2026-11-26T16:11:11+00:00",
     "f768807d8c04eedd": "2026-11-26T16:11:11+00:00",
     "912ba02a12739195": "2026-11-26T16:11:11+00:00",
