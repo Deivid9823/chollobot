@@ -19,11 +19,6 @@
     "ts": "2026-12-07T17:31:13+00:00",
     "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
   },
-  "asin:B0H2W67C3R": {
-    "min_price": 679.0,
-    "ts": "2026-11-26T23:31:09+00:00",
-    "title": "Portátil HP OmniBook 3 16\" (AMD Ryzen 7 250, Radeon 780M, 16GB RAM, 512GB SSD, FreeDOS)"
-  },
   "ali:3256812552569604": {
     "min_price": 199.99,
     "ts": "2026-11-26T23:41:09+00:00",
@@ -4583,5 +4578,10 @@
     "min_price": 36.7,
     "ts": "2026-12-10T22:41:14+00:00",
     "title": "OFERTAZA NIVEL LÁSER 4D 16 LÍNEAS 360°"
+  },
+  "asin:B09LS3RMPT": {
+    "min_price": 25.1,
+    "ts": "2026-12-10T23:31:13+00:00",
+    "title": "AMAZON ESSENTIALS CHINOS"
   }
 }
