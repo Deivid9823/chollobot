@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2092085|56.22": "2026-11-26T20:31:12+00:00",
-    "asin:B0D546B4LL|66.11": "2026-11-26T20:31:12+00:00",
-    "asin:B0CY2Q6DF5|156.90": "2026-11-26T20:31:12+00:00",
     "asin:B0FMKQ2N9K|79.99": "2026-11-26T21:01:12+00:00",
     "asin:B0DL6KLWC1|148.00": "2026-11-26T21:11:12+00:00",
     "id:cm:2092190|55.28": "2026-11-26T21:21:11+00:00",
@@ -2167,13 +2164,12 @@
     "ali:1005012171092338|24.99": "2026-12-10T19:41:23+00:00",
     "id:cm:2109962|29.99": "2026-12-10T20:01:13+00:00",
     "id:cm:2111074|10.00": "2026-12-10T20:11:15+00:00",
-    "asin:B0C7QD1MQK|79.00": "2026-12-10T20:21:19+00:00"
+    "asin:B0C7QD1MQK|79.00": "2026-12-10T20:21:19+00:00",
+    "id:cm:2110880|na": "2026-12-10T20:31:13+00:00",
+    "id:cm:2106755|55.95": "2026-12-10T20:31:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "nintendo the legend of zelda: tears of the kingdom – edicion nintendo switch 2 (version europea)": "2026-11-26T20:31:12+00:00",
-    "tapo c425 kit - camara vigilancia wifi exterior, 2k qhd, ip66, + panel solar | deteccion de movimiento, bateria 10000mah. vision nocturna": "2026-11-26T20:31:12+00:00",
-    "yamaha psr-e383 teclado portatil, negro": "2026-11-26T20:31:12+00:00",
     "ganga auriculares bluetooth cancelacion de ruido philips": "2026-11-26T21:01:12+00:00",
     "apple magic keyboard con touch id": "2026-11-26T21:11:12+00:00",
     "placa base asus prime h610m-a r2.0 h610 lga1700 ddr5 micro-atx pcie 4.0 aura sync": "2026-11-26T21:21:11+00:00",
@@ -4204,11 +4200,11 @@
     "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00",
     "sniper elite resistance ps5": "2026-12-10T20:01:13+00:00",
     "recopilacion oakley en prive by zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)": "2026-12-10T20:11:15+00:00",
-    "panel solar portatil vtoman vs110 110w 18v, 25% eficiencia, ip67, plegable, ajustable y 4 adaptadores": "2026-12-10T20:21:19+00:00"
+    "panel solar portatil vtoman vs110 110w 18v, 25% eficiencia, ip67, plegable, ajustable y 4 adaptadores": "2026-12-10T20:21:19+00:00",
+    "epic games - ofertas navidenas": "2026-12-10T20:31:13+00:00",
+    "t-lovendo - silla gaming con cojin lumbar y cervical, ergonomica, regulable en altura y reclinable (varios colores)": "2026-12-10T20:31:13+00:00"
   },
   "directo_hashes": {
-    "cfb4df6a92eb4451": "2026-11-26T20:31:12+00:00",
-    "aa0d565b5e41e511": "2026-11-26T20:31:12+00:00",
     "309a648e06aa6d7b": "2026-11-26T20:41:09+00:00",
     "ff478b2aca8ef68a": "2026-11-26T20:41:09+00:00",
     "c78e1fef3d400994": "2026-11-26T20:41:09+00:00",
