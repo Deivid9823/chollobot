@@ -1,14 +1,4 @@
 {
-  "asin:B094WLFGD3": {
-    "min_price": 54.99,
-    "ts": "2026-11-26T10:55:31+00:00",
-    "title": "PlayStation 5 - Mando inalámbrico (Varios modelos, Amazon)"
-  },
-  "asin:B0GFX33VL9": {
-    "min_price": 39.99,
-    "ts": "2026-11-26T10:55:31+00:00",
-    "title": "VTECH BABY INTERACTIVO"
-  },
   "asin:B0BGPQ4CJ3": {
     "min_price": 16.8,
     "ts": "2026-11-26T14:37:36+00:00",
@@ -4728,5 +4718,15 @@
     "min_price": 194.64,
     "ts": "2026-12-10T10:21:11+00:00",
     "title": "Sony WF-1000XM6 Auriculares Inalámbricos Alta Gama con Cancelación de Ruido"
+  },
+  "asin:B094WLFGD3": {
+    "min_price": 54.99,
+    "ts": "2026-12-10T11:01:15+00:00",
+    "title": "PlayStation 5 - Mando inalámbrico (Varios modelos, Amazon)"
+  },
+  "asin:B0977MZ7D8": {
+    "min_price": 19.99,
+    "ts": "2026-12-10T11:01:15+00:00",
+    "title": "Ubisoft Mario + The Lapins Crétins Sparks of Hope Nintendo Switch"
   }
 }
