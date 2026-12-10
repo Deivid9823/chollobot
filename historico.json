@@ -1,44 +1,4 @@
 {
-  "ali:1005007709532701": {
-    "min_price": 31.97,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "CHOLLAZO MINI SIERRA INALÁMBRICA 2 BATERÍAS"
-  },
-  "asin:B0H4H7PQCR": {
-    "min_price": 429.9,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "REDMI NOTE 17 5G"
-  },
-  "asin:B0H6ZVV69S": {
-    "min_price": 309.9,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "REDMI 17 5G POWER"
-  },
-  "ali:1005006837260218": {
-    "min_price": 90.25,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "CHOLLAZO VENTILADOR PORTÁTIL NITECORE CW20 MULTIUSOS"
-  },
-  "asin:B0F33DBLJG": {
-    "min_price": 679.99,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "PHILIPS Ambilight 55OLED770 4K OLED Smart TV - Pantalla de 55 Pulgadas con P5 AI Picture, Google TV,"
-  },
-  "asin:B0DJW96FCB": {
-    "min_price": 8.54,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "Energizer Advanced - Pilas AA o AAA (Paquete de 16) - 1,5V Baterías Alcalinas"
-  },
-  "asin:B0F82HR8QZ": {
-    "min_price": 19.99,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "UGREEN FineTrack 4-pack"
-  },
-  "asin:B07W5JKPK4": {
-    "min_price": 47.85,
-    "ts": "2026-11-26T15:41:10+00:00",
-    "title": "47,85 €"
-  },
   "asin:B0HJ6HL34N": {
     "min_price": 22.23,
     "ts": "2026-11-26T15:51:18+00:00",
@@ -4738,5 +4698,10 @@
     "min_price": 72.65,
     "ts": "2026-12-10T15:21:13+00:00",
     "title": "TAMAGOTCHI NEON PLANETS"
+  },
+  "asin:B0CMCWXPFX": {
+    "min_price": 66.49,
+    "ts": "2026-12-10T15:41:12+00:00",
+    "title": "Tapo C425 - Cámara de Vigilancia WiFi Exterior, Batería 10000mAh, 2K QHD"
   }
 }
