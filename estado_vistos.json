@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CL7QZQS9|29.99": "2026-11-26T18:21:06+00:00",
-    "ali:3256813200625738|19.99": "2026-11-26T18:21:06+00:00",
     "asin:B0BKQSYHG3|13.99": "2026-11-26T18:31:09+00:00",
     "id:cm:2090027|178.12": "2026-11-26T18:41:10+00:00",
     "asin:B0HHNBGJSS|9.99": "2026-11-26T18:51:12+00:00",
@@ -2178,11 +2176,14 @@
     "id:cm:2110910|343.00": "2026-12-10T18:01:15+00:00",
     "id:cm:2064006|na": "2026-12-10T18:11:17+00:00",
     "id:cm:2110923|49.99": "2026-12-10T18:11:17+00:00",
-    "id:cm:2110908|63.00": "2026-12-10T18:11:17+00:00"
+    "id:cm:2110908|63.00": "2026-12-10T18:11:17+00:00",
+    "ali:3256811984777586|24.99": "2026-12-10T18:21:14+00:00",
+    "id:cm:2110922|3.99": "2026-12-10T18:21:14+00:00",
+    "asin:B0DSQ4LRV6|39.77": "2026-12-10T18:21:14+00:00",
+    "id:cm:2110664|48.40": "2026-12-10T18:21:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "jeans jack & jones slim fit": "2026-11-26T18:21:06+00:00",
     "chollo tablet lcd escritura sensible": "2026-11-26T19:31:12+00:00",
     "2tb ssd nvme 3400mb/s pcie gen3": "2026-11-26T18:41:10+00:00",
     "belkin localizador surefind spot, buscar apple y localizador google - negro": "2026-11-26T18:51:12+00:00",
@@ -4225,7 +4226,11 @@
     "tenerife -> 4 noches todo incluido con vuelos, hotel 4* y entradas a loro parque desde 343€ persona [dic-marzo]": "2026-12-10T18:01:15+00:00",
     "s&box, sucesor de garry's mod (10 diciembre) / the rig: a starmap to murder": "2026-12-10T18:11:17+00:00",
     "fc barcelona 2025-2026 stadium kobe. (edicion futbolista)tallas xs a 2xl": "2026-12-10T18:11:17+00:00",
-    "chisinau (moldavia)! vuelos directos ida y vuelta por solo 63 € (marzo) desde barcelona": "2026-12-10T18:11:17+00:00"
+    "chisinau (moldavia)! vuelos directos ida y vuelta por solo 63 € (marzo) desde barcelona": "2026-12-10T18:11:17+00:00",
+    "a preciazo xiaomi powerbank 10000mah cable": "2026-12-10T18:21:14+00:00",
+    "steam :: spyro reignited trilogy": "2026-12-10T18:21:14+00:00",
+    "hyperx pulsefire haste 2 s - raton gaming inalambrico, carcasa de magnesio, ultra-ligero 64g, bateria 120h, glass skates, sensor 26k, plata": "2026-12-10T18:21:14+00:00",
+    "nothing ear auriculares inalambricos cancelacion activa de ruido": "2026-12-10T18:21:14+00:00"
   },
   "directo_hashes": {
     "a4762d7aa2bb4805": "2026-11-26T18:31:09+00:00",

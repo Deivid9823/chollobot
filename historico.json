@@ -1,9 +1,4 @@
 {
-  "asin:B0CL7QZQS9": {
-    "min_price": 29.99,
-    "ts": "2026-11-26T18:21:06+00:00",
-    "title": "JEANS JACK & JONES SLIM FIT"
-  },
   "ali:3256813200625738": {
     "min_price": 12.3,
     "ts": "2026-12-05T10:31:17+00:00",
@@ -4455,8 +4450,8 @@
     "title": "Thermalright AQUA ELITE 240 V3 Refrigerador de CPU Líquido, 240 filas de enfriamiento, 2 x 120mm Ven"
   },
   "asin:B0DSQ4LRV6": {
-    "min_price": 45.66,
-    "ts": "2026-12-10T00:41:10+00:00",
+    "min_price": 39.77,
+    "ts": "2026-12-10T18:21:14+00:00",
     "title": "HyperX Pulsefire Haste 2 S - Ratón Gaming inalámbrico, Carcasa de magnesio, Ultra-Ligero 64g, baterí"
   },
   "asin:B0H3V4HV6G": {
@@ -4673,5 +4668,10 @@
     "min_price": 21.89,
     "ts": "2026-12-10T17:21:14+00:00",
     "title": "Nostalgia - Máquina de Palomitas de Maíz, Eléctrica de Aire Caliente, 2 Litros"
+  },
+  "ali:3256811984777586": {
+    "min_price": 24.99,
+    "ts": "2026-12-10T18:21:14+00:00",
+    "title": "A PRECIAZO XIAOMI POWERBANK 10000MAH CABLE"
   }
 }
