@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2092007|149.01": "2026-11-26T20:21:11+00:00",
-    "id:cm:2092107|35.94": "2026-11-26T20:21:11+00:00",
     "id:cm:2092085|56.22": "2026-11-26T20:31:12+00:00",
     "asin:B0D546B4LL|66.11": "2026-11-26T20:31:12+00:00",
     "asin:B0CY2Q6DF5|156.90": "2026-11-26T20:31:12+00:00",
@@ -2168,12 +2166,11 @@
     "id:cm:2110989|801.00": "2026-12-10T19:21:17+00:00",
     "ali:1005012171092338|24.99": "2026-12-10T19:41:23+00:00",
     "id:cm:2109962|29.99": "2026-12-10T20:01:13+00:00",
-    "id:cm:2111074|10.00": "2026-12-10T20:11:15+00:00"
+    "id:cm:2111074|10.00": "2026-12-10T20:11:15+00:00",
+    "asin:B0C7QD1MQK|79.00": "2026-12-10T20:21:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "monitor gaming lenovo legion 27q-18 de 27\" qhd, ips a 240 hz, 0,5 ms, freesync premium y compatible con g-sync": "2026-11-26T20:21:11+00:00",
-    "menu degustacion en el restaurante tamara de barcelona para 2 personas: coctel, delicias gourmet, arroz caldoso de bogavante, cava y mas": "2026-11-26T20:21:11+00:00",
     "nintendo the legend of zelda: tears of the kingdom – edicion nintendo switch 2 (version europea)": "2026-11-26T20:31:12+00:00",
     "tapo c425 kit - camara vigilancia wifi exterior, 2k qhd, ip66, + panel solar | deteccion de movimiento, bateria 10000mah. vision nocturna": "2026-11-26T20:31:12+00:00",
     "yamaha psr-e383 teclado portatil, negro": "2026-11-26T20:31:12+00:00",
@@ -4206,11 +4203,10 @@
     "¡varsovia! 2 noches con vuelos+hotel 4* con desayuno+free tour por la ciudad | polonia (ene)": "2026-12-10T19:21:17+00:00",
     "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00",
     "sniper elite resistance ps5": "2026-12-10T20:01:13+00:00",
-    "recopilacion oakley en prive by zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)": "2026-12-10T20:11:15+00:00"
+    "recopilacion oakley en prive by zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)": "2026-12-10T20:11:15+00:00",
+    "panel solar portatil vtoman vs110 110w 18v, 25% eficiencia, ip67, plegable, ajustable y 4 adaptadores": "2026-12-10T20:21:19+00:00"
   },
   "directo_hashes": {
-    "c3c85fc472ea5315": "2026-11-26T20:21:11+00:00",
-    "adf22e9b7f906bb2": "2026-11-26T20:21:11+00:00",
     "cfb4df6a92eb4451": "2026-11-26T20:31:12+00:00",
     "aa0d565b5e41e511": "2026-11-26T20:31:12+00:00",
     "309a648e06aa6d7b": "2026-11-26T20:41:09+00:00",
