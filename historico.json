@@ -1,9 +1,4 @@
 {
-  "asin:B0H2P3SB3L": {
-    "min_price": 50.0,
-    "ts": "2026-11-26T17:01:11+00:00",
-    "title": "Portátil Gaming Alienware 15 (Intel Core 7 240H, RTX 5060, 16GB RAM, 512GB SSD, 15,3\" WUXGA 165Hz, W"
-  },
   "ali:3256812811876994": {
     "min_price": 81.99,
     "ts": "2026-11-26T17:21:12+00:00",
@@ -4693,5 +4688,10 @@
     "min_price": 23.33,
     "ts": "2026-12-10T16:51:18+00:00",
     "title": "Ratón gaming inalámbrico SteelSeries Rival 3 Wireless Gen 2 Blanco (18000 DPI, 2,4GHz/BT, 100% PTFE)"
+  },
+  "asin:B07N2TDY6Y": {
+    "min_price": 24.0,
+    "ts": "2026-12-10T17:01:11+00:00",
+    "title": "C4 SPORT ENERGÍA"
   }
 }
