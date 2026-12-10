@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0BJ3BJ859|21.99": "2026-11-26T20:01:12+00:00",
-    "id:cm:2083047|316.11": "2026-11-26T20:01:12+00:00",
-    "asin:B0GTQLV63W|765.54": "2026-11-26T20:01:12+00:00",
     "id:cm:2089983|379.00": "2026-11-26T20:11:11+00:00",
     "asin:B09Y8ZXMVD|17.93": "2026-11-26T20:11:11+00:00",
     "id:cm:2092007|149.01": "2026-11-26T20:21:11+00:00",
@@ -2171,13 +2168,11 @@
     "id:cm:2110664|48.40": "2026-12-10T18:21:14+00:00",
     "id:cm:2110808|164.00": "2026-12-10T19:21:17+00:00",
     "id:cm:2110989|801.00": "2026-12-10T19:21:17+00:00",
-    "ali:1005012171092338|24.99": "2026-12-10T19:41:23+00:00"
+    "ali:1005012171092338|24.99": "2026-12-10T19:41:23+00:00",
+    "id:cm:2109962|29.99": "2026-12-10T20:01:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "cult of the lamb nintendo switch": "2026-11-26T20:01:12+00:00",
-    "rtx 3070 8gb vram gddr6 256 bits pcie4.0x16 soyo": "2026-11-26T20:01:12+00:00",
-    "pny tarjeta grafica geforce rtx 5070 12gb slim dual fan": "2026-11-26T20:01:12+00:00",
     "iphone 18 pro 256gb": "2026-11-26T20:11:11+00:00",
     "jack & jones jpstmarco bowie noos - jpstmarco bowie noos hombre": "2026-11-26T20:11:11+00:00",
     "monitor gaming lenovo legion 27q-18 de 27\" qhd, ips a 240 hz, 0,5 ms, freesync premium y compatible con g-sync": "2026-11-26T20:21:11+00:00",
@@ -4212,11 +4207,10 @@
     "hyperx pulsefire haste 2 s - raton gaming inalambrico, carcasa de magnesio, ultra-ligero 64g, bateria 120h, glass skates, sensor 26k, plata": "2026-12-10T18:21:14+00:00",
     "nothing ear auriculares inalambricos cancelacion activa de ruido": "2026-12-10T18:21:14+00:00",
     "¡varsovia! 2 noches con vuelos+hotel 4* con desayuno+free tour por la ciudad | polonia (ene)": "2026-12-10T19:21:17+00:00",
-    "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00"
+    "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00",
+    "sniper elite resistance ps5": "2026-12-10T20:01:13+00:00"
   },
   "directo_hashes": {
-    "dfdf911e9da996b6": "2026-11-26T20:01:12+00:00",
-    "b5c6845eda66c793": "2026-11-26T20:01:12+00:00",
     "c3c85fc472ea5315": "2026-11-26T20:21:11+00:00",
     "adf22e9b7f906bb2": "2026-11-26T20:21:11+00:00",
     "cfb4df6a92eb4451": "2026-11-26T20:31:12+00:00",
