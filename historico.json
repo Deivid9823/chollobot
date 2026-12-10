@@ -9,16 +9,6 @@
     "ts": "2026-12-05T10:51:14+00:00",
     "title": "[CHOLLAZO] Tableta de escritura LCD Xiaomi Mi 13.5 por 12,3€"
   },
-  "asin:B0HGGKGRVR": {
-    "min_price": 919.0,
-    "ts": "2026-11-26T21:51:10+00:00",
-    "title": "Apple Mac mini Chip M6"
-  },
-  "asin:B0F4456317": {
-    "min_price": 6.5,
-    "ts": "2026-11-26T21:51:10+00:00",
-    "title": "JACK & JONES camiseta Manga corta hombre"
-  },
   "asin:B0GHNR75FP": {
     "min_price": 74.9,
     "ts": "2026-11-26T22:01:09+00:00",
@@ -4628,5 +4618,15 @@
     "min_price": 296.6,
     "ts": "2026-12-10T21:41:12+00:00",
     "title": "[CHOLLAZO] Televisor Xiaomi QLED 55 A Pro 2025 por 296,6€"
+  },
+  "asin:B0DWFMD52T": {
+    "min_price": 197.0,
+    "ts": "2026-12-10T21:51:12+00:00",
+    "title": "Samsung 9100 PRO SSD 1 TB PCIe 5.0"
+  },
+  "asin:B07ZJKRK7P": {
+    "min_price": 16.3,
+    "ts": "2026-12-10T21:51:12+00:00",
+    "title": "JACK & JONES Sweatpants Regular Fit Sweatpants Regular Fit, con logotipo, pierna entera, entrenamien"
   }
 }
