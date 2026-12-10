@@ -4605,9 +4605,9 @@
     "title": "HyperX Pulsefire Haste 2 S - Ratón Gaming inalámbrico, Carcasa de magnesio, Ultra-Ligero 64g, baterí"
   },
   "asin:B0H3V4HV6G": {
-    "min_price": 103.5,
-    "ts": "2026-12-10T00:41:10+00:00",
-    "title": "[CHOLLAZO] Monitor Samsung Odyssey G3 G30H 27 pulgadas por 103,5€"
+    "min_price": 91.12,
+    "ts": "2026-12-10T10:01:10+00:00",
+    "title": "Samsung Monitor Odyssey G3 G30H 27\" FHD con 200Hz y FreeSyn Premium Pro 200Hz"
   },
   "asin:B0DQ5Y2V63": {
     "min_price": 19.6,
@@ -4713,5 +4713,10 @@
     "min_price": 159.0,
     "ts": "2026-12-10T09:51:12+00:00",
     "title": "Sonos Era 100 | Altavoz Inteligente con Wi-Fi, Bluetooth, Compatible con Amazon Alexa - Blanco"
+  },
+  "asin:B00UG9HB1Q": {
+    "min_price": 45.09,
+    "ts": "2026-12-10T10:01:10+00:00",
+    "title": "Caja Fuerte de Seguridad de Acero con Cerradura con Teclado, 14 l, 35 cm x 25 cm x 25 cm, Color Negr"
   }
 }
