@@ -9,11 +9,6 @@
     "ts": "2026-12-05T10:51:14+00:00",
     "title": "[CHOLLAZO] Tableta de escritura LCD Xiaomi Mi 13.5 por 12,3€"
   },
-  "asin:B0GHNR75FP": {
-    "min_price": 74.9,
-    "ts": "2026-11-26T22:01:09+00:00",
-    "title": "ASUS TUF Gaming 750W Gold EVO - Fuente de Alimentación"
-  },
   "asin:B07W5JKHFR": {
     "min_price": 34.99,
     "ts": "2026-11-26T22:51:08+00:00",
@@ -4628,5 +4623,10 @@
     "min_price": 16.3,
     "ts": "2026-12-10T21:51:12+00:00",
     "title": "JACK & JONES Sweatpants Regular Fit Sweatpants Regular Fit, con logotipo, pierna entera, entrenamien"
+  },
+  "asin:B0F2T6JTXQ": {
+    "min_price": 114.94,
+    "ts": "2026-12-10T22:01:11+00:00",
+    "title": "Logitech Flip Folio - DEU QWERTZ"
   }
 }
