@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2092483|11.49": "2026-11-26T23:51:11+00:00",
-    "id:cm:2064712|231.00": "2026-11-26T23:51:11+00:00",
-    "id:cm:2092384|179.00": "2026-11-26T23:51:11+00:00",
-    "id:cm:2092379|235.07": "2026-11-26T23:51:11+00:00",
-    "id:cm:2092469|349.56": "2026-11-26T23:51:11+00:00",
-    "id:cm:2092491|260.00": "2026-11-26T23:51:11+00:00",
     "ali:1005012738884356|199.99": "2026-11-27T00:01:14+00:00",
     "ali:1005010044951039|179.99": "2026-11-27T00:01:14+00:00",
     "id:cm:2092419|187.24": "2026-11-27T00:01:14+00:00",
@@ -2135,12 +2129,6 @@
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
     "chollazo shokz openrun pro 2 auriculares": "2026-11-27T00:01:14+00:00",
-    "bershka: recopilacion de ropa y calzado al -50 % desde 11,49 €": "2026-11-26T23:51:11+00:00",
-    "oneplus nord 5 (8gb/256gb) por 231,32 € con cupon de 39 € (o por 241,32 € con dto. paypal) envio desde espana": "2026-11-26T23:51:11+00:00",
-    "smartphone poco x8 5g (8gb/256gb, version global) por 179,73€ en aliexpress (envio desde espana)": "2026-11-26T23:51:11+00:00",
-    "samsung galaxy a57 5g 8+256gb (envio desde espana)": "2026-11-26T23:51:11+00:00",
-    "smartphone oneplus nord 6 5g (12gb/512gb, version global) envio desde espana": "2026-11-26T23:51:11+00:00",
-    "smartphone xiaomi redmi note 17 pro max 5g (8gb/256gb, version europea) por 260,22€ en aliexpress (envio desde espana)": "2026-11-26T23:51:11+00:00",
     "chollito auriculares inalambricos bose quietcomfort sc": "2026-11-27T00:11:10+00:00",
     "procesador amd ryzen 7 7800x3d, envio desde espana": "2026-11-27T00:01:14+00:00",
     "smartphone nothing phone (3a) pro 5g (12gb/256gb) por 244,99€ en aliexpress (envio desde espana)": "2026-11-27T00:01:14+00:00",
@@ -4137,13 +4125,6 @@
     "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00"
   },
   "directo_hashes": {
-    "c39b77d1cf1c1f5e": "2026-11-26T23:51:11+00:00",
-    "133d6441bac8cf83": "2026-11-26T23:51:11+00:00",
-    "e439d04605637893": "2026-11-26T23:51:11+00:00",
-    "8c9dfee25f3c030e": "2026-11-26T23:51:11+00:00",
-    "9ea78cc2067400ba": "2026-11-26T23:51:11+00:00",
-    "343919debeeb6371": "2026-11-26T23:51:11+00:00",
-    "b43e4312c05b2bfe": "2026-11-26T23:51:11+00:00",
     "ea2cca5527fe44b0": "2026-11-27T00:11:10+00:00",
     "547e2ad5e6b4bf1c": "2026-11-27T00:11:10+00:00",
     "a6b0292b73a66b70": "2026-11-27T00:11:10+00:00",
@@ -5847,6 +5828,7 @@
     "04f5d3b0b6231d5c": "2026-12-10T22:11:15+00:00",
     "942b58ad71dc4618": "2026-12-10T22:51:11+00:00",
     "115f78a71e91438a": "2026-12-10T22:51:11+00:00",
-    "9145ceaf6da3702a": "2026-12-10T23:31:13+00:00"
+    "9145ceaf6da3702a": "2026-12-10T23:31:13+00:00",
+    "c39b77d1cf1c1f5e": "2026-12-10T23:51:17+00:00"
   }
 }
