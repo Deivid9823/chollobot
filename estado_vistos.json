@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2087925|42.76": "2026-11-26T21:41:12+00:00",
-    "asin:B0CL7GM9L1|13.99": "2026-11-26T21:41:12+00:00",
     "asin:B0HGGKGRVR|919.00": "2026-11-26T21:51:10+00:00",
     "asin:B0F4456317|6.50": "2026-11-26T21:51:10+00:00",
     "id:cm:2092251|49.99": "2026-11-26T22:01:09+00:00",
@@ -2172,12 +2170,11 @@
     "asin:B0GHPKLDJ7|19.07": "2026-12-10T21:21:14+00:00",
     "asin:B0DHVTN9PR|26.00": "2026-12-10T21:31:16+00:00",
     "id:cm:2110845|419.00": "2026-12-10T21:31:16+00:00",
-    "id:tg:chollos100x100/1341|39.39": "2026-12-10T21:31:16+00:00"
+    "id:tg:chollos100x100/1341|39.39": "2026-12-10T21:31:16+00:00",
+    "asin:B0F9XH1FGM|296.60": "2026-12-10T21:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "tarjeta psn 50€": "2026-11-26T21:41:12+00:00",
-    "jack & jones jjiglenn jjoriginal mf 260 noos - pantalones vaqueros hombre": "2026-11-26T21:41:12+00:00",
     "apple mac mini chip m6": "2026-11-26T21:51:10+00:00",
     "jack & jones camiseta manga corta hombre": "2026-11-26T21:51:10+00:00",
     "recopilatorio xiaomi black friday: xiaomi 18 pro, poco f9, poco x8 pro max, pad 8 pro con teclado de regalo, patinetes y mas": "2026-11-26T22:01:09+00:00",
@@ -4214,11 +4211,10 @@
     "caja surtida de 8 unidades - blokees barrio sesamo precool series 2": "2026-12-10T21:21:14+00:00",
     "zapatillas adidas own the game 3 (tallas 44 2/3, 46 2/3, 47 1/3 y 49 1/3 - color core black iron talla 44 2/3 y color blanco talla 47 1/3)": "2026-12-10T21:31:16+00:00",
     "television tv 65 pulgadas samsung television 165,1cm (65\") led samsung tu65u8075huxxc, 4k, tizen, dolby digital plus, usb, 3hdmi, 120hz.": "2026-12-10T21:31:16+00:00",
-    "chollazo arrancador portatil": "2026-12-10T21:31:16+00:00"
+    "chollazo arrancador portatil": "2026-12-10T21:31:16+00:00",
+    "[chollazo] televisor xiaomi qled 55 a pro 2025 por 296,6€": "2026-12-10T21:41:12+00:00"
   },
   "directo_hashes": {
-    "2e0e35625ed786ef": "2026-11-26T21:41:12+00:00",
-    "6f1661f765cad1df": "2026-11-26T21:41:12+00:00",
     "d2ef48d38e1e6d7d": "2026-11-26T21:51:10+00:00",
     "ff7f952d9179018d": "2026-11-26T21:51:10+00:00",
     "0da443bf5ad7f490": "2026-11-26T21:51:10+00:00",
