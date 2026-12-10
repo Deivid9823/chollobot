@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2087011|249.00": "2026-11-26T18:01:10+00:00",
     "id:cm:2091034|309.00": "2026-11-26T18:11:10+00:00",
     "asin:B0CL7QZQS9|29.99": "2026-11-26T18:21:06+00:00",
     "ali:3256813200625738|19.99": "2026-11-26T18:21:06+00:00",
@@ -2174,11 +2173,13 @@
     "asin:B0BS49D1G5|26.99": "2026-12-10T17:21:14+00:00",
     "id:cm:2110776|20.91": "2026-12-10T17:21:14+00:00",
     "asin:B001CJKM24|21.89": "2026-12-10T17:21:14+00:00",
-    "id:cm:2110894|145.00": "2026-12-10T17:51:21+00:00"
+    "id:cm:2110894|145.00": "2026-12-10T17:51:21+00:00",
+    "id:cm:2110797|3.47": "2026-12-10T18:01:15+00:00",
+    "id:cm:2110847|17.49": "2026-12-10T18:01:15+00:00",
+    "id:cm:2110910|343.00": "2026-12-10T18:01:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "tv lg 55 g6\" oled evo 55g64lw - 4k ultra hd, a11 gen3": "2026-11-26T18:01:10+00:00",
     "gafas realidad virtual meta quest 3s 128 gb blanco + juego resident evil 4 (8gb ram, snapdragon xr2 gen 2) - tambien version 256gb": "2026-11-26T18:11:10+00:00",
     "jeans jack & jones slim fit": "2026-11-26T18:21:06+00:00",
     "chollo tablet lcd escritura sensible": "2026-11-26T19:31:12+00:00",
@@ -4217,13 +4218,12 @@
     "proteina grenada 12x": "2026-12-10T17:21:14+00:00",
     "tinder gold - 12 meses": "2026-12-10T17:21:14+00:00",
     "nostalgia - maquina de palomitas de maiz, electrica de aire caliente, 2 litros": "2026-12-10T17:21:14+00:00",
-    "oporto: vuelos + hotel 4* con desayuno, spa diario y entrada a livraria lello desde 145€/persona [hasta febrero]": "2026-12-10T17:51:21+00:00"
+    "oporto: vuelos + hotel 4* con desayuno, spa diario y entrada a livraria lello desde 145€/persona [hasta febrero]": "2026-12-10T17:51:21+00:00",
+    "metro saga bundle (redux next gen a 0.99€), saga tomb raider, hogwarts legacy, harry potter, cyberpunk 2077, the witcher 3": "2026-12-10T18:01:15+00:00",
+    "battlefield 6, a way out, alice: madness returns, dead island 2, need for speed, the surge": "2026-12-10T18:01:15+00:00",
+    "tenerife -> 4 noches todo incluido con vuelos, hotel 4* y entradas a loro parque desde 343€ persona [dic-marzo]": "2026-12-10T18:01:15+00:00"
   },
   "directo_hashes": {
-    "1ffcbd9ef99ebec1": "2026-11-26T18:01:10+00:00",
-    "9785ddff38a67f56": "2026-11-26T18:01:10+00:00",
-    "cd9ac8ae49bf7c0b": "2026-11-26T18:01:10+00:00",
-    "2ec12d722b06ee7e": "2026-11-26T18:01:10+00:00",
     "19960f3091416592": "2026-11-26T18:11:10+00:00",
     "322d21a7d2566c45": "2026-11-26T18:11:10+00:00",
     "a4762d7aa2bb4805": "2026-11-26T18:31:09+00:00",
