@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2092299|19.99": "2026-11-26T22:41:06+00:00",
-    "id:cm:2092309|399.99": "2026-11-26T22:41:06+00:00",
     "id:tg:tuschollos/104863|699.00": "2026-11-26T22:51:08+00:00",
     "asin:B07W5JKHFR|34.99": "2026-11-26T22:51:08+00:00",
     "asin:B06XBZH1DZ|107.73": "2026-11-26T22:51:08+00:00",
@@ -2168,12 +2166,12 @@
     "asin:B07ZJKRK7P|16.30": "2026-12-10T21:51:12+00:00",
     "asin:B0F2T6JTXQ|114.94": "2026-12-10T22:01:11+00:00",
     "asin:B005J8V24G|17.50": "2026-12-10T22:11:15+00:00",
-    "ali:3256812294042730|36.70": "2026-12-10T22:21:10+00:00"
+    "ali:3256812294042730|36.70": "2026-12-10T22:21:10+00:00",
+    "ali:1005012480357482|36.70": "2026-12-10T22:41:14+00:00",
+    "id:cm:2111203|75.65": "2026-12-10T22:41:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "black friday | recopilacion de 10 juegazos de ps5 desde 19,99€ en mediamarkt | hasta -58%": "2026-11-26T22:41:06+00:00",
-    "tv 55\" tcl 55p8l qd-mini led 4k 144hz google tv": "2026-11-26T22:41:06+00:00",
     "ojo al chollito!! portatil hp omnibook 3 ai 14-ht0001nsx": "2026-11-26T22:51:08+00:00",
     "raton vertical logitech lift blanco por 34,99 € en amazon": "2026-11-26T22:51:08+00:00",
     "rockjam rj761 61 kit de teclado de piano, piano digital 61 clave, banco teclado, soporte de teclado, auriculares, pedal de sustain": "2026-11-26T22:51:08+00:00",
@@ -4206,13 +4204,10 @@
     "jack & jones sweatpants regular fit sweatpants regular fit, con logotipo, pierna entera, entrenamiento": "2026-12-10T21:51:12+00:00",
     "logitech flip folio - deu qwertz": "2026-12-10T22:01:11+00:00",
     "levi's free normal buckle cinturon hombre": "2026-12-10T22:11:15+00:00",
-    "ofertaza nivel laser 4d 16 lineas 360°": "2026-12-10T22:21:10+00:00"
+    "ofertaza nivel laser 4d 16 lineas 360°": "2026-12-10T22:41:14+00:00",
+    "sony wh-ch735n auriculares inalambricos con cancelacion de ruido, 75 h de bateria, bluetooth 6.0 multipunto, plegables, negro": "2026-12-10T22:41:14+00:00"
   },
   "directo_hashes": {
-    "1b759e6eb2f3ba10": "2026-11-26T22:41:06+00:00",
-    "6a0656e7aadd87b4": "2026-11-26T22:41:06+00:00",
-    "360aec13f8b82a07": "2026-11-26T22:41:06+00:00",
-    "8f2bc51494ae8bf6": "2026-11-26T22:41:06+00:00",
     "ac25340137a5dbca": "2026-11-26T22:51:08+00:00",
     "942b58ad71dc4618": "2026-11-26T22:51:08+00:00",
     "f8a194cb96e740df": "2026-11-26T22:51:08+00:00",
