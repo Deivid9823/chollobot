@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0F3NNDCHB|11.13": "2026-11-26T19:21:12+00:00",
     "ali:1005013386940490|19.99": "2026-11-26T19:31:12+00:00",
     "asin:B0GVJY419C|139.00": "2026-11-26T19:31:12+00:00",
     "asin:B09CMFKQJ2|159.99": "2026-11-26T19:31:12+00:00",
@@ -2175,12 +2174,13 @@
     "ali:3256811984777586|24.99": "2026-12-10T18:21:14+00:00",
     "id:cm:2110922|3.99": "2026-12-10T18:21:14+00:00",
     "asin:B0DSQ4LRV6|39.77": "2026-12-10T18:21:14+00:00",
-    "id:cm:2110664|48.40": "2026-12-10T18:21:14+00:00"
+    "id:cm:2110664|48.40": "2026-12-10T18:21:14+00:00",
+    "id:cm:2110808|164.00": "2026-12-10T19:21:17+00:00",
+    "id:cm:2110989|801.00": "2026-12-10T19:21:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
     "chollo tablet lcd escritura sensible": "2026-11-26T19:31:12+00:00",
-    "adidas men's pantalon corto entrada26 tallas s m y l y alguna mas": "2026-11-26T19:21:12+00:00",
     "oppo watch s smartwatch ecg acero 10dias 3000nits, phantom black": "2026-11-26T19:31:12+00:00",
     "asus amd b850 socket micro atx (tuf gaming b850m-plus wifi7 am5 motherboard)": "2026-11-26T19:31:12+00:00",
     "monitor gaming 26,5\" msi mag 274qp qd-oled x24 (wqhd, 240 hz, 0,03 ms, g-sync) + un producto vendido por cdiscount de relleno desde 0,01 €.": "2026-11-26T19:31:12+00:00",
@@ -4221,11 +4221,11 @@
     "a preciazo xiaomi powerbank 10000mah cable": "2026-12-10T18:21:14+00:00",
     "steam :: spyro reignited trilogy": "2026-12-10T18:21:14+00:00",
     "hyperx pulsefire haste 2 s - raton gaming inalambrico, carcasa de magnesio, ultra-ligero 64g, bateria 120h, glass skates, sensor 26k, plata": "2026-12-10T18:21:14+00:00",
-    "nothing ear auriculares inalambricos cancelacion activa de ruido": "2026-12-10T18:21:14+00:00"
+    "nothing ear auriculares inalambricos cancelacion activa de ruido": "2026-12-10T18:21:14+00:00",
+    "¡varsovia! 2 noches con vuelos+hotel 4* con desayuno+free tour por la ciudad | polonia (ene)": "2026-12-10T19:21:17+00:00",
+    "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00"
   },
   "directo_hashes": {
-    "2f81a3fc9191c81f": "2026-11-26T19:21:12+00:00",
-    "a3e3fdfdb3deaf79": "2026-11-26T19:21:12+00:00",
     "10b80155a27ca874": "2026-11-26T19:31:12+00:00",
     "dbb241adcacc3df4": "2026-11-26T19:31:12+00:00",
     "efea04df84c33bca": "2026-11-26T19:51:10+00:00",
