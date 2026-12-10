@@ -1,9 +1,4 @@
 {
-  "asin:B0B3R46285": {
-    "min_price": 19.0,
-    "ts": "2026-11-26T16:31:06+00:00",
-    "title": "NZXT F140 RGB Twin Pack - 2x Ventiladores RGB PWM 140mm + Hub - Blanco"
-  },
   "asin:B0H62VSP4R": {
     "min_price": 899.0,
     "ts": "2026-11-26T16:41:07+00:00",
@@ -4688,5 +4683,10 @@
     "min_price": 13.29,
     "ts": "2026-12-10T16:01:13+00:00",
     "title": "30W Cargador Carga Rapida , 2 Pack USB C Carregador Rapido 2M Cable unidad 6'64"
+  },
+  "asin:B0DP3XPHQZ": {
+    "min_price": 319.99,
+    "ts": "2026-12-10T16:31:10+00:00",
+    "title": "JAPANNEXT JNDMDIPS156F FULL HD DOBLE"
   }
 }

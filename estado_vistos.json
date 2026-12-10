@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2085349|583.20": "2026-11-26T16:31:06+00:00",
-    "asin:B0B3R46285|19.00": "2026-11-26T16:31:06+00:00",
     "id:cm:2073638|54.15": "2026-11-26T16:41:07+00:00",
     "id:cm:2087180|11.79": "2026-11-26T16:41:07+00:00",
     "id:cm:2091708|842.85": "2026-11-26T16:41:07+00:00",
@@ -2187,12 +2185,11 @@
     "asin:B0DWWQYGG7|13.29": "2026-12-10T16:01:13+00:00",
     "id:cm:2110761|39.99": "2026-12-10T16:01:13+00:00",
     "id:cm:2110700|na": "2026-12-10T16:11:13+00:00",
-    "id:cm:2110322|39.00": "2026-12-10T16:21:13+00:00"
+    "id:cm:2110322|39.00": "2026-12-10T16:21:13+00:00",
+    "asin:B0DP3XPHQZ|319.99": "2026-12-10T16:31:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "samsung odyssey oled g8 27\" 4k 240hz gaming": "2026-11-26T16:31:06+00:00",
-    "nzxt f140 rgb twin pack - 2x ventiladores rgb pwm 140mm + hub - blanco": "2026-11-26T16:31:06+00:00",
     "grand theft auto vi edicion estandar ps5": "2026-11-26T16:41:07+00:00",
     "24 latas alhambra especial 33 cl, 11,79€ con suscripcion": "2026-11-26T16:41:07+00:00",
     "samsung tv 75\" 4k micro rgb r85h samsung vision ai smart tv (2026) ( 150€ reembolso inlcuido ) /": "2026-11-26T16:41:07+00:00",
@@ -4242,16 +4239,10 @@
     "30w cargador carga rapida , 2 pack usb c carregador rapido 2m cable unidad 6'64": "2026-12-10T16:01:13+00:00",
     "raton gaming con cable razer cobra minecraft edition - verde": "2026-12-10T16:01:13+00:00",
     "epic games regala horn [android/ios, jueves 10 17:00]": "2026-12-10T16:11:13+00:00",
-    "hotel villa augusta ¿un poco de relax en valladolid? hotel 4* con desayuno+1 acceso al spa en un entorno ideal para desconectar(hasta abril)": "2026-12-10T16:21:13+00:00"
+    "hotel villa augusta ¿un poco de relax en valladolid? hotel 4* con desayuno+1 acceso al spa en un entorno ideal para desconectar(hasta abril)": "2026-12-10T16:21:13+00:00",
+    "japannext jndmdips156f full hd doble": "2026-12-10T16:31:10+00:00"
   },
   "directo_hashes": {
-    "ea1de925b52f9642": "2026-11-26T16:31:06+00:00",
-    "62d2a1d5b8586f25": "2026-11-26T16:31:06+00:00",
-    "c93466388c74cc0a": "2026-11-26T16:31:06+00:00",
-    "87d50e7862c585e4": "2026-11-26T16:31:06+00:00",
-    "3de8d4d246bb679b": "2026-11-26T16:31:06+00:00",
-    "96b7f76c9b1f06e4": "2026-11-26T16:31:06+00:00",
-    "5cd1091c76b3dfd9": "2026-11-26T16:31:06+00:00",
     "f0b136f9d5dff44d": "2026-11-26T16:41:07+00:00",
     "8436e3379e2d50f3": "2026-11-26T16:41:07+00:00",
     "8802db463205e630": "2026-11-26T16:41:07+00:00",
@@ -6169,6 +6160,8 @@
     "23b3e55280b93adc": "2026-12-10T14:41:14+00:00",
     "d81146aad051e819": "2026-12-10T15:41:12+00:00",
     "c296f7ce84b49c57": "2026-12-10T15:41:12+00:00",
-    "77e4b9cf45bec589": "2026-12-10T15:41:12+00:00"
+    "77e4b9cf45bec589": "2026-12-10T15:41:12+00:00",
+    "87d50e7862c585e4": "2026-12-10T16:31:10+00:00",
+    "5cd1091c76b3dfd9": "2026-12-10T16:31:10+00:00"
   }
 }
