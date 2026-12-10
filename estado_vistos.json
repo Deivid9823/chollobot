@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2092190|55.28": "2026-11-26T21:21:11+00:00",
     "asin:B0H3W5V1TN|48.59": "2026-11-26T21:31:11+00:00",
     "id:cm:2087925|42.76": "2026-11-26T21:41:12+00:00",
     "asin:B0CL7GM9L1|13.99": "2026-11-26T21:41:12+00:00",
@@ -2170,11 +2169,11 @@
     "id:cm:2111102|279.99": "2026-12-10T20:41:19+00:00",
     "id:cm:2111132|15.95": "2026-12-10T20:51:16+00:00",
     "id:cm:2111120|84.13": "2026-12-10T21:01:10+00:00",
-    "id:cm:2110414|30.99": "2026-12-10T21:11:12+00:00"
+    "id:cm:2110414|30.99": "2026-12-10T21:11:12+00:00",
+    "asin:B0GHPKLDJ7|19.07": "2026-12-10T21:21:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "placa base asus prime h610m-a r2.0 h610 lga1700 ddr5 micro-atx pcie 4.0 aura sync": "2026-11-26T21:21:11+00:00",
     "control resonant - ps5 (exclusiva amazon)": "2026-11-26T21:31:11+00:00",
     "tarjeta psn 50€": "2026-11-26T21:41:12+00:00",
     "jack & jones jjiglenn jjoriginal mf 260 noos - pantalones vaqueros hombre": "2026-11-26T21:41:12+00:00",
@@ -4210,7 +4209,8 @@
     "proyector ultimea nova c40 full hd con google tv por 279,99 €": "2026-12-10T20:41:19+00:00",
     "raton logitech m330 silent plus": "2026-12-10T20:51:16+00:00",
     "ezviz hp7 videoportero inteligente wi-fi 2k con lector rfid": "2026-12-10T21:01:10+00:00",
-    "amazon fire tv stick 4k ultra hd wi-fi 6 hdr10+ negro": "2026-12-10T21:11:12+00:00"
+    "amazon fire tv stick 4k ultra hd wi-fi 6 hdr10+ negro": "2026-12-10T21:11:12+00:00",
+    "caja surtida de 8 unidades - blokees barrio sesamo precool series 2": "2026-12-10T21:21:14+00:00"
   },
   "directo_hashes": {
     "85554ca39749bd9a": "2026-11-26T21:31:11+00:00",
