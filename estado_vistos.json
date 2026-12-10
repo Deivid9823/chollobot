@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/104880|149.99": "2026-11-26T23:41:09+00:00",
-    "ali:3256812552569604|199.99": "2026-11-26T23:41:09+00:00",
-    "id:cm:2092463|299.00": "2026-11-26T23:41:09+00:00",
-    "id:tg:chollos100x100/809|249.99": "2026-11-26T23:41:09+00:00",
     "id:cm:2092483|11.49": "2026-11-26T23:51:11+00:00",
     "id:cm:2064712|231.00": "2026-11-26T23:51:11+00:00",
     "id:cm:2092384|179.00": "2026-11-26T23:51:11+00:00",
@@ -2133,14 +2129,12 @@
     "id:cm:2109381|102.69": "2026-12-10T23:01:12+00:00",
     "id:cm:2111277|118.30": "2026-12-10T23:11:18+00:00",
     "id:cm:2109963|24.90": "2026-12-10T23:31:13+00:00",
-    "asin:B09LS3RMPT|25.10": "2026-12-10T23:31:13+00:00"
+    "asin:B09LS3RMPT|25.10": "2026-12-10T23:31:13+00:00",
+    "asin:B0FL7QLH89|32.99": "2026-12-10T23:41:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "chollazo airpods 4 no anc bt": "2026-11-26T23:41:09+00:00",
     "chollazo shokz openrun pro 2 auriculares": "2026-11-27T00:01:14+00:00",
-    "camara gimbal dji osmo pocket 4 (standard combo) por 299,14€ en aliexpress (envio desde espana)": "2026-11-26T23:41:09+00:00",
-    "chollazo galaxy buds4": "2026-11-26T23:41:09+00:00",
     "bershka: recopilacion de ropa y calzado al -50 % desde 11,49 €": "2026-11-26T23:51:11+00:00",
     "oneplus nord 5 (8gb/256gb) por 231,32 € con cupon de 39 € (o por 241,32 € con dto. paypal) envio desde espana": "2026-11-26T23:51:11+00:00",
     "smartphone poco x8 5g (8gb/256gb, version global) por 179,73€ en aliexpress (envio desde espana)": "2026-11-26T23:51:11+00:00",
@@ -4139,7 +4133,8 @@
     "petit planet (hoyoverse) – ¡ya disponible gratis en pc! tambien para android e ios": "2026-12-10T23:01:12+00:00",
     "magcubic hy450max 1100 ansi proyector portatil para exteriores con soporte 8k, 1080p, enfoque automatico, android 14, wifi 6": "2026-12-10T23:01:12+00:00",
     "futbolin f.c. barcelona con cupon": "2026-12-10T23:11:18+00:00",
-    "auriculares gaming jbl quantum 100m2, 40 mm, microfono extraible, sonido jbl quantumsound, ps5, xbox y pc": "2026-12-10T23:31:13+00:00"
+    "auriculares gaming jbl quantum 100m2, 40 mm, microfono extraible, sonido jbl quantumsound, ps5, xbox y pc": "2026-12-10T23:31:13+00:00",
+    "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00"
   },
   "directo_hashes": {
     "c39b77d1cf1c1f5e": "2026-11-26T23:51:11+00:00",
