@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2092992|289.26": "2026-11-27T09:31:16+00:00",
-    "id:cm:2092954|34.95": "2026-11-27T09:31:16+00:00",
     "ali:1005013520114877|149.00": "2026-11-27T09:41:12+00:00",
     "id:cm:2092671|17.99": "2026-11-27T09:41:12+00:00",
     "id:cm:2087453|24.99": "2026-11-27T09:41:12+00:00",
@@ -2065,14 +2063,15 @@
     "asin:B094D3K2W9|8.94": "2026-12-11T08:41:19+00:00",
     "id:cm:2111635|13.50": "2026-12-11T08:51:14+00:00",
     "id:cm:2111639|29.99": "2026-12-11T09:01:14+00:00",
-    "id:cm:2110983|25.71": "2026-12-11T09:01:14+00:00"
+    "id:cm:2110983|25.71": "2026-12-11T09:01:14+00:00",
+    "id:cm:2111658|12.90": "2026-12-11T09:31:16+00:00",
+    "id:cm:2111545|39.90": "2026-12-11T09:31:16+00:00",
+    "id:cm:2111623|9.85": "2026-12-11T09:31:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
     "chollazo apple airpods 5": "2026-11-27T09:41:12+00:00",
     "google pixel 11 - smartphone android libre - glaciar, 512gb": "2026-11-27T09:41:12+00:00",
-    "procesador amd ryzen 7 9800x3d, 8 nucleos/16 hilos, 120w, hasta 5.2 ghz, 96mb l3 cache, 8mb l2, 5nm, ddr5, socket am5": "2026-11-27T09:31:16+00:00",
-    "super smash bros. ultimate para nintendo switch formato fisico, segunda mano(pal espana, multijugador local/online, nintendo, pegi 12)": "2026-11-27T09:31:16+00:00",
     "final fantasy xvi ps5": "2026-11-27T09:41:12+00:00",
     "nintendo switch aggelos 2": "2026-11-27T09:41:12+00:00",
     "15 € de descuento extra en back market + hasta 3 meses gratis de spotify premium (estudiantes y docentes) + 5% extra black friday": "2026-11-27T09:41:12+00:00",
@@ -4010,11 +4009,12 @@
     "amazon basics - paquete de 24 pilas alcalinas aa y aaa de alto rendimiento, 12 pilas aa y 12 pilas aaa, 1,5 voltios, vida util de 10 anos cr": "2026-12-11T08:41:19+00:00",
     "recopilacion adidas originals y calvin klein en prive by zalando: zapatillas, chaquetas, sudaderas y camisetas (hasta -71 %, desde 13,50 €)": "2026-12-11T08:51:14+00:00",
     "thrustmaster th8s shifter add-on - palanca cambios - multiplataforma": "2026-12-11T09:01:14+00:00",
-    "auriculares gaming con microfono steelseries arctis nova 1 - negro": "2026-12-11T09:01:14+00:00"
+    "auriculares gaming con microfono steelseries arctis nova 1 - negro": "2026-12-11T09:01:14+00:00",
+    "resident evil 4 remake ps5": "2026-12-11T09:31:16+00:00",
+    "altavoz portatil anker boom 3i flotante, por bateria, potencia 50w, 16 horas, bluetooth": "2026-12-11T09:31:16+00:00",
+    "shadow of the tomb raider definitive edition ps4": "2026-12-11T09:31:16+00:00"
   },
   "directo_hashes": {
-    "6cec585d511c125f": "2026-11-27T09:31:16+00:00",
-    "3036ce09e323c4e3": "2026-11-27T09:31:16+00:00",
     "ac7c3d8edeb8eaa3": "2026-11-27T09:51:12+00:00",
     "c405695518eb810e": "2026-11-27T09:51:12+00:00",
     "803c39cd63dab5f3": "2026-11-27T09:51:12+00:00",
