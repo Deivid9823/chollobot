@@ -39,11 +39,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "asin:B0FP2KH5FP": {
-    "min_price": 199.99,
-    "ts": "2026-11-27T14:51:05+00:00",
-    "title": "Ninja CREAMi Deluxe, Heladera Multifunción con 2 Tarrinas, Piedra/Dorado 10 Programas"
-  },
   "asin:B0H2WHDJ2F": {
     "min_price": 479.0,
     "ts": "2026-11-27T15:11:10+00:00",
@@ -4483,5 +4478,10 @@
     "min_price": 19.95,
     "ts": "2026-12-11T14:11:12+00:00",
     "title": "adidas Hombre Essential Three Stripes Single Jersey Pant ,tallas: XS, S, L, XXL"
+  },
+  "asin:B0BRQFQVJX": {
+    "min_price": 29.99,
+    "ts": "2026-12-11T14:51:14+00:00",
+    "title": "Palanca de Cambios Thrustmaster TH8S Shifter Add-On (8 Marchas 7+R, Sensores H.E.A.R.T., PC, PS5, PS"
   }
 }

@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2093701|335.00": "2026-11-27T14:51:05+00:00",
-    "id:tg:chollos100x100/851|75.00": "2026-11-27T14:51:05+00:00",
-    "asin:B0FP2KH5FP|199.99": "2026-11-27T14:51:05+00:00",
     "id:cm:2093639|13.95": "2026-11-27T15:01:13+00:00",
     "id:cm:2084939|99.90": "2026-11-27T15:01:13+00:00",
     "id:cm:2093661|161.84": "2026-11-27T15:01:13+00:00",
@@ -2044,13 +2041,11 @@
     "id:cm:2112166|29.30": "2026-12-11T14:41:15+00:00",
     "id:cm:2112183|39.59": "2026-12-11T14:41:15+00:00",
     "id:cm:2112184|24.48": "2026-12-11T14:41:15+00:00",
-    "id:cm:2112181|669.00": "2026-12-11T14:41:15+00:00"
+    "id:cm:2112181|669.00": "2026-12-11T14:41:15+00:00",
+    "asin:B0BRQFQVJX|29.99": "2026-12-11T14:51:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "consola nintendo switch 2 (version europea) por 346,40€ en aliexpress (335,40€ con paypal -20€ / 315,40€ con paypal -40€ - envio local": "2026-11-27T14:51:05+00:00",
-    "oferton conjunto deportivo": "2026-11-27T14:51:05+00:00",
-    "ninja creami deluxe, heladera multifuncion con 2 tarrinas, piedra/dorado 10 programas": "2026-11-27T14:51:05+00:00",
     "tomb raider i· ii·iii remastered ps5": "2026-11-27T15:01:13+00:00",
     "caja nzxt h9 elite blanca, doble camara y cristal panoramico": "2026-11-27T15:01:13+00:00",
     "disco duro ironwolf 4tb": "2026-11-27T15:01:13+00:00",
@@ -3969,7 +3964,8 @@
     "resident evil requiem, resident evil village gold , saga resident evil": "2026-12-11T14:41:15+00:00",
     "pragmata - nintendo switch 2": "2026-12-11T14:41:15+00:00",
     "puma x-cell nova | running | 2 colores, todas las tallas | tienda puma outlet la roca village (bcn)": "2026-12-11T14:41:15+00:00",
-    "relojes hamilton khaki field expedition auto | mov. automatico (h10) | 2 colores y en 37 y 41mm | outlet larocavillage (bcn)": "2026-12-11T14:41:15+00:00"
+    "relojes hamilton khaki field expedition auto | mov. automatico (h10) | 2 colores y en 37 y 41mm | outlet larocavillage (bcn)": "2026-12-11T14:41:15+00:00",
+    "palanca de cambios thrustmaster th8s shifter add-on (8 marchas 7+r, sensores h.e.a.r.t., pc, ps5, ps4, xbox series/one)": "2026-12-11T14:51:14+00:00"
   },
   "directo_hashes": {
     "335ff10bc2e9f692": "2026-11-27T15:01:13+00:00",
