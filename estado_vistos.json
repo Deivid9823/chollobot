@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0CTR1BCB3|39.95": "2026-11-27T05:41:11+00:00",
-    "ali:1005012221794446|248.63": "2026-11-27T05:41:11+00:00",
-    "id:cm:2092459|131.97": "2026-11-27T05:41:11+00:00",
     "id:cm:2092154|34.90": "2026-11-27T05:51:13+00:00",
     "ali:3256812035479694|248.63": "2026-11-27T05:51:13+00:00",
     "id:cm:2092530|149.95": "2026-11-27T05:51:13+00:00",
@@ -2111,13 +2108,12 @@
     "id:cm:2073724|175.70": "2026-12-11T02:01:12+00:00",
     "asin:B0DYCWTP6H|5.69": "2026-12-11T02:01:12+00:00",
     "id:cm:2111232|na": "2026-12-11T04:11:12+00:00",
-    "asin:B0H4C7H8SP|24.90": "2026-12-11T04:41:13+00:00"
+    "asin:B0H4C7H8SP|24.90": "2026-12-11T04:41:13+00:00",
+    "asin:B0CN1LH5DQ|35.61": "2026-12-11T05:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "stellar blade (ps5)": "2026-11-27T05:41:11+00:00",
     "chollazo dron dji neo2 4k": "2026-11-27T05:51:13+00:00",
-    "dji osmo action 4 pack essential": "2026-11-27T05:41:11+00:00",
     "octopath traveler ii nintendo switch 2": "2026-11-27T05:51:13+00:00",
     "ssd kioxia exceria basic 1tb m.2 nvme pcie 4.0 7200 mb/s": "2026-11-27T05:51:13+00:00",
     "samsung tv neo qled 8k 65\"": "2026-11-27T05:51:13+00:00",
@@ -4099,10 +4095,10 @@
     "smartwatch samsung galaxy watch 8 bluetooth + gps + control de salud avanzado.": "2026-12-11T02:01:12+00:00",
     "gianac 100w cable usb c a usb c [2pack 2m] cable usb tipo c carga rapida 5a": "2026-12-11T02:01:12+00:00",
     "neighbors: suburban warfare gratis": "2026-12-11T04:11:12+00:00",
-    "godzilla: destroy all monsters melee remastered - ps5": "2026-12-11T04:41:13+00:00"
+    "godzilla: destroy all monsters melee remastered - ps5": "2026-12-11T04:41:13+00:00",
+    "msi mag pano m100l pz – torre gaming micro-atx con panel panoramico de cristal, ventilacion optimizada": "2026-12-11T05:41:12+00:00"
   },
   "directo_hashes": {
-    "8a659e42d2169ed5": "2026-11-27T05:41:11+00:00",
     "b2ae4179f8ab635c": "2026-11-27T05:51:13+00:00",
     "650090c1b9ba7772": "2026-11-27T05:51:13+00:00",
     "49155d52d478cbf8": "2026-11-27T06:01:10+00:00",
