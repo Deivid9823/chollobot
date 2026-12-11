@@ -1,12 +1,5 @@
 {
   "keys": {
-    "id:cm:2092932|24.95": "2026-11-27T09:01:10+00:00",
-    "id:cm:2092922|15.95": "2026-11-27T09:01:10+00:00",
-    "id:cm:2035419|61.09": "2026-11-27T09:01:10+00:00",
-    "id:cm:2059109|34.46": "2026-11-27T09:01:10+00:00",
-    "id:cm:2059556|271.95": "2026-11-27T09:01:10+00:00",
-    "id:cm:2092914|356.59": "2026-11-27T09:01:10+00:00",
-    "id:tg:chollos100x100/827|160.30": "2026-11-27T09:01:10+00:00",
     "asin:B0FR4T3L3D|31.99": "2026-11-27T09:11:11+00:00",
     "id:cm:2080063|80.00": "2026-11-27T09:11:11+00:00",
     "id:cm:2077891|989.10": "2026-11-27T09:11:11+00:00",
@@ -2076,19 +2069,14 @@
     "asin:B0G1ZGP3R5|12.99": "2026-12-11T08:31:12+00:00",
     "ali:1005013090096357|89.00": "2026-12-11T08:41:19+00:00",
     "asin:B094D3K2W9|8.94": "2026-12-11T08:41:19+00:00",
-    "id:cm:2111635|13.50": "2026-12-11T08:51:14+00:00"
+    "id:cm:2111635|13.50": "2026-12-11T08:51:14+00:00",
+    "id:cm:2111639|29.99": "2026-12-11T09:01:14+00:00",
+    "id:cm:2110983|25.71": "2026-12-11T09:01:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
     "chollazo apple airpods 5": "2026-11-27T09:41:12+00:00",
     "google pixel 11 - smartphone android libre - glaciar, 512gb": "2026-11-27T09:41:12+00:00",
-    "clair obscur: expedition 33 para ps5 de segunda mano (pal espana, rpg por turnos reactivo, unreal engine 5, pegi 18)": "2026-11-27T09:01:10+00:00",
-    "elden ring edicion estandar para ps5 de segunda mano (pal espana, mundo abierto action rpg, fromsoftware, pegi 16)": "2026-11-27T09:01:10+00:00",
-    "smartwatch oneplus watch 2 por 61,09 € tras ventaja": "2026-11-27T09:01:10+00:00",
-    "xiaomi smart desktop air circulation fan carga portatil tipo c": "2026-11-27T09:01:10+00:00",
-    "ayn thor pantalla tactil oled doble 12gb + 256": "2026-11-27T09:01:10+00:00",
-    "xiaomi 17t smartphone mediatek dimensity 8500-ultra 12gb 512gb": "2026-11-27T09:01:10+00:00",
-    "chollazo tablet honor": "2026-11-27T09:01:10+00:00",
     "dragon quest vii reimagined ps5": "2026-11-27T09:11:11+00:00",
     "promocion, descuento de hasta el 20% segun marque el producto, compra minima 80€": "2026-11-27T09:11:11+00:00",
     "teleisor tcl 65 8cl": "2026-11-27T09:11:11+00:00",
@@ -4032,15 +4020,11 @@
     "ps5 story of seasons: grand bazaar": "2026-12-11T08:31:12+00:00",
     "brennenstuhl primera-line adaptador de enchufe con proteccion contra sobretensiones set de 2": "2026-12-11T08:31:12+00:00",
     "amazon basics - paquete de 24 pilas alcalinas aa y aaa de alto rendimiento, 12 pilas aa y 12 pilas aaa, 1,5 voltios, vida util de 10 anos cr": "2026-12-11T08:41:19+00:00",
-    "recopilacion adidas originals y calvin klein en prive by zalando: zapatillas, chaquetas, sudaderas y camisetas (hasta -71 %, desde 13,50 €)": "2026-12-11T08:51:14+00:00"
+    "recopilacion adidas originals y calvin klein en prive by zalando: zapatillas, chaquetas, sudaderas y camisetas (hasta -71 %, desde 13,50 €)": "2026-12-11T08:51:14+00:00",
+    "thrustmaster th8s shifter add-on - palanca cambios - multiplataforma": "2026-12-11T09:01:14+00:00",
+    "auriculares gaming con microfono steelseries arctis nova 1 - negro": "2026-12-11T09:01:14+00:00"
   },
   "directo_hashes": {
-    "381035e0ae9f0aa6": "2026-11-27T09:01:10+00:00",
-    "6027a0998579b0d2": "2026-11-27T09:01:10+00:00",
-    "e1f4799a8dbabfa4": "2026-11-27T09:01:10+00:00",
-    "ce345dd0e16279d4": "2026-11-27T09:01:10+00:00",
-    "fbecde8f9ae8c504": "2026-11-27T09:01:10+00:00",
-    "f4e03f7709fc15b7": "2026-11-27T09:01:10+00:00",
     "9e5baa45899c6a61": "2026-11-27T09:21:11+00:00",
     "0167b675cb15f4f1": "2026-11-27T09:21:11+00:00",
     "e1ef84c13b429cd8": "2026-11-27T09:21:11+00:00",
