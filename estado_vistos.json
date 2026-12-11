@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2094097|9.99": "2026-11-27T19:51:11+00:00",
-    "id:cm:2093186|639.00": "2026-11-27T19:51:11+00:00",
     "id:cm:2094047|na": "2026-11-27T20:01:08+00:00",
     "id:cm:2094147|35.99": "2026-11-27T20:01:08+00:00",
     "asin:B0DJFGSSST|9.99": "2026-11-27T20:11:09+00:00",
@@ -2007,13 +2005,13 @@
     "id:cm:2112479|19.50": "2026-12-11T19:11:11+00:00",
     "id:cm:2112303|1.49": "2026-12-11T19:11:11+00:00",
     "id:cm:2112431|30.95": "2026-12-11T19:41:13+00:00",
-    "asin:B0030IT780|12.99": "2026-12-11T19:41:13+00:00"
+    "asin:B0030IT780|12.99": "2026-12-11T19:41:13+00:00",
+    "asin:B0FQPDZCMM|99.00": "2026-12-11T19:51:26+00:00",
+    "id:cm:2112491|8.50": "2026-12-11T19:51:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "chollito lies of p: complete edition switch": "2026-11-27T22:21:10+00:00",
-    "bateria externa belkin 10k con cable integrado - negro": "2026-11-27T19:51:11+00:00",
-    "all in one - hp 27-cr0127ns, 27\" full-hd, intel core i5-1335u, 16 gb ram, 512 gb ssd, iris xe, windows 11 home": "2026-11-27T19:51:11+00:00",
     "[pc/mac] recopilatorio black friday de plugins de audio gratis (waves rogue pre-focus, air vocal distortion, scaler detector, ju-60 y mas)": "2026-11-27T20:01:08+00:00",
     "razer basilisk v3 x hyperspeed blanco, raton gaming inalambrico de 18.000 ppp": "2026-11-27T20:01:08+00:00",
     "belkin boostcharge bateria externa 10000 mah con cable usb-c": "2026-11-27T20:11:09+00:00",
@@ -3886,7 +3884,7 @@
     "apple airpods 5 con cancelacion activa de ruido, chip h2, audio espacial personalizado, ip57, estuche usb-c, hasta 20 h de bateria, blanco": "2026-12-11T18:01:11+00:00",
     "oppo watch 5 - 42mm, amoled 1.85\", 3000nits, gps, nfc, spo2, +100 deportes, 10 dias, 5atm + supervooc 45w|| estudiante || 119€ para el resto": "2026-12-11T18:01:11+00:00",
     "samsonite guardit 3.0 - mochila easyjet para portatil, 35 x 20 x 45 cm, 27.5l, negro (black)": "2026-12-11T18:01:11+00:00",
-    "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T18:01:11+00:00",
+    "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
     "tarjeta de memoria sony tough cfexpress tipo a 80gb (800mb/s lectura, 700mb/s escritura)": "2026-12-11T18:01:11+00:00",
     "minimonitor aoc agon pro cs24a edicion counter-strike 2, 610 hz, 0,5 ms, hdr400 y g-sync por 449,99 € (pvp 699,90 €)": "2026-12-11T18:01:11+00:00",
     "free damm tostada cerveza sin alcohol 0,0%, caja de 24 latas 33 cl": "2026-12-11T18:11:13+00:00",
@@ -3895,11 +3893,10 @@
     "recopilacion calzado deportivo en prive by zalando: under armour, jordan, salomon, merrell y mas (hasta -60 %)": "2026-12-11T19:11:11+00:00",
     "encodya para pc en steam por 1,49 € · aventura grafica con subtitulos en espanol": "2026-12-11T19:11:11+00:00",
     "juego nintendo rhythm paradise groove switch estandar": "2026-12-11T19:41:13+00:00",
-    "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00"
+    "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00",
+    "holiday encore 2026: humble 15th anniversary - indie icons / humble 15th anniversary - survival of the fittest y mas bundles": "2026-12-11T19:51:26+00:00"
   },
   "directo_hashes": {
-    "6dee0f0f16e039d4": "2026-11-27T19:51:11+00:00",
-    "31ef5ed201670462": "2026-11-27T19:51:11+00:00",
     "515576db7f2f0f5d": "2026-11-27T20:11:09+00:00",
     "c051771cc9612658": "2026-11-27T20:11:09+00:00",
     "2c038e96a940ba7f": "2026-11-27T20:11:09+00:00",
