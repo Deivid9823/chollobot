@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0G26ZHPS8|14.90": "2026-11-27T21:51:08+00:00",
-    "id:cm:2094277|na": "2026-11-27T21:51:08+00:00",
-    "id:cm:2093680|61.65": "2026-11-27T21:51:08+00:00",
     "asin:B09PDFWFJJ|169.99": "2026-11-27T22:01:08+00:00",
     "id:cm:2094304|159.99": "2026-11-27T22:11:10+00:00",
     "id:cm:2093735|755.00": "2026-11-27T22:11:10+00:00",
@@ -1992,15 +1989,13 @@
     "asin:B0B5K473P1|14.99": "2026-12-11T20:41:17+00:00",
     "asin:B09J5G336P|10.87": "2026-12-11T20:51:13+00:00",
     "id:cm:2112608|0.00": "2026-12-11T20:51:13+00:00",
-    "id:cm:2112461|322.91": "2026-12-11T21:31:12+00:00"
+    "id:cm:2112461|322.91": "2026-12-11T21:31:12+00:00",
+    "asin:B0H8YYF22G|27.53": "2026-12-11T21:51:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "chollito lies of p: complete edition switch": "2026-11-27T22:21:10+00:00",
     "chollo auriculares redmi buds 8 pro con anc de 55 db": "2026-11-27T22:21:10+00:00",
-    "chromagun 2: dye hard - switch 2": "2026-11-27T21:51:08+00:00",
-    "[pc/steam] recopilatorio de juegos que han pasado a ser gratis (antes de pago) — incluidos titulos vr": "2026-11-27T21:51:08+00:00",
-    "portatil gaming - gigabyte aero x16 3vhk3esc93ah, 16\" wqxga, amd ryzen 7 260, 16gb ram, 512gb ssd, geforce rtx 5060, windows 11 home": "2026-11-27T21:51:08+00:00",
     "chollazo increible ezviz cp4 mirilla digital con pantalla": "2026-11-27T22:01:08+00:00",
     "pack volante + pedales logitech g29 + auriculares inalambricos logitech g733": "2026-11-27T22:11:10+00:00",
     "samsung tv oled s83h 4k 65\" 2026; 55\" 755€": "2026-11-27T22:11:10+00:00",
@@ -3866,11 +3861,10 @@
     "donner auriculares inalambricos bluetooth 5.2, cancelacion de ruido, bass potentes, llamadas nitidas con 4 mic, 32h, app": "2026-12-11T20:41:17+00:00",
     "juego de 2 canaletas para escritorio": "2026-12-11T20:51:13+00:00",
     "revolut banca para estudiantes: mas de 6 suscripciones gratis en un solo paquete (chatgpt go, canva pro, superhuman, kickresume y mas": "2026-12-11T20:51:13+00:00",
-    "motorola edge 60 5g 12gb/512gb por 322,92 €": "2026-12-11T21:31:12+00:00"
+    "motorola edge 60 5g 12gb/512gb por 322,92 €": "2026-12-11T21:31:12+00:00",
+    "star trek: voyager - across the unknown (deluxe edition) ps5": "2026-12-11T21:51:12+00:00"
   },
   "directo_hashes": {
-    "d3e2ec108bc2b77b": "2026-11-27T21:51:08+00:00",
-    "0d474734433291a6": "2026-11-27T21:51:08+00:00",
     "c7d1a929ed9e5918": "2026-11-27T22:11:10+00:00",
     "5de584af2d939317": "2026-11-27T22:11:10+00:00",
     "d7fe0b9063bcf1e5": "2026-11-27T22:11:10+00:00",
