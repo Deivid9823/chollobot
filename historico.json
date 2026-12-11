@@ -19,11 +19,6 @@
     "ts": "2026-12-07T17:31:13+00:00",
     "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
   },
-  "ali:3256813333800125": {
-    "min_price": 149.0,
-    "ts": "2026-11-27T08:41:12+00:00",
-    "title": "CHOLLAZO APPLE AIRPODS 5"
-  },
   "asin:B0H631G1JP": {
     "min_price": 585.0,
     "ts": "2026-11-27T16:01:14+00:00",
@@ -4488,5 +4483,15 @@
     "min_price": 12.99,
     "ts": "2026-12-11T08:31:12+00:00",
     "title": "Brennenstuhl Primera-Line Adaptador de Enchufe con protección contra sobretensiones Set de 2"
+  },
+  "ali:1005013090096357": {
+    "min_price": 89.0,
+    "ts": "2026-12-11T08:41:19+00:00",
+    "title": "CHOLLO NOTHING EAR AURICULARES INALÁMBRICOS ANC 40,5H"
+  },
+  "asin:B094D3K2W9": {
+    "min_price": 8.94,
+    "ts": "2026-12-11T08:41:19+00:00",
+    "title": "Amazon Basics - Paquete de 24 pilas alcalinas AA y AAA de alto rendimiento, 12 pilas AA y 12 pilas A"
   }
 }

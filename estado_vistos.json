@@ -1,7 +1,5 @@
 {
   "keys": {
-    "ali:3256813333800125|149.00": "2026-11-27T08:41:12+00:00",
-    "id:cm:2092956|276.00": "2026-11-27T08:41:12+00:00",
     "id:cm:2065625|16.19": "2026-11-27T08:51:08+00:00",
     "id:tg:chollos100x100/826|98.00": "2026-11-27T08:51:08+00:00",
     "id:cm:2092984|13.22": "2026-11-27T08:51:08+00:00",
@@ -2082,12 +2080,13 @@
     "id:cm:2111576|7.77": "2026-12-11T08:21:10+00:00",
     "id:cm:2111390|9.90": "2026-12-11T08:31:12+00:00",
     "id:cm:2111392|17.90": "2026-12-11T08:31:12+00:00",
-    "asin:B0G1ZGP3R5|12.99": "2026-12-11T08:31:12+00:00"
+    "asin:B0G1ZGP3R5|12.99": "2026-12-11T08:31:12+00:00",
+    "ali:1005013090096357|89.00": "2026-12-11T08:41:19+00:00",
+    "asin:B094D3K2W9|8.94": "2026-12-11T08:41:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
     "chollazo apple airpods 5": "2026-11-27T09:41:12+00:00",
-    "gafas de realidad aumentada xreal 1s (chip x1, 3dof, 3d nativo) (envio desde francia)": "2026-11-27T08:41:12+00:00",
     "movespeed p20 power bank 20000mah cargador 35w": "2026-11-27T08:51:08+00:00",
     "chollazo airpods apple": "2026-11-27T08:51:08+00:00",
     "filamento 3d reciclado sakata 3d (2 kg) por 6,63 € la unidad en aliexpress (envio gratis comprando 2 bobinas · -22 %)": "2026-11-27T08:51:08+00:00",
@@ -4028,7 +4027,7 @@
     "samsung essential s30gd ls27d300 27 pulgadas full hd 100 hz": "2026-12-11T07:01:11+00:00",
     "auriculares inalambricos - marshall major iv, supraaurales, bluetooth, 80 h bateria, tactil, plegable, negro": "2026-12-11T07:01:11+00:00",
     "auriculares inalambricos jbl tune buds azul": "2026-12-11T07:11:06+00:00",
-    "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T07:21:13+00:00",
+    "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T08:41:19+00:00",
     "monitor samsung essential s3 s30gd 27\" ips full hd 100 hz (ls27d300) - 5 ms, 178°, sin marcos, flicker free, eye saver, hdmi, vesa": "2026-12-11T07:21:13+00:00",
     "dungeon munchies deluxe edition ps5": "2026-12-11T07:31:11+00:00",
     "auriculares sony wh-1000xm6": "2026-12-11T07:41:13+00:00",
@@ -4043,10 +4042,10 @@
     "lector de tarjetas trust 26061, usb-c": "2026-12-11T08:21:10+00:00",
     "ps5 ninja turtles: mutantes desencadenados": "2026-12-11T08:31:12+00:00",
     "ps5 story of seasons: grand bazaar": "2026-12-11T08:31:12+00:00",
-    "brennenstuhl primera-line adaptador de enchufe con proteccion contra sobretensiones set de 2": "2026-12-11T08:31:12+00:00"
+    "brennenstuhl primera-line adaptador de enchufe con proteccion contra sobretensiones set de 2": "2026-12-11T08:31:12+00:00",
+    "amazon basics - paquete de 24 pilas alcalinas aa y aaa de alto rendimiento, 12 pilas aa y 12 pilas aaa, 1,5 voltios, vida util de 10 anos cr": "2026-12-11T08:41:19+00:00"
   },
   "directo_hashes": {
-    "deec4a37b31d3a0f": "2026-11-27T08:34:50+00:00",
     "d1dd108da5f4fc90": "2026-11-27T08:51:08+00:00",
     "d35b22637a3b4238": "2026-11-27T08:51:08+00:00",
     "4309e6db80537053": "2026-11-27T08:51:08+00:00",
