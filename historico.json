@@ -19,11 +19,6 @@
     "ts": "2026-12-07T17:31:13+00:00",
     "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
   },
-  "ali:3256813319428107": {
-    "min_price": 71.99,
-    "ts": "2026-11-27T07:31:09+00:00",
-    "title": "CHOLLITO SONY DUALSENSE OFICIAL BLANCO"
-  },
   "ali:1005013505742859": {
     "min_price": 71.99,
     "ts": "2026-11-27T07:41:10+00:00",
@@ -4498,5 +4493,10 @@
     "min_price": 89.0,
     "ts": "2026-12-11T07:21:13+00:00",
     "title": "CHOLLO NOTHING EAR AURICULARES INALÁMBRICOS ANC 40,5H"
+  },
+  "asin:B0CZ7C6QBQ": {
+    "min_price": 24.78,
+    "ts": "2026-12-11T07:31:11+00:00",
+    "title": "Dungeon Munchies Deluxe Edition PS5"
   }
 }
