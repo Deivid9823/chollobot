@@ -1,12 +1,5 @@
 {
   "keys": {
-    "asin:B0G2CRTFLR|17.20": "2026-11-27T15:51:16+00:00",
-    "id:cm:2093820|184.00": "2026-11-27T15:51:16+00:00",
-    "id:cm:2093741|40.86": "2026-11-27T16:01:14+00:00",
-    "id:cm:2093735|836.10": "2026-11-27T16:01:14+00:00",
-    "id:cm:2093579|129.99": "2026-11-27T16:01:14+00:00",
-    "asin:B0H631G1JP|585.00": "2026-11-27T16:01:14+00:00",
-    "id:cm:2093827|195.00": "2026-11-27T16:01:14+00:00",
     "asin:B0D6PHPT2B|40.67": "2026-11-27T16:11:16+00:00",
     "asin:B0G93NBL1K|23.66": "2026-11-27T16:21:16+00:00",
     "id:cm:2093496|119.99": "2026-11-27T16:21:16+00:00",
@@ -2033,17 +2026,12 @@
     "ali:3256809944882913|62.14": "2026-12-11T15:31:13+00:00",
     "ali:1005010131197665|62.14": "2026-12-11T15:41:11+00:00",
     "id:cm:2112239|581.95": "2026-12-11T15:41:11+00:00",
-    "id:cm:2112247|129.99": "2026-12-11T15:41:11+00:00"
+    "id:cm:2112247|129.99": "2026-12-11T15:41:11+00:00",
+    "id:cm:2112191|15.00": "2026-12-11T16:01:14+00:00",
+    "id:cm:2111362|3.25": "2026-12-11T16:01:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "the rogue prince of persia - ps5": "2026-11-27T15:51:16+00:00",
-    "menorca: 4 noches apartamento + ferry desde 184€ pp (mayo 2027)": "2026-11-27T15:51:16+00:00",
-    "router wi-fi 7 tp-link archer be230, ax53, wi-fi 7, doble banda be3600, 4 antenas, 4 puertos gigabit - negro": "2026-11-27T16:01:14+00:00",
-    "samsung tv 65\" oled s83h 4k samsung vision ai smart tv (2026) // ( 55\" a 755€)": "2026-11-27T16:01:14+00:00",
-    "logitech g pro x 2 lightspeed magenta – auriculares gaming inalambricos": "2026-11-27T16:01:14+00:00",
-    "google pixel 11 512gb descuento prime student!": "2026-11-27T16:01:14+00:00",
-    "camara de accion dji osmo action 5 pro (pack estandar) por 195,35€ en aliexpress (180,35€ con cupon -35€ y paypal - envio desde espana)": "2026-11-27T16:01:14+00:00",
     "metal gear solid delta snake eater deluxe edition - ps5 (pal alemania)": "2026-11-27T16:11:16+00:00",
     "cuphead switch": "2026-11-27T16:21:16+00:00",
     "lote de 2 monitores pc gaming 23.8\" aoc 24g50f - full hd ips, 180hz, 0.5 ms, hdr, compatible g-sync.": "2026-11-27T16:21:16+00:00",
@@ -3946,13 +3934,11 @@
     "recopilacion hackett london y lyle & scott en prive by zalando: chaquetas, pantalones, camisas y abrigos (hasta -79 %, desde 29,90 €)": "2026-12-11T15:31:13+00:00",
     "chollazo utrai 1500a arrancador coche": "2026-12-11T15:41:11+00:00",
     "portatil lg gram book de 16′′ con ryzen ai 5 430, 16 gb y ssd de 512 gb por 581,95 € con recogida en punto nacex shop": "2026-12-11T15:41:11+00:00",
-    "soundcore boom 2 plus | altavoz bluetooth": "2026-12-11T15:41:11+00:00"
+    "soundcore boom 2 plus | altavoz bluetooth": "2026-12-11T15:41:11+00:00",
+    "street fighter 6, street fighter 30th anniversary, devil may cry 5 devil hunter, dispatch, monster hunter stories, ace attorney, capcom": "2026-12-11T16:01:14+00:00",
+    "assassins creed valhalla (europe) (pc) - steam gift": "2026-12-11T16:01:14+00:00"
   },
   "directo_hashes": {
-    "0b009ea18ab0465f": "2026-11-27T16:01:14+00:00",
-    "01f9283ba99a3528": "2026-11-27T16:01:14+00:00",
-    "bcff6eca60ebfcad": "2026-11-27T16:01:14+00:00",
-    "c1cbf67a520ce92f": "2026-11-27T16:01:14+00:00",
     "6d4997ad597c67ee": "2026-11-27T16:11:16+00:00",
     "f451419345552135": "2026-11-27T16:11:16+00:00",
     "4ebfdde8c2494ef9": "2026-11-27T16:11:16+00:00",
