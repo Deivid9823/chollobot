@@ -1,8 +1,5 @@
 {
   "keys": {
-    "ali:1005013184398888|199.99": "2026-11-27T14:31:11+00:00",
-    "id:cm:2093523|454.22": "2026-11-27T14:31:11+00:00",
-    "id:cm:2093501|332.10": "2026-11-27T14:31:11+00:00",
     "ali:3256812998084136|199.99": "2026-11-27T14:41:10+00:00",
     "asin:B0DQNTTYDP|150.67": "2026-11-27T14:41:10+00:00",
     "id:cm:2092986|241.99": "2026-11-27T14:41:10+00:00",
@@ -2041,13 +2038,16 @@
     "id:cm:2112153|11.00": "2026-12-11T14:11:12+00:00",
     "asin:B0CZXR4LR9|19.95": "2026-12-11T14:11:12+00:00",
     "id:cm:2081097|239.20": "2026-12-11T14:21:14+00:00",
-    "id:cm:2112043|41.00": "2026-12-11T14:21:14+00:00"
+    "id:cm:2112043|41.00": "2026-12-11T14:21:14+00:00",
+    "id:cm:2112014|8.05": "2026-12-11T14:31:11+00:00",
+    "id:cm:2111795|17.90": "2026-12-11T14:31:11+00:00",
+    "id:cm:2111917|9.99": "2026-12-11T14:31:11+00:00",
+    "id:cm:2109606|19.90": "2026-12-11T14:31:11+00:00",
+    "id:cm:2111930|9.99": "2026-12-11T14:31:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "ojo al chollito!! tablet xiaomi redmi pad 2": "2026-11-27T14:41:10+00:00",
-    "version global xiaomi mix flip (12gb 512gb) dragon 8 gen 3, dispositivo con camara leica de 50mp": "2026-11-27T14:31:11+00:00",
-    "monitor gaming - acer predator x27uw3bmiiprx, 27 \" qhd, 240 hz, 0.03 ms, qd-oled, freesync premium pro,ajustable altura,altavoces integrados": "2026-11-27T14:31:11+00:00",
     "gigabyte b860m aorus elite wifi6e placa base - cpus intel core ultra, vrm de 12+1+2+1 | 9200mhz ddr5 | lan 2,5 gbe | thunderbolt": "2026-11-27T14:41:10+00:00",
     "chuwi ubox mini pc ryzen 5 6600h 16gb ddr5 512gb ( pagar paypal) leer descripcion": "2026-11-27T14:41:10+00:00",
     "consola nintendo switch 2 (version europea) por 346,40€ en aliexpress (335,40€ con paypal -20€ / 315,40€ con paypal -40€ - envio local": "2026-11-27T14:51:05+00:00",
@@ -3962,11 +3962,14 @@
     "recopilacion cos, arket y & other stories en prive by zalando: pantalones, vestidos, blusas y accesorios (hasta -74 %, desde 11 €)": "2026-12-11T14:11:12+00:00",
     "adidas hombre essential three stripes single jersey pant ,tallas: xs, s, l, xxl": "2026-12-11T14:11:12+00:00",
     "samsung 27\" odyssey oled g5 qhd 180hz gaming monitor": "2026-12-11T14:21:14+00:00",
-    "una escapada con alma andaluza en pleno centro de cordoba con alojamiento y desayuno (ene-feb)": "2026-12-11T14:21:14+00:00"
+    "una escapada con alma andaluza en pleno centro de cordoba con alojamiento y desayuno (ene-feb)": "2026-12-11T14:21:14+00:00",
+    "auriculares infantiles con cable otl pokeball pokemon para ps5": "2026-12-11T14:31:11+00:00",
+    "ps5 john carpenter's toxic commando": "2026-12-11T14:31:11+00:00",
+    "ps4 the last of us remasterizado": "2026-12-11T14:31:11+00:00",
+    "calefactor portatil - taurus tropicano 2000, 2000 w, hasta 20 m2, termostato ajustable, protector termico y seguridad antivuelco, gris": "2026-12-11T14:31:11+00:00",
+    "ps4 tekken 7": "2026-12-11T14:31:11+00:00"
   },
   "directo_hashes": {
-    "b178244c1a78896a": "2026-11-27T14:31:11+00:00",
-    "70450cf9d426f45f": "2026-11-27T14:31:11+00:00",
     "dc35aae2fc4debb9": "2026-11-27T14:41:10+00:00",
     "04faf66ace420ad7": "2026-11-27T14:41:10+00:00",
     "335ff10bc2e9f692": "2026-11-27T15:01:13+00:00",
