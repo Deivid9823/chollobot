@@ -1,12 +1,5 @@
 {
   "keys": {
-    "ali:3256809626793893|464.25": "2026-11-27T00:11:10+00:00",
-    "ali:3256809858636287|179.99": "2026-11-27T00:11:10+00:00",
-    "id:cm:2089882|389.00": "2026-11-27T00:11:10+00:00",
-    "id:cm:2052488|86.99": "2026-11-27T00:11:10+00:00",
-    "id:cm:2092453|2.49": "2026-11-27T00:11:10+00:00",
-    "asin:B0DQDR4VGC|28.99": "2026-11-27T00:11:10+00:00",
-    "ali:3256811793904945|351.10": "2026-11-27T00:11:10+00:00",
     "id:cm:2082949|366.00": "2026-11-27T00:21:08+00:00",
     "id:cm:2092525|449.76": "2026-11-27T00:31:09+00:00",
     "id:cm:2092510|237.80": "2026-11-27T00:51:11+00:00",
@@ -2121,16 +2114,13 @@
     "id:cm:2109963|24.90": "2026-12-10T23:31:13+00:00",
     "asin:B09LS3RMPT|25.10": "2026-12-10T23:31:13+00:00",
     "asin:B0FL7QLH89|32.99": "2026-12-10T23:41:14+00:00",
-    "id:cm:2111315|14.50": "2026-12-11T00:01:14+00:00"
+    "id:cm:2111315|14.50": "2026-12-11T00:01:14+00:00",
+    "id:cm:2110762|229.50": "2026-12-11T00:11:15+00:00",
+    "id:cm:2110987|0.97": "2026-12-11T00:11:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "chollito auriculares inalambricos bose quietcomfort sc": "2026-11-27T00:11:10+00:00",
     "chollito insta360 x5 360°": "2026-11-27T01:11:09+00:00",
-    "hp omnibook 3 ai 14: intel core ultra 5, 8gb ram, 256gb ssd": "2026-11-27T00:11:10+00:00",
-    "localizador apple airtag 2.a generacion bluetooth pack de 4 plata y blanco": "2026-11-27T00:11:10+00:00",
-    "animal crossing new horizons happy home paradise": "2026-11-27T00:11:10+00:00",
-    "msi force gc300 wireless white mando inalambrico para pc, 2.4 ghz": "2026-11-27T00:11:10+00:00",
     "[precio minimo] xiaomi pad 8 pro 8gb/256gb por 351,1€": "2026-11-27T01:11:09+00:00",
     "nintendo switch 2 + sports resort por 403,20 € con cupon": "2026-11-27T00:21:08+00:00",
     "smartphone poco f9 pro 5g (12gb/256gb) (envio desde espana)": "2026-11-27T00:31:09+00:00",
@@ -4117,13 +4107,11 @@
     "futbolin f.c. barcelona con cupon": "2026-12-10T23:11:18+00:00",
     "auriculares gaming jbl quantum 100m2, 40 mm, microfono extraible, sonido jbl quantumsound, ps5, xbox y pc": "2026-12-10T23:31:13+00:00",
     "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00",
-    "recopilacion napapijri en prive by zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)": "2026-12-11T00:01:14+00:00"
+    "recopilacion napapijri en prive by zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)": "2026-12-11T00:01:14+00:00",
+    "gafas ia - ray-ban meta wayfarer (gen 2), negro brillante, lentes en verde, talla estandar": "2026-12-11T00:11:15+00:00",
+    "before your eyes para pc en steam por 0,97 €": "2026-12-11T00:11:15+00:00"
   },
   "directo_hashes": {
-    "ea2cca5527fe44b0": "2026-11-27T00:11:10+00:00",
-    "547e2ad5e6b4bf1c": "2026-11-27T00:11:10+00:00",
-    "a6b0292b73a66b70": "2026-11-27T00:11:10+00:00",
-    "e233001b2ac17982": "2026-11-27T00:11:10+00:00",
     "aebf8ac27cb34838": "2026-11-27T00:21:08+00:00",
     "29ca03c5faef7577": "2026-11-27T00:21:08+00:00",
     "1b1ae04b6887ee38": "2026-11-27T00:21:08+00:00",
