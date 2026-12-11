@@ -24,11 +24,6 @@
     "ts": "2026-11-27T16:01:14+00:00",
     "title": "Google Pixel 11 512gb descuento prime student!"
   },
-  "asin:B0D5YWBP5N": {
-    "min_price": 24.99,
-    "ts": "2026-11-27T11:21:11+00:00",
-    "title": "Ring Intercom Audio + Camara HD (Ring Video en descripción)"
-  },
   "asin:B0FJFTN4XV": {
     "min_price": 34.9,
     "ts": "2026-11-28T19:41:09+00:00",
@@ -4498,5 +4493,10 @@
     "min_price": 18.3,
     "ts": "2026-12-11T10:51:12+00:00",
     "title": "¡Súper oferta!"
+  },
+  "asin:B0HMGFW6LJ": {
+    "min_price": 59.99,
+    "ts": "2026-12-11T11:21:12+00:00",
+    "title": "SMARTWATCH 112 MODOS"
   }
 }

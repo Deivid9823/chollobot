@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2076533|335.46": "2026-11-27T11:21:11+00:00",
-    "id:cm:2033190|110.00": "2026-11-27T11:21:11+00:00",
-    "asin:B0D5YWBP5N|24.99": "2026-11-27T11:21:11+00:00",
-    "id:tg:chollos100x100/832|278.26": "2026-11-27T11:21:11+00:00",
     "id:cm:2093141|24.99": "2026-11-27T11:31:08+00:00",
     "asin:B0FJFTN4XV|34.90": "2026-11-27T11:31:08+00:00",
     "id:cm:2093175|375.11": "2026-11-27T11:31:08+00:00",
@@ -2060,14 +2056,12 @@
     "id:cm:2071127|5.99": "2026-12-11T11:01:13+00:00",
     "id:cm:2111879|156.99": "2026-12-11T11:01:13+00:00",
     "id:cm:2085248|2.00": "2026-12-11T11:11:09+00:00",
-    "id:cm:2111905|60.70": "2026-12-11T11:11:09+00:00"
+    "id:cm:2111905|60.70": "2026-12-11T11:11:09+00:00",
+    "asin:B0HMGFW6LJ|59.99": "2026-12-11T11:21:12+00:00",
+    "id:cm:2077444|27.90": "2026-12-11T11:21:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "consola nintendo switch 2 version btr bateria extraible version espanola (desde espana)": "2026-11-27T11:21:11+00:00",
-    "smartwatch deportivo: garmin forerunner 165 (negro) desde espana con cupon": "2026-11-27T11:21:11+00:00",
-    "ring intercom audio + camara hd (ring video en descripcion)": "2026-11-27T11:21:11+00:00",
-    "chollazo procesador ryzen": "2026-11-27T11:21:11+00:00",
     "horizon forbidden west ps5": "2026-11-27T11:31:08+00:00",
     "s.t.a.l.k.e.r. 2: heart of chornobyl day one edition - ps5": "2026-11-27T11:31:08+00:00",
     "telefono – nothing phone (3) 5g, 16gb+512gb version eu": "2026-11-27T11:31:08+00:00",
@@ -3999,10 +3993,11 @@
     "kingdom come: deliverance, kingdom come: deliverance ii": "2026-12-11T11:01:13+00:00",
     "caja corsair warthog negra, e-atx, radiadores 360 mm en 3 posiciones y soporte para placas de conexion inversa": "2026-12-11T11:01:13+00:00",
     "oferta black friday: movistar plus+ 2 € durante 2 meses": "2026-12-11T11:11:09+00:00",
-    "mirilla digital wifi imou vd1 con pantalla 4,3\" + microsd 32 gb a 60,70 € · minimo (detecta al de las encuestas antes de que llame)": "2026-12-11T11:11:09+00:00"
+    "mirilla digital wifi imou vd1 con pantalla 4,3\" + microsd 32 gb a 60,70 € · minimo (detecta al de las encuestas antes de que llame)": "2026-12-11T11:11:09+00:00",
+    "smartwatch 112 modos": "2026-12-11T11:21:12+00:00",
+    "switch ea sports fc 27": "2026-12-11T11:21:12+00:00"
   },
   "directo_hashes": {
-    "4bf0f6fb234cd9d1": "2026-11-27T11:21:11+00:00",
     "96e25e5eaeb0dc15": "2026-11-27T11:31:08+00:00",
     "9771b6ed469ac750": "2026-11-27T11:31:08+00:00",
     "6ba380170a12e56e": "2026-11-27T11:31:08+00:00",
