@@ -34,11 +34,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "asin:B0GNF76F8J": {
-    "min_price": 399.0,
-    "ts": "2026-11-27T18:01:09+00:00",
-    "title": "Hisense 65E7S - Hi-QLED Smart TV 65 Pulgadas, Hi-QLED Color, Dolby Vision.Atmos, Escalador IA 4K, Sm"
-  },
   "asin:B0GLPHXR6N": {
     "min_price": 179.99,
     "ts": "2026-11-27T18:21:12+00:00",
@@ -4443,5 +4438,20 @@
     "min_price": 59.77,
     "ts": "2026-12-11T17:51:11+00:00",
     "title": "JVC HA-NP1T-T Nearphones Auriculares Abiertos, Granate"
+  },
+  "asin:B0DXVNPFMG": {
+    "min_price": 53.39,
+    "ts": "2026-12-11T18:01:11+00:00",
+    "title": "Samsonite GUARDIT 3.0 - Mochila Easyjet para portátil, 35 x 20 x 45 cm, 27.5L, Negro (Black)"
+  },
+  "asin:B0FDWRGMM5": {
+    "min_price": 99.0,
+    "ts": "2026-12-11T18:01:11+00:00",
+    "title": "Aspiradora sin cable Mova S2 Detect (33.000 Pa) por 99€ | Envío y Devolución Gratis con Amazon Prime"
+  },
+  "asin:B08F2RCYGS": {
+    "min_price": 85.99,
+    "ts": "2026-12-11T18:01:11+00:00",
+    "title": "Tarjeta de memoria Sony Tough CFexpress Tipo A 80GB (800MB/s lectura, 700MB/s escritura)"
   }
 }
