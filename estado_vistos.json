@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2067658|4.99": "2026-11-27T23:11:07+00:00",
     "id:cm:2094197|89.90": "2026-11-27T23:21:12+00:00",
     "id:cm:2094306|12.51": "2026-11-27T23:31:08+00:00",
     "id:cm:2094408|19.99": "2026-11-27T23:31:08+00:00",
@@ -1983,11 +1982,13 @@
     "asin:B078HDCWXM|11.67": "2026-12-11T22:21:11+00:00",
     "id:cm:2112704|7.49": "2026-12-11T22:31:13+00:00",
     "id:cm:2093886|9.99": "2026-12-11T23:01:13+00:00",
-    "asin:B0HHMXG4CF|192.30": "2026-12-11T23:01:13+00:00"
+    "asin:B0HHMXG4CF|192.30": "2026-12-11T23:01:13+00:00",
+    "asin:B09KLKJSQM|16.28": "2026-12-11T23:11:14+00:00",
+    "id:cm:2112425|38.95": "2026-12-11T23:11:14+00:00",
+    "asin:B0BYMYZ1FP|9.99": "2026-12-11T23:11:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "pack 30 pilas alcalinas (aa y aaa) / folleto": "2026-11-27T23:11:07+00:00",
     "enermax revolution iii 1000w - fuente de alimentacion pc, atx 3.1, pcie 5.1, modular, 80 plus gold": "2026-11-27T23:21:12+00:00",
     "bateria externa redmi de 20000 mah con carga rapida de 18 w, 2 salidas usb-a y entradas usb-c y micro-usb": "2026-11-27T23:31:08+00:00",
     "assassin's creed black flag resynced": "2026-11-27T23:31:08+00:00",
@@ -3848,13 +3849,12 @@
     "amazon basics caja de seguridad en forma de libro - cerradura con combinacion, grande, negro": "2026-12-11T22:21:11+00:00",
     "the riftbreaker para pc (steam) por 7,49 € — minimo historico en tiendas oficiales": "2026-12-11T22:31:13+00:00",
     "creatina monohidrato en polvo (200 mesh) 1kg": "2026-12-11T23:01:13+00:00",
-    "tablet android tcl tab a1 11\" 2.1k 90hz (mediatek helio g100, 6gb/128gb, 8000 mah) incluye funda y t-pen 2)": "2026-12-11T23:01:13+00:00"
+    "tablet android tcl tab a1 11\" 2.1k 90hz (mediatek helio g100, 6gb/128gb, 8000 mah) incluye funda y t-pen 2)": "2026-12-11T23:01:13+00:00",
+    "soporte ps5/slim/pro horizontal para consola playstation 5": "2026-12-11T23:11:14+00:00",
+    "nintendo tomodachi life: una vida de ensueno switch": "2026-12-11T23:11:14+00:00",
+    "nzxt f120 rgb core - ventilador pc rgb en hub 120mm - negro ventilador rgb de 120mm con 8 led direccionables y aspas semitransparentes": "2026-12-11T23:11:14+00:00"
   },
   "directo_hashes": {
-    "8bc1af52aaf60963": "2026-11-27T23:11:07+00:00",
-    "4aacff10f4143854": "2026-11-27T23:11:07+00:00",
-    "17fc0f550e722c21": "2026-11-27T23:11:07+00:00",
-    "8a4b13004ed2d74d": "2026-11-27T23:11:07+00:00",
     "e1a136cea8fc9879": "2026-11-27T23:21:12+00:00",
     "f2df64def496d734": "2026-11-27T23:21:12+00:00",
     "4481d13896c8d51c": "2026-11-27T23:21:12+00:00",
