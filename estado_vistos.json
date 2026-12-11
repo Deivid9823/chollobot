@@ -1,9 +1,5 @@
 {
   "keys": {
-    "ali:1005012738884356|199.99": "2026-11-27T00:01:14+00:00",
-    "ali:1005010044951039|179.99": "2026-11-27T00:01:14+00:00",
-    "id:cm:2092419|187.24": "2026-11-27T00:01:14+00:00",
-    "id:cm:2092508|244.00": "2026-11-27T00:01:14+00:00",
     "ali:3256809626793893|464.25": "2026-11-27T00:11:10+00:00",
     "ali:3256809858636287|179.99": "2026-11-27T00:11:10+00:00",
     "id:cm:2089882|389.00": "2026-11-27T00:11:10+00:00",
@@ -2124,14 +2120,12 @@
     "id:cm:2111277|118.30": "2026-12-10T23:11:18+00:00",
     "id:cm:2109963|24.90": "2026-12-10T23:31:13+00:00",
     "asin:B09LS3RMPT|25.10": "2026-12-10T23:31:13+00:00",
-    "asin:B0FL7QLH89|32.99": "2026-12-10T23:41:14+00:00"
+    "asin:B0FL7QLH89|32.99": "2026-12-10T23:41:14+00:00",
+    "id:cm:2111315|14.50": "2026-12-11T00:01:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "chollazo shokz openrun pro 2 auriculares": "2026-11-27T00:01:14+00:00",
     "chollito auriculares inalambricos bose quietcomfort sc": "2026-11-27T00:11:10+00:00",
-    "procesador amd ryzen 7 7800x3d, envio desde espana": "2026-11-27T00:01:14+00:00",
-    "smartphone nothing phone (3a) pro 5g (12gb/256gb) por 244,99€ en aliexpress (envio desde espana)": "2026-11-27T00:01:14+00:00",
     "chollito insta360 x5 360°": "2026-11-27T01:11:09+00:00",
     "hp omnibook 3 ai 14: intel core ultra 5, 8gb ram, 256gb ssd": "2026-11-27T00:11:10+00:00",
     "localizador apple airtag 2.a generacion bluetooth pack de 4 plata y blanco": "2026-11-27T00:11:10+00:00",
@@ -4122,7 +4116,8 @@
     "magcubic hy450max 1100 ansi proyector portatil para exteriores con soporte 8k, 1080p, enfoque automatico, android 14, wifi 6": "2026-12-10T23:01:12+00:00",
     "futbolin f.c. barcelona con cupon": "2026-12-10T23:11:18+00:00",
     "auriculares gaming jbl quantum 100m2, 40 mm, microfono extraible, sonido jbl quantumsound, ps5, xbox y pc": "2026-12-10T23:31:13+00:00",
-    "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00"
+    "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00",
+    "recopilacion napapijri en prive by zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)": "2026-12-11T00:01:14+00:00"
   },
   "directo_hashes": {
     "ea2cca5527fe44b0": "2026-11-27T00:11:10+00:00",
