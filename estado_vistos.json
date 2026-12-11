@@ -1,8 +1,5 @@
 {
   "keys": {
-    "ali:3256812998084136|199.99": "2026-11-27T14:41:10+00:00",
-    "asin:B0DQNTTYDP|150.67": "2026-11-27T14:41:10+00:00",
-    "id:cm:2092986|241.99": "2026-11-27T14:41:10+00:00",
     "id:cm:2093701|335.00": "2026-11-27T14:51:05+00:00",
     "id:tg:chollos100x100/851|75.00": "2026-11-27T14:51:05+00:00",
     "asin:B0FP2KH5FP|199.99": "2026-11-27T14:51:05+00:00",
@@ -2043,13 +2040,14 @@
     "id:cm:2111795|17.90": "2026-12-11T14:31:11+00:00",
     "id:cm:2111917|9.99": "2026-12-11T14:31:11+00:00",
     "id:cm:2109606|19.90": "2026-12-11T14:31:11+00:00",
-    "id:cm:2111930|9.99": "2026-12-11T14:31:11+00:00"
+    "id:cm:2111930|9.99": "2026-12-11T14:31:11+00:00",
+    "id:cm:2112166|29.30": "2026-12-11T14:41:15+00:00",
+    "id:cm:2112183|39.59": "2026-12-11T14:41:15+00:00",
+    "id:cm:2112184|24.48": "2026-12-11T14:41:15+00:00",
+    "id:cm:2112181|669.00": "2026-12-11T14:41:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "ojo al chollito!! tablet xiaomi redmi pad 2": "2026-11-27T14:41:10+00:00",
-    "gigabyte b860m aorus elite wifi6e placa base - cpus intel core ultra, vrm de 12+1+2+1 | 9200mhz ddr5 | lan 2,5 gbe | thunderbolt": "2026-11-27T14:41:10+00:00",
-    "chuwi ubox mini pc ryzen 5 6600h 16gb ddr5 512gb ( pagar paypal) leer descripcion": "2026-11-27T14:41:10+00:00",
     "consola nintendo switch 2 (version europea) por 346,40€ en aliexpress (335,40€ con paypal -20€ / 315,40€ con paypal -40€ - envio local": "2026-11-27T14:51:05+00:00",
     "oferton conjunto deportivo": "2026-11-27T14:51:05+00:00",
     "ninja creami deluxe, heladera multifuncion con 2 tarrinas, piedra/dorado 10 programas": "2026-11-27T14:51:05+00:00",
@@ -3967,11 +3965,13 @@
     "ps5 john carpenter's toxic commando": "2026-12-11T14:31:11+00:00",
     "ps4 the last of us remasterizado": "2026-12-11T14:31:11+00:00",
     "calefactor portatil - taurus tropicano 2000, 2000 w, hasta 20 m2, termostato ajustable, protector termico y seguridad antivuelco, gris": "2026-12-11T14:31:11+00:00",
-    "ps4 tekken 7": "2026-12-11T14:31:11+00:00"
+    "ps4 tekken 7": "2026-12-11T14:31:11+00:00",
+    "resident evil requiem, resident evil village gold , saga resident evil": "2026-12-11T14:41:15+00:00",
+    "pragmata - nintendo switch 2": "2026-12-11T14:41:15+00:00",
+    "puma x-cell nova | running | 2 colores, todas las tallas | tienda puma outlet la roca village (bcn)": "2026-12-11T14:41:15+00:00",
+    "relojes hamilton khaki field expedition auto | mov. automatico (h10) | 2 colores y en 37 y 41mm | outlet larocavillage (bcn)": "2026-12-11T14:41:15+00:00"
   },
   "directo_hashes": {
-    "dc35aae2fc4debb9": "2026-11-27T14:41:10+00:00",
-    "04faf66ace420ad7": "2026-11-27T14:41:10+00:00",
     "335ff10bc2e9f692": "2026-11-27T15:01:13+00:00",
     "c9e0472a80c100c2": "2026-11-27T15:01:13+00:00",
     "bb0a4a05f4cfdd85": "2026-11-27T15:01:13+00:00",
