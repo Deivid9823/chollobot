@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2093071|89.00": "2026-11-27T09:51:12+00:00",
-    "id:cm:2093025|494.10": "2026-11-27T09:51:12+00:00",
-    "id:cm:2093123|214.00": "2026-11-27T09:51:12+00:00",
     "id:cm:2092806|25.11": "2026-11-27T10:01:11+00:00",
     "id:cm:2093026|147.60": "2026-11-27T10:11:11+00:00",
     "asin:B07R77S618|19.89": "2026-11-27T10:11:11+00:00",
@@ -2061,13 +2058,12 @@
     "id:cm:2111658|12.90": "2026-12-11T09:31:16+00:00",
     "id:cm:2111545|39.90": "2026-12-11T09:31:16+00:00",
     "id:cm:2111623|9.85": "2026-12-11T09:31:16+00:00",
-    "id:cm:2111663|14.95": "2026-12-11T09:41:15+00:00"
+    "id:cm:2111663|14.95": "2026-12-11T09:41:15+00:00",
+    "asin:B0GR6CNRSS|17.90": "2026-12-11T09:51:13+00:00",
+    "asin:B0GSBXLXD3|26.90": "2026-12-11T09:51:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "ebook - amazon kindle (2024), 6\" hd 300ppp, 16 gb": "2026-11-27T09:51:12+00:00",
-    "tablet honor magicpad 4, 12.3\" 3k, 12gb ram, 256gb, pantalla amoled, snapdragon 8 gen 5, incluye teclado y lapiz digital, gris.": "2026-11-27T09:51:12+00:00",
-    "smartphone xiaomi redmi note 15 pro+ 5g (12gb/512gb) por 234,81€ o (225,81€ o 214,81€ con paypal - envio desde espana)": "2026-11-27T09:51:12+00:00",
     "nike lebron witness 9 - gris": "2026-11-27T10:01:11+00:00",
     "ebook amazon kindle colorsoft 7,05\" negro (pantalla a color 150ppi, 16 gb, luz calida, ipx8, usb-c, 8 sem)": "2026-11-27T10:11:11+00:00",
     "uncharted collection hits - version 17 & bloodborne hits": "2026-11-27T10:11:11+00:00",
@@ -4002,14 +3998,11 @@
     "resident evil 4 remake ps5": "2026-12-11T09:31:16+00:00",
     "altavoz portatil anker boom 3i flotante, por bateria, potencia 50w, 16 horas, bluetooth": "2026-12-11T09:31:16+00:00",
     "shadow of the tomb raider definitive edition ps4": "2026-12-11T09:31:16+00:00",
-    "pac-man double feature atari 7800 (sp)": "2026-12-11T09:41:15+00:00"
+    "pac-man double feature atari 7800 (sp)": "2026-12-11T09:41:15+00:00",
+    "story of seasons: grand bazaar - ps5": "2026-12-11T09:51:13+00:00",
+    "terminator 2d: no fate (ps4)": "2026-12-11T09:51:13+00:00"
   },
   "directo_hashes": {
-    "ac7c3d8edeb8eaa3": "2026-11-27T09:51:12+00:00",
-    "c405695518eb810e": "2026-11-27T09:51:12+00:00",
-    "803c39cd63dab5f3": "2026-11-27T09:51:12+00:00",
-    "5b90c88b1b9b0ae0": "2026-11-27T09:51:12+00:00",
-    "d8caa41bef28b63a": "2026-11-27T09:51:12+00:00",
     "a602dd7e7bdb602b": "2026-11-27T10:01:11+00:00",
     "93034373db347f86": "2026-11-27T10:01:11+00:00",
     "53e6e3a2a23feffd": "2026-11-27T10:01:11+00:00",
