@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2093675|150.77": "2026-11-27T15:41:11+00:00",
     "asin:B0G2CRTFLR|17.20": "2026-11-27T15:51:16+00:00",
     "id:cm:2093820|184.00": "2026-11-27T15:51:16+00:00",
     "id:cm:2093741|40.86": "2026-11-27T16:01:14+00:00",
@@ -2031,11 +2030,13 @@
     "asin:B0BRQFQVJX|29.99": "2026-12-11T14:51:14+00:00",
     "id:cm:2112206|na": "2026-12-11T15:01:15+00:00",
     "id:cm:2112238|29.90": "2026-12-11T15:31:13+00:00",
-    "ali:3256809944882913|62.14": "2026-12-11T15:31:13+00:00"
+    "ali:3256809944882913|62.14": "2026-12-11T15:31:13+00:00",
+    "ali:1005010131197665|62.14": "2026-12-11T15:41:11+00:00",
+    "id:cm:2112239|581.95": "2026-12-11T15:41:11+00:00",
+    "id:cm:2112247|129.99": "2026-12-11T15:41:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "consola de juegos portatil android retroid pocket 5": "2026-11-27T15:41:11+00:00",
     "the rogue prince of persia - ps5": "2026-11-27T15:51:16+00:00",
     "menorca: 4 noches apartamento + ferry desde 184€ pp (mayo 2027)": "2026-11-27T15:51:16+00:00",
     "router wi-fi 7 tp-link archer be230, ax53, wi-fi 7, doble banda be3600, 4 antenas, 4 puertos gigabit - negro": "2026-11-27T16:01:14+00:00",
@@ -3943,14 +3944,11 @@
     "palanca de cambios thrustmaster th8s shifter add-on (8 marchas 7+r, sensores h.e.a.r.t., pc, ps5, ps4, xbox series/one)": "2026-12-11T14:51:14+00:00",
     "gog winter sale (hasta -90%): kingdom come ii, final fantasy xii, cyberpunk 2077, fallout, metro, doom, tomb raider, blasphemous y mas": "2026-12-11T15:01:15+00:00",
     "recopilacion hackett london y lyle & scott en prive by zalando: chaquetas, pantalones, camisas y abrigos (hasta -79 %, desde 29,90 €)": "2026-12-11T15:31:13+00:00",
-    "chollazo utrai 1500a arrancador coche": "2026-12-11T15:31:13+00:00"
+    "chollazo utrai 1500a arrancador coche": "2026-12-11T15:41:11+00:00",
+    "portatil lg gram book de 16′′ con ryzen ai 5 430, 16 gb y ssd de 512 gb por 581,95 € con recogida en punto nacex shop": "2026-12-11T15:41:11+00:00",
+    "soundcore boom 2 plus | altavoz bluetooth": "2026-12-11T15:41:11+00:00"
   },
   "directo_hashes": {
-    "2a7c7560896e4d24": "2026-11-27T15:41:11+00:00",
-    "58183cbcf81b5c97": "2026-11-27T15:41:11+00:00",
-    "d859dd7fa2d675ec": "2026-11-27T15:41:11+00:00",
-    "a8584f6a61da236d": "2026-11-27T15:41:11+00:00",
-    "703e1837f4d2098d": "2026-11-27T15:41:11+00:00",
     "0b009ea18ab0465f": "2026-11-27T16:01:14+00:00",
     "01f9283ba99a3528": "2026-11-27T16:01:14+00:00",
     "bcff6eca60ebfcad": "2026-11-27T16:01:14+00:00",
@@ -5336,6 +5334,7 @@
     "6ba380170a12e56e": "2026-12-11T11:31:12+00:00",
     "9771b6ed469ac750": "2026-12-11T11:31:12+00:00",
     "70ac29422975bb19": "2026-12-11T12:01:14+00:00",
-    "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00"
+    "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00",
+    "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00"
   }
 }
