@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2092628|112.34": "2026-11-27T07:51:15+00:00",
-    "id:cm:2078952|32.89": "2026-11-27T08:01:14+00:00",
-    "asin:B0B5LTPWFV|16.00": "2026-11-27T08:01:14+00:00",
-    "id:cm:2081097|239.20": "2026-11-27T08:01:14+00:00",
-    "asin:B092W8139M|29.80": "2026-11-27T08:01:14+00:00",
     "id:cm:2092884|32.98": "2026-11-27T08:11:13+00:00",
     "id:cm:2092711|25.30": "2026-11-27T08:11:13+00:00",
     "id:cm:2092874|72.24": "2026-11-27T08:11:13+00:00",
@@ -2089,11 +2084,6 @@
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "garmin forerunner 165": "2026-11-27T07:51:15+00:00",
-    "ps5 gran turismo 7": "2026-11-27T08:01:14+00:00",
-    "chollazo auriculares bluetooth auriculares stereo": "2026-11-27T08:01:14+00:00",
-    "samsung odyssey oled g5 27\" qhd 180hz gaming monitor": "2026-11-27T08:01:14+00:00",
-    "ps4 playstation the last of us parte ii + the last of us hits": "2026-11-27T08:01:14+00:00",
     "zapatillas de baloncesto converse all star bb shift cx unisex, mid top, espuma cx con air zoom, varios colores": "2026-11-27T08:11:13+00:00",
     "juego red dead redemption + undead nightmare para ps5 (formato fisico) - envio gratis desde espana": "2026-11-27T08:11:13+00:00",
     "chaqueta de moto rst pilot evo ¡¡¡ precio minimo historico !!!| clase aa + nivel 2 | impermeable + forro termico extraible | de xs a 3xl": "2026-11-27T08:11:13+00:00",
@@ -4052,12 +4042,6 @@
     "neptunia game maker r:evolution – limited edition (nintendo switch)": "2026-12-11T07:51:11+00:00"
   },
   "directo_hashes": {
-    "9774187dc979002e": "2026-11-27T08:01:14+00:00",
-    "5d1cae36b10a87cd": "2026-11-27T08:01:14+00:00",
-    "5d2c19411f796e79": "2026-11-27T08:01:14+00:00",
-    "832610f759f284e6": "2026-11-27T08:01:14+00:00",
-    "1aba90eb838f7a48": "2026-11-27T08:01:14+00:00",
-    "3bbefef0fc5e05a5": "2026-11-27T08:01:14+00:00",
     "00ba2328757c7431": "2026-11-27T08:11:13+00:00",
     "6cd977f57a18c0f8": "2026-11-27T08:31:09+00:00",
     "5ec76e10d736ffcf": "2026-11-27T08:31:09+00:00",
@@ -5608,6 +5592,7 @@
     "c39b77d1cf1c1f5e": "2026-12-10T23:51:17+00:00",
     "fd9911fc72b5c14f": "2026-12-11T04:01:15+00:00",
     "6aa7b53c80db1889": "2026-12-11T04:01:15+00:00",
-    "4f6cd3a4bb02b23d": "2026-12-11T05:01:10+00:00"
+    "4f6cd3a4bb02b23d": "2026-12-11T05:01:10+00:00",
+    "5d1cae36b10a87cd": "2026-12-11T08:01:14+00:00"
   }
 }
