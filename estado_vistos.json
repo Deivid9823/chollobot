@@ -1,8 +1,5 @@
 {
   "keys": {
-    "ali:3256813102421316|59.99": "2026-11-27T19:41:13+00:00",
-    "id:cm:2094136|37.50": "2026-11-27T19:41:13+00:00",
-    "id:cm:2094132|52.50": "2026-11-27T19:41:13+00:00",
     "id:cm:2094097|9.99": "2026-11-27T19:51:11+00:00",
     "id:cm:2093186|639.00": "2026-11-27T19:51:11+00:00",
     "id:cm:2094047|na": "2026-11-27T20:01:08+00:00",
@@ -2008,13 +2005,13 @@
     "id:cm:2112339|84.15": "2026-12-11T18:41:12+00:00",
     "id:cm:2112443|35.00": "2026-12-11T18:41:12+00:00",
     "id:cm:2112479|19.50": "2026-12-11T19:11:11+00:00",
-    "id:cm:2112303|1.49": "2026-12-11T19:11:11+00:00"
+    "id:cm:2112303|1.49": "2026-12-11T19:11:11+00:00",
+    "id:cm:2112431|30.95": "2026-12-11T19:41:13+00:00",
+    "asin:B0030IT780|12.99": "2026-12-11T19:41:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "chollito lies of p: complete edition switch": "2026-11-27T22:21:10+00:00",
-    "maillot manga corta unisex odyssey movistar team 25": "2026-11-27T19:41:13+00:00",
-    "maillot manga corta hombre infinity movistar team 25": "2026-11-27T19:41:13+00:00",
     "bateria externa belkin 10k con cable integrado - negro": "2026-11-27T19:51:11+00:00",
     "all in one - hp 27-cr0127ns, 27\" full-hd, intel core i5-1335u, 16 gb ram, 512 gb ssd, iris xe, windows 11 home": "2026-11-27T19:51:11+00:00",
     "[pc/mac] recopilatorio black friday de plugins de audio gratis (waves rogue pre-focus, air vocal distortion, scaler detector, ju-60 y mas)": "2026-11-27T20:01:08+00:00",
@@ -3896,16 +3893,11 @@
     "marshall auriculares true wireless marshall minor iv. tambien en mediamarkt": "2026-12-11T18:41:12+00:00",
     "adidas tiro essentials 3-stripes joggers": "2026-12-11T18:41:12+00:00",
     "recopilacion calzado deportivo en prive by zalando: under armour, jordan, salomon, merrell y mas (hasta -60 %)": "2026-12-11T19:11:11+00:00",
-    "encodya para pc en steam por 1,49 € · aventura grafica con subtitulos en espanol": "2026-12-11T19:11:11+00:00"
+    "encodya para pc en steam por 1,49 € · aventura grafica con subtitulos en espanol": "2026-12-11T19:11:11+00:00",
+    "juego nintendo rhythm paradise groove switch estandar": "2026-12-11T19:41:13+00:00",
+    "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00"
   },
   "directo_hashes": {
-    "ded55bb0f8ecdb3c": "2026-11-27T19:41:13+00:00",
-    "1ad8e9d16380776d": "2026-11-27T19:41:13+00:00",
-    "81eb4c34f9a42269": "2026-11-27T19:41:13+00:00",
-    "1bda3caa78f78464": "2026-11-27T19:41:13+00:00",
-    "d0f0be94d782e403": "2026-11-27T19:41:13+00:00",
-    "24783e8df7d0f474": "2026-11-27T19:41:13+00:00",
-    "fe63f104e845817f": "2026-11-27T19:41:13+00:00",
     "6dee0f0f16e039d4": "2026-11-27T19:51:11+00:00",
     "31ef5ed201670462": "2026-11-27T19:51:11+00:00",
     "515576db7f2f0f5d": "2026-11-27T20:11:09+00:00",
@@ -5189,6 +5181,7 @@
     "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00",
     "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",
     "6d4997ad597c67ee": "2026-12-11T16:21:12+00:00",
-    "0f70f893e840aaca": "2026-12-11T19:21:11+00:00"
+    "0f70f893e840aaca": "2026-12-11T19:21:11+00:00",
+    "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00"
   }
 }

@@ -34,11 +34,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "ali:3256813102421316": {
-    "min_price": 59.99,
-    "ts": "2026-11-27T19:41:13+00:00",
-    "title": "CHOLLITO LIES OF P: COMPLETE EDITION SWITCH"
-  },
   "asin:B0DJFGSSST": {
     "min_price": 9.99,
     "ts": "2026-11-27T20:11:09+00:00",
@@ -4428,5 +4423,10 @@
     "min_price": 11.39,
     "ts": "2026-12-11T18:11:13+00:00",
     "title": "Free Damm Tostada Cerveza Sin Alcohol 0,0%, Caja de 24 Latas 33 cl"
+  },
+  "asin:B0030IT780": {
+    "min_price": 12.99,
+    "ts": "2026-12-11T19:41:13+00:00",
+    "title": "DIGITUS USB a adaptador serie - Conversor RS232 - USB 2.0 Tipo-A a DSUB 9M - chipset FTDI FT232RL - "
   }
 }
