@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2069805|469.00": "2026-11-27T12:21:13+00:00",
-    "id:cm:2093471|369.00": "2026-11-27T12:21:13+00:00",
-    "ali:1005009051236007|241.90": "2026-11-27T12:21:13+00:00",
-    "id:cm:2093298|89.11": "2026-11-27T12:31:12+00:00",
-    "id:cm:2093463|622.24": "2026-11-27T12:31:12+00:00",
-    "id:cm:2093223|62.10": "2026-11-27T12:31:12+00:00",
     "id:cm:2093308|na": "2026-11-27T12:41:11+00:00",
     "id:cm:2093297|71.10": "2026-11-27T12:41:11+00:00",
     "asin:B0GF9M1MTT|62.82": "2026-11-27T12:41:11+00:00",
@@ -2056,16 +2050,11 @@
     "id:cm:2111388|26.90": "2026-12-11T12:11:10+00:00",
     "id:cm:2112008|49.99": "2026-12-11T12:11:10+00:00",
     "id:cm:2111758|64.96": "2026-12-11T12:21:12+00:00",
-    "id:cm:2111902|199.00": "2026-12-11T12:21:12+00:00"
+    "id:cm:2111902|199.00": "2026-12-11T12:21:12+00:00",
+    "id:cm:2073516|19.99": "2026-12-11T12:31:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "[chollazo potente] mini pc chuwi ubox 16gb/512gb ryzen 5 por 241,9€": "2026-11-27T12:21:13+00:00",
-    "aspiradora sin cable dyson v12 detect slim + kit de limpieza a fondo + estacion de carga portatil (valorada en 130€)": "2026-11-27T12:21:13+00:00",
-    "apple iphone 17 pro max 256gb - plata": "2026-11-27T12:21:13+00:00",
-    "amd ryzen 7 5700x": "2026-11-27T12:31:12+00:00",
-    "macbook neo 13\" a18 pro 8gb + 256gb por 622,24€": "2026-11-27T12:31:12+00:00",
-    "monitor portatil - aoc 16t20e2, 15.6 \" full-hd, 60 hz, 4 ms, ips, altavoces integrados, low blue light, flicker-free": "2026-11-27T12:31:12+00:00",
     "gratis :: vertical drop heroes hd / pc": "2026-11-27T12:41:11+00:00",
     "monitor - philips 27e1n1100a 27\" fhd, 120hz, ips, 1 ms mprt, adaptive sync., altavoces integrados": "2026-11-27T12:41:11+00:00",
     "corsair frame 4000x rs chasis para pc modular atx semitorre": "2026-11-27T12:41:11+00:00",
@@ -3992,17 +3981,10 @@
     "ps5 outbound": "2026-12-11T12:11:10+00:00",
     "botas geox u faloria b abx hombre grises por 49,99 € (pvp 161,90 €) en spartoo": "2026-12-11T12:11:10+00:00",
     "monitor acer ka242yp0bi 23,8\" fullhd 144hz va 1ms freesync": "2026-12-11T12:21:12+00:00",
-    "anillo inteligente samsung galaxy ring - titanio oro 5 - diametro interior 15,7 mm": "2026-12-11T12:21:12+00:00"
+    "anillo inteligente samsung galaxy ring - titanio oro 5 - diametro interior 15,7 mm": "2026-12-11T12:21:12+00:00",
+    "death stranding director’s cut ps5 (varias tiendas)": "2026-12-11T12:31:13+00:00"
   },
   "directo_hashes": {
-    "4b29db1bba714f21": "2026-11-27T12:21:13+00:00",
-    "036dc4c6a653f2fb": "2026-11-27T12:31:12+00:00",
-    "7347bc575bbc2d34": "2026-11-27T12:31:12+00:00",
-    "c0885ce6b2c259d8": "2026-11-27T12:31:12+00:00",
-    "005258212df411dd": "2026-11-27T12:31:12+00:00",
-    "6c1aa1eac8e2520c": "2026-11-27T12:31:12+00:00",
-    "0b9975e1accd3ac1": "2026-11-27T12:31:12+00:00",
-    "7783a5ac92af1f51": "2026-11-27T12:31:12+00:00",
     "2e577195b06cb7c1": "2026-11-27T12:51:12+00:00",
     "fa2e6cdc6a1a1d0a": "2026-11-27T12:51:12+00:00",
     "fed55dd9978d271b": "2026-11-27T12:51:12+00:00",
