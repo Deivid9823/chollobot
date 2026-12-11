@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/824|349.99": "2026-11-27T08:31:09+00:00",
-    "id:cm:2092715|164.29": "2026-11-27T08:31:09+00:00",
-    "id:cm:2092597|248.00": "2026-11-27T08:31:09+00:00",
     "ali:3256813333800125|149.00": "2026-11-27T08:41:12+00:00",
     "id:cm:2092956|276.00": "2026-11-27T08:41:12+00:00",
     "id:cm:2065625|16.19": "2026-11-27T08:51:08+00:00",
@@ -2082,13 +2079,13 @@
     "id:cm:2111461|75.65": "2026-12-11T08:21:10+00:00",
     "asin:B0F457MQCQ|327.77": "2026-12-11T08:21:10+00:00",
     "id:cm:2111592|67.77": "2026-12-11T08:21:10+00:00",
-    "id:cm:2111576|7.77": "2026-12-11T08:21:10+00:00"
+    "id:cm:2111576|7.77": "2026-12-11T08:21:10+00:00",
+    "id:cm:2111390|9.90": "2026-12-11T08:31:12+00:00",
+    "id:cm:2111392|17.90": "2026-12-11T08:31:12+00:00",
+    "asin:B0G1ZGP3R5|12.99": "2026-12-11T08:31:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "chollazo logitech g29": "2026-11-27T08:31:09+00:00",
-    "procesador amd ryzen 7 9700x, zen 5, 8 nucleos y 16 hilos, hasta 5,5 ghz, 40 mb de cache, am5, 65 w, 4 nm, desbloqueado": "2026-11-27T08:31:09+00:00",
-    "gafas de realidad virtual meta quest 3s (128gb) (envio desde espana)": "2026-11-27T08:31:09+00:00",
     "chollazo apple airpods 5": "2026-11-27T09:41:12+00:00",
     "gafas de realidad aumentada xreal 1s (chip x1, 3dof, 3d nativo) (envio desde francia)": "2026-11-27T08:41:12+00:00",
     "movespeed p20 power bank 20000mah cargador 35w": "2026-11-27T08:51:08+00:00",
@@ -4043,11 +4040,12 @@
     "auriculares inalambricos marshall major v – mas de 100 h de bateria, bluetooth 5.3, carga inalambrica (varios colores, precio en cesta)": "2026-12-11T08:21:10+00:00",
     "xiaomi tv f 65 pulgadas 2025, 4k uhd smart tv fire os8 hdr10 l65mb-faeu": "2026-12-11T08:21:10+00:00",
     "monitor hp omen 780d9e9 (23,8\"), full hd, hdmi x2, displayport, 165 hz": "2026-12-11T08:21:10+00:00",
-    "lector de tarjetas trust 26061, usb-c": "2026-12-11T08:21:10+00:00"
+    "lector de tarjetas trust 26061, usb-c": "2026-12-11T08:21:10+00:00",
+    "ps5 ninja turtles: mutantes desencadenados": "2026-12-11T08:31:12+00:00",
+    "ps5 story of seasons: grand bazaar": "2026-12-11T08:31:12+00:00",
+    "brennenstuhl primera-line adaptador de enchufe con proteccion contra sobretensiones set de 2": "2026-12-11T08:31:12+00:00"
   },
   "directo_hashes": {
-    "6cd977f57a18c0f8": "2026-11-27T08:31:09+00:00",
-    "5ec76e10d736ffcf": "2026-11-27T08:31:09+00:00",
     "deec4a37b31d3a0f": "2026-11-27T08:34:50+00:00",
     "d1dd108da5f4fc90": "2026-11-27T08:51:08+00:00",
     "d35b22637a3b4238": "2026-11-27T08:51:08+00:00",
