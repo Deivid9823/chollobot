@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0H4H89QXV": {
-    "min_price": 549.9,
-    "ts": "2026-11-27T22:51:15+00:00",
-    "title": "REDMI NOTE 17 PRO"
-  },
   "asin:B0DX7HL4HX": {
     "min_price": 30.31,
     "ts": "2026-11-27T23:51:17+00:00",
@@ -4358,5 +4353,10 @@
     "min_price": 11.67,
     "ts": "2026-12-11T22:21:11+00:00",
     "title": "Amazon Basics Caja de seguridad en forma de libro - Cerradura con combinación, Grande, Negro"
+  },
+  "asin:B0HHMXG4CF": {
+    "min_price": 192.3,
+    "ts": "2026-12-11T23:01:13+00:00",
+    "title": "Tablet Android TCL Tab A1 11\" 2.1K 90Hz (MediaTek Helio G100, 6GB/128GB, 8000 mAh) Incluye Funda y T"
   }
 }
