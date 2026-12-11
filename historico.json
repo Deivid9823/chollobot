@@ -34,26 +34,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "ali:1005013288736068": {
-    "min_price": 59.99,
-    "ts": "2026-11-27T22:21:10+00:00",
-    "title": "CHOLLITO LIES OF P: COMPLETE EDITION SWITCH"
-  },
-  "ali:1005012205866143": {
-    "min_price": 69.99,
-    "ts": "2026-11-27T22:21:10+00:00",
-    "title": "CHOLLO AURICULARES REDMI BUDS 8 PRO CON ANC DE 55 DB"
-  },
-  "asin:B0FZVZYPGC": {
-    "min_price": 74.99,
-    "ts": "2026-11-27T22:21:10+00:00",
-    "title": "ARCTIC Xtender Black (Clear Glass) - Caja PC, Cristal Panorámico Templado"
-  },
-  "asin:B0FS19Q1KS": {
-    "min_price": 31.99,
-    "ts": "2026-11-27T22:21:10+00:00",
-    "title": "SUNLU 2KG TPU Filamento Impresora 3D 1.75 mm, Grado Industrial 95A,Resistente al Desgaste,Flexible, "
-  },
   "asin:B0C2RSK776": {
     "min_price": 44.99,
     "ts": "2026-12-07T09:11:12+00:00",
@@ -4373,5 +4353,10 @@
     "min_price": 27.53,
     "ts": "2026-12-11T21:51:12+00:00",
     "title": "Star Trek: Voyager - Across the Unknown (Deluxe Edition) PS5"
+  },
+  "asin:B078HDCWXM": {
+    "min_price": 11.67,
+    "ts": "2026-12-11T22:21:11+00:00",
+    "title": "Amazon Basics Caja de seguridad en forma de libro - Cerradura con combinación, Grande, Negro"
   }
 }

@@ -1,11 +1,5 @@
 {
   "keys": {
-    "ali:1005013288736068|59.99": "2026-11-27T22:21:10+00:00",
-    "ali:1005012205866143|69.99": "2026-11-27T22:21:10+00:00",
-    "id:cm:2094199|44.99": "2026-11-27T22:21:10+00:00",
-    "asin:B0FZVZYPGC|74.99": "2026-11-27T22:21:10+00:00",
-    "asin:B0FS19Q1KS|31.99": "2026-11-27T22:21:10+00:00",
-    "id:cm:2094158|22.99": "2026-11-27T22:21:10+00:00",
     "asin:B0C2RSK776|49.99": "2026-11-27T22:31:07+00:00",
     "id:cm:2094287|27.99": "2026-11-27T22:51:15+00:00",
     "asin:B0H4H89QXV|549.90": "2026-11-27T22:51:15+00:00",
@@ -1989,16 +1983,11 @@
     "asin:B0H8YYF22G|27.53": "2026-12-11T21:51:12+00:00",
     "id:cm:2112673|na": "2026-12-11T22:01:19+00:00",
     "id:tg:chollos100x100/1376|129.99": "2026-12-11T22:01:19+00:00",
-    "id:cm:2112667|0.00": "2026-12-11T22:11:11+00:00"
+    "id:cm:2112667|0.00": "2026-12-11T22:11:11+00:00",
+    "asin:B078HDCWXM|11.67": "2026-12-11T22:21:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "chollito lies of p: complete edition switch": "2026-11-27T22:21:10+00:00",
-    "chollo auriculares redmi buds 8 pro con anc de 55 db": "2026-11-27T22:21:10+00:00",
-    "pack logitech: raton inalambrico lift ergo + teclado inalambrico signature k650 ergo + alfombrilla (serie studio, grafito)": "2026-11-27T22:21:10+00:00",
-    "arctic xtender black (clear glass) - caja pc, cristal panoramico templado": "2026-11-27T22:21:10+00:00",
-    "sunlu 2kg tpu filamento impresora 3d 1.75 mm, grado industrial 95a,resistente al desgaste,flexible, ±0.03mm, 1kg, 2 bobinas. varios colores": "2026-11-27T22:21:10+00:00",
-    "gamesir pocket taco p1 para android 600mah 30h gamepad": "2026-11-27T22:21:10+00:00",
     "amazon echo spot | despertador inteligente con sonido de calidad, con acceso anticipado a alexa+": "2026-11-27T22:31:07+00:00",
     "ps5 assassins creed: shadows": "2026-11-27T22:51:15+00:00",
     "redmi note 17 pro": "2026-11-27T22:51:15+00:00",
@@ -3860,19 +3849,10 @@
     "star trek: voyager - across the unknown (deluxe edition) ps5": "2026-12-11T21:51:12+00:00",
     "path of exile 2 ps5": "2026-12-11T22:01:19+00:00",
     "chollazo auriculares abiertos": "2026-12-11T22:01:19+00:00",
-    "back then ps5": "2026-12-11T22:11:11+00:00"
+    "back then ps5": "2026-12-11T22:11:11+00:00",
+    "amazon basics caja de seguridad en forma de libro - cerradura con combinacion, grande, negro": "2026-12-11T22:21:11+00:00"
   },
   "directo_hashes": {
-    "5083b089c00cecd3": "2026-11-27T22:21:10+00:00",
-    "a44e4f0dfff2f292": "2026-11-27T22:21:10+00:00",
-    "154759d0469e60e1": "2026-11-27T22:21:10+00:00",
-    "c22bf921255cb73c": "2026-11-27T22:21:10+00:00",
-    "bc9b30e043913b02": "2026-11-27T22:21:10+00:00",
-    "0389d4026aa3bad6": "2026-11-27T22:21:10+00:00",
-    "5ab571456c642178": "2026-11-27T22:21:10+00:00",
-    "c6b1d9eb31f5054b": "2026-11-27T22:21:10+00:00",
-    "42e6fe9b71c6883e": "2026-11-27T22:21:10+00:00",
-    "efc4a3369c7c5237": "2026-11-27T22:21:10+00:00",
     "c7f135c406d20c7d": "2026-11-27T22:31:07+00:00",
     "ea0ac68aecc2f028": "2026-11-27T22:31:07+00:00",
     "ec172fd9bdb1d28e": "2026-11-27T22:51:15+00:00",
