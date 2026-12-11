@@ -1,9 +1,5 @@
 {
   "keys": {
-    "ali:1005013505742859|71.99": "2026-11-27T07:41:10+00:00",
-    "id:cm:2092824|9.59": "2026-11-27T07:41:10+00:00",
-    "asin:B0GQLVXZVT|35.49": "2026-11-27T07:41:10+00:00",
-    "id:tg:chollos100x100/817|137.89": "2026-11-27T07:41:10+00:00",
     "id:cm:2092628|112.34": "2026-11-27T07:51:15+00:00",
     "id:cm:2078952|32.89": "2026-11-27T08:01:14+00:00",
     "asin:B0B5LTPWFV|16.00": "2026-11-27T08:01:14+00:00",
@@ -2087,14 +2083,11 @@
     "id:cm:2111378|19.00": "2026-12-11T07:11:06+00:00",
     "ali:3256812903781605|89.00": "2026-12-11T07:21:13+00:00",
     "id:cm:2111429|49.32": "2026-12-11T07:21:13+00:00",
-    "asin:B0CZ7C6QBQ|24.78": "2026-12-11T07:31:11+00:00"
+    "asin:B0CZ7C6QBQ|24.78": "2026-12-11T07:31:11+00:00",
+    "id:cm:2111299|296.95": "2026-12-11T07:41:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-06T11:01:11+00:00",
-    "chollito sony dualsense oficial blanco": "2026-11-27T07:41:10+00:00",
-    "monster hunter rise + sunbreak - nintendo switch (digital)": "2026-11-27T07:41:10+00:00",
-    "xiaomi redmi buds 8, auriculares inalambricos, anc 50 db, 44 h": "2026-11-27T07:41:10+00:00",
-    "chollazo dron dji": "2026-11-27T07:41:10+00:00",
     "garmin forerunner 165": "2026-11-27T07:51:15+00:00",
     "ps5 gran turismo 7": "2026-11-27T08:01:14+00:00",
     "chollazo auriculares bluetooth auriculares stereo": "2026-11-27T08:01:14+00:00",
@@ -4053,11 +4046,10 @@
     "auriculares inalambricos jbl tune buds azul": "2026-12-11T07:11:06+00:00",
     "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T07:21:13+00:00",
     "monitor samsung essential s3 s30gd 27\" ips full hd 100 hz (ls27d300) - 5 ms, 178°, sin marcos, flicker free, eye saver, hdmi, vesa": "2026-12-11T07:21:13+00:00",
-    "dungeon munchies deluxe edition ps5": "2026-12-11T07:31:11+00:00"
+    "dungeon munchies deluxe edition ps5": "2026-12-11T07:31:11+00:00",
+    "auriculares sony wh-1000xm6": "2026-12-11T07:41:13+00:00"
   },
   "directo_hashes": {
-    "d4e3490c407f6d9e": "2026-11-27T07:41:10+00:00",
-    "b3bbd33f0189654a": "2026-11-27T07:41:10+00:00",
     "9774187dc979002e": "2026-11-27T08:01:14+00:00",
     "5d1cae36b10a87cd": "2026-11-27T08:01:14+00:00",
     "5d2c19411f796e79": "2026-11-27T08:01:14+00:00",
