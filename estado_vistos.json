@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2093206|na": "2026-11-27T13:11:15+00:00",
-    "id:cm:2093464|679.15": "2026-11-27T13:11:15+00:00",
-    "id:cm:2093521|23.13": "2026-11-27T13:11:15+00:00",
-    "asin:B0D9C3P46P|115.91": "2026-11-27T13:11:15+00:00",
-    "id:cm:2093524|12.49": "2026-11-27T13:21:10+00:00",
-    "id:cm:2093455|134.10": "2026-11-27T13:21:10+00:00",
     "id:cm:2093517|34.99": "2026-11-27T13:31:08+00:00",
     "id:cm:2090330|929.00": "2026-11-27T13:31:08+00:00",
     "id:cm:2093512|305.10": "2026-11-27T13:31:08+00:00",
@@ -2044,16 +2038,12 @@
     "id:cm:2111988|na": "2026-12-11T12:51:13+00:00",
     "asin:B0DYHBW9Q9|15.30": "2026-12-11T12:51:13+00:00",
     "asin:B0F4RQ9K6S|12.99": "2026-12-11T13:01:11+00:00",
-    "id:cm:2111690|32.90": "2026-12-11T13:01:11+00:00"
+    "id:cm:2111690|32.90": "2026-12-11T13:01:11+00:00",
+    "id:cm:2112079|35.90": "2026-12-11T13:21:11+00:00",
+    "id:cm:2112004|9.85": "2026-12-11T13:21:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "recopilacion de zapatillas de baloncesto hasta el 70% (muchos modelos)": "2026-11-27T13:11:15+00:00",
-    "all in one - asus v470vak-wpe281w, 27\" full-hd, intel core 7 240h, 16gb ram, 512gb ssd, uhd graphics, windows 11 home, blanco": "2026-11-27T13:11:15+00:00",
-    "mouse raton logitech g502 hero optico usb gaming": "2026-11-27T13:11:15+00:00",
-    "corsair rm1000x fuente de alimentacion atx": "2026-11-27T13:11:15+00:00",
-    "powerbank belkin boostcharge 20.000 mah, 15 w, usb-c + 2 usb-a, carga 3 dispositivos a la vez, azul": "2026-11-27T13:21:10+00:00",
-    "monitor gaming - aoc c32g42ze, 31.5\" full-hd, 260hz, 0.3 ms mprt, va, curvatura 1500r, g-menu, wled, hdr10, adaptive sync, negro": "2026-11-27T13:21:10+00:00",
     "promo altavoz inteligente amazon echo dot / spot / dot max / show + camara blink mini pan-tilt 360 de regalo (34€)": "2026-11-27T13:31:08+00:00",
     "portatil acer nitro v 16 anv16-42-r2kx 16\" amd ryzen 7 8845hs 16gb 512gb ssd rtx 5050 sin sistema operativo": "2026-11-27T13:31:08+00:00",
     "monitor gaming - philips evnia 27m2n6501l, 26.5\" qhd, 240 hz, 0.03 ms gtg, qd oled, altura ajustable, hdr10, blanco": "2026-11-27T13:31:08+00:00",
@@ -3968,16 +3958,11 @@
     "recopilacion videojuegos en oferta (mediamarkt)": "2026-12-11T12:51:13+00:00",
     "2 pack 45w cargador carga rapida for samsung galaxy s26/s25/s24/s23/s23+/s23 ultra/s22/s21/s20/note20/10/9/8/a73/a53/s10": "2026-12-11T12:51:13+00:00",
     "robocop: rogue city - unfinished business /ps5": "2026-12-11T13:01:11+00:00",
-    "ps5 ghost of tsushima (director's cut)": "2026-12-11T13:01:11+00:00"
+    "ps5 ghost of tsushima (director's cut)": "2026-12-11T13:01:11+00:00",
+    "recopilacion dsquared2 en prive by zalando: vaqueros, gafas de sol, camisetas, sudadera y zapatillas (hasta -72 %, desde 35,90 €)": "2026-12-11T13:21:11+00:00",
+    "cronos: the new dawn pc": "2026-12-11T13:21:11+00:00"
   },
   "directo_hashes": {
-    "e30e1b2e620aae4d": "2026-11-27T13:11:15+00:00",
-    "6f32e1ca089f5548": "2026-11-27T13:11:15+00:00",
-    "27f17db76195a566": "2026-11-27T13:11:15+00:00",
-    "011550b3e5b2f3e0": "2026-11-27T13:11:15+00:00",
-    "1e2c1446eac32e09": "2026-11-27T13:21:10+00:00",
-    "6157f7318564769e": "2026-11-27T13:21:10+00:00",
-    "202ad136e38d4d49": "2026-11-27T13:21:10+00:00",
     "b436ff03de8d4b9d": "2026-11-27T13:31:08+00:00",
     "0997fa242bd77c15": "2026-11-27T13:51:13+00:00",
     "b6635c14898b3c08": "2026-11-27T13:51:13+00:00",
