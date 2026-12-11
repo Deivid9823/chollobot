@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/866|42.99": "2026-11-27T20:41:10+00:00",
-    "id:cm:2093444|599.00": "2026-11-27T20:41:10+00:00",
-    "asin:B09ZLS5L29|142.49": "2026-11-27T20:41:10+00:00",
     "id:cm:2093897|33.16": "2026-11-27T20:51:13+00:00",
     "asin:B0H7KH6117|79.99": "2026-11-27T21:11:06+00:00",
     "asin:B0H8PBL2LQ|33.05": "2026-11-27T21:11:06+00:00",
@@ -2001,13 +1998,12 @@
     "asin:B0FQPDZCMM|99.00": "2026-12-11T19:51:26+00:00",
     "id:cm:2112491|8.50": "2026-12-11T19:51:26+00:00",
     "id:cm:2112354|424.15": "2026-12-11T20:01:17+00:00",
-    "id:cm:2110138|34.95": "2026-12-11T20:21:14+00:00"
+    "id:cm:2110138|34.95": "2026-12-11T20:21:14+00:00",
+    "asin:B0B5K473P1|14.99": "2026-12-11T20:41:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "chollito lies of p: complete edition switch": "2026-11-27T22:21:10+00:00",
-    "preciazo nutria relajante": "2026-11-27T20:41:10+00:00",
-    "portatil acer aspire lite 15 al15-48p-r48e 15.6\" fhd (ryzen 7 5825u, 16gb ram, 512gb ssd, windows 11, sin cargador)": "2026-11-27T20:41:10+00:00",
     "dron coche volador rc 2 en 1 - klack droncoche, 15 min, rc 2,4 ghz, giros 360°, despegue automatico, 3 velocidades, negro y rojo": "2026-11-27T20:51:13+00:00",
     "ea sports fc 27 ps5 disco": "2026-11-27T21:11:06+00:00",
     "vtech - tablet educativa lilypad explora y aprende - toy story 5 | actividades educativas, juegos de chat con jessie, buzz y woody, esp": "2026-11-27T21:11:06+00:00",
@@ -3882,13 +3878,10 @@
     "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00",
     "holiday encore 2026: humble 15th anniversary - indie icons / humble 15th anniversary - survival of the fittest y mas bundles": "2026-12-11T19:51:26+00:00",
     "marshall altavoz marshall woburn iii bluetooth 90w. tambien en mediamarkt": "2026-12-11T20:01:17+00:00",
-    "teclado mecanico royal kludge rkr 108 iso-es – 100%, phantom switch creamy, hot-swap, gasket mount, pbt double-shot y rgb": "2026-12-11T20:21:14+00:00"
+    "teclado mecanico royal kludge rkr 108 iso-es – 100%, phantom switch creamy, hot-swap, gasket mount, pbt double-shot y rgb": "2026-12-11T20:21:14+00:00",
+    "donner auriculares inalambricos bluetooth 5.2, cancelacion de ruido, bass potentes, llamadas nitidas con 4 mic, 32h, app": "2026-12-11T20:41:17+00:00"
   },
   "directo_hashes": {
-    "87f0054d59fb867a": "2026-11-27T20:41:10+00:00",
-    "4aef3ba23a6e3607": "2026-11-27T20:41:10+00:00",
-    "e15a5b01dc848c31": "2026-11-27T20:41:10+00:00",
-    "3fca9fcf45aa55d3": "2026-11-27T20:41:10+00:00",
     "6cf6af6d99b2dcda": "2026-11-27T21:01:11+00:00",
     "3d95cdfc20384ede": "2026-11-27T21:01:11+00:00",
     "01744b47a394f4fe": "2026-11-27T21:01:11+00:00",
@@ -5161,6 +5154,8 @@
     "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",
     "6d4997ad597c67ee": "2026-12-11T16:21:12+00:00",
     "0f70f893e840aaca": "2026-12-11T19:21:11+00:00",
-    "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00"
+    "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00",
+    "87f0054d59fb867a": "2026-12-11T20:41:17+00:00",
+    "4aef3ba23a6e3607": "2026-12-11T20:41:17+00:00"
   }
 }
