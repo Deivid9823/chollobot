@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2093591|474.00": "2026-11-27T13:41:12+00:00",
-    "asin:B0DMV3BMGP|89.99": "2026-11-27T13:41:12+00:00",
     "asin:B0HJGLDD5L|121.00": "2026-11-27T13:51:13+00:00",
     "id:cm:2093504|161.10": "2026-11-27T13:51:13+00:00",
     "id:cm:2093609|165.00": "2026-11-27T13:51:13+00:00",
@@ -2037,12 +2035,13 @@
     "asin:B0F4RQ9K6S|12.99": "2026-12-11T13:01:11+00:00",
     "id:cm:2111690|32.90": "2026-12-11T13:01:11+00:00",
     "id:cm:2112079|35.90": "2026-12-11T13:21:11+00:00",
-    "id:cm:2112004|9.85": "2026-12-11T13:21:11+00:00"
+    "id:cm:2112004|9.85": "2026-12-11T13:21:11+00:00",
+    "id:cm:2112119|6.29": "2026-12-11T13:41:12+00:00",
+    "id:cm:2111890|9.99": "2026-12-11T13:41:12+00:00",
+    "id:cm:2111920|9.99": "2026-12-11T13:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "samsung galaxy s25 | 128gb - 12gb ram": "2026-11-27T13:41:12+00:00",
-    "altavoz portatil bluetooth jbl flip 7 - 16h autonomia, ip67 impermeable | anticaidas, ai sound boost, pushlock |": "2026-11-27T13:41:12+00:00",
     "uperfect monitor portatil pantalla tactil 15.6\" 10-point touch travel monitor": "2026-11-27T13:51:13+00:00",
     "tv haier 32\" fhd - h32s80gfx": "2026-11-27T13:51:13+00:00",
     "reloj inteligente huawei watch gt 6 pro (46 mm, gps, amoled 1.47\") por 172,70€ en aliexpress (165€ con relleno + cupon -35€ y paypal": "2026-11-27T13:51:13+00:00",
@@ -3954,7 +3953,10 @@
     "robocop: rogue city - unfinished business /ps5": "2026-12-11T13:01:11+00:00",
     "ps5 ghost of tsushima (director's cut)": "2026-12-11T13:01:11+00:00",
     "recopilacion dsquared2 en prive by zalando: vaqueros, gafas de sol, camisetas, sudadera y zapatillas (hasta -72 %, desde 35,90 €)": "2026-12-11T13:21:11+00:00",
-    "cronos: the new dawn pc": "2026-12-11T13:21:11+00:00"
+    "cronos: the new dawn pc": "2026-12-11T13:21:11+00:00",
+    "final fantasy ix (pc) por 6,29 € en gog | entrega digital instantanea": "2026-12-11T13:41:12+00:00",
+    "god of war 2018 ps4": "2026-12-11T13:41:12+00:00",
+    "uncharted collection hits": "2026-12-11T13:41:12+00:00"
   },
   "directo_hashes": {
     "0997fa242bd77c15": "2026-11-27T13:51:13+00:00",
