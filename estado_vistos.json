@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2093027|76.41": "2026-11-27T10:51:15+00:00",
     "id:cm:2051859|262.00": "2026-11-27T11:11:08+00:00",
     "id:cm:2093228|269.10": "2026-11-27T11:11:08+00:00",
     "id:tg:chollos100x100/829|163.20": "2026-11-27T11:11:08+00:00",
@@ -2059,11 +2058,13 @@
     "id:cm:2111767|24.90": "2026-12-11T10:31:15+00:00",
     "id:cm:2111780|30.90": "2026-12-11T10:41:13+00:00",
     "id:cm:2111645|8.00": "2026-12-11T10:41:13+00:00",
-    "asin:B07M6TKSTX|18.30": "2026-12-11T10:51:12+00:00"
+    "asin:B07M6TKSTX|18.30": "2026-12-11T10:51:12+00:00",
+    "id:cm:2111775|23.90": "2026-12-11T11:01:13+00:00",
+    "id:cm:2071127|5.99": "2026-12-11T11:01:13+00:00",
+    "id:cm:2111879|156.99": "2026-12-11T11:01:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "monitor gaming aoc 24g4zre 24\" full-hd 260hz fast ips negro (0.3ms mprt, 1ms gtg, g-sync compatible, hdr10)": "2026-11-27T10:51:15+00:00",
     "dji osmo action 6 pack estandar, camara deportiva 4k (desde espana)": "2026-11-27T11:11:08+00:00",
     "monitor gaming lenovo legion 27q-10 oled de 26,5\" qhd, 240 hz, 0,03 ms, freesync premium y altura ajustable": "2026-11-27T11:11:08+00:00",
     "chollazo procesador amd": "2026-11-27T11:11:08+00:00",
@@ -3997,7 +3998,10 @@
     "chollazo tarjeta grafica": "2026-12-11T10:21:12+00:00",
     "nintendo switch final fantasy tactics - the ivalice chronicles": "2026-12-11T10:31:15+00:00",
     "ps5 star wars zero company": "2026-12-11T10:41:13+00:00",
-    "big box call of duty: black ops iiii - limited edition gear crate": "2026-12-11T10:41:13+00:00"
+    "big box call of duty: black ops iiii - limited edition gear crate": "2026-12-11T10:41:13+00:00",
+    "ps5 sonic racing crossworlds": "2026-12-11T11:01:13+00:00",
+    "kingdom come: deliverance, kingdom come: deliverance ii": "2026-12-11T11:01:13+00:00",
+    "caja corsair warthog negra, e-atx, radiadores 360 mm en 3 posiciones y soporte para placas de conexion inversa": "2026-12-11T11:01:13+00:00"
   },
   "directo_hashes": {
     "7665583f46fdb2fc": "2026-11-27T11:11:08+00:00",
