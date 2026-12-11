@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/104910|229.00": "2026-11-27T11:41:11+00:00",
-    "id:cm:2093015|107.10": "2026-11-27T11:41:11+00:00",
-    "id:cm:2093137|59.00": "2026-11-27T11:41:11+00:00",
     "id:tg:chollos100x100/841|16.19": "2026-11-27T11:51:11+00:00",
     "id:cm:2093319|na": "2026-11-27T11:51:11+00:00",
     "id:cm:2093049|33.99": "2026-11-27T12:01:12+00:00",
@@ -2054,13 +2051,13 @@
     "id:cm:2111905|60.70": "2026-12-11T11:11:09+00:00",
     "asin:B0HMGFW6LJ|59.99": "2026-12-11T11:21:12+00:00",
     "id:cm:2077444|27.90": "2026-12-11T11:21:12+00:00",
-    "asin:B0F1TDLB5Y|6.78": "2026-12-11T11:31:12+00:00"
+    "asin:B0F1TDLB5Y|6.78": "2026-12-11T11:31:12+00:00",
+    "asin:B0F1918M68|89.00": "2026-12-11T11:41:14+00:00",
+    "id:cm:2111882|93.95": "2026-12-11T11:41:14+00:00",
+    "id:cm:2111862|9.99": "2026-12-11T11:41:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "chollazo monitor msi mag 274qf e20": "2026-11-27T11:41:11+00:00",
-    "monitor gaming aoc q27g42xe 27\" qhd 180hz fast ips negro (0.5ms mprt, 1ms gtg, g-sync compatible, altavoces)": "2026-11-27T11:41:11+00:00",
-    "nevera electrica portatil patbrela 20/40/45l, con compresor, control app (desde espana)": "2026-11-27T11:41:11+00:00",
     "chollazo bateria externa": "2026-11-27T11:51:11+00:00",
     "gratis :: dead age 2 | pc": "2026-11-27T11:51:11+00:00",
     "proteina whey masmusculo (2kg y envio gratuito)": "2026-11-27T12:01:12+00:00",
@@ -3987,7 +3984,10 @@
     "mirilla digital wifi imou vd1 con pantalla 4,3\" + microsd 32 gb a 60,70 € · minimo (detecta al de las encuestas antes de que llame)": "2026-12-11T11:11:09+00:00",
     "smartwatch 112 modos": "2026-12-11T11:21:12+00:00",
     "switch ea sports fc 27": "2026-12-11T11:21:12+00:00",
-    "cajita hello kitty sweetheart playset (sanrio) por 6,78 € | envio gratis con amazon prime": "2026-12-11T11:31:12+00:00"
+    "cajita hello kitty sweetheart playset (sanrio) por 6,78 € | envio gratis con amazon prime": "2026-12-11T11:31:12+00:00",
+    "acer nitro v 15, portatil gaming 15.6\" full hd, core i7, rtx 5060, 16gb ram": "2026-12-11T11:41:14+00:00",
+    "corsair sf850 850 w sfx 80 plus platinum | totalmente modular | atx 3.1 y pcie 5.1 |": "2026-12-11T11:41:14+00:00",
+    "saga resident evil 4, village, remake trilogy / bloodborne, metro, bioshock, monster hunter, 007 , the last of us, spyro, sonic": "2026-12-11T11:41:14+00:00"
   },
   "directo_hashes": {
     "abfda855f36bf0e2": "2026-11-27T11:51:11+00:00",
