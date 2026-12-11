@@ -1,15 +1,5 @@
 {
   "keys": {
-    "asin:B0G93NBL1K|23.66": "2026-11-27T16:21:16+00:00",
-    "id:cm:2093496|119.99": "2026-11-27T16:21:16+00:00",
-    "id:cm:2093722|116.54": "2026-11-27T16:21:16+00:00",
-    "asin:B0029MB1UK|94.99": "2026-11-27T16:21:16+00:00",
-    "id:cm:2093642|16.95": "2026-11-27T16:21:16+00:00",
-    "id:cm:2092091|41.17": "2026-11-27T16:21:16+00:00",
-    "id:tg:chollos100x100/861|184.00": "2026-11-27T16:21:16+00:00",
-    "id:cm:2093689|19.99": "2026-11-27T16:31:11+00:00",
-    "id:cm:2093487|215.10": "2026-11-27T16:31:11+00:00",
-    "id:cm:2093518|674.10": "2026-11-27T16:31:11+00:00",
     "id:cm:2093886|9.99": "2026-11-27T16:51:11+00:00",
     "id:cm:2093917|211.43": "2026-11-27T17:01:09+00:00",
     "id:cm:2093850|46.48": "2026-11-27T17:11:09+00:00",
@@ -2030,20 +2020,12 @@
     "id:cm:2111362|3.25": "2026-12-11T16:01:14+00:00",
     "id:tg:chollos100x100/1366|137.75": "2026-12-11T16:11:15+00:00",
     "id:cm:2112116|424.15": "2026-12-11T16:21:12+00:00",
-    "asin:B0FPX4FCJ5|279.00": "2026-12-11T16:21:12+00:00"
+    "asin:B0FPX4FCJ5|279.00": "2026-12-11T16:21:12+00:00",
+    "id:cm:2112201|39.56": "2026-12-11T16:31:20+00:00",
+    "asin:B07MNZNPLZ|358.99": "2026-12-11T16:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "cuphead switch": "2026-11-27T16:21:16+00:00",
-    "lote de 2 monitores pc gaming 23.8\" aoc 24g50f - full hd ips, 180hz, 0.5 ms, hdr, compatible g-sync.": "2026-11-27T16:21:16+00:00",
-    "macbook air 13 m5 16gb 512gb": "2026-11-27T16:21:16+00:00",
-    "candy, microondas integrable con grill, 20l, digital, 8 programas automaticos, plato giratorio 24,5cm,potencia grill: 1000 w,microondas:800w": "2026-11-27T16:21:16+00:00",
-    "tomb raider iv-v-vi remastered starring lara croft switch": "2026-11-27T16:21:16+00:00",
-    "relax para 2: acceso a circuito acuatico de playa de foz hotel & spa 4* (foz - lugo)": "2026-11-27T16:21:16+00:00",
-    "chollazo monitor xiaomi": "2026-11-27T16:21:16+00:00",
-    "mando gamesir nova lite inalambrico stellar white sticks hall effect turbo 20 hz": "2026-11-27T16:31:11+00:00",
-    "monitor gaming - philips 34m2c5501a/00, 34 \" wqhd, 180 hz, 1 ms, va, altavoces integrados, curvo, hdr400": "2026-11-27T16:31:11+00:00",
-    "all in one - acer aspire c27-2g, 27\" full-hd, amd ryzen 7 5825u, 16gb ram, 512 gb ssd, radeon onboard graphics, windows 11 home, negro": "2026-11-27T16:31:11+00:00",
     "creatina monohidrato en polvo (200 mesh) 1kg": "2026-11-27T16:51:11+00:00",
     "poco x8 pro 5g version europea 512gb 6.59\" amoled 1.5k 120hz 6210mah nfc ip68 dimensity 8500-ultra 50mp ois sin cargador": "2026-11-27T17:01:09+00:00",
     "nothing ear auriculares inalambricos bluetooth con integracion de chatgpt, audio hi-res, cancelacion de ruido activa inteligente": "2026-11-27T17:11:09+00:00",
@@ -3940,10 +3922,11 @@
     "assassins creed valhalla (europe) (pc) - steam gift": "2026-12-11T16:01:14+00:00",
     "chollazo excitpower tablet": "2026-12-11T16:11:15+00:00",
     "sony 1000x the collexion auriculares de lujo inalambricos noise cancelling, hi-res calidad estudio, 360 spatial audio, estuche resistente": "2026-12-11T16:21:12+00:00",
-    "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T16:21:12+00:00"
+    "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T16:21:12+00:00",
+    "trails in the sky 2nd chapter nintendo switch 2 | solo en tienda (agotado web)": "2026-12-11T16:31:20+00:00",
+    "asus rog rapture gt-be19000 - router gaming wifi 7 tribanda, 802.11be, 320 mhz y 4096-qam, mlo, puertos 10g, gaming network, aura rgb": "2026-12-11T16:31:20+00:00"
   },
   "directo_hashes": {
-    "62e868a8b1eecf38": "2026-11-27T16:21:16+00:00",
     "158927765da7759e": "2026-11-27T16:51:11+00:00",
     "3988c347bedc8ed7": "2026-11-27T16:51:11+00:00",
     "5e2234c2b2af46e4": "2026-11-27T16:51:11+00:00",

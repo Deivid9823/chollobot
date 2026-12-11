@@ -34,16 +34,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "asin:B0G93NBL1K": {
-    "min_price": 23.66,
-    "ts": "2026-11-27T16:21:16+00:00",
-    "title": "Cuphead switch"
-  },
-  "asin:B0029MB1UK": {
-    "min_price": 94.99,
-    "ts": "2026-11-27T16:21:16+00:00",
-    "title": "CANDY, Microondas integrable con grill, 20L, Digital, 8 programas automáticos, Plato giratorio 24,5c"
-  },
   "asin:B0FLYGD4XH": {
     "min_price": 297.99,
     "ts": "2026-11-27T17:21:12+00:00",
@@ -4453,5 +4443,10 @@
     "min_price": 279.0,
     "ts": "2026-12-11T16:21:12+00:00",
     "title": "AFERIY Estación de alimentación portátil de 800 W, carga rápida en 1 hora"
+  },
+  "asin:B07MNZNPLZ": {
+    "min_price": 358.99,
+    "ts": "2026-12-11T16:31:20+00:00",
+    "title": "ASUS ROG Rapture GT-BE19000 - Router Gaming WiFi 7 tribanda, 802.11be, 320 MHz y 4096-QAM, MLO, puer"
   }
 }
