@@ -34,11 +34,6 @@
     "ts": "2026-12-07T06:01:10+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "asin:B0D6PHPT2B": {
-    "min_price": 40.67,
-    "ts": "2026-11-27T16:11:16+00:00",
-    "title": "Metal Gear Solid Delta Snake Eater Deluxe Edition - PS5 (Pal Alemania)"
-  },
   "asin:B0G93NBL1K": {
     "min_price": 23.66,
     "ts": "2026-11-27T16:21:16+00:00",
@@ -4453,5 +4448,10 @@
     "min_price": 62.14,
     "ts": "2026-12-11T15:41:11+00:00",
     "title": "CHOLLAZO UTRAI 1500A ARRANCADOR COCHE"
+  },
+  "asin:B0FPX4FCJ5": {
+    "min_price": 279.0,
+    "ts": "2026-12-11T16:21:12+00:00",
+    "title": "AFERIY Estación de alimentación portátil de 800 W, carga rápida en 1 hora"
   }
 }
