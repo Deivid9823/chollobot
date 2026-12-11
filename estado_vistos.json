@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0C2RSK776|49.99": "2026-11-27T22:31:07+00:00",
     "id:cm:2094287|27.99": "2026-11-27T22:51:15+00:00",
     "asin:B0H4H89QXV|549.90": "2026-11-27T22:51:15+00:00",
     "id:cm:2089659|449.00": "2026-11-27T23:01:10+00:00",
@@ -1984,11 +1983,11 @@
     "id:cm:2112673|na": "2026-12-11T22:01:19+00:00",
     "id:tg:chollos100x100/1376|129.99": "2026-12-11T22:01:19+00:00",
     "id:cm:2112667|0.00": "2026-12-11T22:11:11+00:00",
-    "asin:B078HDCWXM|11.67": "2026-12-11T22:21:11+00:00"
+    "asin:B078HDCWXM|11.67": "2026-12-11T22:21:11+00:00",
+    "id:cm:2112704|7.49": "2026-12-11T22:31:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "amazon echo spot | despertador inteligente con sonido de calidad, con acceso anticipado a alexa+": "2026-11-27T22:31:07+00:00",
     "ps5 assassins creed: shadows": "2026-11-27T22:51:15+00:00",
     "redmi note 17 pro": "2026-11-27T22:51:15+00:00",
     "ideapad slim 3 15amn8, ryzen 5, 16gb ram, 512gb ssd": "2026-11-27T23:01:10+00:00",
@@ -3850,11 +3849,10 @@
     "path of exile 2 ps5": "2026-12-11T22:01:19+00:00",
     "chollazo auriculares abiertos": "2026-12-11T22:01:19+00:00",
     "back then ps5": "2026-12-11T22:11:11+00:00",
-    "amazon basics caja de seguridad en forma de libro - cerradura con combinacion, grande, negro": "2026-12-11T22:21:11+00:00"
+    "amazon basics caja de seguridad en forma de libro - cerradura con combinacion, grande, negro": "2026-12-11T22:21:11+00:00",
+    "the riftbreaker para pc (steam) por 7,49 € — minimo historico en tiendas oficiales": "2026-12-11T22:31:13+00:00"
   },
   "directo_hashes": {
-    "c7f135c406d20c7d": "2026-11-27T22:31:07+00:00",
-    "ea0ac68aecc2f028": "2026-11-27T22:31:07+00:00",
     "ec172fd9bdb1d28e": "2026-11-27T22:51:15+00:00",
     "71b86cda4bf3722f": "2026-11-27T22:51:15+00:00",
     "1140395303846a36": "2026-11-27T23:01:10+00:00",
