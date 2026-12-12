@@ -44,11 +44,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B0D4YK97QT": {
-    "min_price": 299.99,
-    "ts": "2026-11-28T16:51:09+00:00",
-    "title": "Volante Thrustmaster Formula Wheel Ferrari SF1000 Edition PC/PS4/PS5 (Réplica 1:1, pantalla LCD 4,3\""
-  },
   "asin:B0H4VXZ5XY": {
     "min_price": 81.99,
     "ts": "2026-11-28T17:01:10+00:00",
@@ -4268,5 +4263,10 @@
     "min_price": 164.0,
     "ts": "2026-12-12T16:11:10+00:00",
     "title": "Smartwatch deportivo con GPS Garmin Vívoactive 5 (Pantalla AMOLED 1,2\", salud y fitness, 11 días bat"
+  },
+  "asin:B09RG4GGZX": {
+    "min_price": 24.53,
+    "ts": "2026-12-12T16:51:15+00:00",
+    "title": "2 Pack Mando Inalámbrico Wireless Bluetooth Controlador con Doble Vibración. Compatible con Pc"
   }
 }

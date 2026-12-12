@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0D4YK97QT|299.99": "2026-11-28T16:51:09+00:00",
-    "id:cm:2095417|0.00": "2026-11-28T16:51:09+00:00",
-    "id:cm:2095347|3.67": "2026-11-28T16:51:09+00:00",
     "asin:B0H4VXZ5XY|81.99": "2026-11-28T17:01:10+00:00",
     "id:cm:2090475|525.00": "2026-11-28T17:01:10+00:00",
     "asin:B0HDQ2VYJT|104.00": "2026-11-28T17:21:13+00:00",
@@ -1962,13 +1959,11 @@
     "id:cm:2113353|21.37": "2026-12-12T16:11:10+00:00",
     "asin:B0CG6NR413|164.00": "2026-12-12T16:11:10+00:00",
     "id:cm:2106259|400.73": "2026-12-12T16:21:11+00:00",
-    "id:cm:2113623|27.99": "2026-12-12T16:31:13+00:00"
+    "id:cm:2113623|27.99": "2026-12-12T16:31:13+00:00",
+    "asin:B09RG4GGZX|24.53": "2026-12-12T16:51:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "volante thrustmaster formula wheel ferrari sf1000 edition pc/ps4/ps5 (replica 1:1, pantalla lcd 4,3\", carbono)": "2026-11-28T16:51:09+00:00",
-    "[ps4 / ps5] 4 avatares gratis de the last of us para tu perfil de playstation (codigo europa)": "2026-11-28T16:51:09+00:00",
-    "pc/steam] batman: arkham collection (global)": "2026-11-28T16:51:09+00:00",
     "oferta kingdom hearts collection 3 juegos": "2026-11-28T17:01:10+00:00",
     "lg qned evo mini led 55\" (55qned86b6b) 4k 144 hz por 525€": "2026-11-28T17:01:10+00:00",
     "panasonic reproductor blu-ray 3d full hd, dmp-bdt167ag reproduccion usb desde discos duros externos, audio hi-res, negro o plateado": "2026-11-28T17:21:13+00:00",
@@ -3806,7 +3801,8 @@
     "mafia the old country (ps5) - precio socio con envio urgente 24h [si no, 22'49€]": "2026-12-12T16:11:10+00:00",
     "smartwatch deportivo con gps garmin vivoactive 5 (pantalla amoled 1,2\", salud y fitness, 11 dias bateria)": "2026-12-12T16:11:10+00:00",
     "smartphone nubia z70s ultra global version , 12 gb+256 gb": "2026-12-12T16:21:11+00:00",
-    "ea sports fc 27 edicion estandar pc (epic games)": "2026-12-12T16:31:13+00:00"
+    "ea sports fc 27 edicion estandar pc (epic games)": "2026-12-12T16:31:13+00:00",
+    "2 pack mando inalambrico wireless bluetooth controlador con doble vibracion. compatible con pc": "2026-12-12T16:51:15+00:00"
   },
   "directo_hashes": {
     "a72109abba65e577": "2026-11-28T17:01:10+00:00",
