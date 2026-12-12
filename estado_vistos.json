@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0DWFL1WN9|94.75": "2026-11-28T18:31:10+00:00",
     "asin:B0CZ9S2NMJ|11.50": "2026-11-28T18:41:10+00:00",
     "asin:B07W7MJ46M|84.99": "2026-11-28T19:01:10+00:00",
     "id:cm:2095579|14.99": "2026-11-28T19:11:10+00:00",
@@ -1953,11 +1952,11 @@
     "id:cm:2111482|25.50": "2026-12-12T17:51:12+00:00",
     "asin:B0F2HLR2S8|19.99": "2026-12-12T17:51:12+00:00",
     "id:cm:2112105|699.00": "2026-12-12T17:51:12+00:00",
-    "id:cm:2113246|262.65": "2026-12-12T18:01:12+00:00"
+    "id:cm:2113246|262.65": "2026-12-12T18:01:12+00:00",
+    "id:cm:2113457|1.40": "2026-12-12T18:31:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "songmics silla gaming, diseno ergonomico, capacidad de carga 150 kg reposapies, reposacabezas ajustable, cojin lumbar": "2026-11-28T18:31:10+00:00",
     "adidas men's pantalon corto squadra 25 tallas s,m y xl": "2026-11-28T18:41:10+00:00",
     "logitech g g502 x plus, raton inalambrico gaming - negro sensor de 44k, 13 controles, lightspeed, rgb, 130 h de bateria, usb-c": "2026-11-28T19:01:10+00:00",
     "warhammer 40.000: space marine 2 - pc (steam)": "2026-11-28T19:11:10+00:00",
@@ -3789,17 +3788,10 @@
     "auriculares diadema jbl tune 525bt (recogida en tienda gratuita)": "2026-12-12T17:51:12+00:00",
     "switch - terrifier the artcade game": "2026-12-12T17:51:12+00:00",
     "apple macbook neo (2026), 13\" liquid retina, chip a18 pro, cpu 6 nucleos + gpu 5 nucleos, 8gb ram, 256gb ssd, magic keyboard, rosa nube,": "2026-12-12T17:51:12+00:00",
-    "proyector portatil xgimi elfin flip plus full hd con google tv y sonido dolby": "2026-12-12T18:01:12+00:00"
+    "proyector portatil xgimi elfin flip plus full hd con google tv y sonido dolby": "2026-12-12T18:01:12+00:00",
+    "toki, syberia, los pitufos": "2026-12-12T18:31:12+00:00"
   },
   "directo_hashes": {
-    "4758e03fbe8e331d": "2026-11-28T18:31:10+00:00",
-    "3e0cc03556cc9766": "2026-11-28T18:31:10+00:00",
-    "b67dd767d5d8dfa6": "2026-11-28T18:31:10+00:00",
-    "7e3e78b98e7a1477": "2026-11-28T18:31:10+00:00",
-    "fe2946a3586afb82": "2026-11-28T18:31:10+00:00",
-    "eed1287f6fced0d7": "2026-11-28T18:31:10+00:00",
-    "f816bd0620471308": "2026-11-28T18:31:10+00:00",
-    "eb815d8c0c97af88": "2026-11-28T18:31:10+00:00",
     "abe86920d99d7648": "2026-11-28T18:51:10+00:00",
     "4cdbfd67bdee422b": "2026-11-28T18:51:10+00:00",
     "8e64c60ff201fa97": "2026-11-28T19:01:10+00:00",
@@ -4652,6 +4644,7 @@
     "74d994939e30e495": "2026-12-12T13:31:14+00:00",
     "ee1069a54efb018c": "2026-12-12T13:31:14+00:00",
     "09f7ea8c501f7811": "2026-12-12T15:31:12+00:00",
-    "925a22d5d1a428c7": "2026-12-12T17:51:12+00:00"
+    "925a22d5d1a428c7": "2026-12-12T17:51:12+00:00",
+    "3e0cc03556cc9766": "2026-12-12T18:31:12+00:00"
   }
 }
