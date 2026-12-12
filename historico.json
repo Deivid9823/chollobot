@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0GVT5HYB3": {
-    "min_price": 439.0,
-    "ts": "2026-11-28T11:31:10+00:00",
-    "title": "TCL 85C7L 85 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits"
-  },
   "asin:B09PX9L44B": {
     "min_price": 50.9,
     "ts": "2026-11-28T11:51:09+00:00",
@@ -4318,5 +4313,10 @@
     "min_price": 254.15,
     "ts": "2026-12-12T10:41:13+00:00",
     "title": "Tocadiscos inalámbrico Bluetooth Sony PS-LX5BT (con cupón descuento) en Amazon"
+  },
+  "asin:B09WNFVB87": {
+    "min_price": 12.63,
+    "ts": "2026-12-12T11:31:11+00:00",
+    "title": "Amazon Basics Soporte Ergonómico Ventilado para Laptop, Ajustable en 7 Niveles, Malla de Acero para "
   }
 }
