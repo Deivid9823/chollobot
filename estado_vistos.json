@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0DFWV4DGK|24.99": "2026-11-28T07:11:09+00:00",
-    "asin:B0874W4WR5|17.95": "2026-11-28T07:11:09+00:00",
     "ali:3256810206679094|34.63": "2026-11-28T07:21:10+00:00",
     "id:cm:2092420|130.99": "2026-11-28T07:21:10+00:00",
     "id:cm:2094573|246.00": "2026-11-28T07:21:10+00:00",
@@ -1979,12 +1977,12 @@
     "id:cm:2094147|35.99": "2026-12-12T04:21:14+00:00",
     "asin:B008C1BSZ0|64.89": "2026-12-12T06:01:17+00:00",
     "asin:B0G2S7CR1G|5.96": "2026-12-12T06:41:15+00:00",
-    "id:cm:2112822|10.99": "2026-12-12T07:01:12+00:00"
+    "id:cm:2112822|10.99": "2026-12-12T07:01:12+00:00",
+    "id:cm:2112862|na": "2026-12-12T07:11:13+00:00",
+    "asin:B0HD156QVL|249.00": "2026-12-12T07:11:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "cargador magnetico plegable belkin boostcharge qi2 15w iphone + airpods (magsafe, iphone 17/air, pixelsnap, base firme)": "2026-11-28T07:11:09+00:00",
-    "under armour armour heatgear - pantalones cortos de compresion": "2026-11-28T07:11:09+00:00",
     "chollazo compresor portatil mijia inflador neumaticos": "2026-11-28T08:21:10+00:00",
     "samsung galaxy buds4 pro, auriculares bluetooth, audio hi-fi, cancelacion de ruido adaptativa": "2026-11-28T07:21:10+00:00",
     "nothing phone (3a) pro (246,77€ con paypal -20€ / ~251€ con relleno y cupon -68€ - envio desde espana)": "2026-11-28T07:21:10+00:00",
@@ -3841,16 +3839,11 @@
     "razer basilisk v3 x hyperspeed blanco, raton inalambrico 18.000 ppp": "2026-12-12T04:21:14+00:00",
     "gxtrust tytan 2.1, altavoces gaming con subwoofer de madera y 120 w": "2026-12-12T06:01:17+00:00",
     "soporte portatil plegable. laptop stand. 7 angulos. elevador portatil. refrigeracion": "2026-12-12T06:41:15+00:00",
-    "megarecopilatorio de mas de 80 juegos fisicos de ps5 rebajados: spider-man 2, tekken 8, nioh 3, yakuza y mas (hasta -87 %)": "2026-12-12T07:01:12+00:00"
+    "megarecopilatorio de mas de 80 juegos fisicos de ps5 rebajados: spider-man 2, tekken 8, nioh 3, yakuza y mas (hasta -87 %)": "2026-12-12T07:01:12+00:00",
+    "recopilacion poc en prive by zalando: cascos, gafas, protecciones y ropa de ciclismo y esqui (hasta -76 %)": "2026-12-12T07:11:13+00:00",
+    "panasonic sc-pmx110 microcadena premium, sonido estereo 180w reproductor cd, radio dab+, fm e internet, bluetooth, spotify connect, usb": "2026-12-12T07:11:13+00:00"
   },
   "directo_hashes": {
-    "c2e1384934512954": "2026-11-28T07:11:09+00:00",
-    "13281e3f27a2cf25": "2026-11-28T07:11:09+00:00",
-    "6cda05c224837149": "2026-11-28T07:11:09+00:00",
-    "6a393ce4f8e74d8b": "2026-11-28T07:11:09+00:00",
-    "f5551ef91b61705f": "2026-11-28T07:11:09+00:00",
-    "63f9a504e1bbf10f": "2026-11-28T07:11:09+00:00",
-    "f7cb830e2b778705": "2026-11-28T07:11:09+00:00",
     "655f81260919771e": "2026-11-28T07:31:08+00:00",
     "f400b27e9ed89ac5": "2026-11-28T07:31:08+00:00",
     "5391f7d628a4eb36": "2026-11-28T07:31:08+00:00",

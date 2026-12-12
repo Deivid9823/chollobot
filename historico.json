@@ -39,16 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0DFWV4DGK": {
-    "min_price": 24.99,
-    "ts": "2026-11-28T07:11:09+00:00",
-    "title": "Cargador magnético plegable Belkin BoostCharge Qi2 15W iphone + airpods (MagSafe, iPhone 17/Air, Pix"
-  },
-  "asin:B0874W4WR5": {
-    "min_price": 17.95,
-    "ts": "2026-11-28T07:11:09+00:00",
-    "title": "Under Armour Armour Heatgear - Pantalones Cortos de Compresión"
-  },
   "ali:3256810206679094": {
     "min_price": 34.63,
     "ts": "2026-11-28T07:21:10+00:00",
@@ -4348,5 +4338,10 @@
     "min_price": 5.96,
     "ts": "2026-12-12T06:41:15+00:00",
     "title": "Soporte Portátil Plegable. Laptop Stand. 7 Ángulos. Elevador Portátil. Refrigeración"
+  },
+  "asin:B0HD156QVL": {
+    "min_price": 249.0,
+    "ts": "2026-12-12T07:11:13+00:00",
+    "title": "Panasonic SC-PMX110 Microcadena Premium, Sonido Estéreo 180W Reproductor CD, Radio DAB+, FM e Intern"
   }
 }
