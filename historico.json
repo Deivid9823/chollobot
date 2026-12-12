@@ -39,21 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0FCYGQS7X": {
-    "min_price": 47.41,
-    "ts": "2026-11-28T14:41:08+00:00",
-    "title": "Trails in the Sky 1st Chapter PS5"
-  },
-  "asin:B0GFGMRZHP": {
-    "min_price": 29.9,
-    "ts": "2026-11-28T14:41:08+00:00",
-    "title": "TOMMY JEANS TJM"
-  },
-  "asin:B0DVGWCGD4": {
-    "min_price": 9.5,
-    "ts": "2026-11-28T14:41:08+00:00",
-    "title": "ASUS USB-BT540 - Adaptador Bluetooth 5.4, hasta 7 Dispositivos, Ultracompacto, EDR y BLE, LE Audio, "
-  },
   "asin:B0G2CQ91KS": {
     "min_price": 26.24,
     "ts": "2026-11-28T14:51:12+00:00",
@@ -4308,5 +4293,10 @@
     "min_price": 30.9,
     "ts": "2026-12-12T14:11:12+00:00",
     "title": "Marvel Cosmic Invasion para Nintendo Switch 2"
+  },
+  "asin:B0HDYCLT2Y": {
+    "min_price": 179.89,
+    "ts": "2026-12-12T14:41:23+00:00",
+    "title": "DRON FPV MINI 4K"
   }
 }

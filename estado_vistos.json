@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0FCYGQS7X|47.41": "2026-11-28T14:41:08+00:00",
-    "asin:B0GFGMRZHP|29.90": "2026-11-28T14:41:08+00:00",
-    "asin:B0DVGWCGD4|9.50": "2026-11-28T14:41:08+00:00",
-    "id:cm:2095174|291.60": "2026-11-28T14:41:08+00:00",
     "asin:B0G2CQ91KS|26.24": "2026-11-28T14:51:12+00:00",
     "asin:B0FL2GS1CT|18.99": "2026-11-28T15:01:09+00:00",
     "id:cm:2048335|379.95": "2026-11-28T15:01:09+00:00",
@@ -1976,14 +1972,11 @@
     "id:cm:2113365|391.44": "2026-12-12T13:51:11+00:00",
     "asin:B0FBRW761D|64.99": "2026-12-12T14:01:11+00:00",
     "asin:B0G1ZBQGYF|30.90": "2026-12-12T14:11:12+00:00",
-    "asin:B0BYP2QT3X|679.20": "2026-12-12T14:31:15+00:00"
+    "asin:B0BYP2QT3X|679.20": "2026-12-12T14:31:15+00:00",
+    "asin:B0HDYCLT2Y|179.89": "2026-12-12T14:41:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "trails in the sky 1st chapter ps5": "2026-11-28T14:41:08+00:00",
-    "tommy jeans tjm": "2026-11-28T14:41:08+00:00",
-    "asus usb-bt540 - adaptador bluetooth 5.4, hasta 7 dispositivos, ultracompacto, edr y ble, le audio, compatible con windows 11/10/8.1 y linux": "2026-11-28T14:41:08+00:00",
-    "sony wh-1000xm6 con cancelacion de ruido (azul, hi-res, 30h autonomia)": "2026-11-28T14:41:08+00:00",
     "the rogue prince of persia - immortal edition - ps5": "2026-11-28T14:51:12+00:00",
     "survival kids - switch 2": "2026-11-28T15:01:09+00:00",
     "monitor lg ultragear 27gx704a 27\" qhd (2560x1440) 240hz oled 0,03ms freesync g-sync hdr true black 400 |": "2026-11-28T15:01:09+00:00",
@@ -3834,12 +3827,10 @@
     "under armour jet '23 - zapatillas de baloncesto": "2026-12-12T13:51:11+00:00",
     "oppo pad 5 pro - 8gb/256gb, 13.2\" uhd 3.4k 144hz, snapdragon 8 elite gen 5, dolby atmos, 13380mah, 67w | estudiantes | 489€ para el resto": "2026-12-12T13:51:11+00:00",
     "tirado de precio calefactor dreo": "2026-12-12T14:01:11+00:00",
-    "marvel cosmic invasion para nintendo switch 2": "2026-12-12T14:11:12+00:00"
+    "marvel cosmic invasion para nintendo switch 2": "2026-12-12T14:11:12+00:00",
+    "dron fpv mini 4k": "2026-12-12T14:41:23+00:00"
   },
   "directo_hashes": {
-    "212960b1709599ad": "2026-11-28T14:41:08+00:00",
-    "cf82ed8fe8f44042": "2026-11-28T14:41:08+00:00",
-    "15e6bd40b56124d6": "2026-11-28T14:41:08+00:00",
     "56deac13cc753111": "2026-11-28T14:51:12+00:00",
     "03133b8f5aeddb44": "2026-11-28T14:51:12+00:00",
     "da46b7af239e8b1a": "2026-11-28T15:11:11+00:00",
