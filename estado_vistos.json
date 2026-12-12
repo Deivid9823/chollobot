@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CSDXFB8L|45.00": "2026-11-28T14:01:10+00:00",
-    "id:cm:2095162|167.07": "2026-11-28T14:01:10+00:00",
     "id:cm:2095170|799.00": "2026-11-28T14:11:08+00:00",
     "id:cm:2095144|299.36": "2026-11-28T14:21:11+00:00",
     "id:cm:2095203|na": "2026-11-28T14:31:12+00:00",
@@ -1978,12 +1976,11 @@
     "id:cm:2113403|23.90": "2026-12-12T13:21:13+00:00",
     "id:cm:2091589|44.76": "2026-12-12T13:31:14+00:00",
     "id:cm:2111589|23.90": "2026-12-12T13:51:11+00:00",
-    "id:cm:2113365|391.44": "2026-12-12T13:51:11+00:00"
+    "id:cm:2113365|391.44": "2026-12-12T13:51:11+00:00",
+    "asin:B0FBRW761D|64.99": "2026-12-12T14:01:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "la-mulana 1 & 2 nintendo switch (fisico)": "2026-11-28T14:01:10+00:00",
-    "gafas inteligentes meta adventurer (negro clasico / lentes transparentes, camara 12 mp, video 3k)": "2026-11-28T14:01:10+00:00",
     "iphone air 256 gb dorado - azul - negro": "2026-11-28T14:11:08+00:00",
     "mini pc amd ryzen 5 7640hs ddr5 12gb 512gb ssd windows 11": "2026-11-28T14:21:11+00:00",
     "recopilacion mejores monitores por blackfriday (amazon, mediamarkt, aliexpress)": "2026-11-28T14:31:12+00:00",
@@ -3839,11 +3836,10 @@
     "naiad ps5 fisico": "2026-12-12T13:21:13+00:00",
     "kingroon secador de filamentos kr02 caja de secado 2kg pla petg abs": "2026-12-12T13:31:14+00:00",
     "under armour jet '23 - zapatillas de baloncesto": "2026-12-12T13:51:11+00:00",
-    "oppo pad 5 pro - 8gb/256gb, 13.2\" uhd 3.4k 144hz, snapdragon 8 elite gen 5, dolby atmos, 13380mah, 67w | estudiantes | 489€ para el resto": "2026-12-12T13:51:11+00:00"
+    "oppo pad 5 pro - 8gb/256gb, 13.2\" uhd 3.4k 144hz, snapdragon 8 elite gen 5, dolby atmos, 13380mah, 67w | estudiantes | 489€ para el resto": "2026-12-12T13:51:11+00:00",
+    "tirado de precio calefactor dreo": "2026-12-12T14:01:11+00:00"
   },
   "directo_hashes": {
-    "bf8f298abb4af436": "2026-11-28T14:01:10+00:00",
-    "d5685c65387ba13d": "2026-11-28T14:01:10+00:00",
     "61266033c9d3e18e": "2026-11-28T14:21:11+00:00",
     "a3020c73600202eb": "2026-11-28T14:21:11+00:00",
     "95b008ccb444a933": "2026-11-28T14:21:11+00:00",
