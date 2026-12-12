@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0FJSHTKJN|36.36": "2026-11-28T12:11:08+00:00",
-    "asin:B0GY8WKHTP|25.49": "2026-11-28T12:11:08+00:00",
-    "asin:B07GY2MF6J|96.44": "2026-11-28T12:11:08+00:00",
     "id:cm:2086549|36.00": "2026-11-28T12:21:09+00:00",
     "id:cm:2095039|0.00": "2026-11-28T12:21:09+00:00",
     "id:cm:2095027|93.79": "2026-11-28T12:51:14+00:00",
@@ -1978,13 +1975,12 @@
     "asin:B0D8BZDPXB|109.95": "2026-12-12T11:51:08+00:00",
     "asin:B0GGXQFT7Q|42.73": "2026-12-12T12:01:13+00:00",
     "asin:B0B5FCK2KN|899.00": "2026-12-12T12:01:13+00:00",
-    "id:tg:chollosconaura/1067|29.99": "2026-12-12T12:01:13+00:00"
+    "id:tg:chollosconaura/1067|29.99": "2026-12-12T12:01:13+00:00",
+    "id:cm:2113309|53.00": "2026-12-12T12:11:09+00:00",
+    "id:cm:2113302|12.50": "2026-12-12T12:11:09+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "frostpunk 2 - icebreaker edition - ps5": "2026-11-28T12:11:08+00:00",
-    "dementium the ward ps5": "2026-11-28T12:11:08+00:00",
-    "worx mesa de trabajo plegable pegasus wx051 con 2 sargentos automaticos y 4 topes de sujecion. portatil y ligera": "2026-11-28T12:11:08+00:00",
     "reebok engine a 26 + se zapatillas baloncesto unisex": "2026-11-28T12:21:09+00:00",
     "tradingview cyber monday: hasta -80% en suscripciones anuales + 1 mes gratis (13 meses)": "2026-11-28T12:21:09+00:00",
     "lego super mario - mario y kart estandar, juguete de construccion +18 anos - 72037 con cupon": "2026-11-28T12:51:14+00:00",
@@ -3839,7 +3835,9 @@
     "bose quietcomfort earbuds true wireless": "2026-12-12T11:51:08+00:00",
     "baseus enerfill fc41 25.000 mah 145w, 2 cables usb-c integrados y pantalla digital (gris oscuro)": "2026-12-12T12:01:13+00:00",
     "chollazo nikon z30": "2026-12-12T12:01:13+00:00",
-    "anunciado: −63 %. ¿chollo? no.": "2026-12-12T12:01:13+00:00"
+    "anunciado: −63 %. ¿chollo? no.": "2026-12-12T12:01:13+00:00",
+    "ritual para parejas: masaje en pareja con tratamiento facial opcional.serenitee boutique spa, barcelona": "2026-12-12T12:11:09+00:00",
+    "experiencia navidena:paseo en velero de madera barcelona con bebida o musica del 12 de diciembre al 6 de enero": "2026-12-12T12:11:09+00:00"
   },
   "directo_hashes": {
     "68c35d51e1c573ca": "2026-11-28T12:21:09+00:00",
