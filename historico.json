@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0C844QDC8": {
-    "min_price": 47.34,
-    "ts": "2026-11-28T10:31:09+00:00",
-    "title": "JBL Tune 770NC"
-  },
   "asin:B0D7RB6WXW": {
     "min_price": 22.49,
     "ts": "2026-11-28T11:01:11+00:00",
@@ -4318,5 +4313,10 @@
     "min_price": 12.2,
     "ts": "2026-12-12T09:51:10+00:00",
     "title": "Videojuego físico Tomb Raider: Definitive Edition - PS4 (Incluye todos los DLC, doblaje en español)"
+  },
+  "asin:B0DJ3TP31C": {
+    "min_price": 31.14,
+    "ts": "2026-12-12T10:31:11+00:00",
+    "title": "Zapatillas Skechers Hotshot Pyke hombre (plantilla Memory Foam, tallas 41 a 46) | Envío y Devolución"
   }
 }

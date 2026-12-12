@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0C844QDC8|47.34": "2026-11-28T10:31:09+00:00",
-    "id:cm:2094877|27.90": "2026-11-28T10:31:09+00:00",
     "id:cm:2094851|na": "2026-11-28T10:51:08+00:00",
     "asin:B0D7RB6WXW|22.49": "2026-11-28T11:01:11+00:00",
     "id:cm:2094916|264.00": "2026-11-28T11:01:11+00:00",
@@ -1977,12 +1975,12 @@
     "asin:B00H8L15OE|12.20": "2026-12-12T09:51:10+00:00",
     "id:cm:2110838|23.00": "2026-12-12T09:51:10+00:00",
     "id:cm:2113021|22.95": "2026-12-12T10:11:12+00:00",
-    "id:cm:2113177|9.99": "2026-12-12T10:21:08+00:00"
+    "id:cm:2113177|9.99": "2026-12-12T10:21:08+00:00",
+    "id:cm:2112595|54.89": "2026-12-12T10:31:11+00:00",
+    "asin:B0DJ3TP31C|31.14": "2026-12-12T10:31:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "jbl tune 770nc": "2026-11-28T10:31:09+00:00",
-    "adidas pantalon de punto workout essentials all-set 3 bandas": "2026-11-28T10:31:09+00:00",
     "mega recopilacion productos reacondicionados amazon": "2026-11-28T10:51:08+00:00",
     "vaqueros hombre slim fit jack & jones jjiglenn jjfox am 489 50sps (varias tallas)": "2026-11-28T11:01:11+00:00",
     "dji osmo 360 8k por 284,95€ en aliexpress (264,95€ con paypal -20€ / ~267€ con relleno y cupon -68€": "2026-11-28T11:01:11+00:00",
@@ -3837,29 +3835,11 @@
     "videojuego fisico tomb raider: definitive edition - ps4 (incluye todos los dlc, doblaje en espanol)": "2026-12-12T09:51:10+00:00",
     "almeria, aguadulce. hotel 4* frente al mar desde 23€pp. fechas hasta junio": "2026-12-12T09:51:10+00:00",
     "final fantasy vii rebirth - gkc switch 2": "2026-12-12T10:11:12+00:00",
-    "resident evil 4 -75% en steam [hasta el 17 dic.]": "2026-12-12T10:21:08+00:00"
+    "resident evil 4 -75% en steam [hasta el 17 dic.]": "2026-12-12T10:21:08+00:00",
+    "torre pc caja midi tower darkflash ds900g negra (vidrio templado, atx/micro-atx/itx, gpu 425mm, liquida)": "2026-12-12T10:31:11+00:00",
+    "zapatillas skechers hotshot pyke hombre (plantilla memory foam, tallas 41 a 46) | envio y devolucion gratis con amazon prime": "2026-12-12T10:31:11+00:00"
   },
   "directo_hashes": {
-    "19c8dcc83d46a813": "2026-11-28T10:21:10+00:00",
-    "a7a5090834063feb": "2026-11-28T10:21:10+00:00",
-    "76b455e3a6bef7ca": "2026-11-28T10:21:10+00:00",
-    "878fa824e8b5c7f9": "2026-11-28T10:31:09+00:00",
-    "d148c630163d3dc1": "2026-11-28T10:31:09+00:00",
-    "b8fa624f9ce5dc55": "2026-11-28T10:31:09+00:00",
-    "29de950813fa246e": "2026-11-28T10:31:09+00:00",
-    "a18c11fa06c276ae": "2026-11-28T10:31:09+00:00",
-    "eb62d92925ec1091": "2026-11-28T10:31:09+00:00",
-    "7fe30300d8534989": "2026-11-28T10:31:09+00:00",
-    "b661902d49b6f9dd": "2026-11-28T10:31:09+00:00",
-    "0ae48c3168031d88": "2026-11-28T10:31:09+00:00",
-    "108b23bb3008ff6d": "2026-11-28T10:31:09+00:00",
-    "6a1e22041871ab4f": "2026-11-28T10:31:09+00:00",
-    "6d7a1d046d03b386": "2026-11-28T10:31:09+00:00",
-    "6360d25c00ed0b8c": "2026-11-28T10:31:09+00:00",
-    "caf1a33004e227b2": "2026-11-28T10:31:09+00:00",
-    "e6f86c6fdf988608": "2026-11-28T10:31:09+00:00",
-    "11d087bb777135a3": "2026-11-28T10:31:09+00:00",
-    "ab5612d3ca484470": "2026-11-28T10:31:09+00:00",
     "34941f05ea76bf31": "2026-11-28T10:41:09+00:00",
     "22844f838c101c91": "2026-11-28T10:41:09+00:00",
     "ee466898eb67981f": "2026-11-28T10:41:09+00:00",
