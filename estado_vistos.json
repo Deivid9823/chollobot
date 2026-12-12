@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0F5FDR8P5|329.99": "2026-11-28T21:41:10+00:00",
-    "id:cm:2095394|22.90": "2026-11-28T21:41:10+00:00",
-    "asin:B08YFJR71D|70.99": "2026-11-28T21:41:10+00:00",
     "id:cm:2095688|65.00": "2026-11-28T21:51:08+00:00",
     "id:tg:chollos100x100/901|109.95": "2026-11-28T22:11:15+00:00",
     "id:cm:2095563|3.99": "2026-11-28T22:21:10+00:00",
@@ -1950,13 +1947,11 @@
     "id:tg:chollos100x100/1395|89.99": "2026-12-12T21:11:13+00:00",
     "ali:1005010392187258|321.45": "2026-12-12T21:21:10+00:00",
     "id:tg:cholloschina/195418|28.30": "2026-12-12T21:21:10+00:00",
-    "asin:B0G44PTJBX|7.99": "2026-12-12T21:31:22+00:00"
+    "asin:B0G44PTJBX|7.99": "2026-12-12T21:31:22+00:00",
+    "id:cm:2113802|32.00": "2026-12-12T21:41:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "tablet amazon kids": "2026-11-28T21:41:10+00:00",
-    "nintendo switch rayman 30th anniversary edition": "2026-11-28T21:41:10+00:00",
-    "kodak step impresora de fotos instantanea para smartphone - mini portatil inalambrica en color - fotos adhesivas zink 2x3": "2026-11-28T21:41:10+00:00",
     "¡obidos vila natal ¡navidad relax, de lujo y medieval en portugal! hotel 5* con desayuno y spa diario+entradas | obidos (dic)": "2026-11-28T21:51:08+00:00",
     "oferton jeans g-star": "2026-11-28T22:11:15+00:00",
     "control ultimate edition, red dead redemption 2, mortal kombat 1, limbo & inside, cyberpunk, batman, return to monkey island": "2026-11-28T22:21:10+00:00",
@@ -3783,7 +3778,8 @@
     "chollazo echo dot": "2026-12-12T21:11:13+00:00",
     "a preciazo redmi note 14 pro plus 5g": "2026-12-12T21:21:10+00:00",
     "[chollazo] barbacoa de carbon portatil plegable por 28,3€": "2026-12-12T21:21:10+00:00",
-    "powerowl paquete de 8 pilas recargables aa, 2800 mah de alta capacidad, nimh doble a para dispositivos domesticos y de oficina": "2026-12-12T21:31:22+00:00"
+    "powerowl paquete de 8 pilas recargables aa, 2800 mah de alta capacidad, nimh doble a para dispositivos domesticos y de oficina": "2026-12-12T21:31:22+00:00",
+    "san sebastian: bahia, pintxos y ¡a disfrutar! hotel 3*+desayuno (desde 32€/pers en dic y 34€ en ene-feb)": "2026-12-12T21:41:11+00:00"
   },
   "directo_hashes": {
     "158b1beec43c826e": "2026-11-28T21:51:08+00:00",
