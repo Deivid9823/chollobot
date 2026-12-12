@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0H8783V2J": {
-    "min_price": 149.99,
-    "ts": "2026-11-28T13:01:10+00:00",
-    "title": "DRON 1080P REBAJADO"
-  },
   "asin:B0F44JX8LV": {
     "min_price": 23.99,
     "ts": "2026-11-28T13:31:09+00:00",
@@ -4308,5 +4303,15 @@
     "min_price": 899.0,
     "ts": "2026-12-12T12:01:13+00:00",
     "title": "CHOLLAZO NIKON Z30"
+  },
+  "asin:B0HT9XR4Z3": {
+    "min_price": 129.99,
+    "ts": "2026-12-12T13:01:16+00:00",
+    "title": "CONDUCCIÓN ÓSEA INALÁMBRICA"
+  },
+  "asin:B0F5GRCTLT": {
+    "min_price": 109.99,
+    "ts": "2026-12-12T13:01:16+00:00",
+    "title": "A PRECIAZO AURICULARES STEELSERIES NOVA 3P"
   }
 }
