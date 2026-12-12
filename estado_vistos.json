@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B08WKFBWH4|64.00": "2026-11-28T08:31:08+00:00",
     "asin:B0D2R6KX34|22.00": "2026-11-28T08:41:22+00:00",
     "asin:B085GZDQJ6|22.49": "2026-11-28T08:51:08+00:00",
     "asin:B01NCLG45T|14.42": "2026-11-28T09:01:07+00:00",
@@ -1976,11 +1975,13 @@
     "asin:B0F9FJQG5R|44.00": "2026-12-12T07:51:14+00:00",
     "id:cm:2112952|na": "2026-12-12T08:01:11+00:00",
     "id:cm:2112942|36.95": "2026-12-12T08:01:11+00:00",
-    "asin:B0F8N38ZLZ|28.99": "2026-12-12T08:11:09+00:00"
+    "asin:B0F8N38ZLZ|28.99": "2026-12-12T08:11:09+00:00",
+    "id:cm:2112988|22.90": "2026-12-12T08:31:09+00:00",
+    "asin:B0HDS83V2C|35.99": "2026-12-12T08:31:09+00:00",
+    "ali:1005012775991543|416.67": "2026-12-12T08:31:09+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "paco rabanne invictus victory edp, 100 ml (60€ con mas suscripciones activas)": "2026-11-28T08:31:08+00:00",
     "puma pantalones de chandal essentials no. 1 logo hombre": "2026-11-28T08:41:22+00:00",
     "jack & jones pantalones chinos 2-pack": "2026-11-28T08:51:08+00:00",
     "8bitdo - wireless usb adaptador 2 for switch oled, windows pc, mac and raspberry pi, ps5, ps4, switch pro controller": "2026-11-28T09:01:07+00:00",
@@ -3836,12 +3837,12 @@
     "pack 2x amazon echo spot (ultima generacion, devolviendo el enchufe)": "2026-12-12T07:51:14+00:00",
     "recopilacion ideas regalo en prive by zalando: ropa interior y pijamas dkny, jack & jones, cr7 y lascana (hasta -76 %)": "2026-12-12T08:01:11+00:00",
     "auriculares inalambricos con sonido hifi, 50 db cancelacion activa de ruido hibrida, 6 microfonos hd y efecto audio espacial, 2025": "2026-12-12T08:01:11+00:00",
-    "mueble para tv con luces led, 108 × 30 × 57 cm, mesa de television con 3 cajones, 3 compartimentos": "2026-12-12T08:11:09+00:00"
+    "mueble para tv con luces led, 108 × 30 × 57 cm, mesa de television con 3 cajones, 3 compartimentos": "2026-12-12T08:11:09+00:00",
+    "recopilacion timberland en prive by zalando: chaquetas, sudaderas, pantalones y camisas (hasta -80 %)": "2026-12-12T08:31:09+00:00",
+    "altavoz bluetooth led": "2026-12-12T08:31:09+00:00",
+    "chollazo insta360 go ultra mini camara": "2026-12-12T08:31:09+00:00"
   },
   "directo_hashes": {
-    "a6a53357ac838e40": "2026-11-28T08:31:08+00:00",
-    "ce75a3c8b0cadd44": "2026-11-28T08:31:08+00:00",
-    "2357e2491df6ed88": "2026-11-28T08:31:08+00:00",
     "a45a7fc8e3852ac8": "2026-11-28T08:41:22+00:00",
     "4098dfb678ae21ea": "2026-11-28T09:01:07+00:00",
     "d93b7bfc0d07245a": "2026-11-28T09:01:07+00:00",
@@ -4898,6 +4899,7 @@
     "cf5ca534ed307ef5": "2026-12-12T04:21:14+00:00",
     "42051b8ce01401e2": "2026-12-12T05:31:13+00:00",
     "24c250273b044d5e": "2026-12-12T06:51:13+00:00",
-    "32cafafcf3b30872": "2026-12-12T07:41:14+00:00"
+    "32cafafcf3b30872": "2026-12-12T07:41:14+00:00",
+    "a6a53357ac838e40": "2026-12-12T08:31:09+00:00"
   }
 }

@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B08WKFBWH4": {
-    "min_price": 64.0,
-    "ts": "2026-11-28T08:31:08+00:00",
-    "title": "Paco Rabanne Invictus Victory EDP, 100 ml (60€ con más suscripciones activas)"
-  },
   "asin:B0D2R6KX34": {
     "min_price": 22.0,
     "ts": "2026-11-28T08:41:22+00:00",
@@ -4338,5 +4333,15 @@
     "min_price": 28.99,
     "ts": "2026-12-12T08:11:09+00:00",
     "title": "Mueble para TV con luces LED, 108 × 30 × 57 cm, mesa de televisión con 3 cajones, 3 compartimentos"
+  },
+  "asin:B0HDS83V2C": {
+    "min_price": 35.99,
+    "ts": "2026-12-12T08:31:09+00:00",
+    "title": "ALTAVOZ BLUETOOTH LED"
+  },
+  "ali:1005012775991543": {
+    "min_price": 416.67,
+    "ts": "2026-12-12T08:31:09+00:00",
+    "title": "CHOLLAZO INSTA360 GO ULTRA MINI CÁMARA"
   }
 }
