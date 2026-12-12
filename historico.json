@@ -39,11 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0DJFJFFKG": {
-    "min_price": 9.99,
-    "ts": "2026-11-28T07:41:11+00:00",
-    "title": "Belkin - Batería Externa Boost Charge, 10000 mAh con Cable USB-C - Azul"
-  },
   "asin:B0HHXH8XR2": {
     "min_price": 99.99,
     "ts": "2026-11-28T08:11:11+00:00",
@@ -4333,5 +4328,15 @@
     "min_price": 249.0,
     "ts": "2026-12-12T07:11:13+00:00",
     "title": "Panasonic SC-PMX110 Microcadena Premium, Sonido Estéreo 180W Reproductor CD, Radio DAB+, FM e Intern"
+  },
+  "asin:B0FM82MTYR": {
+    "min_price": 151.37,
+    "ts": "2026-12-12T07:41:14+00:00",
+    "title": "Baseus Security S1 Lite [4-CAM] Camara Vigilancia WiFi Exterior Solar IP67"
+  },
+  "asin:B0CN1PN7NK": {
+    "min_price": 60.95,
+    "ts": "2026-12-12T07:41:14+00:00",
+    "title": "Iconic Puzzles - Barcelona Camiseta, Producto Oficial, Puzzles de Madera 500 piezas"
   }
 }
