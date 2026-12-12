@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0DQVJT2LY|9.99": "2026-11-28T22:31:14+00:00",
     "id:cm:2094558|14.42": "2026-11-28T22:41:09+00:00",
     "asin:B0CVRTS362|399.00": "2026-11-28T22:51:08+00:00",
     "asin:B0GZ45D83C|42.99": "2026-11-28T23:01:09+00:00",
@@ -1949,11 +1948,11 @@
     "ali:3256810205872506|321.45": "2026-12-12T21:51:11+00:00",
     "asin:B0FSS7QRW4|220.15": "2026-12-12T22:11:13+00:00",
     "id:cm:2113929|14.99": "2026-12-12T22:11:13+00:00",
-    "id:cm:2107209|211.65": "2026-12-12T22:21:11+00:00"
+    "id:cm:2107209|211.65": "2026-12-12T22:21:11+00:00",
+    "asin:B0H4V6MKZ6|28.66": "2026-12-12T22:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "osram enchufe smart wifi con matter, compatible con alexa": "2026-11-28T22:31:14+00:00",
     "8bitdo adaptador usb inalambrico 2 para switch, pc, ps5/ps4": "2026-11-28T22:41:09+00:00",
     "tp-link archer ge800 - router gaming wifi 7, tribanda, puertos multigigabit": "2026-11-28T22:51:08+00:00",
     "star wars galactic racer - ps5": "2026-11-28T23:01:09+00:00",
@@ -3780,25 +3779,10 @@
     "san sebastian: bahia, pintxos y ¡a disfrutar! hotel 3*+desayuno (desde 32€/pers en dic y 34€ en ene-feb)": "2026-12-12T21:41:11+00:00",
     "xiaomi tv a pro 55, 55 pulgadas, 4k uhd qled, smart tv, google tv, control por voz, hdr10+, modo game boost 120hz.": "2026-12-12T22:11:13+00:00",
     "pack teclado y raton inalambricos philips spt6407 bluetooth multidispositivo en blanco y negro": "2026-12-12T22:11:13+00:00",
-    "sony wh-1000xm5 bluetooth auriculares de diadema cancelacion de ruido, 30 horas de bateria, microfono, para ios, android y pc - negro": "2026-12-12T22:21:11+00:00"
+    "sony wh-1000xm5 bluetooth auriculares de diadema cancelacion de ruido, 30 horas de bateria, microfono, para ios, android y pc - negro": "2026-12-12T22:21:11+00:00",
+    "sonoff s61s enchufe inteligente wifi matter, pack de 4 con control remoto, monitor de energia y coste electrico, compatible con alexa": "2026-12-12T22:31:22+00:00"
   },
   "directo_hashes": {
-    "a026bcdc0bfe8dcd": "2026-11-28T22:31:14+00:00",
-    "bd19a971d1e7f3c7": "2026-11-28T22:31:14+00:00",
-    "4bc30e4a9dbc5044": "2026-11-28T22:31:14+00:00",
-    "db3acc521cf74211": "2026-11-28T22:31:14+00:00",
-    "2b57178b679bb4e4": "2026-11-28T22:31:14+00:00",
-    "f4dc7c3aca47d927": "2026-11-28T22:31:14+00:00",
-    "ef3f892f1e383613": "2026-11-28T22:31:14+00:00",
-    "ed02032b8ee92ff4": "2026-11-28T22:31:14+00:00",
-    "c9975e7cc4b50376": "2026-11-28T22:31:14+00:00",
-    "bcb171355db065ab": "2026-11-28T22:31:14+00:00",
-    "b3ecee2dd0a97cf4": "2026-11-28T22:31:14+00:00",
-    "befa6e6ec0d19d82": "2026-11-28T22:31:14+00:00",
-    "cbada143b4f3f2b3": "2026-11-28T22:31:14+00:00",
-    "95118abbd0ce1e6a": "2026-11-28T22:31:14+00:00",
-    "ab5c1ace0ec4016e": "2026-11-28T22:31:14+00:00",
-    "7de17334e9410a25": "2026-11-28T22:31:14+00:00",
     "631ffa44ff3052fa": "2026-11-28T22:41:09+00:00",
     "48f45b50530d73aa": "2026-11-28T22:41:09+00:00",
     "583e1d7038e7f55c": "2026-11-28T22:41:09+00:00",
@@ -4584,6 +4568,9 @@
     "09f7ea8c501f7811": "2026-12-12T15:31:12+00:00",
     "925a22d5d1a428c7": "2026-12-12T17:51:12+00:00",
     "3e0cc03556cc9766": "2026-12-12T18:31:12+00:00",
-    "54a48804093e3367": "2026-12-12T19:41:11+00:00"
+    "54a48804093e3367": "2026-12-12T19:41:11+00:00",
+    "ef3f892f1e383613": "2026-12-12T22:31:22+00:00",
+    "db3acc521cf74211": "2026-12-12T22:31:22+00:00",
+    "4bc30e4a9dbc5044": "2026-12-12T22:31:22+00:00"
   }
 }

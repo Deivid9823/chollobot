@@ -39,11 +39,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B0DQVJT2LY": {
-    "min_price": 9.99,
-    "ts": "2026-11-28T22:31:14+00:00",
-    "title": "OSRAM enchufe smart WiFi con Matter, compatible con Alexa"
-  },
   "asin:B0CVRTS362": {
     "min_price": 399.0,
     "ts": "2026-11-28T22:51:08+00:00",
@@ -4208,5 +4203,10 @@
     "min_price": 321.45,
     "ts": "2026-12-12T21:51:11+00:00",
     "title": "A PRECIAZO REDMI NOTE 14 PRO PLUS 5G"
+  },
+  "asin:B0H4V6MKZ6": {
+    "min_price": 28.66,
+    "ts": "2026-12-12T22:31:22+00:00",
+    "title": "SONOFF S61s Enchufe Inteligente WiFi Matter, Pack de 4 con Control Remoto, Monitor de Energía y Cost"
   }
 }
