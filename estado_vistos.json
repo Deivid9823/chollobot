@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B01NCLG45T|14.42": "2026-11-28T09:01:07+00:00",
-    "asin:B092TNMFYB|12.74": "2026-11-28T09:01:07+00:00",
-    "id:cm:2092350|106.78": "2026-11-28T09:01:07+00:00",
     "id:cm:2093739|409.00": "2026-11-28T09:11:08+00:00",
     "asin:B085GZL5NW|22.49": "2026-11-28T09:11:08+00:00",
     "asin:B0HC41Y93C|36.70": "2026-11-28T09:41:09+00:00",
@@ -1978,13 +1975,11 @@
     "asin:B0HDS83V2C|35.99": "2026-12-12T08:31:09+00:00",
     "ali:1005012775991543|416.67": "2026-12-12T08:31:09+00:00",
     "ali:3256812589676791|416.67": "2026-12-12T08:41:10+00:00",
-    "asin:B0GQ5GLVMN|17.90": "2026-12-12T08:41:10+00:00"
+    "asin:B0GQ5GLVMN|17.90": "2026-12-12T08:41:10+00:00",
+    "id:cm:2112744|26.00": "2026-12-12T09:01:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "8bitdo - wireless usb adaptador 2 for switch oled, windows pc, mac and raspberry pi, ps5, ps4, switch pro controller": "2026-11-28T09:01:07+00:00",
-    "belkin bateria externa portatil de 10000mah con 1 puerto usb-c y 2 puertos usb-a": "2026-11-28T09:01:07+00:00",
-    "panel solar portatil chuban 200w 21v con cable 5 en 1 para estaciones de energia, autocaravanas y camping": "2026-11-28T09:01:07+00:00",
     "portatil ninkear a15 air 15,6\" amd ryzen 5 3500u windows 11 16 gb 512 gb ssd": "2026-11-28T09:11:08+00:00",
     "jack & jones chino pantalones 2-pack": "2026-11-28T09:11:08+00:00",
     "pack: alan wake 2 deluxe edition - ps5 + dead space ps5": "2026-11-28T09:41:09+00:00",
@@ -3839,14 +3834,10 @@
     "recopilacion timberland en prive by zalando: chaquetas, sudaderas, pantalones y camisas (hasta -80 %)": "2026-12-12T08:31:09+00:00",
     "altavoz bluetooth led": "2026-12-12T08:31:09+00:00",
     "chollazo insta360 go ultra mini camara": "2026-12-12T08:41:10+00:00",
-    "cartucho fisico evercade activision collection 2 (15 clasicos de los 80, manual a color, super pocket)": "2026-12-12T08:41:10+00:00"
+    "cartucho fisico evercade activision collection 2 (15 clasicos de los 80, manual a color, super pocket)": "2026-12-12T08:41:10+00:00",
+    "granada en hotel 3*+desayuno (hasta febrero)": "2026-12-12T09:01:11+00:00"
   },
   "directo_hashes": {
-    "4098dfb678ae21ea": "2026-11-28T09:01:07+00:00",
-    "d93b7bfc0d07245a": "2026-11-28T09:01:07+00:00",
-    "79d9488a2a17328e": "2026-11-28T09:01:07+00:00",
-    "ee09282a45957241": "2026-11-28T09:01:07+00:00",
-    "343f7a4033cb0046": "2026-11-28T09:01:07+00:00",
     "e3f8cf9bf012bc9f": "2026-11-28T09:11:08+00:00",
     "88c7795e953761aa": "2026-11-28T09:11:08+00:00",
     "07cb32a2dc8d4d8d": "2026-11-28T09:11:08+00:00",
