@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0HDQ2VYJT|104.00": "2026-11-28T17:21:13+00:00",
-    "asin:B0CRHWHLWW|48.90": "2026-11-28T17:21:13+00:00",
-    "asin:B0GBZFQG6Z|122.00": "2026-11-28T17:21:13+00:00",
-    "asin:B0FW9TTVQ4|12.95": "2026-11-28T17:21:13+00:00",
-    "asin:B0DPGL6ZBW|71.50": "2026-11-28T17:31:10+00:00",
-    "asin:B0BXB66FWW|99.99": "2026-11-28T17:31:10+00:00",
     "id:tg:chollos100x100/894|949.00": "2026-11-28T17:41:11+00:00",
     "id:tg:cholloterapia/228871|102.00": "2026-11-28T17:51:13+00:00",
     "asin:B0D9H9ZRBL|9.73": "2026-11-28T18:01:09+00:00",
@@ -1961,15 +1955,11 @@
     "asin:B09RG4GGZX|24.53": "2026-12-12T16:51:15+00:00",
     "id:cm:2113397|4.69": "2026-12-12T17:11:10+00:00",
     "asin:B0HBRFPTFB|89.00": "2026-12-12T17:21:11+00:00",
-    "id:tg:chollos100x100/1391|127.01": "2026-12-12T17:21:11+00:00"
+    "id:tg:chollos100x100/1391|127.01": "2026-12-12T17:21:11+00:00",
+    "id:cm:2110854|24.00": "2026-12-12T17:31:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "panasonic reproductor blu-ray 3d full hd, dmp-bdt167ag reproduccion usb desde discos duros externos, audio hi-res, negro o plateado": "2026-11-28T17:21:13+00:00",
-    "sandisk 256gb gameplay tarjeta microsd para dispositivos de juego moviles y consolas portatiles, hasta 190 mb/s": "2026-11-28T17:21:13+00:00",
-    "sony linkbuds clip auriculares open-ear bluetooth auriculares abiertos con clip, llamadas claras con ia": "2026-11-28T17:21:13+00:00",
-    "adidas balon de club del bayern de munich": "2026-11-28T17:21:13+00:00",
-    "sama q70 360mm refrig. liquida, lcd 2.8\", intel/amd, type-c, negro": "2026-11-28T17:31:10+00:00",
     "oferton portatil hp": "2026-11-28T17:41:11+00:00",
     "tablet tabwee 128gb": "2026-11-28T17:51:13+00:00",
     "ugreen 5 puertos switch ethernet gigabit conmutador rj45 10 100 1000mbps": "2026-11-28T18:01:09+00:00",
@@ -3804,18 +3794,10 @@
     "2 pack mando inalambrico wireless bluetooth controlador con doble vibracion. compatible con pc": "2026-12-12T16:51:15+00:00",
     "pc rematch: elite edition": "2026-12-12T17:11:10+00:00",
     "(−25 % bajo lo habitual)": "2026-12-12T17:21:11+00:00",
-    "chollazo ryzen 9600x": "2026-12-12T17:21:11+00:00"
+    "chollazo ryzen 9600x": "2026-12-12T17:21:11+00:00",
+    "algarve, monte gordo. hotel 4* + desayuno desde 24€ pp. diciembre y 25€ enero - febrero": "2026-12-12T17:31:10+00:00"
   },
   "directo_hashes": {
-    "63f5b37532a898e9": "2026-11-28T17:21:13+00:00",
-    "f29f26ca29b4c51c": "2026-11-28T17:21:13+00:00",
-    "c2f203fc9ae8169f": "2026-11-28T17:21:13+00:00",
-    "6eae56e7189973cf": "2026-11-28T17:21:13+00:00",
-    "775abdebf1264e96": "2026-11-28T17:31:10+00:00",
-    "64cf0a4c9a302d62": "2026-11-28T17:31:10+00:00",
-    "1443985913aa3ca0": "2026-11-28T17:31:10+00:00",
-    "b931f30e511bdcbd": "2026-11-28T17:31:10+00:00",
-    "bb8063798a6d5b7e": "2026-11-28T17:31:10+00:00",
     "b444ba13b7690417": "2026-11-28T17:41:11+00:00",
     "0b4702998a063ba6": "2026-11-28T17:41:11+00:00",
     "89bdf52c345c6104": "2026-11-28T17:41:11+00:00",
