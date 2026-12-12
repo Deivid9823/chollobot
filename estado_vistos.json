@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/889|74.99": "2026-11-28T15:51:11+00:00",
     "asin:B0G6K4FF2G|86.78": "2026-11-28T16:01:11+00:00",
     "id:cm:2095360|0.00": "2026-11-28T16:11:11+00:00",
     "asin:B0F192ZZRT|5.95": "2026-11-28T16:11:11+00:00",
@@ -1968,11 +1967,12 @@
     "id:cm:2077507|32.15": "2026-12-12T14:51:10+00:00",
     "asin:B0GTR8256K|20.90": "2026-12-12T15:01:10+00:00",
     "asin:B07X5DGGMQ|566.50": "2026-12-12T15:01:10+00:00",
-    "id:cm:2113528|na": "2026-12-12T15:21:09+00:00"
+    "id:cm:2113528|na": "2026-12-12T15:21:09+00:00",
+    "id:cm:2113562|na": "2026-12-12T15:51:15+00:00",
+    "id:tg:chollos100x100/1389|129.99": "2026-12-12T15:51:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "chollazo fire tv": "2026-11-28T15:51:11+00:00",
     "google pixel buds 2a - auriculares de boton inalambricos con cancelacion de ruido activa": "2026-11-28T16:01:11+00:00",
     "[ps4 / ps5] 2 coches gratis con disenos exclusivos para gran turismo 7 (porsche 911 gt3 r y red bull x2019)": "2026-11-28T16:11:11+00:00",
     "funda protectora dura gxtrust para nintendo switch 2 azul (estuche rigido, 4 joy-cons y 12 cartuchos de juego)": "2026-11-28T16:11:11+00:00",
@@ -3818,11 +3818,11 @@
     "videojuego mouse: p.i. for hire para nintendo switch 2 (edicion fisica, shooter noir animacion anos 30, detective jack pepper)": "2026-12-12T14:51:10+00:00",
     "videojuego fisico mouse: p.i. for hire - ps5 (shooter noir animacion anos 30, troy baker, espanol)": "2026-12-12T15:01:10+00:00",
     "sony sel70350g, objetivo 70-350 mm f4.5-6.3 g superteleobjetivo zoom aps-c, con oss": "2026-12-12T15:01:10+00:00",
-    "recopilacion rossignol en prive by zalando: chaquetas de esqui, forros polares, pantalones, sudaderas y camisetas (hasta -58 %)": "2026-12-12T15:21:09+00:00"
+    "recopilacion rossignol en prive by zalando: chaquetas de esqui, forros polares, pantalones, sudaderas y camisetas (hasta -58 %)": "2026-12-12T15:21:09+00:00",
+    "recopilacion coach en prive by zalando: bolsos, zapatillas, sudadera, joyas y accesorios (hasta -71 %)": "2026-12-12T15:51:15+00:00",
+    "oferton freidora xiaomi": "2026-12-12T15:51:15+00:00"
   },
   "directo_hashes": {
-    "4caaf06ee1f1ebee": "2026-11-28T15:51:11+00:00",
-    "42f4907f42488991": "2026-11-28T15:51:11+00:00",
     "1eab3d599b97f68d": "2026-11-28T16:01:11+00:00",
     "30b44c1888fa3793": "2026-11-28T16:11:11+00:00",
     "f1871119269b212e": "2026-11-28T16:11:11+00:00",
