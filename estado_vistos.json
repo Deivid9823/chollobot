@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0D2R6KX34|22.00": "2026-11-28T08:41:22+00:00",
-    "asin:B085GZDQJ6|22.49": "2026-11-28T08:51:08+00:00",
     "asin:B01NCLG45T|14.42": "2026-11-28T09:01:07+00:00",
     "asin:B092TNMFYB|12.74": "2026-11-28T09:01:07+00:00",
     "id:cm:2092350|106.78": "2026-11-28T09:01:07+00:00",
@@ -1984,8 +1982,6 @@
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "puma pantalones de chandal essentials no. 1 logo hombre": "2026-11-28T08:41:22+00:00",
-    "jack & jones pantalones chinos 2-pack": "2026-11-28T08:51:08+00:00",
     "8bitdo - wireless usb adaptador 2 for switch oled, windows pc, mac and raspberry pi, ps5, ps4, switch pro controller": "2026-11-28T09:01:07+00:00",
     "belkin bateria externa portatil de 10000mah con 1 puerto usb-c y 2 puertos usb-a": "2026-11-28T09:01:07+00:00",
     "panel solar portatil chuban 200w 21v con cable 5 en 1 para estaciones de energia, autocaravanas y camping": "2026-11-28T09:01:07+00:00",
@@ -3846,7 +3842,6 @@
     "cartucho fisico evercade activision collection 2 (15 clasicos de los 80, manual a color, super pocket)": "2026-12-12T08:41:10+00:00"
   },
   "directo_hashes": {
-    "a45a7fc8e3852ac8": "2026-11-28T08:41:22+00:00",
     "4098dfb678ae21ea": "2026-11-28T09:01:07+00:00",
     "d93b7bfc0d07245a": "2026-11-28T09:01:07+00:00",
     "79d9488a2a17328e": "2026-11-28T09:01:07+00:00",
