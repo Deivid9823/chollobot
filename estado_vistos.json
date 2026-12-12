@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2094558|14.42": "2026-11-28T22:41:09+00:00",
     "asin:B0CVRTS362|399.00": "2026-11-28T22:51:08+00:00",
     "asin:B0GZ45D83C|42.99": "2026-11-28T23:01:09+00:00",
     "id:cm:2095533|5.60": "2026-11-28T23:11:12+00:00",
@@ -1949,11 +1948,11 @@
     "asin:B0FSS7QRW4|220.15": "2026-12-12T22:11:13+00:00",
     "id:cm:2113929|14.99": "2026-12-12T22:11:13+00:00",
     "id:cm:2107209|211.65": "2026-12-12T22:21:11+00:00",
-    "asin:B0H4V6MKZ6|28.66": "2026-12-12T22:31:22+00:00"
+    "asin:B0H4V6MKZ6|28.66": "2026-12-12T22:31:22+00:00",
+    "id:cm:2107707|329.19": "2026-12-12T22:41:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "8bitdo adaptador usb inalambrico 2 para switch, pc, ps5/ps4": "2026-11-28T22:41:09+00:00",
     "tp-link archer ge800 - router gaming wifi 7, tribanda, puertos multigigabit": "2026-11-28T22:51:08+00:00",
     "star wars galactic racer - ps5": "2026-11-28T23:01:09+00:00",
     "stardew valley (steam)": "2026-11-28T23:11:12+00:00",
@@ -3780,17 +3779,10 @@
     "xiaomi tv a pro 55, 55 pulgadas, 4k uhd qled, smart tv, google tv, control por voz, hdr10+, modo game boost 120hz.": "2026-12-12T22:11:13+00:00",
     "pack teclado y raton inalambricos philips spt6407 bluetooth multidispositivo en blanco y negro": "2026-12-12T22:11:13+00:00",
     "sony wh-1000xm5 bluetooth auriculares de diadema cancelacion de ruido, 30 horas de bateria, microfono, para ios, android y pc - negro": "2026-12-12T22:21:11+00:00",
-    "sonoff s61s enchufe inteligente wifi matter, pack de 4 con control remoto, monitor de energia y coste electrico, compatible con alexa": "2026-12-12T22:31:22+00:00"
+    "sonoff s61s enchufe inteligente wifi matter, pack de 4 con control remoto, monitor de energia y coste electrico, compatible con alexa": "2026-12-12T22:31:22+00:00",
+    "samsung galaxy a57 5g,8gb/ 256gb, 6,7\" super amoled plus fhd+ , gran angular 50mp": "2026-12-12T22:41:17+00:00"
   },
   "directo_hashes": {
-    "631ffa44ff3052fa": "2026-11-28T22:41:09+00:00",
-    "48f45b50530d73aa": "2026-11-28T22:41:09+00:00",
-    "583e1d7038e7f55c": "2026-11-28T22:41:09+00:00",
-    "13d422ce108ddd19": "2026-11-28T22:41:09+00:00",
-    "7b8663ecb64927d3": "2026-11-28T22:41:09+00:00",
-    "e98bc77f2d9ca3a6": "2026-11-28T22:41:09+00:00",
-    "da6636812e276ead": "2026-11-28T22:41:09+00:00",
-    "bc30107adc34f5f8": "2026-11-28T22:41:09+00:00",
     "d8357ec393544274": "2026-11-28T23:01:09+00:00",
     "0701226b7ae72e60": "2026-11-28T23:01:09+00:00",
     "860c6c38c8e2a9e7": "2026-11-28T23:21:12+00:00",
