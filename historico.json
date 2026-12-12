@@ -39,11 +39,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B0C95J98LV": {
-    "min_price": 169.0,
-    "ts": "2026-11-28T23:31:13+00:00",
-    "title": "¡Súper oferta!"
-  },
   "asin:B0HLQ6NN4G": {
     "min_price": 139.99,
     "ts": "2026-11-28T23:51:08+00:00",
@@ -4203,5 +4198,10 @@
     "min_price": 15.9,
     "ts": "2026-12-12T23:31:11+00:00",
     "title": "[CHOLLAZO] Altavoz Bluetooth portátil Xiaomi por 15,9€"
+  },
+  "asin:B09QLFHT1H": {
+    "min_price": 36.99,
+    "ts": "2026-12-12T23:41:13+00:00",
+    "title": "MSI MAG FORGE M100R Caja PC - Vidrio Templado,Mallado, 4 Fans ARGB 120mm c/Controlador Hub, Filtro d"
   }
 }

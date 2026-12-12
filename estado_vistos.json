@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0C95J98LV|169.00": "2026-11-28T23:31:13+00:00",
-    "id:cm:2095657|36.50": "2026-11-28T23:41:10+00:00",
-    "id:cm:2075259|214.09": "2026-11-28T23:41:10+00:00",
     "asin:B0HLQ6NN4G|139.99": "2026-11-28T23:51:08+00:00",
     "asin:B0HHJLZPNH|89.00": "2026-11-28T23:51:08+00:00",
     "asin:B0DTQXNH95|44.99": "2026-11-29T00:01:12+00:00",
@@ -1948,12 +1945,12 @@
     "id:cm:2107707|329.19": "2026-12-12T22:41:17+00:00",
     "id:cm:2113532|179.10": "2026-12-12T23:11:15+00:00",
     "id:cm:2092007|149.01": "2026-12-12T23:21:12+00:00",
-    "asin:B0CZRLRGM5|15.90": "2026-12-12T23:31:11+00:00"
+    "asin:B0CZRLRGM5|15.90": "2026-12-12T23:31:11+00:00",
+    "id:cm:2109021|396.29": "2026-12-12T23:41:13+00:00",
+    "asin:B09QLFHT1H|36.99": "2026-12-12T23:41:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "starbites deluxe edition para ps5 (jrpg por turnos de nis america, con mini libro de arte y bso digital)": "2026-11-28T23:41:10+00:00",
-    "xiaomi tv fx mini led 43, qd-mini led a 221 € pagando con paypal y cupones descuento": "2026-11-28T23:41:10+00:00",
     "pack amazon echo show 8 (ultima gen.) + camara exterior ring 2k con bateria (blanco) en amazon": "2026-11-28T23:51:08+00:00",
     "philips hue play screen sync": "2026-11-28T23:51:08+00:00",
     "the devil within satgat special collector edition (ps5)": "2026-11-29T00:01:12+00:00",
@@ -3778,28 +3775,11 @@
     "samsung galaxy a57 5g,8gb/ 256gb, 6,7\" super amoled plus fhd+ , gran angular 50mp": "2026-12-12T22:41:17+00:00",
     "reloj deportivo gps huawei watch gt runner 2 (titanio 34,5g, amoled 3000 nits, modo maraton, ecg, 14 dias)": "2026-12-12T23:11:15+00:00",
     "monitor gaming lenovo legion 27q-18 27\" qhd 240 hz": "2026-12-12T23:21:12+00:00",
-    "[chollazo] altavoz bluetooth portatil xiaomi por 15,9€": "2026-12-12T23:31:11+00:00"
+    "[chollazo] altavoz bluetooth portatil xiaomi por 15,9€": "2026-12-12T23:31:11+00:00",
+    "bundle pc de asetek initium racing - volante + pedales de alta precision para simracing + base direct drive de 5,5 nm + abrazadera": "2026-12-12T23:41:13+00:00",
+    "msi mag forge m100r caja pc - vidrio templado,mallado, 4 fans argb 120mm c/controlador hub, filtro de polvo magnetico, puerto usb 3.2 gen1": "2026-12-12T23:41:13+00:00"
   },
   "directo_hashes": {
-    "758a69522ba55db8": "2026-11-28T23:41:10+00:00",
-    "845244ea623a0470": "2026-11-28T23:41:10+00:00",
-    "c7b0b1891268ebf9": "2026-11-28T23:41:10+00:00",
-    "1a9da31edb89d3e3": "2026-11-28T23:41:10+00:00",
-    "a668ec3ee967b5b3": "2026-11-28T23:41:10+00:00",
-    "d10ad99b15db2d36": "2026-11-28T23:41:10+00:00",
-    "eff859be23a9889b": "2026-11-28T23:41:10+00:00",
-    "d90767ecaf1b4754": "2026-11-28T23:41:10+00:00",
-    "c5a39a46d70ee487": "2026-11-28T23:41:10+00:00",
-    "db3df910047d4d0a": "2026-11-28T23:41:10+00:00",
-    "8b3cea34ae38036e": "2026-11-28T23:41:10+00:00",
-    "bf7d4842a5bb1d75": "2026-11-28T23:41:10+00:00",
-    "cb71b1d4abbc3f0e": "2026-11-28T23:41:10+00:00",
-    "b36e7a053ef84242": "2026-11-28T23:41:10+00:00",
-    "7bf06cc02db1c84a": "2026-11-28T23:41:10+00:00",
-    "ea7c40e653b20b35": "2026-11-28T23:41:10+00:00",
-    "b5b8141cf837f7fb": "2026-11-28T23:41:10+00:00",
-    "d598272d5ec655fc": "2026-11-28T23:41:10+00:00",
-    "84c273c6b33e712c": "2026-11-28T23:41:10+00:00",
     "0722b3abc51e2f94": "2026-11-29T00:01:12+00:00",
     "60c0a4e65a8d04e6": "2026-11-29T00:11:12+00:00",
     "9f3a14c1747543be": "2026-11-29T00:11:12+00:00",
