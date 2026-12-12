@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0G2CQ91KS|26.24": "2026-11-28T14:51:12+00:00",
-    "asin:B0FL2GS1CT|18.99": "2026-11-28T15:01:09+00:00",
-    "id:cm:2048335|379.95": "2026-11-28T15:01:09+00:00",
-    "asin:B07W5JKP66|70.24": "2026-11-28T15:01:09+00:00",
     "id:cm:2095272|337.99": "2026-11-28T15:41:09+00:00",
     "id:cm:2094833|299.95": "2026-11-28T15:41:09+00:00",
     "asin:B0DJM9Z9NG|12.72": "2026-11-28T15:41:09+00:00",
@@ -1974,14 +1970,12 @@
     "asin:B0G1ZBQGYF|30.90": "2026-12-12T14:11:12+00:00",
     "asin:B0BYP2QT3X|679.20": "2026-12-12T14:31:15+00:00",
     "asin:B0HDYCLT2Y|179.89": "2026-12-12T14:41:23+00:00",
-    "id:cm:2077507|32.15": "2026-12-12T14:51:10+00:00"
+    "id:cm:2077507|32.15": "2026-12-12T14:51:10+00:00",
+    "asin:B0GTR8256K|20.90": "2026-12-12T15:01:10+00:00",
+    "asin:B07X5DGGMQ|566.50": "2026-12-12T15:01:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "the rogue prince of persia - immortal edition - ps5": "2026-11-28T14:51:12+00:00",
-    "survival kids - switch 2": "2026-11-28T15:01:09+00:00",
-    "monitor lg ultragear 27gx704a 27\" qhd (2560x1440) 240hz oled 0,03ms freesync g-sync hdr true black 400 |": "2026-11-28T15:01:09+00:00",
-    "logitech g pro x superlight": "2026-11-28T15:01:09+00:00",
     "apple watch series 12 42mm costco": "2026-11-28T15:41:09+00:00",
     "gigabyte go27q24a - 27\" woled qhd (2560x1440) 240hz, 0.03ms (gtg), hdr400, vrr freesync premium/g-sync, hdmi 2.1, dp 1.4, usb-c, negro": "2026-11-28T15:41:09+00:00",
     "hot blood (nintendo switch) game including 2 keyrings": "2026-11-28T15:41:09+00:00",
@@ -3830,11 +3824,11 @@
     "tirado de precio calefactor dreo": "2026-12-12T14:01:11+00:00",
     "marvel cosmic invasion para nintendo switch 2": "2026-12-12T14:11:12+00:00",
     "dron fpv mini 4k": "2026-12-12T14:41:23+00:00",
-    "videojuego mouse: p.i. for hire para nintendo switch 2 (edicion fisica, shooter noir animacion anos 30, detective jack pepper)": "2026-12-12T14:51:10+00:00"
+    "videojuego mouse: p.i. for hire para nintendo switch 2 (edicion fisica, shooter noir animacion anos 30, detective jack pepper)": "2026-12-12T14:51:10+00:00",
+    "videojuego fisico mouse: p.i. for hire - ps5 (shooter noir animacion anos 30, troy baker, espanol)": "2026-12-12T15:01:10+00:00",
+    "sony sel70350g, objetivo 70-350 mm f4.5-6.3 g superteleobjetivo zoom aps-c, con oss": "2026-12-12T15:01:10+00:00"
   },
   "directo_hashes": {
-    "56deac13cc753111": "2026-11-28T14:51:12+00:00",
-    "03133b8f5aeddb44": "2026-11-28T14:51:12+00:00",
     "da46b7af239e8b1a": "2026-11-28T15:11:11+00:00",
     "76a2cec46ee53fc2": "2026-11-28T15:11:11+00:00",
     "fe7f7f3324bcc502": "2026-11-28T15:11:11+00:00",

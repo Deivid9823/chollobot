@@ -39,21 +39,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0G2CQ91KS": {
-    "min_price": 26.24,
-    "ts": "2026-11-28T14:51:12+00:00",
-    "title": "The Rogue Prince of Persia - Immortal Edition - PS5"
-  },
-  "asin:B0FL2GS1CT": {
-    "min_price": 18.99,
-    "ts": "2026-11-28T15:01:09+00:00",
-    "title": "Survival Kids - Switch 2"
-  },
-  "asin:B07W5JKP66": {
-    "min_price": 70.24,
-    "ts": "2026-11-28T15:01:09+00:00",
-    "title": "Logitech G PRO X Superlight"
-  },
   "asin:B0DJM9Z9NG": {
     "min_price": 12.72,
     "ts": "2026-11-28T15:41:09+00:00",
@@ -4298,5 +4283,15 @@
     "min_price": 179.89,
     "ts": "2026-12-12T14:41:23+00:00",
     "title": "DRON FPV MINI 4K"
+  },
+  "asin:B0GTR8256K": {
+    "min_price": 20.9,
+    "ts": "2026-12-12T15:01:10+00:00",
+    "title": "Videojuego físico MOUSE: P.I. For Hire - PS5 (Shooter noir animación años 30, Troy Baker, español)"
+  },
+  "asin:B07X5DGGMQ": {
+    "min_price": 566.5,
+    "ts": "2026-12-12T15:01:10+00:00",
+    "title": "Sony SEL70350G, Objetivo 70-350 mm F4.5-6.3 G Superteleobjetivo zoom APS-C, con OSS"
   }
 }
