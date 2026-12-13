@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2096309|72.00": "2026-11-29T20:51:09+00:00",
     "asin:B0FHHSZ8WM|129.99": "2026-11-29T21:01:08+00:00",
     "id:cm:2096679|14.17": "2026-11-29T21:01:08+00:00",
     "id:cm:2096801|12.00": "2026-11-29T21:11:10+00:00",
@@ -2021,11 +2020,13 @@
     "id:cm:2115015|12.31": "2026-12-13T20:31:14+00:00",
     "id:cm:2115147|152.88": "2026-12-13T20:31:14+00:00",
     "id:cm:2115240|19.75": "2026-12-13T20:41:15+00:00",
-    "id:cm:2114975|41.24": "2026-12-13T20:41:15+00:00"
+    "id:cm:2114975|41.24": "2026-12-13T20:41:15+00:00",
+    "asin:B0H4RNH9TN|56.94": "2026-12-13T20:51:12+00:00",
+    "id:cm:2115186|19.75": "2026-12-13T20:51:12+00:00",
+    "id:cm:2115121|15.62": "2026-12-13T20:51:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "tarjeta psn playstation espana 100€": "2026-11-29T20:51:09+00:00",
     "ofertaza logitech mx master 4 raton": "2026-11-29T21:01:08+00:00",
     "teenage mutant ninja turtles: splintered fate - deluxe edition - version espana": "2026-11-29T21:01:08+00:00",
     "recopilacion black friday (17 ofertas desde 12,00 €)": "2026-11-29T21:11:10+00:00",
@@ -3919,7 +3920,10 @@
     "ps4 resident evil 2 remake": "2026-12-13T20:31:14+00:00",
     "disco duro ssd interno 1tb": "2026-12-13T20:31:14+00:00",
     "sonic racing: crossworlds para ps5, ps4 y nintendo switch.": "2026-12-13T20:41:15+00:00",
-    "007: first light para ps5": "2026-12-13T20:41:15+00:00"
+    "007: first light para ps5": "2026-12-13T20:41:15+00:00",
+    "fire emblem fortune's weave - nintendo switch 2": "2026-12-13T20:51:12+00:00",
+    "ps5 dragon ball sparking zero": "2026-12-13T20:51:12+00:00",
+    "ps5 final fantasy vii remake intergrade": "2026-12-13T20:51:12+00:00"
   },
   "directo_hashes": {
     "0dd7a29184146690": "2026-11-29T21:11:10+00:00",
