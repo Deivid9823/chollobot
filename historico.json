@@ -44,16 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "ali:1005010637931881": {
-    "min_price": 139.0,
-    "ts": "2026-11-29T21:31:11+00:00",
-    "title": "OJO A ESTE CHOLLITO BICICLETA ESTÁTICA FIT 1000"
-  },
-  "asin:B0F2H7HJF3": {
-    "min_price": 65.65,
-    "ts": "2026-11-29T21:31:11+00:00",
-    "title": "Govee Torchiere Lámpara de Pie LED (RGBWWIC, Control 3 Zonas, Matter) | 53 % de Descuento | Envío y "
-  },
   "ali:3256810451617129": {
     "min_price": 139.0,
     "ts": "2026-11-29T21:41:10+00:00",
@@ -4328,5 +4318,10 @@
     "min_price": 24.71,
     "ts": "2026-12-13T21:11:13+00:00",
     "title": "Videojuego DRAGON QUEST I & II HD-2D Remake - Nintendo Switch (Dos RPG completos, cartucho, PEGI 12)"
+  },
+  "asin:B0HC7JV5DX": {
+    "min_price": 249.95,
+    "ts": "2026-12-13T21:31:13+00:00",
+    "title": "Bose Altavoz para TV (2.ª generación) - Barra de Sonido compacta con Bluetooth y conexión HDMI-ARC"
   }
 }

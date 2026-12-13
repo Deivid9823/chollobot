@@ -1,7 +1,5 @@
 {
   "keys": {
-    "ali:1005010637931881|139.00": "2026-11-29T21:31:11+00:00",
-    "asin:B0F2H7HJF3|65.65": "2026-11-29T21:31:11+00:00",
     "ali:3256810451617129|139.00": "2026-11-29T21:41:10+00:00",
     "id:cm:2091339|199.98": "2026-11-29T22:11:09+00:00",
     "id:cm:2096856|53.00": "2026-11-29T22:21:11+00:00",
@@ -2030,12 +2028,18 @@
     "id:cm:2115261|38.76": "2026-12-13T21:11:13+00:00",
     "id:cm:2115372|na": "2026-12-13T21:21:22+00:00",
     "id:cm:2115303|32.23": "2026-12-13T21:21:22+00:00",
-    "id:cm:2115119|486.78": "2026-12-13T21:21:22+00:00"
+    "id:cm:2115119|486.78": "2026-12-13T21:21:22+00:00",
+    "id:cm:2115302|30.50": "2026-12-13T21:31:13+00:00",
+    "id:cm:2115191|45.37": "2026-12-13T21:31:13+00:00",
+    "id:cm:2115321|30.50": "2026-12-13T21:31:13+00:00",
+    "id:cm:2115327|44.55": "2026-12-13T21:31:13+00:00",
+    "id:cm:2115021|544.63": "2026-12-13T21:31:13+00:00",
+    "asin:B0HC7JV5DX|249.95": "2026-12-13T21:31:13+00:00",
+    "id:cm:2112168|88.00": "2026-12-13T21:31:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "ojo a este chollito bicicleta estatica fit 1000": "2026-11-29T21:41:10+00:00",
-    "govee torchiere lampara de pie led (rgbwwic, control 3 zonas, matter) | 53 % de descuento | envio y devolucion gratis en amazon": "2026-11-29T21:31:11+00:00",
     "samsung galaxy tab a11+ 128gb 6gb ram": "2026-11-29T22:11:09+00:00",
     "hsn - 2 kg whey protein isolate hydrolyzed (aislada hidrolizada)": "2026-11-29T22:21:11+00:00",
     "metal gear solid master collection vol. 1 - ps5": "2026-11-29T22:21:11+00:00",
@@ -3937,7 +3941,14 @@
     "nintendo switch super mario odyssey": "2026-12-13T21:11:13+00:00",
     "recopilacion holzweiler en prive by zalando: chaquetas, jerseis, vaqueros, sudaderas, camisetas y gorros (hasta -78 %)": "2026-12-13T21:21:22+00:00",
     "auriculares conduccion de aire - baseus bowie mc1 pro open-ear, hasta 40 h autonomia, llamadas 4-mic enc, audio hi-res (ldac), res. ip67.": "2026-12-13T21:21:22+00:00",
-    "tv oled 77\" - sony bravia 6, 4k smart tv/google tv con gemini, 4k 120hz/vrr/allm, dolby atmos, google cast, ultra delgado, 77a65": "2026-12-13T21:21:22+00:00"
+    "tv oled 77\" - sony bravia 6, 4k smart tv/google tv con gemini, 4k 120hz/vrr/allm, dolby atmos, google cast, ultra delgado, 77a65": "2026-12-13T21:21:22+00:00",
+    "rayman legends retold switch 2": "2026-12-13T21:31:13+00:00",
+    "ps5 kingdom hearts collection (i-ii)": "2026-12-13T21:31:13+00:00",
+    "ps5 starfield": "2026-12-13T21:31:13+00:00",
+    "nintendo switch super smash bros. 2 ultimate": "2026-12-13T21:31:13+00:00",
+    "recopilatorio relojes garmin fenix 8, 9, 9 pro y fenix e en mediamarkt (desde 495,04€ · dia sin iva)": "2026-12-13T21:31:13+00:00",
+    "bose altavoz para tv (2.a generacion) - barra de sonido compacta con bluetooth y conexion hdmi-arc": "2026-12-13T21:31:13+00:00",
+    "disneyland paris: hotel con desayuno + entradas a los parques desde 88€/ppp | navidad": "2026-12-13T21:31:13+00:00"
   },
   "directo_hashes": {
     "8e8960bee6b7192c": "2026-11-29T21:41:10+00:00",
