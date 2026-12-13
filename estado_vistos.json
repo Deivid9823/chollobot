@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2095558|29.00": "2026-11-29T15:01:10+00:00",
-    "asin:B0GJ6DTJVY|82.05": "2026-11-29T15:01:10+00:00",
     "id:cm:2096004|22.20": "2026-11-29T15:11:09+00:00",
     "id:cm:2096468|809.00": "2026-11-29T15:21:10+00:00",
     "id:cm:2096246|32.00": "2026-11-29T15:31:10+00:00",
@@ -1969,8 +1967,6 @@
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "ljuego metaphor: refantazio para playstation 5": "2026-11-29T15:01:10+00:00",
-    "gigabyte b860m e gen5 placa base – cpus intel core ultra, vrm de 4+1+2 fases, hasta 8800 mhz ddr5 (o.c.), 2× m.2 pcie 4.0, lan 1 gbe": "2026-11-29T15:01:10+00:00",
     "ps5 the grinch 2: saving christmas": "2026-11-29T15:11:09+00:00",
     "samsung galaxy z flip8 5g (12 gb / 256 gb, grafito) — plegable con exynos 2600 y pantalla exterior de 4,1\"": "2026-11-29T15:21:10+00:00",
     "1 noche: cala joncols 2* en roses, en alojamiento y desayuno pxp 2p minimo 32€/34€ diciembre": "2026-11-29T15:31:10+00:00",
@@ -3810,9 +3806,6 @@
     "impresora multifuncion de tinta recargable hp smart tank 5115 (sin cartuchos, color, wi-fi, bluetooth)": "2026-12-13T14:51:13+00:00"
   },
   "directo_hashes": {
-    "03b5e894e3aee46e": "2026-11-29T15:01:10+00:00",
-    "2dd4d7851c29d3b6": "2026-11-29T15:01:10+00:00",
-    "7fbd513b8b4df634": "2026-11-29T15:01:10+00:00",
     "920d78045f028155": "2026-11-29T15:21:10+00:00",
     "7bb8ba3734e56e05": "2026-11-29T15:31:10+00:00",
     "859b76efc3c2de52": "2026-11-29T15:31:10+00:00",
@@ -4364,6 +4357,7 @@
     "860c6c38c8e2a9e7": "2026-12-12T23:21:12+00:00",
     "f3991b002d198328": "2026-12-13T07:51:14+00:00",
     "1f2bd85cd9f34678": "2026-12-13T09:51:12+00:00",
-    "7535e0cb13bb6cfe": "2026-12-13T12:01:21+00:00"
+    "7535e0cb13bb6cfe": "2026-12-13T12:01:21+00:00",
+    "7fbd513b8b4df634": "2026-12-13T15:01:11+00:00"
   }
 }
