@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2096246|32.00": "2026-11-29T15:31:10+00:00",
-    "asin:B0CTKK41X1|24.55": "2026-11-29T15:31:10+00:00",
     "id:cm:2096431|1.58": "2026-11-29T15:41:07+00:00",
     "id:cm:2095814|10.53": "2026-11-29T15:51:09+00:00",
     "asin:B0FDVXY5HJ|149.90": "2026-11-29T16:01:09+00:00",
@@ -1963,12 +1961,12 @@
     "id:cm:2114606|na": "2026-12-13T14:51:13+00:00",
     "id:cm:2114401|109.00": "2026-12-13T14:51:13+00:00",
     "asin:B07TQSYBPH|70.76": "2026-12-13T15:11:19+00:00",
-    "asin:B096WKKW7V|33.90": "2026-12-13T15:21:11+00:00"
+    "asin:B096WKKW7V|33.90": "2026-12-13T15:21:11+00:00",
+    "id:cm:2114704|5.80": "2026-12-13T15:31:12+00:00",
+    "id:cm:2114769|207.34": "2026-12-13T15:31:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "1 noche: cala joncols 2* en roses, en alojamiento y desayuno pxp 2p minimo 32€/34€ diciembre": "2026-11-29T15:31:10+00:00",
-    "levi's lvb 512 slim taper jean - pantalones informales ninos": "2026-11-29T15:31:10+00:00",
     "sega ages (sonic, puyo puyo, alex kidd, phantasy star, wonder boy y mas)": "2026-11-29T15:41:07+00:00",
     "sennheiser ie 200 potentes": "2026-11-29T16:01:09+00:00",
     "clementoni - terrarium harry potter - juego educativo a partir de 7 anos - laboratorio de ciencias, cabana de hagrid": "2026-11-29T16:01:09+00:00",
@@ -3803,11 +3801,11 @@
     "resumen semanal de chollometro - 13 de diciembre 2026": "2026-12-13T14:51:13+00:00",
     "impresora multifuncion de tinta recargable hp smart tank 5115 (sin cartuchos, color, wi-fi, bluetooth)": "2026-12-13T14:51:13+00:00",
     "ssd interno lexar ns100 512 gb 2,5\" sata iii (hasta 550 mb/s) por 70,76€ (-20% minimo 30d)": "2026-12-13T15:11:19+00:00",
-    "jansport cortlandt, mochila": "2026-12-13T15:21:11+00:00"
+    "jansport cortlandt, mochila": "2026-12-13T15:21:11+00:00",
+    "hogwarts legacy, harry potter, spyro reignited trilogy, batman, mortal kombat, saga skywalker": "2026-12-13T15:31:12+00:00",
+    "impresora laser color hp laserjet pro 4202dn, duplex automatico y 33 ppm": "2026-12-13T15:31:12+00:00"
   },
   "directo_hashes": {
-    "7bb8ba3734e56e05": "2026-11-29T15:31:10+00:00",
-    "859b76efc3c2de52": "2026-11-29T15:31:10+00:00",
     "95b84237b72dfadf": "2026-11-29T15:51:09+00:00",
     "1281b8dbc7f9a4b2": "2026-11-29T16:01:09+00:00",
     "1badf5379c3428a1": "2026-11-29T16:01:09+00:00",
