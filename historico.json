@@ -44,16 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0G48JWCD5": {
-    "min_price": 699.0,
-    "ts": "2026-11-29T18:01:09+00:00",
-    "title": "HUAWEI Pura 80 Pro Smartphone Móvil, 12 GB + 512 GB, 5170 mAh, Blanco"
-  },
-  "asin:B083YCS39T": {
-    "min_price": 38.0,
-    "ts": "2026-11-29T18:01:09+00:00",
-    "title": "Mochila Kipling City Pack S (33,5x27x19 cm, Poliamida Hidrófuga) | Green Moss | Envío y Devolución G"
-  },
   "asin:B0HBXHB1TL": {
     "min_price": 279.99,
     "ts": "2026-11-29T18:11:09+00:00",
@@ -4323,5 +4313,10 @@
     "min_price": 22.2,
     "ts": "2026-12-13T17:51:10+00:00",
     "title": "PANTALONES CHINOS AMAZON"
+  },
+  "asin:B0BRNJFS5S": {
+    "min_price": 49.99,
+    "ts": "2026-12-13T18:01:13+00:00",
+    "title": "OFERTA RADIADOR CONVECTOR ELÉCTRICO 3 POTENCIAS"
   }
 }
