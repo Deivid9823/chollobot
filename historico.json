@@ -44,11 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "ali:3256810451617129": {
-    "min_price": 139.0,
-    "ts": "2026-11-29T21:41:10+00:00",
-    "title": "OJO A ESTE CHOLLITO BICICLETA ESTÁTICA FIT 1000"
-  },
   "asin:B0C9BN871X": {
     "min_price": 32.95,
     "ts": "2026-11-29T22:21:11+00:00",
@@ -4323,5 +4318,15 @@
     "min_price": 249.95,
     "ts": "2026-12-13T21:31:13+00:00",
     "title": "Bose Altavoz para TV (2.ª generación) - Barra de Sonido compacta con Bluetooth y conexión HDMI-ARC"
+  },
+  "asin:B0H4VXZ5XY": {
+    "min_price": 45.37,
+    "ts": "2026-12-13T21:41:11+00:00",
+    "title": "Kingdom Hearts Collection [I~III] nintendo switch 2"
+  },
+  "asin:B0FCFZ7F2Q": {
+    "min_price": 19.75,
+    "ts": "2026-12-13T21:41:11+00:00",
+    "title": "Sonic Racing CrossWorlds -PS5"
   }
 }
