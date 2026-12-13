@@ -1,9 +1,5 @@
 {
   "keys": {
-    "ali:1005012171012747|19.99": "2026-11-29T18:21:21+00:00",
-    "asin:B0FX4HX1TC|14.25": "2026-11-29T18:21:21+00:00",
-    "ali:3256811984697995|19.99": "2026-11-29T18:31:09+00:00",
-    "asin:B000JL7Z5S|35.16": "2026-11-29T18:31:09+00:00",
     "id:cm:2096663|29.95": "2026-11-29T18:41:10+00:00",
     "id:cm:2096639|71.10": "2026-11-29T18:41:10+00:00",
     "id:cm:2096370|85.46": "2026-11-29T18:41:10+00:00",
@@ -1960,13 +1956,20 @@
     "id:cm:2114619|9.99": "2026-12-13T18:21:12+00:00",
     "asin:B08SXZC5K3|104.90": "2026-12-13T18:21:12+00:00",
     "id:cm:2114887|38.76": "2026-12-13T18:21:12+00:00",
-    "id:cm:2114923|18.93": "2026-12-13T18:21:12+00:00"
+    "id:cm:2114923|18.93": "2026-12-13T18:21:12+00:00",
+    "id:cm:2114904|27.19": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114898|33.80": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114906|16.45": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114901|56.12": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114910|41.24": "2026-12-13T18:31:14+00:00",
+    "asin:B0CX1XFLCV|449.00": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114884|18.93": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114890|24.71": "2026-12-13T18:31:14+00:00",
+    "asin:B0F21LNT1H|54.99": "2026-12-13T18:31:14+00:00",
+    "id:cm:2114956|24.71": "2026-12-13T18:31:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "chollito xiaomi powerbank 10000mah 22.5w": "2026-11-29T18:31:09+00:00",
-    "air wick active fresh kit ambientador automatico (difusor + 4 recambios lavanda, 280 dias) | envio y devolucion gratis con amazon prime": "2026-11-29T18:21:21+00:00",
-    "juicy couture eau de parfum para mujer (100 ml, floral afrutado) | envio y devolucion gratis con amazon prime": "2026-11-29T18:31:09+00:00",
     "lego harry potter collection para nintendo switch 2": "2026-11-29T18:41:10+00:00",
     "monitor gaming peaq pmo g272-ffk 27” full hd ips – 240 hz, 1 ms, g-sync compatible": "2026-11-29T18:41:10+00:00",
     "hisense altavoz p160 160w rms": "2026-11-29T18:41:10+00:00",
@@ -3798,10 +3801,19 @@
     "outcast: a new beginning para ps5 (tambien para xbox y pc)": "2026-12-13T18:21:12+00:00",
     "mochila kipling seoul": "2026-12-13T18:21:12+00:00",
     "super mario galaxy + super mario galaxy 2 switch": "2026-12-13T18:21:12+00:00",
-    "sea of stars (switch) minimo historico": "2026-12-13T18:21:12+00:00"
+    "sea of stars (switch) minimo historico": "2026-12-13T18:21:12+00:00",
+    "ps5 marvel's spiderman 2": "2026-12-13T18:31:14+00:00",
+    "ps5 astro bot": "2026-12-13T18:31:14+00:00",
+    "nintendo switch 2 final fantasy vii: remake integrade (game key card)": "2026-12-13T18:31:14+00:00",
+    "nintendo switch 2 donkey kong bananza": "2026-12-13T18:31:14+00:00",
+    "nintendo switch 2 sports resort": "2026-12-13T18:31:14+00:00",
+    "sony ult field 7": "2026-12-13T18:31:14+00:00",
+    "nintendo switch cuphead": "2026-12-13T18:31:14+00:00",
+    "nintendo switch the witcher 3: wild hunt": "2026-12-13T18:31:14+00:00",
+    "huawei wifi be3 pro, wifi 7 router, banda dual 3600mbps, antena inteligente": "2026-12-13T18:31:14+00:00",
+    "nintendo switch - dragon quest i&ii hd-2d remake": "2026-12-13T18:31:14+00:00"
   },
   "directo_hashes": {
-    "e7fe4659d9f36a75": "2026-11-29T18:21:21+00:00",
     "4875505636f48177": "2026-11-29T18:41:10+00:00",
     "543d0aeedc300672": "2026-11-29T18:41:10+00:00",
     "617d12ca4d020698": "2026-11-29T18:41:10+00:00",

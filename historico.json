@@ -44,26 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "ali:1005012171012747": {
-    "min_price": 19.99,
-    "ts": "2026-11-29T18:21:21+00:00",
-    "title": "CHOLLITO XIAOMI POWERBANK 10000MAH 22.5W"
-  },
-  "asin:B0FX4HX1TC": {
-    "min_price": 14.25,
-    "ts": "2026-11-29T18:21:21+00:00",
-    "title": "Air Wick Active Fresh Kit Ambientador Automático (Difusor + 4 Recambios Lavanda, 280 Días) | Envío y"
-  },
-  "ali:3256811984697995": {
-    "min_price": 19.99,
-    "ts": "2026-11-29T18:31:09+00:00",
-    "title": "CHOLLITO XIAOMI POWERBANK 10000MAH 22.5W"
-  },
-  "asin:B000JL7Z5S": {
-    "min_price": 35.16,
-    "ts": "2026-11-29T18:31:09+00:00",
-    "title": "Juicy Couture Eau de Parfum para Mujer (100 ml, Floral Afrutado) | Envío y Devolución Gratis con Ama"
-  },
   "asin:B0D3JFVGFV": {
     "min_price": 89.95,
     "ts": "2026-11-29T19:01:11+00:00",
@@ -4318,5 +4298,15 @@
     "min_price": 104.9,
     "ts": "2026-12-13T18:21:12+00:00",
     "title": "MOCHILA KIPLING SEOUL"
+  },
+  "asin:B0CX1XFLCV": {
+    "min_price": 449.0,
+    "ts": "2026-12-13T18:31:14+00:00",
+    "title": "SONY ULT FIELD 7"
+  },
+  "asin:B0F21LNT1H": {
+    "min_price": 54.99,
+    "ts": "2026-12-13T18:31:14+00:00",
+    "title": "HUAWEI WiFi BE3 Pro, WiFi 7 Router, Banda Dual 3600Mbps, Antena Inteligente"
   }
 }
