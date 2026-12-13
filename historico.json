@@ -3361,7 +3361,7 @@
   },
   "asin:B0GLPFQQ38": {
     "min_price": 117.9,
-    "ts": "2026-12-10T09:41:11+00:00",
+    "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
   "ali:1005008326901520": {
@@ -4338,5 +4338,15 @@
     "min_price": 57.84,
     "ts": "2026-12-13T21:51:13+00:00",
     "title": "Nintendo Switch Online + Paquete de expansión (Suscripción familiar) - Standard | Nintendo Switch - "
+  },
+  "asin:B0GSBT3SDJ": {
+    "min_price": 41.24,
+    "ts": "2026-12-13T22:01:18+00:00",
+    "title": "Trails in the Sky 2nd Chapter - PS5"
+  },
+  "asin:B0GHT8QXC5": {
+    "min_price": 23.88,
+    "ts": "2026-12-13T22:01:18+00:00",
+    "title": "Life is Strange Reunion"
   }
 }
