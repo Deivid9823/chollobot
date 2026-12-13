@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0G56QWSSZ|11.04": "2026-11-29T00:11:12+00:00",
     "id:cm:2095796|135.95": "2026-11-29T00:41:08+00:00",
     "id:cm:2095764|11.99": "2026-11-29T02:31:07+00:00",
     "asin:B0DBRDZB7J|134.00": "2026-11-29T03:51:09+00:00",
@@ -1948,7 +1947,6 @@
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "sonoff airguard th snzb-02dr2 sensor zigbee temperatura y humedad": "2026-11-29T00:11:12+00:00",
     "mando dualsense edge ps5": "2026-11-29T00:41:08+00:00",
     "the diofield chronicle para nintendo switch": "2026-11-29T02:31:07+00:00",
     "bowers & wilkins pi6 auriculares inalambricos true wireless con bluetooth, aptx, cancelacion de ruido activa y microfonos integrados": "2026-11-29T03:51:09+00:00",
@@ -3774,8 +3772,6 @@
     "teclado amazon basics con cable usb, distribucion espanola": "2026-12-13T00:01:12+00:00"
   },
   "directo_hashes": {
-    "60c0a4e65a8d04e6": "2026-11-29T00:11:12+00:00",
-    "9f3a14c1747543be": "2026-11-29T00:11:12+00:00",
     "762ca9d534f1ea54": "2026-11-29T00:21:09+00:00",
     "00ecee20898caa52": "2026-11-29T00:21:09+00:00",
     "303e08e627d1ae9b": "2026-11-29T00:21:09+00:00",
