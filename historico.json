@@ -44,11 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0FX4LL5JZ": {
-    "min_price": 87.54,
-    "ts": "2026-11-29T17:51:08+00:00",
-    "title": "Alloyman Motoazada eléctrica 20V MAX (2 baterías 4,0 Ah, cargador, 360 RPM, 23 cm) | Envío y Devoluc"
-  },
   "asin:B0G48JWCD5": {
     "min_price": 699.0,
     "ts": "2026-11-29T18:01:09+00:00",
@@ -4323,5 +4318,10 @@
     "min_price": 63.99,
     "ts": "2026-12-13T17:21:13+00:00",
     "title": "PRISMÁTICOS GLOBALCROWN 10X"
+  },
+  "asin:B01MS8MN3F": {
+    "min_price": 22.2,
+    "ts": "2026-12-13T17:51:10+00:00",
+    "title": "PANTALONES CHINOS AMAZON"
   }
 }
