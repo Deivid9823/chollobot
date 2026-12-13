@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2096635|36.99": "2026-11-29T19:31:10+00:00",
     "asin:B0FKMWX32S|22.99": "2026-11-29T19:41:10+00:00",
     "asin:B0H44PCDDF|149.89": "2026-11-29T19:51:09+00:00",
     "id:cm:2057137|444.00": "2026-11-29T19:51:09+00:00",
@@ -1991,11 +1990,16 @@
     "id:cm:2115000|106.61": "2026-12-13T19:21:14+00:00",
     "id:cm:2114930|45.37": "2026-12-13T19:21:14+00:00",
     "id:cm:2114990|14.79": "2026-12-13T19:21:14+00:00",
-    "id:cm:2115002|8.26": "2026-12-13T19:21:14+00:00"
+    "id:cm:2115002|8.26": "2026-12-13T19:21:14+00:00",
+    "id:cm:2115052|12.31": "2026-12-13T19:31:12+00:00",
+    "id:cm:2114918|61.07": "2026-12-13T19:31:12+00:00",
+    "id:cm:2114991|55.29": "2026-12-13T19:31:12+00:00",
+    "asin:B0CV82ZG6Z|23.06": "2026-12-13T19:31:12+00:00",
+    "id:cm:2115010|22.23": "2026-12-13T19:31:12+00:00",
+    "id:cm:2114951|31.32": "2026-12-13T19:31:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "msi mag forge m100r cristal templado usb 3.2 argb negra": "2026-11-29T19:31:10+00:00",
     "acer raton inalambrico bluetooth(bt 5.2+2.4g), mouse ergonomico 4000 dpi (2 modelos).": "2026-11-29T19:41:10+00:00",
     "dron 4k con pantalla": "2026-11-29T19:51:09+00:00",
     "television 139,7 cm (55\") qned miniled lg 55qned81b6c, 4k, dolby digital plus, webos": "2026-11-29T19:51:09+00:00",
@@ -3860,10 +3864,15 @@
     "the blood of dawnwalker collectors edition ps5/xbox": "2026-12-13T19:21:14+00:00",
     "nintendo switch 2 animal crossing: new horizons": "2026-12-13T19:21:14+00:00",
     "ps4 elden ring (ed. standard)": "2026-12-13T19:21:14+00:00",
-    "ps4 the last of us remasterizado, playstation hits": "2026-12-13T19:21:14+00:00"
+    "ps4 the last of us remasterizado, playstation hits": "2026-12-13T19:21:14+00:00",
+    "ps5 star wars outlaws ed. estandar": "2026-12-13T19:31:12+00:00",
+    "nintendo switch 2 mario kart world": "2026-12-13T19:31:12+00:00",
+    "pokemon pokopia (game key card)": "2026-12-13T19:31:12+00:00",
+    "resident evil 4 gold edition [ps5]": "2026-12-13T19:31:12+00:00",
+    "nintendo switch 2 it takes two (game key card": "2026-12-13T19:31:12+00:00",
+    "ps5 rayman legends retold": "2026-12-13T19:31:12+00:00"
   },
   "directo_hashes": {
-    "87b7bc1337b60dec": "2026-11-29T19:31:10+00:00",
     "6cddca6a873dad57": "2026-11-29T19:51:09+00:00",
     "572fc024826ee1f1": "2026-11-29T19:51:09+00:00",
     "5340670b366ea7c0": "2026-11-29T19:51:09+00:00",
