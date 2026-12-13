@@ -4190,9 +4190,9 @@
     "title": "Eaton 5E Gen2 – SAI Line‑Interactive 1600 VA / 900 W – 5E1600UI – 6× Tomas IEC C13, AVR, USB – Negro"
   },
   "asin:B0FPXS7LYJ": {
-    "min_price": 19.9,
-    "ts": "2026-12-13T14:21:15+00:00",
-    "title": "The Nightmare Box - PS5"
+    "min_price": 16.45,
+    "ts": "2026-12-13T23:01:09+00:00",
+    "title": "The Nightmare Box - VOL 1 - PS5"
   },
   "asin:B0FN8RF9C1": {
     "min_price": 16.69,
@@ -4363,5 +4363,10 @@
     "min_price": 666.03,
     "ts": "2026-12-13T22:41:12+00:00",
     "title": "Google Pixel 11 512 GB (Prime Student)"
+  },
+  "asin:B07JH99TG6": {
+    "min_price": 8.26,
+    "ts": "2026-12-13T23:01:09+00:00",
+    "title": "Uncharted Collection Hits ps4"
   }
 }
