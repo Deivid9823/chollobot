@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0DTQXNH95|44.99": "2026-11-29T00:01:12+00:00",
-    "id:cm:2095658|539.10": "2026-11-29T00:01:12+00:00",
     "asin:B0G56QWSSZ|11.04": "2026-11-29T00:11:12+00:00",
     "id:cm:2095796|135.95": "2026-11-29T00:41:08+00:00",
     "id:cm:2095764|11.99": "2026-11-29T02:31:07+00:00",
@@ -1945,12 +1943,11 @@
     "id:cm:2092007|149.01": "2026-12-12T23:21:12+00:00",
     "asin:B0CZRLRGM5|15.90": "2026-12-12T23:31:11+00:00",
     "id:cm:2109021|396.29": "2026-12-12T23:41:13+00:00",
-    "asin:B09QLFHT1H|36.99": "2026-12-12T23:41:13+00:00"
+    "asin:B09QLFHT1H|36.99": "2026-12-12T23:41:13+00:00",
+    "asin:B0CSYQWWTZ|8.64": "2026-12-13T00:01:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "the devil within satgat special collector edition (ps5)": "2026-11-29T00:01:12+00:00",
-    "tv mini led 65\" - philips 65mled901/12, uhd 4k, ambilight tv, smart tv, dolby vision y dolby atmos, titan os, negro": "2026-11-29T00:01:12+00:00",
     "sonoff airguard th snzb-02dr2 sensor zigbee temperatura y humedad": "2026-11-29T00:11:12+00:00",
     "mando dualsense edge ps5": "2026-11-29T00:41:08+00:00",
     "the diofield chronicle para nintendo switch": "2026-11-29T02:31:07+00:00",
@@ -3773,10 +3770,10 @@
     "monitor gaming lenovo legion 27q-18 27\" qhd 240 hz": "2026-12-12T23:21:12+00:00",
     "[chollazo] altavoz bluetooth portatil xiaomi por 15,9€": "2026-12-12T23:31:11+00:00",
     "bundle pc de asetek initium racing - volante + pedales de alta precision para simracing + base direct drive de 5,5 nm + abrazadera": "2026-12-12T23:41:13+00:00",
-    "msi mag forge m100r caja pc - vidrio templado,mallado, 4 fans argb 120mm c/controlador hub, filtro de polvo magnetico, puerto usb 3.2 gen1": "2026-12-12T23:41:13+00:00"
+    "msi mag forge m100r caja pc - vidrio templado,mallado, 4 fans argb 120mm c/controlador hub, filtro de polvo magnetico, puerto usb 3.2 gen1": "2026-12-12T23:41:13+00:00",
+    "teclado amazon basics con cable usb, distribucion espanola": "2026-12-13T00:01:12+00:00"
   },
   "directo_hashes": {
-    "0722b3abc51e2f94": "2026-11-29T00:01:12+00:00",
     "60c0a4e65a8d04e6": "2026-11-29T00:11:12+00:00",
     "9f3a14c1747543be": "2026-11-29T00:11:12+00:00",
     "762ca9d534f1ea54": "2026-11-29T00:21:09+00:00",
