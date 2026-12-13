@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0FHHSZ8WM|129.99": "2026-11-29T21:01:08+00:00",
-    "id:cm:2096679|14.17": "2026-11-29T21:01:08+00:00",
-    "id:cm:2096801|12.00": "2026-11-29T21:11:10+00:00",
     "asin:B09P2XKCRZ|23.16": "2026-11-29T21:21:07+00:00",
     "ali:1005010637931881|139.00": "2026-11-29T21:31:11+00:00",
     "asin:B0F2H7HJF3|65.65": "2026-11-29T21:31:11+00:00",
@@ -2023,13 +2020,18 @@
     "id:cm:2114975|41.24": "2026-12-13T20:41:15+00:00",
     "asin:B0H4RNH9TN|56.94": "2026-12-13T20:51:12+00:00",
     "id:cm:2115186|19.75": "2026-12-13T20:51:12+00:00",
-    "id:cm:2115121|15.62": "2026-12-13T20:51:12+00:00"
+    "id:cm:2115121|15.62": "2026-12-13T20:51:12+00:00",
+    "id:cm:2114963|17.27": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115275|20.58": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115220|28.84": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115026|37.11": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115259|37.11": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115353|52.90": "2026-12-13T21:11:13+00:00",
+    "asin:B0F2TJ973L|24.71": "2026-12-13T21:11:13+00:00",
+    "id:cm:2115261|38.76": "2026-12-13T21:11:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "ofertaza logitech mx master 4 raton": "2026-11-29T21:01:08+00:00",
-    "teenage mutant ninja turtles: splintered fate - deluxe edition - version espana": "2026-11-29T21:01:08+00:00",
-    "recopilacion black friday (17 ofertas desde 12,00 €)": "2026-11-29T21:11:10+00:00",
     "jack & jones jpstace jjtucker ama noos - pantalones cargo para hombre, negro, 28w x 30l": "2026-11-29T21:21:07+00:00",
     "ojo a este chollito bicicleta estatica fit 1000": "2026-11-29T21:41:10+00:00",
     "govee torchiere lampara de pie led (rgbwwic, control 3 zonas, matter) | 53 % de descuento | envio y devolucion gratis en amazon": "2026-11-29T21:31:11+00:00",
@@ -3923,14 +3925,17 @@
     "007: first light para ps5": "2026-12-13T20:41:15+00:00",
     "fire emblem fortune's weave - nintendo switch 2": "2026-12-13T20:51:12+00:00",
     "ps5 dragon ball sparking zero": "2026-12-13T20:51:12+00:00",
-    "ps5 final fantasy vii remake intergrade": "2026-12-13T20:51:12+00:00"
+    "ps5 final fantasy vii remake intergrade": "2026-12-13T20:51:12+00:00",
+    "ps5 like a dragon pirate yakuza in hawai": "2026-12-13T21:11:13+00:00",
+    "ps5 horizon forbidden west": "2026-12-13T21:11:13+00:00",
+    "nintendo switch 2 dragon quest vii: reimagined (game key card": "2026-12-13T21:11:13+00:00",
+    "ps5 elden ring: shadow of the erdtree": "2026-12-13T21:11:13+00:00",
+    "silksong fisico para nintendo switch 2": "2026-12-13T21:11:13+00:00",
+    "ps5 tomb raider legacy of atlantis": "2026-12-13T21:11:13+00:00",
+    "videojuego dragon quest i & ii hd-2d remake - nintendo switch (dos rpg completos, cartucho, pegi 12)": "2026-12-13T21:11:13+00:00",
+    "nintendo switch super mario odyssey": "2026-12-13T21:11:13+00:00"
   },
   "directo_hashes": {
-    "0dd7a29184146690": "2026-11-29T21:11:10+00:00",
-    "6c292d26e491b984": "2026-11-29T21:11:10+00:00",
-    "7c5c686c761f10f0": "2026-11-29T21:11:10+00:00",
-    "541ff123be02bf73": "2026-11-29T21:11:10+00:00",
-    "77c2c4fad1fa44cb": "2026-11-29T21:11:10+00:00",
     "55d8875312cbe81e": "2026-11-29T21:21:07+00:00",
     "8e8960bee6b7192c": "2026-11-29T21:41:10+00:00",
     "12e7cb4c95cec082": "2026-11-29T21:41:10+00:00",

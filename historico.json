@@ -44,11 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0FHHSZ8WM": {
-    "min_price": 129.99,
-    "ts": "2026-11-29T21:01:08+00:00",
-    "title": "OFERTAZA LOGITECH MX MASTER 4 RATÓN"
-  },
   "asin:B09P2XKCRZ": {
     "min_price": 23.16,
     "ts": "2026-11-29T21:21:07+00:00",
@@ -4333,5 +4328,10 @@
     "min_price": 56.94,
     "ts": "2026-12-13T20:51:12+00:00",
     "title": "Fire Emblem Fortune's Weave - Nintendo Switch 2"
+  },
+  "asin:B0F2TJ973L": {
+    "min_price": 24.71,
+    "ts": "2026-12-13T21:11:13+00:00",
+    "title": "Videojuego DRAGON QUEST I & II HD-2D Remake - Nintendo Switch (Dos RPG completos, cartucho, PEGI 12)"
   }
 }
