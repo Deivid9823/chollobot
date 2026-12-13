@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0DDCG526Q|25.90": "2026-11-29T14:11:17+00:00",
     "id:cm:2052659|14.99": "2026-11-29T14:31:09+00:00",
     "id:cm:2093643|288.09": "2026-11-29T14:31:09+00:00",
     "asin:B0DNSMY4NL|8.96": "2026-11-29T14:41:08+00:00",
@@ -1964,11 +1963,12 @@
     "asin:B07N1DGKFB|134.90": "2026-12-13T13:41:09+00:00",
     "asin:B0CZ2KMQ62|19.94": "2026-12-13T13:41:09+00:00",
     "asin:B0BR3M8XHK|13.29": "2026-12-13T14:01:13+00:00",
-    "id:cm:2114616|0.97": "2026-12-13T14:01:13+00:00"
+    "id:cm:2114616|0.97": "2026-12-13T14:01:13+00:00",
+    "asin:B0CQ6WNXKF|129.99": "2026-12-13T14:11:21+00:00",
+    "asin:B0CCNX576R|71.90": "2026-12-13T14:11:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "cherry stream raton ergonomico inalambrico con reposapulgar de goma, especial para diestros, 2,4 ghz, 6 botones silenciosos, blanco.": "2026-11-29T14:11:17+00:00",
     "2kg de proteina hsn de soja aislada 2.0": "2026-11-29T14:31:09+00:00",
     "redmi note 17 pro 5g, smartphone 6+256gb, bateria de 8340mah camara ois de 50 mp, carga de 67 w, snapdragon 6s gen 4, hyperai": "2026-11-29T14:31:09+00:00",
     "tp-link lector de tarjetas de memoria sd, usb c a sd y microsd hasta 2 tb, usb 3.0, uhs-i 200 mb/s, lectura y escritura": "2026-11-29T14:41:08+00:00",
@@ -3805,10 +3805,11 @@
     "mochila kipling water-repelente": "2026-12-13T13:41:09+00:00",
     "amazon essentials mochila de viaje para portatil de 15.6 in": "2026-12-13T13:41:09+00:00",
     "ugreen revodok 105 hub usb c 5 en 1 adaptador de usb-c a hdmi": "2026-12-13T14:01:13+00:00",
-    "kingsgrave en steam por 0,97 €": "2026-12-13T14:01:13+00:00"
+    "kingsgrave en steam por 0,97 €": "2026-12-13T14:01:13+00:00",
+    "soundcore boom 2 potente": "2026-12-13T14:11:21+00:00",
+    "eaton 5e gen2 – sai line‐interactive 1600 va / 900 w – 5e1600ui – 6× tomas iec c13, avr, usb – negro (b0ccnx576r)": "2026-12-13T14:11:21+00:00"
   },
   "directo_hashes": {
-    "41a789d2bbcaf889": "2026-11-29T14:11:17+00:00",
     "942d6ddebb4b8d99": "2026-11-29T14:31:09+00:00",
     "093936ebc89b646e": "2026-11-29T14:31:09+00:00",
     "f521da20b7f591a6": "2026-11-29T14:51:09+00:00",

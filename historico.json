@@ -39,11 +39,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B0DDCG526Q": {
-    "min_price": 25.9,
-    "ts": "2026-11-29T14:11:17+00:00",
-    "title": "Cherry Stream Ratón Ergonómico Inalámbrico con Reposapulgar de Goma, Especial para Diestros, 2,4 GHz"
-  },
   "asin:B0DNSMY4NL": {
     "min_price": 8.96,
     "ts": "2026-11-29T14:41:08+00:00",
@@ -4323,5 +4318,15 @@
     "min_price": 13.29,
     "ts": "2026-12-13T14:01:13+00:00",
     "title": "UGREEN Revodok 105 Hub USB C 5 en 1 Adaptador de USB-C a HDMI"
+  },
+  "asin:B0CQ6WNXKF": {
+    "min_price": 129.99,
+    "ts": "2026-12-13T14:11:21+00:00",
+    "title": "SOUNDCORE BOOM 2 POTENTE"
+  },
+  "asin:B0CCNX576R": {
+    "min_price": 71.9,
+    "ts": "2026-12-13T14:11:21+00:00",
+    "title": "Eaton 5E Gen2 – SAI Line‑Interactive 1600 VA / 900 W – 5E1600UI – 6× Tomas IEC C13, AVR, USB – Negro"
   }
 }
