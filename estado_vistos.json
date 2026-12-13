@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2091339|199.98": "2026-11-29T22:11:09+00:00",
     "id:cm:2096856|53.00": "2026-11-29T22:21:11+00:00",
     "asin:B0C9BN871X|32.95": "2026-11-29T22:21:11+00:00",
     "asin:B0GM769PCG|44.99": "2026-11-29T22:21:11+00:00",
@@ -2051,14 +2050,17 @@
     "id:cm:2115355|37.11": "2026-12-13T22:01:18+00:00",
     "asin:B0GLPFQQ38|179.99": "2026-12-13T22:01:18+00:00",
     "asin:B0GHT8QXC5|23.88": "2026-12-13T22:01:18+00:00",
-    "id:cm:2115339|329.75": "2026-12-13T22:01:18+00:00"
+    "id:cm:2115339|329.75": "2026-12-13T22:01:18+00:00",
+    "asin:B0H46FCQN3|57.77": "2026-12-13T22:11:10+00:00",
+    "asin:B0GM769PCG|37.93": "2026-12-13T22:11:10+00:00",
+    "asin:B0FT8FBMK5|21.40": "2026-12-13T22:11:10+00:00",
+    "asin:B01N4ND1T2|45.38": "2026-12-13T22:11:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "samsung galaxy tab a11+ 128gb 6gb ram": "2026-11-29T22:11:09+00:00",
     "hsn - 2 kg whey protein isolate hydrolyzed (aislada hidrolizada)": "2026-11-29T22:21:11+00:00",
     "metal gear solid master collection vol. 1 - ps5": "2026-11-29T22:21:11+00:00",
-    "the adventures of elliot: the millennium tales ps5": "2026-11-29T22:21:11+00:00",
+    "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "technics sl-40ce-k tocadiscos de traccion directa": "2026-11-29T22:41:19+00:00",
     "lenovo legion 5 15ahp10, ryzen 7 260, 32gb, 1tb ssd, nvidia geforce rtx 5060 8gb, 15,3\", w11.": "2026-11-29T22:51:11+00:00",
     "harlow comfort fit - shorts - beige (tallas xs, s, m)": "2026-11-29T23:11:12+00:00",
@@ -2954,7 +2956,7 @@
     "calentador de manos magnetico 2 en 1 - 4 niveles calor - en color negro o naranja": "2026-12-07T07:01:10+00:00",
     "don't starve together - version digital (nintendo switch / compatible switch 2) | 66% de descuento en nintendo eshop": "2026-12-07T07:21:09+00:00",
     "chollazo poco x8 pro max 5g": "2026-12-07T08:01:15+00:00",
-    "onimusha way of the sword ps5": "2026-12-07T07:31:13+00:00",
+    "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "pc todo en uno 23,8\" asus v400 aio v440va blanco (intel core 5 210h, 16gb ram, 512gb ssd, incluye teclado/raton)": "2026-12-07T07:31:13+00:00",
     "juego the crew motorfest limited edition ps5 (exclusiva amazon, fitted jungle pack, +600 vehiculos, 4k)": "2026-12-07T07:41:09+00:00",
     "base de carga inalambrica magnetica amazon basics 25w qi2.2 negro (magsafe iphone 17/16/15/14/13/12, android, sin cargador)": "2026-12-07T07:51:14+00:00",
@@ -3407,7 +3409,7 @@
     "pack amazon echo show 8 (ultima gen., 8,7\") + ring videotimbre bateria | gris grafito / moteado | envio gratis prime": "2026-12-10T09:12:11+00:00",
     "auriculares gaming corsair void v2 inalambricos dolby atmos negros - 89,99€ en pccomponentes (-25%)": "2026-12-10T09:21:40+00:00",
     "dji mic mini (2 tx + 1 rx), audio rico en detalles, microfono lavalier inalambrico": "2026-12-10T09:31:14+00:00",
-    "code vein ii ps5": "2026-12-10T09:41:11+00:00",
+    "code vein ii ps5": "2026-12-13T22:11:10+00:00",
     "chollito sofa inflable reposapies portatil": "2026-12-10T09:51:12+00:00",
     "jbl live 780nc - auriculares over-ear inalambricos con bluetooth - precio igualado fnac": "2026-12-10T09:41:11+00:00",
     "wd red plus 4tb nas disco duro interno 3,5\" – 5400 rpm clase, sata 6gb/s": "2026-12-10T09:51:12+00:00",
@@ -3980,7 +3982,8 @@
     "ps5 dispatch (ed. deluxe) juego fisico": "2026-12-13T22:01:18+00:00",
     "chollazo: auriculares jbl live 780nc": "2026-12-13T22:01:18+00:00",
     "life is strange reunion": "2026-12-13T22:01:18+00:00",
-    "dron dji neo 2 fly more combo gris (151 g, 3 baterias, rc-n3, 4k, 19 min/bat, centro carga, wifi)": "2026-12-13T22:01:18+00:00"
+    "dron dji neo 2 fly more combo gris (151 g, 3 baterias, rc-n3, 4k, 19 min/bat, centro carga, wifi)": "2026-12-13T22:01:18+00:00",
+    "mando nintendo switch pro": "2026-12-13T22:11:10+00:00"
   },
   "directo_hashes": {
     "09ddb7bd96621da7": "2026-11-29T22:31:08+00:00",

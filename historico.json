@@ -50,9 +50,9 @@
     "title": "Metal Gear Solid Master Collection Vol. 1 - PS5"
   },
   "asin:B0GM769PCG": {
-    "min_price": 44.99,
-    "ts": "2026-11-29T22:21:11+00:00",
-    "title": "The Adventures of Elliot: The Millennium Tales PS5"
+    "min_price": 37.93,
+    "ts": "2026-12-13T22:11:10+00:00",
+    "title": "The Adventures of Elliot: The Millennium Tales ps5"
   },
   "asin:B0GYPPNFDP": {
     "min_price": 599.0,
@@ -3350,9 +3350,9 @@
     "title": "dji Mic Mini (2 TX + 1 RX), Audio Rico en Detalles, micrófono lavalier inalámbrico"
   },
   "asin:B0FT8FBMK5": {
-    "min_price": 24.9,
-    "ts": "2026-12-10T09:41:11+00:00",
-    "title": "Code Vein II PS5"
+    "min_price": 21.4,
+    "ts": "2026-12-13T22:11:10+00:00",
+    "title": "Code Vein II Ps5"
   },
   "ali:3256808140586768": {
     "min_price": 28.99,
@@ -4348,5 +4348,15 @@
     "min_price": 23.88,
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "Life is Strange Reunion"
+  },
+  "asin:B0H46FCQN3": {
+    "min_price": 57.77,
+    "ts": "2026-12-13T22:11:10+00:00",
+    "title": "Onimusha Way of the Sword Ps5"
+  },
+  "asin:B01N4ND1T2": {
+    "min_price": 45.38,
+    "ts": "2026-12-13T22:11:10+00:00",
+    "title": "Mando Nintendo Switch Pro"
   }
 }
