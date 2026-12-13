@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2096686|130.00": "2026-11-29T23:21:11+00:00",
     "id:cm:2096880|159.84": "2026-11-29T23:41:10+00:00",
     "asin:B08R5VDDT5|23.80": "2026-11-29T23:41:10+00:00",
     "id:cm:2096935|89.90": "2026-11-30T00:01:10+00:00",
@@ -2072,12 +2071,13 @@
     "asin:B005625WR8|12.39": "2026-12-13T23:11:12+00:00",
     "id:cm:2115475|35.42": "2026-12-13T23:11:12+00:00",
     "asin:B0H4RM453L|41.24": "2026-12-13T23:11:12+00:00",
-    "asin:B0H62LV77B|598.35": "2026-12-13T23:11:12+00:00"
+    "asin:B0H62LV77B|598.35": "2026-12-13T23:11:12+00:00",
+    "asin:B0CJ3SZDVC|37.11": "2026-12-13T23:21:14+00:00",
+    "id:cm:2115416|478.51": "2026-12-13T23:21:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "xiaomi redmi 17 4g": "2026-11-29T23:21:11+00:00",
     "logitech g29 driving force - volante de carreras y pedales (ps5, ps4, pc, mac)": "2026-11-29T23:41:10+00:00",
     "difusor de aromas purearoma 550 connected black woody. capacidad 500ml, pantalla led, altavoz, control por bluetooth, app, temporizador 12h.": "2026-11-29T23:41:10+00:00",
     "corsair rmx series rm850x pcie 5.1 atx 3.1 850w 80 plus gold modular - fuente alimentacion pc": "2026-11-30T00:01:10+00:00",
@@ -4018,15 +4018,11 @@
     "altavoces de ordenador, trust remo 2.0, 16w": "2026-12-13T23:11:12+00:00",
     "auriculares - xiaomi redmi headphones neo, 72 h autonomia, cancelacion activa de ruido, negro": "2026-12-13T23:11:12+00:00",
     "nintendo switch sports resort": "2026-12-13T23:11:12+00:00",
-    "google pixel 11 - smartphone android libre - obsidiana, 256gb ( prime student )": "2026-12-13T23:11:12+00:00"
+    "google pixel 11 - smartphone android libre - obsidiana, 256gb ( prime student )": "2026-12-13T23:11:12+00:00",
+    "mario vs. donkey kong (nintendo switch)": "2026-12-13T23:21:14+00:00",
+    "portatil lenovo yoga pro 9n 15,3\" oled 165 hz (nvidia rtx spark n1x, 32 gb, 1 tb ssd, windows 11, con lapiz)": "2026-12-13T23:21:14+00:00"
   },
   "directo_hashes": {
-    "87c5f42fddbc0c04": "2026-11-29T23:21:11+00:00",
-    "fe3c7f8043b40506": "2026-11-29T23:21:11+00:00",
-    "39887903b9697060": "2026-11-29T23:21:11+00:00",
-    "5fc60a13f1735810": "2026-11-29T23:21:11+00:00",
-    "a1c2f2d9e2467df0": "2026-11-29T23:21:11+00:00",
-    "4642724fcb8df776": "2026-11-29T23:21:11+00:00",
     "5626db48babb7359": "2026-11-29T23:31:12+00:00",
     "12f842054a87ab28": "2026-11-29T23:51:09+00:00",
     "f1d4ee53e55b9755": "2026-11-30T00:01:10+00:00",
@@ -4472,6 +4468,7 @@
     "a52404fed24f4a6d": "2026-12-13T16:51:10+00:00",
     "a6677fdd79d94559": "2026-12-13T20:31:14+00:00",
     "b9796fb22e90228d": "2026-12-13T20:31:14+00:00",
-    "d19ea166621da15a": "2026-12-13T20:41:15+00:00"
+    "d19ea166621da15a": "2026-12-13T20:41:15+00:00",
+    "87c5f42fddbc0c04": "2026-12-13T23:21:14+00:00"
   }
 }
