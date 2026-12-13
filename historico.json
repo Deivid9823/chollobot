@@ -49,11 +49,6 @@
     "ts": "2026-12-13T22:11:10+00:00",
     "title": "The Adventures of Elliot: The Millennium Tales ps5"
   },
-  "asin:B0CFQFN1NR": {
-    "min_price": 9.99,
-    "ts": "2026-11-29T23:11:12+00:00",
-    "title": "CHERRY KW 3000, Teclado Inalámbrico con Teclado Numérico, Distribución de Teclado Español (QWERTY), "
-  },
   "asin:B08R5VDDT5": {
     "min_price": 23.8,
     "ts": "2026-11-29T23:41:10+00:00",
@@ -4368,5 +4363,25 @@
     "min_price": 8.26,
     "ts": "2026-12-13T23:01:09+00:00",
     "title": "Uncharted Collection Hits ps4"
+  },
+  "asin:B0H3P88ZNY": {
+    "min_price": 30.5,
+    "ts": "2026-12-13T23:11:12+00:00",
+    "title": "Rayman Legends Retold (Nintendo Switch 2 - Key Card)"
+  },
+  "asin:B005625WR8": {
+    "min_price": 12.39,
+    "ts": "2026-12-13T23:11:12+00:00",
+    "title": "Altavoces de ordenador, Trust Remo 2.0, 16w"
+  },
+  "asin:B0H4RM453L": {
+    "min_price": 41.24,
+    "ts": "2026-12-13T23:11:12+00:00",
+    "title": "Nintendo Switch Sports Resort"
+  },
+  "asin:B0H62LV77B": {
+    "min_price": 598.35,
+    "ts": "2026-12-13T23:11:12+00:00",
+    "title": "Google Pixel 11 - Smartphone Android Libre - Obsidiana, 256GB ( Prime Student )"
   }
 }
