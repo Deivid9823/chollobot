@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2096224|3.99": "2026-11-29T11:31:13+00:00",
-    "id:cm:2096193|22.99": "2026-11-29T11:31:13+00:00",
     "id:cm:2089548|35.00": "2026-11-29T11:51:12+00:00",
     "id:cm:2095735|1.00": "2026-11-29T12:21:11+00:00",
     "id:cm:2096254|12.49": "2026-11-29T12:31:07+00:00",
@@ -1957,12 +1955,12 @@
     "asin:B0FGQ7Q2FG|15.43": "2026-12-13T11:11:09+00:00",
     "asin:B0DTTLWTQ6|27.07": "2026-12-13T11:21:09+00:00",
     "asin:B0H7DLBLKP|31.31": "2026-12-13T11:31:12+00:00",
-    "asin:B009V12DWM|8.52": "2026-12-13T11:31:12+00:00"
+    "asin:B009V12DWM|8.52": "2026-12-13T11:31:12+00:00",
+    "id:cm:2114509|3.99": "2026-12-13T11:41:12+00:00",
+    "ali:1005011773614664|32.70": "2026-12-13T11:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "tretakt enchufe zigbee ikea": "2026-11-29T11:31:13+00:00",
-    "pack raton gaming inalambrico logitech g305 + alfombrilla logitech g240": "2026-11-29T11:31:13+00:00",
     "¡a un paso de sevilla y de todo su encanto! hotel 3*+desayuno en santiponce (dic-feb)": "2026-11-29T11:51:12+00:00",
     "[pc steam] killing floor + red orchestra 2: heroes of stalingrad para 1€ / + fbc firebreak gratis": "2026-11-29T12:21:11+00:00",
     "sonic x shadow generations nintendo switch 2": "2026-11-29T12:31:07+00:00",
@@ -3792,12 +3790,11 @@
     "senexis nad+ resveratrol puro 1000 mg (60 capsulas veganas, 0,26€/ud) | minimo 30 dias | envio gratis con amazon prime": "2026-12-13T11:11:09+00:00",
     "gillette fusion5 cuchillas de afeitar hombre (pack de 12 unidades, 2,26€/ud) | suscribete y ahorra | envio gratis con amazon prime": "2026-12-13T11:21:09+00:00",
     "grime ii: definitive edition (playstation 5, edicion fisica) | envio y devolucion gratis con amazon prime": "2026-12-13T11:31:12+00:00",
-    "mapamundi alfombrilla de escritorio 60x36cm": "2026-12-13T11:31:12+00:00"
+    "mapamundi alfombrilla de escritorio 60x36cm": "2026-12-13T11:31:12+00:00",
+    "juego digital metro exodus gold edition ps4 y ps5": "2026-12-13T11:41:12+00:00",
+    "chollito 2 enchufes inteligentes zigbee sonoff": "2026-12-13T11:41:12+00:00"
   },
   "directo_hashes": {
-    "f040710102ecd154": "2026-11-29T11:31:13+00:00",
-    "8cc37e86b10417c1": "2026-11-29T11:31:13+00:00",
-    "b489e116e378e636": "2026-11-29T11:31:13+00:00",
     "959db9e0ce458c18": "2026-11-29T11:51:12+00:00",
     "c5b3b642dbe7862a": "2026-11-29T11:51:12+00:00",
     "28d8497c00685cf3": "2026-11-29T11:51:12+00:00",
