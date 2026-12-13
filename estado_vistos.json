@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2095868|1.99": "2026-11-29T14:01:09+00:00",
-    "id:cm:2096353|12.10": "2026-11-29T14:01:09+00:00",
     "asin:B0DDCG526Q|25.90": "2026-11-29T14:11:17+00:00",
     "id:cm:2052659|14.99": "2026-11-29T14:31:09+00:00",
     "id:cm:2093643|288.09": "2026-11-29T14:31:09+00:00",
@@ -1964,12 +1962,12 @@
     "id:cm:2113549|100.99": "2026-12-13T13:21:08+00:00",
     "asin:B0BNQ4WWDT|37.00": "2026-12-13T13:21:08+00:00",
     "asin:B07N1DGKFB|134.90": "2026-12-13T13:41:09+00:00",
-    "asin:B0CZ2KMQ62|19.94": "2026-12-13T13:41:09+00:00"
+    "asin:B0CZ2KMQ62|19.94": "2026-12-13T13:41:09+00:00",
+    "asin:B0BR3M8XHK|13.29": "2026-12-13T14:01:13+00:00",
+    "id:cm:2114616|0.97": "2026-12-13T14:01:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "golf with your friends - nintendo switch": "2026-11-29T14:01:09+00:00",
-    "soporte tv - vogels ma2040c1 2, 19\" - 43\", 200 x 200 mm, 2 brazos, inclinable, negro": "2026-11-29T14:01:09+00:00",
     "cherry stream raton ergonomico inalambrico con reposapulgar de goma, especial para diestros, 2,4 ghz, 6 botones silenciosos, blanco.": "2026-11-29T14:11:17+00:00",
     "2kg de proteina hsn de soja aislada 2.0": "2026-11-29T14:31:09+00:00",
     "redmi note 17 pro 5g, smartphone 6+256gb, bateria de 8340mah camara ois de 50 mp, carga de 67 w, snapdragon 6s gen 4, hyperai": "2026-11-29T14:31:09+00:00",
@@ -3805,18 +3803,11 @@
     "mando gaming modular turtle beach victrix pro bfg reloaded blanco ps5/ps4/pc (hall effect, fightpad 6 bot)": "2026-12-13T13:21:08+00:00",
     "mochila dc shoes chalkers 22l anthracite (poliester 600d, funda portatil, correas skate, 6 bols.)": "2026-12-13T13:21:08+00:00",
     "mochila kipling water-repelente": "2026-12-13T13:41:09+00:00",
-    "amazon essentials mochila de viaje para portatil de 15.6 in": "2026-12-13T13:41:09+00:00"
+    "amazon essentials mochila de viaje para portatil de 15.6 in": "2026-12-13T13:41:09+00:00",
+    "ugreen revodok 105 hub usb c 5 en 1 adaptador de usb-c a hdmi": "2026-12-13T14:01:13+00:00",
+    "kingsgrave en steam por 0,97 €": "2026-12-13T14:01:13+00:00"
   },
   "directo_hashes": {
-    "f6e0377ade1f67e4": "2026-11-29T14:01:09+00:00",
-    "14547b02a9c2645a": "2026-11-29T14:01:09+00:00",
-    "a426356820f238b2": "2026-11-29T14:01:09+00:00",
-    "aebf61b1a6bb46bc": "2026-11-29T14:01:09+00:00",
-    "810b6afcaa51c617": "2026-11-29T14:01:09+00:00",
-    "59abdeb9c60ba96a": "2026-11-29T14:01:09+00:00",
-    "bc0cde4fd0feae10": "2026-11-29T14:01:09+00:00",
-    "ff1a4126c61e08dd": "2026-11-29T14:01:09+00:00",
-    "5b5548d6809107b3": "2026-11-29T14:01:09+00:00",
     "41a789d2bbcaf889": "2026-11-29T14:11:17+00:00",
     "942d6ddebb4b8d99": "2026-11-29T14:31:09+00:00",
     "093936ebc89b646e": "2026-11-29T14:31:09+00:00",
