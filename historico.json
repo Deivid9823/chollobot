@@ -44,16 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0FDVXY5HJ": {
-    "min_price": 149.9,
-    "ts": "2026-11-29T16:01:09+00:00",
-    "title": "SENNHEISER IE 200 POTENTES"
-  },
-  "asin:B097S57YDF": {
-    "min_price": 16.99,
-    "ts": "2026-11-29T16:01:09+00:00",
-    "title": "Clementoni - Terrarium Harry Potter - Juego Educativo a Partir de 7 años - Laboratorio de Ciencias, "
-  },
   "asin:B0H62MVFND": {
     "min_price": 598.35,
     "ts": "2026-11-29T17:01:12+00:00",
@@ -4338,5 +4328,10 @@
     "min_price": 33.9,
     "ts": "2026-12-13T15:21:11+00:00",
     "title": "JANSPORT Cortlandt, Mochila"
+  },
+  "asin:B09TBJ6B7B": {
+    "min_price": 23.99,
+    "ts": "2026-12-13T16:01:14+00:00",
+    "title": "Shelly pm 1 gen 2 pack de 2"
   }
 }
