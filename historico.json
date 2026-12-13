@@ -44,16 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0DK41TJK4": {
-    "min_price": 13.16,
-    "ts": "2026-11-29T20:21:13+00:00",
-    "title": "Camiseta Mujer Calvin Klein Off Shoulder (Tallas 3XS, XXS, L, XL y XXL) | Color Blanco | Envío y Dev"
-  },
-  "asin:B09QLQ374M": {
-    "min_price": 33.34,
-    "ts": "2026-11-29T20:31:09+00:00",
-    "title": "ASUS TUF Gaming M4 Air - Ratón para Juegos, Ultraligero 6 Botones programables"
-  },
   "asin:B0FHHSZ8WM": {
     "min_price": 129.99,
     "ts": "2026-11-29T21:01:08+00:00",
@@ -4323,5 +4313,20 @@
     "min_price": 164.46,
     "ts": "2026-12-13T20:21:10+00:00",
     "title": "ASUS RT-BE92U - Router WiFi 7 tribanda BE9700"
+  },
+  "asin:B07P6QCPS8": {
+    "min_price": 20.58,
+    "ts": "2026-12-13T20:31:14+00:00",
+    "title": "Hollow Knight Nintendo Switch"
+  },
+  "asin:B0HM8112DP": {
+    "min_price": 66.03,
+    "ts": "2026-12-13T20:31:14+00:00",
+    "title": "Videojuego Leyendas Pokémon: Z-A + Mega Dimension - Nintendo Switch 2 (Juego completo + DLC, 100 Ult"
+  },
+  "asin:B0BJ3BJ859": {
+    "min_price": 18.1,
+    "ts": "2026-12-13T20:31:14+00:00",
+    "title": "Cult of the Lamb Nintendo Switch"
   }
 }
