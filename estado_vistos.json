@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2096880|159.84": "2026-11-29T23:41:10+00:00",
-    "asin:B08R5VDDT5|23.80": "2026-11-29T23:41:10+00:00",
     "id:cm:2096935|89.90": "2026-11-30T00:01:10+00:00",
     "ali:3256813185089093|329.00": "2026-11-30T00:11:18+00:00",
     "id:cm:2086538|1.79": "2026-11-30T00:11:18+00:00",
@@ -2075,13 +2073,12 @@
     "asin:B0CJ3SZDVC|37.11": "2026-12-13T23:21:14+00:00",
     "id:cm:2115416|478.51": "2026-12-13T23:21:14+00:00",
     "id:cm:2115366|20.58": "2026-12-13T23:31:12+00:00",
-    "id:cm:2115484|10.66": "2026-12-13T23:31:12+00:00"
+    "id:cm:2115484|10.66": "2026-12-13T23:31:12+00:00",
+    "asin:B0GKHD3X6Z|23.06": "2026-12-13T23:41:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "logitech g29 driving force - volante de carreras y pedales (ps5, ps4, pc, mac)": "2026-11-29T23:41:10+00:00",
-    "difusor de aromas purearoma 550 connected black woody. capacidad 500ml, pantalla led, altavoz, control por bluetooth, app, temporizador 12h.": "2026-11-29T23:41:10+00:00",
     "corsair rmx series rm850x pcie 5.1 atx 3.1 850w 80 plus gold modular - fuente alimentacion pc": "2026-11-30T00:01:10+00:00",
     "bajada de precio monitor curvo xiaomi g34wqi 2026": "2026-11-30T00:51:09+00:00",
     "nordvpn: 27 meses por 1,79€/mes (48,4€ total)": "2026-11-30T00:11:18+00:00",
@@ -4024,7 +4021,8 @@
     "mario vs. donkey kong (nintendo switch)": "2026-12-13T23:21:14+00:00",
     "portatil lenovo yoga pro 9n 15,3\" oled 165 hz (nvidia rtx spark n1x, 32 gb, 1 tb ssd, windows 11, con lapiz)": "2026-12-13T23:21:14+00:00",
     "i hate this place elena's edition ps5 y nintendo switch.": "2026-12-13T23:31:12+00:00",
-    "hogwarts legacy ps4": "2026-12-13T23:31:12+00:00"
+    "hogwarts legacy ps4": "2026-12-13T23:31:12+00:00",
+    "the disney afternoon collection - switch 2": "2026-12-13T23:41:10+00:00"
   },
   "directo_hashes": {
     "12f842054a87ab28": "2026-11-29T23:51:09+00:00",
