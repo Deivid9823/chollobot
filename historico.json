@@ -39,16 +39,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B0FGD18XRL": {
-    "min_price": 299.0,
-    "ts": "2026-11-29T09:01:07+00:00",
-    "title": "TCL A1s Proyector 4K Full HD, GoogleTV/Netflix/APV Intégrées, 600 Lúmenes ISO, 2×8W Dolby Audio, Aut"
-  },
-  "asin:B0CVXMFZLR": {
-    "min_price": 18.26,
-    "ts": "2026-11-29T09:01:07+00:00",
-    "title": "Game Traveler Deluxe System Case (NNS4000), para Nintendo Switch y Nintendo Switch OLED"
-  },
   "asin:B09JZTJHYG": {
     "min_price": 79.99,
     "ts": "2026-11-29T10:01:19+00:00",
@@ -4228,5 +4218,10 @@
     "min_price": 10.49,
     "ts": "2026-12-13T08:31:10+00:00",
     "title": "Juego de Mesa Rummy Travel 6 Jugadores (Con 6 Atriles y Bolsa) | Aquamarine Games | Envío y Devoluci"
+  },
+  "asin:B0GQVH49MW": {
+    "min_price": 709.0,
+    "ts": "2026-12-13T09:01:26+00:00",
+    "title": "Tablet Apple iPad Air 11\" (M4) 2026 Wi-Fi 256 GB Gris Espacial (Pantalla Liquid Retina, Wi-Fi 7 N1, "
   }
 }

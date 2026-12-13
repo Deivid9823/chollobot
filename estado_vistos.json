@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0FGD18XRL|299.00": "2026-11-29T09:01:07+00:00",
-    "asin:B0CVXMFZLR|18.26": "2026-11-29T09:01:07+00:00",
     "id:cm:2096054|19.99": "2026-11-29T09:11:14+00:00",
     "id:cm:2095901|102.40": "2026-11-29T09:21:10+00:00",
     "id:cm:2096070|20.00": "2026-11-29T09:21:10+00:00",
@@ -1951,12 +1949,12 @@
     "id:tg:chollos100x100/1401|18.99": "2026-12-13T08:31:10+00:00",
     "ali:3256809624444754|22.23": "2026-12-13T08:31:10+00:00",
     "asin:B00EE1606E|10.49": "2026-12-13T08:31:10+00:00",
-    "id:cm:2114255|86.90": "2026-12-13T08:41:14+00:00"
+    "id:cm:2114255|86.90": "2026-12-13T08:41:14+00:00",
+    "asin:B0GQVH49MW|709.00": "2026-12-13T09:01:26+00:00",
+    "id:cm:2114065|2.99": "2026-12-13T09:01:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "tcl a1s proyector 4k full hd, googletv/netflix/apv integrees, 600 lumenes iso, 2×8w dolby audio, auto focus & 6d keystone, bluetooth y wifi": "2026-11-29T09:01:07+00:00",
-    "game traveler deluxe system case (nns4000), para nintendo switch y nintendo switch oled": "2026-11-29T09:01:07+00:00",
     "fc barcelona camiseta de deporte - negro": "2026-11-29T09:11:14+00:00",
     "ssd externo portatil lenovo ps6s 1tb usb-c (550 mb/s)": "2026-11-29T09:21:10+00:00",
     "codigo descuento amazon fresh, 20€ en tus 2 primeros pedidos (10€ + 10€), minimo 50€ por pedido (solo prime)": "2026-11-29T09:21:10+00:00",
@@ -3785,7 +3783,8 @@
     "chollazo grand theft": "2026-12-13T08:31:10+00:00",
     "chollazo compresor inalambrico 150 psi": "2026-12-13T08:31:10+00:00",
     "juego de mesa rummy travel 6 jugadores (con 6 atriles y bolsa) | aquamarine games | envio y devolucion gratis con amazon prime": "2026-12-13T08:31:10+00:00",
-    "taurus air fry digital duo de 9 l por 95,80 € con envio": "2026-12-13T08:41:14+00:00"
+    "taurus air fry digital duo de 9 l por 95,80 € con envio": "2026-12-13T08:41:14+00:00",
+    "tablet apple ipad air 11\" (m4) 2026 wi-fi 256 gb gris espacial (pantalla liquid retina, wi-fi 7 n1, touch id)": "2026-12-13T09:01:26+00:00"
   },
   "directo_hashes": {
     "2dcbb7ed99b92b34": "2026-11-29T09:21:10+00:00",
