@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2051123|287.96": "2026-11-29T07:21:10+00:00",
     "id:cm:2069805|130.00": "2026-11-29T07:51:09+00:00",
     "id:cm:2093541|na": "2026-11-29T07:51:09+00:00",
     "asin:B0C4FYH4YM|16.99": "2026-11-29T08:11:10+00:00",
@@ -1942,11 +1941,11 @@
     "asin:B0GL2ZKDL1|29.90": "2026-12-13T00:21:13+00:00",
     "asin:B0C5N7L6N1|18.52": "2026-12-13T03:01:13+00:00",
     "asin:B0FGJSH8V9|69.00": "2026-12-13T07:01:14+00:00",
-    "id:cm:2114071|23.74": "2026-12-13T07:11:13+00:00"
+    "id:cm:2114071|23.74": "2026-12-13T07:11:13+00:00",
+    "id:tg:chollos100x100/1399|25.98": "2026-12-13T07:21:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "version global xiaomi redmi note 17 pro max 5g 8gb+256gb (desde espana)": "2026-11-29T07:21:10+00:00",
     "dyson v12 detect slim + kit limpieza + estacion carga portatil (130€)": "2026-11-29T07:51:09+00:00",
     "black friday: ps plus, nintendo, icloud+ y apple music baratos": "2026-11-29T07:51:09+00:00",
     "cargador de pared doble usb-c belkin boostcharge pps 60w (30w + 30w)": "2026-11-29T08:11:10+00:00",
@@ -3767,7 +3766,8 @@
     "the elder scrolls v: skyrim anniversary edition – nintendo switch 2 [codigo en la caja]": "2026-12-13T00:21:13+00:00",
     "mortal kombat 1 standard edition (ps5)": "2026-12-13T03:01:13+00:00",
     "chollazo: jeans conicos stanley para hombre": "2026-12-13T07:01:14+00:00",
-    "metal gear solid δ: snake eater, tomb raider": "2026-12-13T07:11:13+00:00"
+    "metal gear solid δ: snake eater, tomb raider": "2026-12-13T07:11:13+00:00",
+    "chollazo pijama reno": "2026-12-13T07:21:12+00:00"
   },
   "directo_hashes": {
     "f5b643f65d2ef367": "2026-11-29T07:28:09+00:00",
