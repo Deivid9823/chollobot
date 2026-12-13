@@ -44,16 +44,6 @@
     "ts": "2026-12-02T14:31:23+00:00",
     "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
   },
-  "asin:B0BBQ7XQ83": {
-    "min_price": 21.18,
-    "ts": "2026-11-29T17:21:07+00:00",
-    "title": "OVERTURE Filamento PLA Mate Impresora 3D 1.75, Lote de 2KG Matte, Oculta las Líneas de Capa, ± 0.02 "
-  },
-  "asin:B0C6DDF2DB": {
-    "min_price": 29.99,
-    "ts": "2026-11-29T17:21:07+00:00",
-    "title": "Soporte de Monitor para Escritorio Gaming con Cajón de Almacenamiento, 10 modos de Ilulimación RGB y"
-  },
   "asin:B086H4595D": {
     "min_price": 12.74,
     "ts": "2026-11-29T17:41:14+00:00",
@@ -4333,5 +4323,10 @@
     "min_price": 10.81,
     "ts": "2026-12-13T16:21:17+00:00",
     "title": "AMAZON ESSENTIALS CHOLLAZO"
+  },
+  "asin:B0F5WHRZWW": {
+    "min_price": 63.99,
+    "ts": "2026-12-13T17:21:13+00:00",
+    "title": "PRISMÁTICOS GLOBALCROWN 10X"
   }
 }
