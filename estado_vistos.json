@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2096099|21.40": "2026-11-29T11:01:11+00:00",
-    "asin:B0F3DSJWBG|84.95": "2026-11-29T11:01:11+00:00",
     "id:tg:chollos100x100/914|99.99": "2026-11-29T11:21:08+00:00",
     "id:cm:2094808|115.91": "2026-11-29T11:21:08+00:00",
     "id:cm:2096224|3.99": "2026-11-29T11:31:13+00:00",
@@ -1955,12 +1953,13 @@
     "asin:B0FKSBRDR9|119.00": "2026-12-13T10:41:07+00:00",
     "id:cm:2070996|29.99": "2026-12-13T10:51:12+00:00",
     "asin:B0BSNBTVG2|19.99": "2026-12-13T11:01:10+00:00",
-    "id:cm:2114211|10.50": "2026-12-13T11:01:10+00:00"
+    "id:cm:2114211|10.50": "2026-12-13T11:01:10+00:00",
+    "asin:B0DWM6NM4Y|135.00": "2026-12-13T11:11:09+00:00",
+    "asin:B0C6V2Q2N6|65.48": "2026-12-13T11:11:09+00:00",
+    "asin:B0FGQ7Q2FG|15.43": "2026-12-13T11:11:09+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "ps5 mouse: p.i. for hire": "2026-11-29T11:01:11+00:00",
-    "corsair rm850e blanca (2025) fuente de alimentacion atx modular": "2026-11-29T11:01:11+00:00",
     "chollazo reloj infantil": "2026-11-29T11:21:08+00:00",
     "corsair rm1000x atx 3.1 (pcie 5.1) - fuente de alimentacion 1000w, certificacion 80 plus gold, completamente modular, modo zero rpm, negro": "2026-11-29T11:21:08+00:00",
     "tretakt enchufe zigbee ikea": "2026-11-29T11:31:13+00:00",
@@ -3788,14 +3787,12 @@
     "monitor gaming viewsonic vx2757-2k-pro 27\" qhd ips, 200 hz, 1 ms mprt, g-sync, freesync premium y hdr10": "2026-12-13T10:41:07+00:00",
     "shinobi art of vengeance deluxe edition nintendo switch 2": "2026-12-13T10:51:12+00:00",
     "msi versa 300 w - raton gaming inalambrico, 8000 dpi, 6 botones, rgb, 60 g, con cable o sin cable": "2026-12-13T11:01:10+00:00",
-    "i am jesus christ steam": "2026-12-13T11:01:10+00:00"
+    "i am jesus christ steam": "2026-12-13T11:01:10+00:00",
+    "lego super mario: mario kart - mario y kart estandar 72037 set para adultos, maqueta de coche, recompensaa de 40,80€, precio final 95€": "2026-12-13T11:11:09+00:00",
+    "razer huntsman v2 (red switch) - teclado optico para juegos practicamente sin latencia (reposa-palmas, mandos, 4 teclas multimedia": "2026-12-13T11:11:09+00:00",
+    "senexis nad+ resveratrol puro 1000 mg (60 capsulas veganas, 0,26€/ud) | minimo 30 dias | envio gratis con amazon prime": "2026-12-13T11:11:09+00:00"
   },
   "directo_hashes": {
-    "d08c3990324338cd": "2026-11-29T11:01:11+00:00",
-    "10631aabce1a730d": "2026-11-29T11:11:09+00:00",
-    "715912c42a26adfa": "2026-11-29T11:11:09+00:00",
-    "5933041bb50f8fc3": "2026-11-29T11:11:09+00:00",
-    "176130d951a366ee": "2026-11-29T11:11:09+00:00",
     "f040710102ecd154": "2026-11-29T11:31:13+00:00",
     "8cc37e86b10417c1": "2026-11-29T11:31:13+00:00",
     "b489e116e378e636": "2026-11-29T11:31:13+00:00",
