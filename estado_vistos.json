@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2096856|53.00": "2026-11-29T22:21:11+00:00",
-    "asin:B0C9BN871X|32.95": "2026-11-29T22:21:11+00:00",
-    "asin:B0GM769PCG|44.99": "2026-11-29T22:21:11+00:00",
     "asin:B0GYPPNFDP|599.00": "2026-11-29T22:41:19+00:00",
     "id:cm:2096864|199.00": "2026-11-29T22:51:11+00:00",
     "id:cm:2096921|8.95": "2026-11-29T23:11:12+00:00",
@@ -2054,12 +2051,15 @@
     "asin:B0H46FCQN3|57.77": "2026-12-13T22:11:10+00:00",
     "asin:B0GM769PCG|37.93": "2026-12-13T22:11:10+00:00",
     "asin:B0FT8FBMK5|21.40": "2026-12-13T22:11:10+00:00",
-    "asin:B01N4ND1T2|45.38": "2026-12-13T22:11:10+00:00"
+    "asin:B01N4ND1T2|45.38": "2026-12-13T22:11:10+00:00",
+    "asin:B0DXLFJY9T|14.79": "2026-12-13T22:21:21+00:00",
+    "id:cm:2115442|371.07": "2026-12-13T22:21:21+00:00",
+    "id:cm:2114928|66.03": "2026-12-13T22:21:21+00:00",
+    "id:cm:2114974|395.87": "2026-12-13T22:21:21+00:00",
+    "id:cm:2115143|164.46": "2026-12-13T22:21:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "hsn - 2 kg whey protein isolate hydrolyzed (aislada hidrolizada)": "2026-11-29T22:21:11+00:00",
-    "metal gear solid master collection vol. 1 - ps5": "2026-11-29T22:21:11+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "technics sl-40ce-k tocadiscos de traccion directa": "2026-11-29T22:41:19+00:00",
     "lenovo legion 5 15ahp10, ryzen 7 260, 32gb, 1tb ssd, nvidia geforce rtx 5060 8gb, 15,3\", w11.": "2026-11-29T22:51:11+00:00",
@@ -3983,7 +3983,11 @@
     "chollazo: auriculares jbl live 780nc": "2026-12-13T22:01:18+00:00",
     "life is strange reunion": "2026-12-13T22:01:18+00:00",
     "dron dji neo 2 fly more combo gris (151 g, 3 baterias, rc-n3, 4k, 19 min/bat, centro carga, wifi)": "2026-12-13T22:01:18+00:00",
-    "mando nintendo switch pro": "2026-12-13T22:11:10+00:00"
+    "mando nintendo switch pro": "2026-12-13T22:11:10+00:00",
+    "little nightmares iii nintendo switch": "2026-12-13T22:21:21+00:00",
+    "xiaomi 15t 12 gb + 256 gb negro (6,83\" amoled 120 hz, dimensity 8400-ultra, triple camara leica, 5500 mah, 67 w)": "2026-12-13T22:21:21+00:00",
+    "tv qled 65\" philips 65pqs7801/12 (uhd 4k, smart tv titan os)": "2026-12-13T22:21:21+00:00",
+    "auriculares inalambricos - sony wh-1000xm4c, noise cancelling, 34h, hi-res, hd noise cancelling processor qn1": "2026-12-13T22:21:21+00:00"
   },
   "directo_hashes": {
     "09ddb7bd96621da7": "2026-11-29T22:31:08+00:00",
