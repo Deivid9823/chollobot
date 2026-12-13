@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B09JZTJHYG|79.99": "2026-11-29T10:01:19+00:00",
-    "id:cm:2094416|19.99": "2026-11-29T10:01:19+00:00",
     "asin:B0FYHT7FRX|349.00": "2026-11-29T10:21:12+00:00",
     "asin:B013X6I7OS|109.95": "2026-11-29T10:41:12+00:00",
     "asin:B0FBWRZPY5|284.05": "2026-11-29T10:51:11+00:00",
@@ -1952,12 +1950,12 @@
     "id:cm:2114344|17.05": "2026-12-13T09:41:13+00:00",
     "ali:3256811822153250|59.39": "2026-12-13T09:51:12+00:00",
     "asin:B0B9HNR2LS|24.90": "2026-12-13T10:01:12+00:00",
-    "asin:B0BM8HQL6L|53.55": "2026-12-13T10:01:12+00:00"
+    "asin:B0BM8HQL6L|53.55": "2026-12-13T10:01:12+00:00",
+    "asin:B0HQ38WM9G|303.32": "2026-12-13T10:11:13+00:00",
+    "asin:B0FQJG11HD|8.95": "2026-12-13T10:11:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "ofertaza raton gaming corsair m65 rgb ultra": "2026-11-29T10:01:19+00:00",
-    "figura funko pop jumbo charmander": "2026-11-29T10:01:19+00:00",
     "hisense pt1se - laser cinema trichroma uhd 4k smart tv, 80-150\" 2300 lumenes": "2026-11-29T10:21:12+00:00",
     "gstar skinny ganga": "2026-11-29T10:41:12+00:00",
     "proyector portatil xgimi mogo 2 pro (new) 1080p, google tv con netflix, 430 lumenes iso, altavoces 2x8w, soporta 4k, enfoque automatico": "2026-11-29T10:51:11+00:00",
@@ -3782,7 +3780,9 @@
     "juego de cinceles para madera amazon basics 8 piezas (6-38 mm, guia y piedra de afilar) | envio y devolucion gratis con amazon prime": "2026-12-13T09:21:13+00:00",
     "moonlighter 2 nintendo switch 2 aventura": "2026-12-13T09:41:13+00:00",
     "recopilacion asos ropa de hombre -60% a -69% levi's, polo ralph lauren, tommy jeans y abercrombie desde 17,05 €": "2026-12-13T09:41:13+00:00",
-    "røde videomicro ii microfono de canon ultracompacto (camara y movil, helix) | oferta flash | envio y devolucion gratis con amazon prime": "2026-12-13T10:01:12+00:00"
+    "røde videomicro ii microfono de canon ultracompacto (camara y movil, helix) | oferta flash | envio y devolucion gratis con amazon prime": "2026-12-13T10:01:12+00:00",
+    "reloj deportivo gps suunto race 2 por 303,32€ con devolucion banda (pack a 366€) (amoled 1,5\", zafiro, mapas offline, gps dual)": "2026-12-13T10:11:13+00:00",
+    "karidi 24 led luz de lectura recargable 360°, lampara lectura 5 tonos, usb-c, pinza para libros/tablet, 80h cuidado ocular": "2026-12-13T10:11:13+00:00"
   },
   "directo_hashes": {
     "444f3b8297754fda": "2026-11-29T10:21:12+00:00",

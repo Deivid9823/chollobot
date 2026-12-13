@@ -39,11 +39,6 @@
     "ts": "2026-11-30T09:11:08+00:00",
     "title": "Sony WH-1000XM6 Auriculares de Lujo inalambricos con cancelación de Ruido"
   },
-  "asin:B09JZTJHYG": {
-    "min_price": 79.99,
-    "ts": "2026-11-29T10:01:19+00:00",
-    "title": "OFERTAZA RATÓN GAMING CORSAIR M65 RGB ULTRA"
-  },
   "asin:B0FYHT7FRX": {
     "min_price": 349.0,
     "ts": "2026-11-29T10:21:12+00:00",
@@ -4253,5 +4248,15 @@
     "min_price": 53.55,
     "ts": "2026-12-13T10:01:12+00:00",
     "title": "RØDE VideoMicro II Micrófono de cañón ultracompacto (Cámara y Móvil, HELIX) | Oferta Flash | Envío y"
+  },
+  "asin:B0HQ38WM9G": {
+    "min_price": 303.32,
+    "ts": "2026-12-13T10:11:13+00:00",
+    "title": "Reloj deportivo GPS SUUNTO Race 2 por 303,32€ con devolución banda (Pack a 366€) (AMOLED 1,5\", zafir"
+  },
+  "asin:B0FQJG11HD": {
+    "min_price": 8.95,
+    "ts": "2026-12-13T10:11:13+00:00",
+    "title": "karidi 24 LED Luz de Lectura Recargable 360°, lampara lectura 5 Tonos, USB-C, Pinza para Libros/Tabl"
   }
 }
