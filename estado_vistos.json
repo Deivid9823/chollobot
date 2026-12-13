@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2084748|949.00": "2026-11-29T08:31:09+00:00",
     "id:cm:2095912|2.89": "2026-11-29T08:51:09+00:00",
     "asin:B0FFGRQ6XY|55.24": "2026-11-29T08:51:09+00:00",
     "asin:B0FGD18XRL|299.00": "2026-11-29T09:01:07+00:00",
@@ -1950,11 +1949,13 @@
     "asin:B0CST899LB|22.90": "2026-12-13T08:21:10+00:00",
     "asin:B0HJWWYMJT|36.00": "2026-12-13T08:21:10+00:00",
     "asin:B0GSRG3XH4|8.09": "2026-12-13T08:21:10+00:00",
-    "id:cm:2088550|299.00": "2026-12-13T08:21:10+00:00"
+    "id:cm:2088550|299.00": "2026-12-13T08:21:10+00:00",
+    "id:tg:chollos100x100/1401|18.99": "2026-12-13T08:31:10+00:00",
+    "ali:3256809624444754|22.23": "2026-12-13T08:31:10+00:00",
+    "asin:B00EE1606E|10.49": "2026-12-13T08:31:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
-    "lg oled g6 77” zero gap: 1.949 €, cashback 300€": "2026-11-29T08:31:09+00:00",
     "animal crossing new horizons switch 2 upgrade": "2026-11-29T08:51:09+00:00",
     "8bitdo pro 3 bluetooth controller for switch/switch 2 – tmr joysticks, swappable abxy buttons | windows, apple, steamos, android | 3 colores": "2026-11-29T08:51:09+00:00",
     "tcl a1s proyector 4k full hd, googletv/netflix/apv integrees, 600 lumenes iso, 2×8w dolby audio, auto focus & 6d keystone, bluetooth y wifi": "2026-11-29T09:01:07+00:00",
@@ -3783,10 +3784,12 @@
     "videojuego para switch nintendo sea of stars ( actualizable gratis a la version switch 2)": "2026-12-13T08:21:10+00:00",
     "huawei freebuds se 5 max, blanco, auriculares cancelacion ruido,80h bateria. anadir cupon": "2026-12-13T08:21:10+00:00",
     "pack de 4 nocilla pistacho crema de cacao sin aceite de palma 180 g (suscribete y ahorra) | envio y devolucion gratis con amazon prime": "2026-12-13T08:21:10+00:00",
-    "camara nikon z 6ii + objetivo nikkor z 40mm f/2": "2026-12-13T08:21:10+00:00"
+    "camara nikon z 6ii + objetivo nikkor z 40mm f/2": "2026-12-13T08:21:10+00:00",
+    "chollazo grand theft": "2026-12-13T08:31:10+00:00",
+    "chollazo compresor inalambrico 150 psi": "2026-12-13T08:31:10+00:00",
+    "juego de mesa rummy travel 6 jugadores (con 6 atriles y bolsa) | aquamarine games | envio y devolucion gratis con amazon prime": "2026-12-13T08:31:10+00:00"
   },
   "directo_hashes": {
-    "ca17a20475d30da4": "2026-11-29T08:31:09+00:00",
     "0cbb2a826c112a99": "2026-11-29T08:41:10+00:00",
     "2dcbb7ed99b92b34": "2026-11-29T09:21:10+00:00",
     "d6607811817f96ef": "2026-11-29T09:21:10+00:00",
