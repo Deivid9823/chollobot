@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0GWM1FLFR|64.99": "2026-11-30T16:21:21+00:00",
-    "id:cm:2076461|329.00": "2026-11-30T16:21:21+00:00",
-    "asin:B0HR41FJ87|29.90": "2026-11-30T16:21:21+00:00",
-    "id:cm:2097844|664.05": "2026-11-30T16:21:21+00:00",
     "id:tg:chollos100x100/956|39.99": "2026-11-30T16:51:12+00:00",
     "asin:B00ZPL6ZT4|23.83": "2026-11-30T16:51:12+00:00",
     "asin:B095CLQ1PT|39.90": "2026-11-30T17:01:10+00:00",
@@ -2064,7 +2060,10 @@
     "asin:B0GSBTW87W|121.90": "2026-12-14T16:11:12+00:00",
     "asin:B0FCG88WW6|12.39": "2026-12-14T16:11:12+00:00",
     "asin:B0GNKSKQM6|41.24": "2026-12-14T16:21:11+00:00",
-    "asin:B0HD88HVWZ|189.26": "2026-12-14T16:21:11+00:00"
+    "asin:B0HD88HVWZ|189.26": "2026-12-14T16:21:11+00:00",
+    "asin:B0HB757WZR|37.11": "2026-12-14T16:31:11+00:00",
+    "asin:B0GSXFTZ2J|15.62": "2026-12-14T16:31:11+00:00",
+    "id:cm:2116567|49.32": "2026-12-14T16:31:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2072,10 +2071,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "anker soundcore q20i": "2026-11-30T19:31:11+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "amazfit up ows auriculares bluetooth 5.3, oido abierto y control tactil": "2026-11-30T16:21:21+00:00",
-    "chollazo mando inalambrico turtle beach switch": "2026-11-30T16:21:21+00:00",
-    "portatil acer nitro v anv15-52 15,6\" intel core 9 270h 32gb 1tb ssd rtx 5060 sin so": "2026-11-30T16:21:21+00:00",
-    "tv rgb mini led 65\" - lg 65mrgb87b6b, uhd 4k": "2026-11-30T16:21:21+00:00",
     "chollazo estacion multipuerto": "2026-11-30T16:51:12+00:00",
     "yale mirilla electronica digital": "2026-11-30T16:51:12+00:00",
     "tapo c210 360o inteligente": "2026-11-30T17:01:10+00:00",
@@ -4012,10 +4007,12 @@
     "jbl live flex 4, auriculares wireless con cancelacion de ruido, morado": "2026-12-14T16:11:12+00:00",
     "sonoff snzb-02wd ip65 zigbee lcd sensor inteligente de temperatura y humedad, impermeable para invernadero/bano": "2026-12-14T16:11:12+00:00",
     "silent hill townfall - day one edition - ps5": "2026-12-14T16:21:11+00:00",
-    "portatil microsoft surface laptop 13\" 2a ed. grafito (snapdragon x2 plus, 16gb ram, 512gb, tactil, w11) - 10% extra prime student (1.070€)": "2026-12-14T16:21:11+00:00"
+    "portatil microsoft surface laptop 13\" 2a ed. grafito (snapdragon x2 plus, 16gb ram, 512gb, tactil, w11) - 10% extra prime student (1.070€)": "2026-12-14T16:21:11+00:00",
+    "videojuego mio: memories in orbit - nintendo switch 2 (edicion fisica en cartucho, metroidvania, espanol)": "2026-12-14T16:31:11+00:00",
+    "monopoly: star wars heroes vs villains (switch 2)": "2026-12-14T16:31:11+00:00",
+    "monitor pc 60,96cm (24\") samsung essential s30gd ls24d300, 100 hz, full hd, eye saver mode, flicker free": "2026-12-14T16:31:11+00:00"
   },
   "directo_hashes": {
-    "cc3d83b23963ce46": "2026-11-30T16:31:10+00:00",
     "5f561a8fe4980085": "2026-11-30T16:51:12+00:00",
     "346c725eaddd6c8b": "2026-11-30T16:51:12+00:00",
     "a9fe2cf80aeeb2e8": "2026-11-30T17:01:10+00:00",

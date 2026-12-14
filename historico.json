@@ -84,16 +84,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0GWM1FLFR": {
-    "min_price": 64.99,
-    "ts": "2026-11-30T16:21:21+00:00",
-    "title": "CHOLLAZO MANDO INALÁMBRICO TURTLE BEACH SWITCH"
-  },
-  "asin:B0HR41FJ87": {
-    "min_price": 29.9,
-    "ts": "2026-11-30T16:21:21+00:00",
-    "title": "Amazfit Up OWS Auriculares Bluetooth 5.3, Oído Abierto y Control Táctil"
-  },
   "asin:B00ZPL6ZT4": {
     "min_price": 23.83,
     "ts": "2026-11-30T16:51:12+00:00",
@@ -4513,5 +4503,15 @@
     "min_price": 189.26,
     "ts": "2026-12-14T16:21:11+00:00",
     "title": "Portátil Microsoft Surface Laptop 13\" 2ª Ed. Grafito (Snapdragon X2 Plus, 16GB RAM, 512GB, Táctil, W"
+  },
+  "asin:B0HB757WZR": {
+    "min_price": 37.11,
+    "ts": "2026-12-14T16:31:11+00:00",
+    "title": "Videojuego MIO: Memories in Orbit - Nintendo Switch 2 (Edición física en cartucho, metroidvania, Esp"
+  },
+  "asin:B0GSXFTZ2J": {
+    "min_price": 15.62,
+    "ts": "2026-12-14T16:31:11+00:00",
+    "title": "Monopoly: Star Wars Heroes vs Villains (Switch 2)"
   }
 }
