@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098320|701.10": "2026-11-30T20:51:09+00:00",
-    "asin:B0F9Z1WLMY|12.00": "2026-11-30T20:51:09+00:00",
     "asin:B0GJ6Z7KD7|12.00": "2026-11-30T21:11:10+00:00",
     "id:cm:2097904|34.90": "2026-11-30T21:21:12+00:00",
     "id:cm:2098102|573.91": "2026-11-30T21:21:12+00:00",
@@ -2073,15 +2071,14 @@
     "asin:B0GVP719SW|28.84": "2026-12-14T20:21:09+00:00",
     "id:cm:2116894|24.49": "2026-12-14T20:21:09+00:00",
     "id:cm:2049765|389.00": "2026-12-14T20:31:12+00:00",
-    "id:cm:2116888|na": "2026-12-14T20:41:10+00:00"
+    "id:cm:2116888|na": "2026-12-14T20:41:10+00:00",
+    "id:cm:2116920|19.99": "2026-12-14T20:51:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "samsung galaxy tab s11 ultra - 12/256gb + pro keyboard + book cover keyboard + cargador 25w": "2026-11-30T20:51:09+00:00",
-    "videojuego nintendo switch bratz ritmo y estilo (moda, musica y baile, multijugador local 4 jugadores, espanol)": "2026-11-30T20:51:09+00:00",
     "figura amiibo oficial nintendo poplin & prince florian (super mario bros. wonder, nfc switch 2 y switch, coleccion mario)": "2026-11-30T21:11:10+00:00",
     "videojuego dragon quest vii: reimagined ps5 (jrpg square enix, estilo diorama 3d, textos en espanol)": "2026-11-30T21:21:12+00:00",
     "camara evil canon eos r50v + objetivo rf-s 14-30mm f4-6.3 is stm pz": "2026-11-30T21:21:12+00:00",
@@ -4027,11 +4024,10 @@
     "mortal shell ii - ps5": "2026-12-14T20:21:09+00:00",
     "wreckfest 2 (early access) - steam - minimo historico": "2026-12-14T20:21:09+00:00",
     "disco duro ssd externo 4tb - sandisk extreme portable ssd, 2.5\", hasta 1050 mb/s, nvme, usb 3.2, ip65": "2026-12-14T20:31:12+00:00",
-    "epic games regala bunnyhop (pc)": "2026-12-14T20:41:10+00:00"
+    "epic games regala bunnyhop (pc)": "2026-12-14T20:41:10+00:00",
+    "puma sudadera con capucha, solo 19,99€": "2026-12-14T20:51:11+00:00"
   },
   "directo_hashes": {
-    "721652f4b326454d": "2026-11-30T20:51:09+00:00",
-    "413d18d69a53ea62": "2026-11-30T20:51:09+00:00",
     "d6204883095e5257": "2026-11-30T21:01:09+00:00",
     "03378639837073fa": "2026-11-30T21:01:09+00:00",
     "e3a2f8e3653ee9c8": "2026-11-30T21:31:09+00:00",
