@@ -79,11 +79,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0C3HCD34R": {
-    "min_price": 49.99,
-    "ts": "2026-11-30T19:31:11+00:00",
-    "title": "ANKER SOUNDCORE Q20I"
-  },
   "asin:B0H5L1J5BG": {
     "min_price": 1599.99,
     "ts": "2026-11-30T19:41:08+00:00",
@@ -4543,5 +4538,15 @@
     "min_price": 9.91,
     "ts": "2026-12-14T19:21:09+00:00",
     "title": "TP-Link TL-SG1005D-Switch Ethernet Gigabit, 5 Puertos, Plug&Play,Silencioso"
+  },
+  "asin:B0GTR33L2Y": {
+    "min_price": 329.0,
+    "ts": "2026-12-14T19:31:21+00:00",
+    "title": "XIAOMI C34WQDARGGL CURVO 34"
+  },
+  "asin:B0GNKY8MPY": {
+    "min_price": 32.15,
+    "ts": "2026-12-14T19:31:21+00:00",
+    "title": "Metal Gear Solid: Master Collection Volume 2 – Day One Edition por 32,15 € en Amazon"
   }
 }
