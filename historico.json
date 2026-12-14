@@ -69,16 +69,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0FRVKL9K5": {
-    "min_price": 19.99,
-    "ts": "2026-11-30T22:21:08+00:00",
-    "title": "Turtle Beach Rematch Mando con cable, Nintendo Switch 2, Lite, OLED"
-  },
-  "asin:B07W7KGYN1": {
-    "min_price": 34.99,
-    "ts": "2026-11-30T22:21:08+00:00",
-    "title": "LOGITECH MK295 SILENT"
-  },
   "asin:B0FHL4MHY1": {
     "min_price": 399.01,
     "ts": "2026-11-30T22:31:09+00:00",
@@ -4573,5 +4563,25 @@
     "min_price": 54.99,
     "ts": "2026-12-14T22:11:16+00:00",
     "title": "Pack Ring Videotimbre 2K con batería y Cámara interior Plus (Gris moteado/Bronce) | Envío y Devoluci"
+  },
+  "asin:B0GHSGHDD2": {
+    "min_price": 20.58,
+    "ts": "2026-12-14T22:21:08+00:00",
+    "title": "I HATE THIS PLACE ELENA'S EDITION - PS5"
+  },
+  "asin:B0FXMHTM4X": {
+    "min_price": 16.45,
+    "ts": "2026-12-14T22:21:08+00:00",
+    "title": "Videojuego Bluey's Quest for the Gold Pen - Nintendo Switch (Edición física, 9 niveles, Español, PEG"
+  },
+  "asin:B0FP2X7BJW": {
+    "min_price": 30.5,
+    "ts": "2026-12-14T22:21:08+00:00",
+    "title": "Videojuego STARBITES - Deluxe Edition Nintendo Switch (RPG por turnos con mechas, Mini libro de arte"
+  },
+  "asin:B07MHCP7M7": {
+    "min_price": 59.99,
+    "ts": "2026-12-14T22:21:08+00:00",
+    "title": "Cecotec Power Espresso 20 Matic (850W, 20 Bares, 1,5L, Mandos Digitales) | Negro/Plata | Envío y Dev"
   }
 }
