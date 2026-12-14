@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B00CHHDY66|29.99": "2026-11-30T22:51:09+00:00",
-    "asin:B0BVNRXFHT|29.82": "2026-11-30T22:51:09+00:00",
     "asin:B0CL7DZXB2|89.00": "2026-11-30T23:01:20+00:00",
     "asin:B0FQK2DK3H|19.00": "2026-11-30T23:01:20+00:00",
     "asin:B0GTMRMTKN|29.82": "2026-11-30T23:01:20+00:00",
@@ -2078,7 +2076,9 @@
     "asin:B0GY3DYBY7|8.54": "2026-12-14T22:41:10+00:00",
     "id:cm:2115419|114.88": "2026-12-14T22:41:10+00:00",
     "asin:B0FP1YT84W|83.47": "2026-12-14T22:41:10+00:00",
-    "asin:B0F547698Z|5.50": "2026-12-14T22:41:10+00:00"
+    "asin:B0F547698Z|5.50": "2026-12-14T22:41:10+00:00",
+    "asin:B0GHSWVYP3|26.14": "2026-12-14T22:51:10+00:00",
+    "asin:B0H6XTP84C|37.11": "2026-12-14T22:51:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2087,7 +2087,6 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "once upon a katamari nintendo switch": "2026-11-30T23:01:20+00:00",
     "lenovo yoga tab tablet | 11.1\" 3.2k ltps display | 16:10 | qualcomm snapdragon 8 gen 3 | 12gb ram | 256gb": "2026-11-30T23:01:20+00:00",
-    "logitech mk270 inalambrico": "2026-11-30T22:51:09+00:00",
     "yubico - llave de seguridad nfc - usb-c o usb-a": "2026-11-30T23:01:20+00:00",
     "apple pencil usbc chollazo": "2026-11-30T23:01:20+00:00",
     "suidek sata m.2 adaptador,usb 3.0 adaptador de disco duro con interruptor de potencia para 2.5/3.5 pulgadas sata hdd & ssd m key": "2026-11-30T23:01:20+00:00",
@@ -4039,10 +4038,11 @@
     "2 x 20w cargador usb c y cable usb c 2m": "2026-12-14T22:41:10+00:00",
     "microfono - hyperx quadcast 2 s, usb, sensor para silenciar, indicadores led, negro": "2026-12-14T22:41:10+00:00",
     "hyperx cloud flight 2 – auricular gaming inalambrico, luces rgb personalizables, bateria 100 horas, dual wireless 2.4ghz y bluetooth": "2026-12-14T22:41:10+00:00",
-    "hasbro gaming juego de cartas sweet takes (version en espanol, 2-5 jugadores) | oferta flash | envio y devolucion gratis con amazon prime": "2026-12-14T22:41:10+00:00"
+    "hasbro gaming juego de cartas sweet takes (version en espanol, 2-5 jugadores) | oferta flash | envio y devolucion gratis con amazon prime": "2026-12-14T22:41:10+00:00",
+    "xeno crisis - ps4": "2026-12-14T22:51:10+00:00",
+    "dragon's dogma 2: dark arisen (edicion fisica ps5, capcom) | envio y devolucion gratis con amazon prime": "2026-12-14T22:51:10+00:00"
   },
   "directo_hashes": {
-    "11f9e3ddfd7ddfa0": "2026-11-30T22:51:09+00:00",
     "9070117bc12bd925": "2026-11-30T23:01:20+00:00",
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
     "f440913f3244c908": "2026-12-10T11:01:15+00:00",

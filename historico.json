@@ -69,16 +69,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B00CHHDY66": {
-    "min_price": 29.99,
-    "ts": "2026-11-30T22:51:09+00:00",
-    "title": "LOGITECH MK270 INALÁMBRICO"
-  },
-  "asin:B0BVNRXFHT": {
-    "min_price": 29.82,
-    "ts": "2026-11-30T22:51:09+00:00",
-    "title": "Yubico - Llave de seguridad NFC - USB-C o USB-A"
-  },
   "asin:B0CL7DZXB2": {
     "min_price": 89.0,
     "ts": "2026-11-30T23:01:20+00:00",
@@ -4593,5 +4583,15 @@
     "min_price": 5.5,
     "ts": "2026-12-14T22:41:10+00:00",
     "title": "Hasbro Gaming Juego de Cartas Sweet Takes (Versión en Español, 2-5 Jugadores) | Oferta Flash | Envío"
+  },
+  "asin:B0GHSWVYP3": {
+    "min_price": 26.14,
+    "ts": "2026-12-14T22:51:10+00:00",
+    "title": "Xeno Crisis - PS4"
+  },
+  "asin:B0H6XTP84C": {
+    "min_price": 37.11,
+    "ts": "2026-12-14T22:51:10+00:00",
+    "title": "Dragon's Dogma 2: Dark Arisen (Edición Física PS5, Capcom) | Envío y Devolución Gratis con Amazon Pr"
   }
 }
