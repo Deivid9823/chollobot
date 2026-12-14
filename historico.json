@@ -795,9 +795,9 @@
     "title": "Tomb Raider IV-VI Remastered Starring Lara Croft - PS5"
   },
   "asin:B0H6B2D9G6": {
-    "min_price": 29.99,
-    "ts": "2026-12-02T07:21:10+00:00",
-    "title": "Mando móvil 8BitDo FlipPad USB-C G Classic Edition (Plegable retro, iPhone y Android, 31,5g, sin bat"
+    "min_price": 24.99,
+    "ts": "2026-12-14T09:51:08+00:00",
+    "title": "8Bitdo FlipPad Mobile Gaming Controller for iPhone and Android"
   },
   "asin:B0CK217ZWY": {
     "min_price": 9.99,
@@ -1325,8 +1325,8 @@
     "title": "Maquina Arcade con 9800 Titulos. Consola Arcade Que Incluye 6 Botones por Jugador"
   },
   "ali:1005013164141573": {
-    "min_price": 51.46,
-    "ts": "2026-12-04T10:21:11+00:00",
+    "min_price": 51.39,
+    "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
   "asin:B0BFRWYBJ1": {
@@ -4478,5 +4478,10 @@
     "min_price": 73.55,
     "ts": "2026-12-14T09:41:12+00:00",
     "title": "Marshall Major V Auriculares Inalámbricos Bluetooth, 100 Horas de Reproducción - Negro"
+  },
+  "asin:B0H3VQJY9M": {
+    "min_price": 23.88,
+    "ts": "2026-12-14T09:51:08+00:00",
+    "title": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS4"
   }
 }
