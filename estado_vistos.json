@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2097854|49.90": "2026-11-30T16:11:11+00:00",
-    "id:tg:chollos100x100/953|99.90": "2026-11-30T16:11:11+00:00",
-    "asin:B0F22914WP|348.00": "2026-11-30T16:11:11+00:00",
     "asin:B0GWM1FLFR|64.99": "2026-11-30T16:21:21+00:00",
     "id:cm:2076461|329.00": "2026-11-30T16:21:21+00:00",
     "asin:B0HR41FJ87|29.90": "2026-11-30T16:21:21+00:00",
@@ -2060,7 +2057,12 @@
     "asin:B0F1DLJYJ1|38.79": "2026-12-14T15:51:14+00:00",
     "asin:B0DJT98H53|251.73": "2026-12-14T16:01:12+00:00",
     "asin:B0H45G5VK3|71.20": "2026-12-14T16:01:12+00:00",
-    "id:cm:2116160|412.40": "2026-12-14T16:01:12+00:00"
+    "id:cm:2116160|412.40": "2026-12-14T16:01:12+00:00",
+    "asin:B0H4VVYX5W|14.79": "2026-12-14T16:11:12+00:00",
+    "asin:B0HGR7WNZV|38.76": "2026-12-14T16:11:12+00:00",
+    "id:cm:2116420|20.58": "2026-12-14T16:11:12+00:00",
+    "asin:B0GSBTW87W|121.90": "2026-12-14T16:11:12+00:00",
+    "asin:B0FCG88WW6|12.39": "2026-12-14T16:11:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2069,9 +2071,6 @@
     "anker soundcore q20i": "2026-11-30T19:31:11+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "amazfit up ows auriculares bluetooth 5.3, oido abierto y control tactil": "2026-11-30T16:21:21+00:00",
-    "videojuego nintendo switch 2 dragon quest monsters: the withered world (textos en espanol, jrpg monstruos, edicion day 1)": "2026-11-30T16:11:11+00:00",
-    "chollazo mochila kipling": "2026-11-30T16:11:11+00:00",
-    "smart tv samsung neo qled 4k mini led 50\" qn80f (2025) - 144hz, 4x hdmi 2.1, vision ai, gaming hub, dolby atmos, tizen (tq50qn80fauxxc)": "2026-11-30T16:11:11+00:00",
     "chollazo mando inalambrico turtle beach switch": "2026-11-30T16:21:21+00:00",
     "portatil acer nitro v anv15-52 15,6\" intel core 9 270h 32gb 1tb ssd rtx 5060 sin so": "2026-11-30T16:21:21+00:00",
     "tv rgb mini led 65\" - lg 65mrgb87b6b, uhd 4k": "2026-11-30T16:21:21+00:00",
@@ -4004,10 +4003,14 @@
     "death stranding 2: on the beach": "2026-12-14T15:51:14+00:00",
     "asus zenscreen smart ms27uc - monitor ips uhd (3840 x 2160) de 27 pulgadas con 99% srgb, google tv, altavoces harman kardon, usb tipo-c (90": "2026-12-14T16:01:12+00:00",
     "lg 24u411b-b monitor de oficina 24\" full hd (1920x1080), ips, 144hz, 1ms (mbr)": "2026-12-14T16:01:12+00:00",
-    "portatil hp 15-fc1002nsx 15.6\" full hd (amd ryzen 5 7520u, 16gb lpddr5, 512gb ssd, radeon 610m, sin so, sin cargador)": "2026-12-14T16:01:12+00:00"
+    "portatil hp 15-fc1002nsx 15.6\" full hd (amd ryzen 5 7520u, 16gb lpddr5, 512gb ssd, radeon 610m, sin so, sin cargador)": "2026-12-14T16:01:12+00:00",
+    "sesame street: amigos y risas - switch": "2026-12-14T16:11:12+00:00",
+    "the blood of dawnwalker ps5": "2026-12-14T16:11:12+00:00",
+    "final fantasy tactics: the ivalice chronicles ps5 / switch por 20,58 € en mediamarkt": "2026-12-14T16:11:12+00:00",
+    "jbl live flex 4, auriculares wireless con cancelacion de ruido, morado": "2026-12-14T16:11:12+00:00",
+    "sonoff snzb-02wd ip65 zigbee lcd sensor inteligente de temperatura y humedad, impermeable para invernadero/bano": "2026-12-14T16:11:12+00:00"
   },
   "directo_hashes": {
-    "c2940988f92d3244": "2026-11-30T16:11:11+00:00",
     "cc3d83b23963ce46": "2026-11-30T16:31:10+00:00",
     "5f561a8fe4980085": "2026-11-30T16:51:12+00:00",
     "346c725eaddd6c8b": "2026-11-30T16:51:12+00:00",

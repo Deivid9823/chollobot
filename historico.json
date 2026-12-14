@@ -84,11 +84,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0F22914WP": {
-    "min_price": 348.0,
-    "ts": "2026-11-30T16:11:11+00:00",
-    "title": "Smart TV Samsung Neo QLED 4K Mini LED 50\" QN80F (2025) - 144Hz, 4x HDMI 2.1, Vision AI, Gaming Hub, "
-  },
   "asin:B0GWM1FLFR": {
     "min_price": 64.99,
     "ts": "2026-11-30T16:21:21+00:00",
@@ -3575,9 +3570,9 @@
     "title": "Cartucho físico Evercade Activision Collection 2 (15 clásicos de los 80, manual a color, Super Pocke"
   },
   "asin:B0HGR7WNZV": {
-    "min_price": 46.9,
-    "ts": "2026-12-12T09:51:10+00:00",
-    "title": "The Blood of Dawnwalker (PS5) - Edición Física por 46,90€"
+    "min_price": 38.76,
+    "ts": "2026-12-14T16:11:12+00:00",
+    "title": "The Blood Of Dawnwalker PS5"
   },
   "asin:B0G56M1SVH": {
     "min_price": 269.0,
@@ -4493,5 +4488,20 @@
     "min_price": 71.2,
     "ts": "2026-12-14T16:01:12+00:00",
     "title": "LG 24U411B-B Monitor de Oficina 24\" Full HD (1920x1080), IPS, 144Hz, 1ms (MBR)"
+  },
+  "asin:B0H4VVYX5W": {
+    "min_price": 14.79,
+    "ts": "2026-12-14T16:11:12+00:00",
+    "title": "Sesame Street: Amigos y Risas - Switch"
+  },
+  "asin:B0GSBTW87W": {
+    "min_price": 121.9,
+    "ts": "2026-12-14T16:11:12+00:00",
+    "title": "JBL Live Flex 4, Auriculares Wireless con Cancelación de Ruido, Morado"
+  },
+  "asin:B0FCG88WW6": {
+    "min_price": 12.39,
+    "ts": "2026-12-14T16:11:12+00:00",
+    "title": "SONOFF SNZB-02WD IP65 Zigbee LCD Sensor Inteligente de Temperatura y Humedad, impermeable para Inver"
   }
 }
