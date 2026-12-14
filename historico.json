@@ -1775,9 +1775,9 @@
     "title": "Google Pixel 11 Pro 256GB (Prime Student)"
   },
   "asin:B0H62RSWBK": {
-    "min_price": 979.0,
-    "ts": "2026-12-06T12:41:12+00:00",
-    "title": "Google Pixel 11 Pro XL – Smartphone Android libre - Obsidiana, 256GB( prime student)"
+    "min_price": 890.0,
+    "ts": "2026-12-14T07:41:10+00:00",
+    "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
   "asin:B083VBBVGK": {
     "min_price": 18.09,
@@ -4433,5 +4433,15 @@
     "min_price": 544.63,
     "ts": "2026-12-14T07:31:13+00:00",
     "title": "Smartwatch Garmin fēnix 8 47mm Negro (AMOLED 1,4\", 16 días batería, Linterna LED, llamadas, buceo 40"
+  },
+  "asin:B0FPMHN2TH": {
+    "min_price": 652.07,
+    "ts": "2026-12-14T07:41:10+00:00",
+    "title": "Smartwatch Garmin fēnix 8 Pro Zafiro 47mm Grafito (AMOLED 1,4\", Satélite inReach, LTE, 15 días, mapa"
+  },
+  "asin:B0GN9VC6Q9": {
+    "min_price": 18.93,
+    "ts": "2026-12-14T07:41:10+00:00",
+    "title": "Rayman: 30th Anniversary Edition - Switch"
   }
 }
