@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2097073|8.99": "2026-11-30T09:31:15+00:00",
-    "id:cm:2097363|29.99": "2026-11-30T09:41:08+00:00",
     "id:cm:2097326|30.95": "2026-11-30T09:51:13+00:00",
     "asin:B0HH3PN5NK|6.99": "2026-11-30T09:51:13+00:00",
     "id:cm:2078002|11.99": "2026-11-30T09:51:13+00:00",
@@ -2090,14 +2088,15 @@
     "asin:B0HBCFKY22|29.67": "2026-12-14T09:31:09+00:00",
     "asin:B0DBJ5YPXZ|164.46": "2026-12-14T09:31:09+00:00",
     "id:cm:2115755|35.35": "2026-12-14T09:31:09+00:00",
-    "ali:3256812977826821|51.39": "2026-12-14T09:31:09+00:00"
+    "ali:3256812977826821|51.39": "2026-12-14T09:31:09+00:00",
+    "id:cm:2115893|0.00": "2026-12-14T09:41:12+00:00",
+    "asin:B000IGW3JC|5.50": "2026-12-14T09:41:12+00:00",
+    "asin:B0D1VN2VB7|73.55": "2026-12-14T09:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "qumox ventilador portatil con nebulizador": "2026-11-30T09:51:13+00:00",
-    "final fantasy vii rebirth, dead space, trine: ultimate collection, the shadow warrior trilogy, astro bot, astroneer , mafia, yakuza": "2026-11-30T09:31:15+00:00",
-    "resonance a plague tale legacy ps5 + lamina de regalo": "2026-11-30T09:41:08+00:00",
     "patagonia en deporvillage: recopilacion de pantalones, mallas y chaqueta hasta -63 % desde 30,95 €": "2026-11-30T09:51:13+00:00",
     "raton silencioso bluetooth lenovo 600": "2026-11-30T09:51:13+00:00",
     "cybermonday el corte ingles": "2026-11-30T09:51:13+00:00",
@@ -4055,12 +4054,12 @@
     "smartwatch garmin fenix 9 pro 47mm negro (amoled 1,4\", titanio, zafiro, satelite/lte, 64gb, 18 dias)": "2026-12-14T09:21:13+00:00",
     "tormented souls ii - nintendo switch 2": "2026-12-14T09:31:09+00:00",
     "auriculares gaming inalambricos logitech g astro a50 gen 5 lightspeed + base de carga, pro-g graphene, multiplataforma (blanco)": "2026-12-14T09:31:09+00:00",
-    "pack 5kg filamento kingroon petg 1.75mm": "2026-12-14T09:31:09+00:00"
+    "pack 5kg filamento kingroon petg 1.75mm": "2026-12-14T09:31:09+00:00",
+    "skull and bones deluxe edition pc gratis para siempre. epic games": "2026-12-14T09:41:12+00:00",
+    "varta - paquete 4 pilas aaa bateria recargable (1000 mah)": "2026-12-14T09:41:12+00:00",
+    "marshall major v auriculares inalambricos bluetooth, 100 horas de reproduccion - negro": "2026-12-14T09:41:12+00:00"
   },
   "directo_hashes": {
-    "b7516d7993017138": "2026-11-30T09:31:15+00:00",
-    "b75691098196928b": "2026-11-30T09:31:15+00:00",
-    "df583e1a4f2edc97": "2026-11-30T09:31:15+00:00",
     "43f8dfa2b3b5bb43": "2026-11-30T10:01:12+00:00",
     "c41fd4b38a223b04": "2026-11-30T10:01:12+00:00",
     "82abfa18d51c013d": "2026-11-30T10:01:12+00:00",
