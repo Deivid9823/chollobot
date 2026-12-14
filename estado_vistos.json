@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/105084|1999.00": "2026-11-30T15:41:08+00:00",
-    "id:cm:2097981|460.45": "2026-11-30T15:41:08+00:00",
     "id:cm:2097849|21.90": "2026-11-30T15:51:19+00:00",
     "ali:1005005875379717|68.13": "2026-11-30T15:51:19+00:00",
     "asin:B0F8VZHXJM|233.10": "2026-11-30T15:51:19+00:00",
@@ -2058,7 +2056,10 @@
     "id:cm:2116278|65.29": "2026-12-14T15:31:10+00:00",
     "id:cm:2116267|349.99": "2026-12-14T15:31:10+00:00",
     "asin:B0H1F6H8FN|175.21": "2026-12-14T15:31:10+00:00",
-    "asin:B0DQWVRZFK|70.46": "2026-12-14T15:31:10+00:00"
+    "asin:B0DQWVRZFK|70.46": "2026-12-14T15:31:10+00:00",
+    "id:cm:2116380|3.90": "2026-12-14T15:41:20+00:00",
+    "asin:B0GXVSWYMX|56.94": "2026-12-14T15:41:20+00:00",
+    "asin:B0FJ1S18HF|197.52": "2026-12-14T15:41:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2069,8 +2070,6 @@
     "xiaomi tv a pro 55, 55 pulgadas (140 cm), 4k uhd qled, smart tv, google tv, control por voz, hdr10+, modo game boost 120hz.": "2026-11-30T15:51:19+00:00",
     "chollito auriculares inalambricos baseus gh02": "2026-11-30T15:51:19+00:00",
     "dark souls trilogy": "2026-11-30T15:51:19+00:00",
-    "descuentazo samsung oled tq65s90h 65\" 4k 100hz smart tv": "2026-11-30T15:41:08+00:00",
-    "xiaomi tv f pro 75 2026 4k qled": "2026-11-30T15:41:08+00:00",
     "ps5 life is strange: collection edition": "2026-11-30T15:51:19+00:00",
     "reloj deportivo gps garmin forerunner 965 negro/gris (pantalla amoled 1,4\", bisel titanio, mapas, 23 dias)": "2026-11-30T15:51:19+00:00",
     "msi pro a520m-s - placa base micro-atx, am4 | , ddr4 memory boost (oc hasta 4600+ mt/s), pcie 3.0x16, m.2 gen3, lan 1g": "2026-11-30T15:51:19+00:00",
@@ -3999,10 +3998,12 @@
     "camara instantanea polaroid go gen 3 (ultracompacta 252 g, espejo selfie, doble exposicion, usb-c)": "2026-12-14T15:31:10+00:00",
     "portatil asus vivobook 15 f1504ma-bq814 15,6\" fhd (intel core 3 304, 8gb ddr5, 256gb ssd, sin so, plata)": "2026-12-14T15:31:10+00:00",
     "garmin forerunner 70 reloj inteligente para correr con gps, pantalla tactil amoled": "2026-12-14T15:31:10+00:00",
-    "hyperx cloud mix 2 - auriculares inalambricos con cancelacion de ruido, gaming, musica, llamadas, bluetooth 5.3 o usb-c, bateria 110h": "2026-12-14T15:31:10+00:00"
+    "hyperx cloud mix 2 - auriculares inalambricos con cancelacion de ruido, gaming, musica, llamadas, bluetooth 5.3 o usb-c, bateria 110h": "2026-12-14T15:31:10+00:00",
+    "catan, the medium, call of juarez: gunslinger": "2026-12-14T15:41:20+00:00",
+    "logitech g g305 x superlight": "2026-12-14T15:41:20+00:00",
+    "dji neo 2 (solo dron), dron 4k ligero con camara": "2026-12-14T15:41:20+00:00"
   },
   "directo_hashes": {
-    "04c3c2b51094f0ac": "2026-11-30T15:41:08+00:00",
     "8d9e6d522b7a7a44": "2026-11-30T16:01:09+00:00",
     "7e90a2211c0d0e05": "2026-11-30T16:01:09+00:00",
     "c2940988f92d3244": "2026-11-30T16:11:11+00:00",
