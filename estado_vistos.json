@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098321|19.99": "2026-11-30T21:31:09+00:00",
-    "id:cm:2097950|399.90": "2026-11-30T21:31:09+00:00",
     "id:cm:2098225|499.99": "2026-11-30T21:41:57+00:00",
     "id:cm:2098153|134.10": "2026-11-30T21:41:57+00:00",
     "id:cm:2098385|8.66": "2026-11-30T21:41:57+00:00",
@@ -2072,14 +2070,14 @@
     "id:cm:2116920|19.99": "2026-12-14T20:51:11+00:00",
     "asin:B0F7M3HPBD|299.95": "2026-12-14T21:01:14+00:00",
     "asin:B0FX9C5QVJ|120.24": "2026-12-14T21:21:23+00:00",
-    "id:cm:2116961|119.90": "2026-12-14T21:21:23+00:00"
+    "id:cm:2116961|119.90": "2026-12-14T21:21:23+00:00",
+    "id:cm:2116964|145.99": "2026-12-14T21:31:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "pack smartphone motorola edge 70 fusion power 5g (12gb / 256gb, 7000 mah) + auriculares moto buds 2 de regalo": "2026-11-30T21:31:09+00:00",
     "xiaomi pad 8 pro (12gb 512gb) + teclado oficial valorado en 199€ gratis. (con mi points 449€)": "2026-11-30T21:41:57+00:00",
     "philips 27e1n1800a/00 – monitor 27\" ips 4k uhd (3840 × 2160, 60 hz, 4 ms gtg, hdr, altavoces integrados)": "2026-11-30T21:41:57+00:00",
     "humble choice (mafia: the old country, yakuza 6, the outer worlds 2, crisol: theater of idols, shinobi y mas)": "2026-11-30T21:41:57+00:00",
@@ -4025,10 +4023,10 @@
     "puma sudadera con capucha, solo 19,99€": "2026-12-14T20:51:11+00:00",
     "chollazo auriculares bose qc ultra": "2026-12-14T21:01:14+00:00",
     "router wi-fi 7 con vpn gl.inet gl-be6500 flint 3e": "2026-12-14T21:21:23+00:00",
-    "altavoz portatil bluetooth loewe we. hear pro by kylian mbappe (negro)": "2026-12-14T21:21:23+00:00"
+    "altavoz portatil bluetooth loewe we. hear pro by kylian mbappe (negro)": "2026-12-14T21:21:23+00:00",
+    "tv philips 32phs6050/12 32\" full hd smart tv titan os hdr10": "2026-12-14T21:31:12+00:00"
   },
   "directo_hashes": {
-    "e3a2f8e3653ee9c8": "2026-11-30T21:31:09+00:00",
     "77503a306893a926": "2026-11-30T21:41:57+00:00",
     "3bac7a32e8f9f0f5": "2026-11-30T21:41:57+00:00",
     "8e4721f1972649d6": "2026-11-30T21:41:57+00:00",
