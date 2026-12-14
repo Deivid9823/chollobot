@@ -79,21 +79,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0HBXKGYS5": {
-    "min_price": 170.1,
-    "ts": "2026-11-30T18:31:09+00:00",
-    "title": "Auriculares Inalámbricos de Diadema Sony WH-1000XM4C con Cancelación de Ruido en 2 colores"
-  },
-  "asin:B0CX22ZZG5": {
-    "min_price": 9.9,
-    "ts": "2026-11-30T18:31:09+00:00",
-    "title": "Cable original Apple de conector Lightning a USB-A de 1 metro Blanco (Carga y sincronización USB 2.0"
-  },
-  "asin:B0HPKDH3ZQ": {
-    "min_price": 27.79,
-    "ts": "2026-11-30T18:31:09+00:00",
-    "title": "CONNUMY 256GB MULTICONEXIÓN"
-  },
   "asin:B07GS6ZB7T": {
     "min_price": 59.99,
     "ts": "2026-11-30T19:21:08+00:00",
@@ -4503,5 +4488,15 @@
     "min_price": 198.92,
     "ts": "2026-12-14T18:21:15+00:00",
     "title": "CHOLLITO LUZ DELANTERA BICICLETA 2400 LÚMENES"
+  },
+  "ali:1005012940051208": {
+    "min_price": 198.92,
+    "ts": "2026-12-14T18:31:13+00:00",
+    "title": "CHOLLITO LUZ DELANTERA BICICLETA 2400 LÚMENES"
+  },
+  "asin:B0GQLM2HG7": {
+    "min_price": 74.3,
+    "ts": "2026-12-14T18:31:13+00:00",
+    "title": "Xiaomi Redmi Watch 6"
   }
 }
