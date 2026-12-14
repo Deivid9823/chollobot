@@ -1781,7 +1781,7 @@
   },
   "asin:B0HBR9SZ58": {
     "min_price": 39.0,
-    "ts": "2026-12-07T06:21:14+00:00",
+    "ts": "2026-12-14T19:01:07+00:00",
     "title": "Auriculares Bluetooth Sony WH-CH530 en TODOS los colores (55h batería, carga rápida, 150g, AI Clear "
   },
   "asin:B0HF8BPJXC": {
@@ -4513,5 +4513,10 @@
     "min_price": 4.8,
     "ts": "2026-12-14T18:51:15+00:00",
     "title": "Juego de Mesa Ludilo Pantolino (+4 años, 2-4 jugadores, 10 min) | Envío y Devolución Gratis con Amaz"
+  },
+  "asin:B0DZXY46HC": {
+    "min_price": 32.98,
+    "ts": "2026-12-14T19:01:07+00:00",
+    "title": "PlayStation 5-Death Stranding 2: On the beach"
   }
 }
