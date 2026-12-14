@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2097970|959.00": "2026-11-30T22:01:11+00:00",
     "asin:B0FKT79RNH|19.00": "2026-11-30T22:11:15+00:00",
     "id:cm:2092858|142.00": "2026-11-30T22:11:15+00:00",
     "asin:B0FRVKL9K5|19.99": "2026-11-30T22:21:08+00:00",
@@ -2066,14 +2065,20 @@
     "id:cm:2116964|145.99": "2026-12-14T21:31:12+00:00",
     "asin:B0BGPQ4CJ3|13.97": "2026-12-14T21:41:11+00:00",
     "asin:B0FKT76TYY|24.71": "2026-12-14T21:41:11+00:00",
-    "asin:B07C2CKB29|20.60": "2026-12-14T21:51:12+00:00"
+    "asin:B07C2CKB29|20.60": "2026-12-14T21:51:12+00:00",
+    "id:cm:2116723|1.95": "2026-12-14T22:01:17+00:00",
+    "asin:B0GXVSWYMX|79.99": "2026-12-14T22:01:17+00:00",
+    "asin:B09RG7M1GC|14.79": "2026-12-14T22:01:17+00:00",
+    "asin:B08TYLGG34|126.36": "2026-12-14T22:01:17+00:00",
+    "asin:B094R6BDN6|10.40": "2026-12-14T22:01:17+00:00",
+    "asin:B0CXDYCKVS|14.70": "2026-12-14T22:01:17+00:00",
+    "asin:B0F6VMK11S|7.47": "2026-12-14T22:01:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "smart tv oled 55\" lg oled55c66lb evo ai c6 2026 4k uhd (165hz vrr, α11 ai gen3, dolby vision, 4x hdmi 2.1)": "2026-11-30T22:01:11+00:00",
     "once upon a katamari nintendo switch": "2026-11-30T23:01:20+00:00",
     "smart tv 32\" samsung hg32t5300 full hd tizen (led edge, hdr, micro dimming pro, wi-fi, 2x hdmi, usb, dvb-t2/s2, vesa)": "2026-11-30T22:11:15+00:00",
     "turtle beach rematch mando con cable, nintendo switch 2, lite, oled": "2026-11-30T22:21:08+00:00",
@@ -4013,12 +4018,16 @@
     "altavoz portatil bluetooth loewe we. hear pro by kylian mbappe (negro)": "2026-12-14T21:21:23+00:00",
     "tv philips 32phs6050/12 32\" full hd smart tv titan os hdr10": "2026-12-14T21:31:12+00:00",
     "dead space ps5": "2026-12-14T21:41:11+00:00",
-    "dragon ball: sparking! zero nintendo switch": "2026-12-14T21:41:11+00:00"
+    "dragon ball: sparking! zero nintendo switch": "2026-12-14T21:41:11+00:00",
+    "bocados mediterraneos heura - 160 g (alto contenido proteina)": "2026-12-14T22:01:17+00:00",
+    "chollazo: raton gaming inalambrico logitech g305": "2026-12-14T22:01:17+00:00",
+    "elden ring – standard edition": "2026-12-14T22:01:17+00:00",
+    "nevera portatil coleman 100qt marine con ruedas (96 l, serie 316) [entrega de 6 a 7 meses]": "2026-12-14T22:01:17+00:00",
+    "duracell plus aaa pilas alcalinas (paquete de 18) 1.5v, lr03": "2026-12-14T22:01:17+00:00",
+    "teenage mutant ninja turtles: mutantes desencadenados - switch": "2026-12-14T22:01:17+00:00",
+    "sellador pattex baneras y platos de ducha antimoho (blanco, 280ml) | minimo 30 dias | envio y devolucion gratis con amazon prime": "2026-12-14T22:01:17+00:00"
   },
   "directo_hashes": {
-    "a5e01b079b2d2216": "2026-11-30T22:01:11+00:00",
-    "8b0c2c7e5fe61e76": "2026-11-30T22:01:11+00:00",
-    "6d90c9ebb12e7af2": "2026-11-30T22:01:11+00:00",
     "e0dc352f037d4350": "2026-11-30T22:11:15+00:00",
     "781435aa990e2e59": "2026-11-30T22:41:09+00:00",
     "2015c9f3ad7e5d2c": "2026-11-30T22:41:09+00:00",

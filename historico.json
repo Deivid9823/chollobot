@@ -4326,7 +4326,7 @@
   },
   "asin:B0GXVSWYMX": {
     "min_price": 56.94,
-    "ts": "2026-12-14T15:41:20+00:00",
+    "ts": "2026-12-14T22:01:17+00:00",
     "title": "Logitech G G305 X Superlight"
   },
   "asin:B0FJ1S18HF": {
@@ -4548,5 +4548,30 @@
     "min_price": 20.6,
     "ts": "2026-12-14T21:51:12+00:00",
     "title": "¡Chollazo!"
+  },
+  "asin:B09RG7M1GC": {
+    "min_price": 14.79,
+    "ts": "2026-12-14T22:01:17+00:00",
+    "title": "Elden Ring – Standard Edition"
+  },
+  "asin:B08TYLGG34": {
+    "min_price": 126.36,
+    "ts": "2026-12-14T22:01:17+00:00",
+    "title": "Nevera Portátil Coleman 100QT Marine con Ruedas (96 L, Serie 316) [Entrega de 6 a 7 meses]"
+  },
+  "asin:B094R6BDN6": {
+    "min_price": 10.4,
+    "ts": "2026-12-14T22:01:17+00:00",
+    "title": "DURACELL Plus AAA Pilas Alcalinas (Paquete de 18) 1.5V, LR03"
+  },
+  "asin:B0CXDYCKVS": {
+    "min_price": 14.7,
+    "ts": "2026-12-14T22:01:17+00:00",
+    "title": "Teenage Mutant Ninja Turtles: Mutantes desencadenados - Switch"
+  },
+  "asin:B0F6VMK11S": {
+    "min_price": 7.47,
+    "ts": "2026-12-14T22:01:17+00:00",
+    "title": "Sellador Pattex Bañeras y Platos de Ducha Antimoho (Blanco, 280ml) | Mínimo 30 Días | Envío y Devolu"
   }
 }
