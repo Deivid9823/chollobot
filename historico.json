@@ -69,11 +69,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0FKT79RNH": {
-    "min_price": 19.0,
-    "ts": "2026-11-30T22:11:15+00:00",
-    "title": "Once Upon A Katamari Nintendo Switch"
-  },
   "asin:B0FRVKL9K5": {
     "min_price": 19.99,
     "ts": "2026-11-30T22:21:08+00:00",
@@ -4573,5 +4568,10 @@
     "min_price": 7.47,
     "ts": "2026-12-14T22:01:17+00:00",
     "title": "Sellador Pattex Bañeras y Platos de Ducha Antimoho (Blanco, 280ml) | Mínimo 30 Días | Envío y Devolu"
+  },
+  "asin:B0GPYD8LXN": {
+    "min_price": 54.99,
+    "ts": "2026-12-14T22:11:16+00:00",
+    "title": "Pack Ring Videotimbre 2K con batería y Cámara interior Plus (Gris moteado/Bronce) | Envío y Devoluci"
   }
 }
