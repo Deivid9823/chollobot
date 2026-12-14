@@ -49,16 +49,6 @@
     "ts": "2026-11-30T20:01:10+00:00",
     "title": "QUMOX Ventilador Portátil con Nebulizador"
   },
-  "asin:B0FCYHK4C7": {
-    "min_price": 15.99,
-    "ts": "2026-11-30T09:21:10+00:00",
-    "title": "JSAUX Empuñadura de carga magnética para Nintendo Switch 2 con fundas protectoras para Joy-Con 2, ca"
-  },
-  "asin:B07P7H2W4Q": {
-    "min_price": 20.14,
-    "ts": "2026-11-30T09:21:10+00:00",
-    "title": "Kingdom Hearts: The Story so far - PlayStation 4 [Importación inglesa]"
-  },
   "asin:B0HH3PN5NK": {
     "min_price": 6.99,
     "ts": "2026-11-30T09:51:13+00:00",
@@ -4463,5 +4453,10 @@
     "min_price": 309.92,
     "ts": "2026-12-14T09:11:13+00:00",
     "title": "Smartwatch Garmin Venu 4 41mm Dorado (AMOLED 1,2\", acero inoxidable, linterna LED, llamadas, 10 días"
+  },
+  "asin:B0HFNWQB58": {
+    "min_price": 924.79,
+    "ts": "2026-12-14T09:21:13+00:00",
+    "title": "Smartwatch Garmin fēnix 9 Pro 47mm Negro (AMOLED 1,4\", Titanio, Zafiro, Satélite/LTE, 64GB, 18 días)"
   }
 }
