@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2074459|141.99": "2026-11-30T11:11:09+00:00",
     "id:cm:2097497|6.00": "2026-11-30T11:21:12+00:00",
     "id:cm:2097074|4.99": "2026-11-30T11:21:12+00:00",
     "id:cm:2097082|8.49": "2026-11-30T11:21:12+00:00",
@@ -2099,13 +2098,16 @@
     "asin:B0H33PMSB2|37.11": "2026-12-14T11:01:14+00:00",
     "asin:B0H62F7N29|18.10": "2026-12-14T11:01:14+00:00",
     "id:cm:2116058|749.00": "2026-12-14T11:01:14+00:00",
-    "asin:B09F2S4SQW|8.95": "2026-12-14T11:01:14+00:00"
+    "asin:B09F2S4SQW|8.95": "2026-12-14T11:01:14+00:00",
+    "asin:B0H4VJ3C58|45.37": "2026-12-14T11:11:14+00:00",
+    "asin:B0HGM9PJDR|37.11": "2026-12-14T11:11:14+00:00",
+    "asin:B0GGVW3BX9|49.99": "2026-12-14T11:11:14+00:00",
+    "id:cm:2092190|55.28": "2026-12-14T11:11:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
-    "volante logitech g29 driving force con tres pedales, force feedback, giro de 900° y ps5/ps4/ps3/pc; cupon 12d1109": "2026-11-30T11:11:09+00:00",
     "15 kg filamento pla basic a 6€/kg. 10 kg a 6,88€/kg. 5kg a 7,71€/kg. 1kg a 8,96€/kg": "2026-11-30T11:21:12+00:00",
     "tomb raider: definitive survivor trilogy, tomb raider: anniversary, hell is us, saints row, avatar, star wars, warhammer": "2026-11-30T11:21:12+00:00",
     "hogwarts legacy: digital deluxe edition, pack hogwarts legacy deluxe edition + harry potter: campeones de quidditch": "2026-11-30T11:21:12+00:00",
@@ -4070,10 +4072,13 @@
     "videojuego hollow knight: silksong - nintendo switch 2 (edicion fisica con mapa y manual, espanol)": "2026-12-14T11:01:14+00:00",
     "the grinch 2: saving christmas - nintendo switch": "2026-12-14T11:01:14+00:00",
     "samsung galaxy s26 ultra 256gb (exclusivo online) + cargador 60w + funda desde 749,00€ (o 829,10€ para todos)": "2026-12-14T11:01:14+00:00",
-    "lampara spotify personalizada": "2026-12-14T11:01:14+00:00"
+    "lampara spotify personalizada": "2026-12-14T11:01:14+00:00",
+    "kingdom hearts collection [i~iii] - ps5": "2026-12-14T11:11:14+00:00",
+    "dispatch deluxe edition - ps5": "2026-12-14T11:11:14+00:00",
+    "ring mirilla digital 2k (peephole camera2k, ultima gen), puerta de 32,5-60 mm de grosor, videotimbre inalambrico con instalacion facil": "2026-12-14T11:11:14+00:00",
+    "placa base asus prime h610m-a r2.0 h610 lga1700 ddr5 micro-atx pcie 4.0 aura sync": "2026-12-14T11:11:14+00:00"
   },
   "directo_hashes": {
-    "2b2aeb39469d1bed": "2026-11-30T11:11:09+00:00",
     "2727c4a315dcbf2d": "2026-11-30T11:21:12+00:00",
     "2e84159deab6f007": "2026-11-30T11:21:12+00:00",
     "57854e5221a92c14": "2026-11-30T11:21:12+00:00",
