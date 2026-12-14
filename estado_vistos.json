@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098416|519.00": "2026-11-30T22:41:09+00:00",
-    "id:cm:2098470|18.00": "2026-11-30T22:41:09+00:00",
     "asin:B00CHHDY66|29.99": "2026-11-30T22:51:09+00:00",
     "asin:B0BVNRXFHT|29.82": "2026-11-30T22:51:09+00:00",
     "asin:B0CL7DZXB2|89.00": "2026-11-30T23:01:20+00:00",
@@ -2075,7 +2073,12 @@
     "asin:B0FXMHTM4X|16.45": "2026-12-14T22:21:08+00:00",
     "asin:B0FP2X7BJW|30.50": "2026-12-14T22:21:08+00:00",
     "asin:B07MHCP7M7|59.99": "2026-12-14T22:21:08+00:00",
-    "asin:B09JX6B1G8|24.71": "2026-12-14T22:31:10+00:00"
+    "asin:B09JX6B1G8|24.71": "2026-12-14T22:31:10+00:00",
+    "asin:B0D1RH2RZY|219.99": "2026-12-14T22:41:10+00:00",
+    "asin:B0GY3DYBY7|8.54": "2026-12-14T22:41:10+00:00",
+    "id:cm:2115419|114.88": "2026-12-14T22:41:10+00:00",
+    "asin:B0FP1YT84W|83.47": "2026-12-14T22:41:10+00:00",
+    "asin:B0F547698Z|5.50": "2026-12-14T22:41:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2084,8 +2087,6 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "once upon a katamari nintendo switch": "2026-11-30T23:01:20+00:00",
     "lenovo yoga tab tablet | 11.1\" 3.2k ltps display | 16:10 | qualcomm snapdragon 8 gen 3 | 12gb ram | 256gb": "2026-11-30T23:01:20+00:00",
-    "alurin flex advance: intel core i5-1235u, 16gb, 500gb ssd, 15.6": "2026-11-30T22:41:09+00:00",
-    "descuento del 90% en la entrada de iniesta experience (de 18€ a 1,8€)": "2026-11-30T22:41:09+00:00",
     "logitech mk270 inalambrico": "2026-11-30T22:51:09+00:00",
     "yubico - llave de seguridad nfc - usb-c o usb-a": "2026-11-30T23:01:20+00:00",
     "apple pencil usbc chollazo": "2026-11-30T23:01:20+00:00",
@@ -4033,11 +4034,14 @@
     "videojuego bluey's quest for the gold pen - nintendo switch (edicion fisica, 9 niveles, espanol, pegi 7)": "2026-12-14T22:21:08+00:00",
     "videojuego starbites - deluxe edition nintendo switch (rpg por turnos con mechas, mini libro de arte)": "2026-12-14T22:21:08+00:00",
     "cecotec power espresso 20 matic (850w, 20 bares, 1,5l, mandos digitales) | negro/plata | envio y devolucion gratis con amazon prime": "2026-12-14T22:21:08+00:00",
-    "the witcher 3: wild hunt (nintendo switch · edicion fisica + nintendo switch 2 gratis)": "2026-12-14T22:31:10+00:00"
+    "the witcher 3: wild hunt (nintendo switch · edicion fisica + nintendo switch 2 gratis)": "2026-12-14T22:31:10+00:00",
+    "soundmaster mcd5600sw sistema estereo con tocadiscos, reproductor de cd con casete doble dab+, codificacion usb mp3 bluetooth": "2026-12-14T22:41:10+00:00",
+    "2 x 20w cargador usb c y cable usb c 2m": "2026-12-14T22:41:10+00:00",
+    "microfono - hyperx quadcast 2 s, usb, sensor para silenciar, indicadores led, negro": "2026-12-14T22:41:10+00:00",
+    "hyperx cloud flight 2 – auricular gaming inalambrico, luces rgb personalizables, bateria 100 horas, dual wireless 2.4ghz y bluetooth": "2026-12-14T22:41:10+00:00",
+    "hasbro gaming juego de cartas sweet takes (version en espanol, 2-5 jugadores) | oferta flash | envio y devolucion gratis con amazon prime": "2026-12-14T22:41:10+00:00"
   },
   "directo_hashes": {
-    "781435aa990e2e59": "2026-11-30T22:41:09+00:00",
-    "2015c9f3ad7e5d2c": "2026-11-30T22:41:09+00:00",
     "11f9e3ddfd7ddfa0": "2026-11-30T22:51:09+00:00",
     "9070117bc12bd925": "2026-11-30T23:01:20+00:00",
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
