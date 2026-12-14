@@ -1,13 +1,5 @@
 {
   "keys": {
-    "id:cm:2098225|499.99": "2026-11-30T21:41:57+00:00",
-    "id:cm:2098153|134.10": "2026-11-30T21:41:57+00:00",
-    "id:cm:2098385|8.66": "2026-11-30T21:41:57+00:00",
-    "id:cm:2097892|21.00": "2026-11-30T21:41:57+00:00",
-    "id:cm:2097085|59.99": "2026-11-30T21:51:09+00:00",
-    "asin:B07XLML2YS|39.99": "2026-11-30T21:51:09+00:00",
-    "id:cm:2097833|1149.00": "2026-11-30T21:51:09+00:00",
-    "id:cm:2098202|120.60": "2026-11-30T21:51:09+00:00",
     "id:cm:2097970|959.00": "2026-11-30T22:01:11+00:00",
     "asin:B0FKT79RNH|19.00": "2026-11-30T22:11:15+00:00",
     "id:cm:2092858|142.00": "2026-11-30T22:11:15+00:00",
@@ -2073,21 +2065,14 @@
     "id:cm:2116961|119.90": "2026-12-14T21:21:23+00:00",
     "id:cm:2116964|145.99": "2026-12-14T21:31:12+00:00",
     "asin:B0BGPQ4CJ3|13.97": "2026-12-14T21:41:11+00:00",
-    "asin:B0FKT76TYY|24.71": "2026-12-14T21:41:11+00:00"
+    "asin:B0FKT76TYY|24.71": "2026-12-14T21:41:11+00:00",
+    "asin:B07C2CKB29|20.60": "2026-12-14T21:51:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "xiaomi pad 8 pro (12gb 512gb) + teclado oficial valorado en 199€ gratis. (con mi points 449€)": "2026-11-30T21:41:57+00:00",
-    "philips 27e1n1800a/00 – monitor 27\" ips 4k uhd (3840 × 2160, 60 hz, 4 ms gtg, hdr, altavoces integrados)": "2026-11-30T21:41:57+00:00",
-    "humble choice (mafia: the old country, yakuza 6, the outer worlds 2, crisol: theater of idols, shinobi y mas)": "2026-11-30T21:41:57+00:00",
-    "granada, albolote. hotel 3* bien comunicado por solo 21€ pp. disponible hasta 15 marzo": "2026-11-30T21:41:57+00:00",
-    "mando ps5 - sony dualsense v2 en color chroma pearl": "2026-11-30T21:51:09+00:00",
-    "tapo c200 control 360o": "2026-11-30T21:51:09+00:00",
-    "lg oled65c65la 65\" oled 4k: 1149 € final con reembolso": "2026-11-30T21:51:09+00:00",
-    "monitor gaming aoc c32g42ze 31.5\" full-hd 260hz curvo": "2026-11-30T21:51:09+00:00",
     "smart tv oled 55\" lg oled55c66lb evo ai c6 2026 4k uhd (165hz vrr, α11 ai gen3, dolby vision, 4x hdmi 2.1)": "2026-11-30T22:01:11+00:00",
     "once upon a katamari nintendo switch": "2026-11-30T23:01:20+00:00",
     "smart tv 32\" samsung hg32t5300 full hd tizen (led edge, hdr, micro dimming pro, wi-fi, 2x hdmi, usb, dvb-t2/s2, vesa)": "2026-11-30T22:11:15+00:00",
@@ -4031,14 +4016,6 @@
     "dragon ball: sparking! zero nintendo switch": "2026-12-14T21:41:11+00:00"
   },
   "directo_hashes": {
-    "77503a306893a926": "2026-11-30T21:41:57+00:00",
-    "3bac7a32e8f9f0f5": "2026-11-30T21:41:57+00:00",
-    "8e4721f1972649d6": "2026-11-30T21:41:57+00:00",
-    "1183f5be2a2b44cb": "2026-11-30T21:41:57+00:00",
-    "f3953eb761e29603": "2026-11-30T21:51:09+00:00",
-    "66b17f458dcc16fd": "2026-11-30T21:51:09+00:00",
-    "5a130abaf691237e": "2026-11-30T21:51:09+00:00",
-    "146dc39840e5992b": "2026-11-30T21:51:09+00:00",
     "a5e01b079b2d2216": "2026-11-30T22:01:11+00:00",
     "8b0c2c7e5fe61e76": "2026-11-30T22:01:11+00:00",
     "6d90c9ebb12e7af2": "2026-11-30T22:01:11+00:00",
