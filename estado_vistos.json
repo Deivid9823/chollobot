@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B09W19PZFF|37.18": "2026-11-30T20:31:15+00:00",
-    "id:cm:2098295|14.99": "2026-11-30T20:31:15+00:00",
-    "asin:B0FSNSHK5X|129.00": "2026-11-30T20:41:07+00:00",
-    "id:cm:2098329|378.73": "2026-11-30T20:41:07+00:00",
-    "id:cm:2098299|353.98": "2026-11-30T20:41:07+00:00",
     "id:cm:2098320|701.10": "2026-11-30T20:51:09+00:00",
     "asin:B0F9Z1WLMY|12.00": "2026-11-30T20:51:09+00:00",
     "asin:B0GJ6Z7KD7|12.00": "2026-11-30T21:11:10+00:00",
@@ -2077,18 +2072,14 @@
     "asin:B0D6CQY3CK|360.89": "2026-12-14T20:01:13+00:00",
     "asin:B0GVP719SW|28.84": "2026-12-14T20:21:09+00:00",
     "id:cm:2116894|24.49": "2026-12-14T20:21:09+00:00",
-    "id:cm:2049765|389.00": "2026-12-14T20:31:12+00:00"
+    "id:cm:2049765|389.00": "2026-12-14T20:31:12+00:00",
+    "id:cm:2116888|na": "2026-12-14T20:41:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "raton gaming steelseries aerox 5 (62401) con cable, 18.000 dpi, rgb": "2026-11-30T20:31:15+00:00",
-    "combo teclado y raton inalambricos philips 4000 series spt6407b bluetooth multidispositivo": "2026-11-30T20:31:15+00:00",
-    "ojo al chollito monitor gaming 25 fhd": "2026-11-30T20:41:07+00:00",
-    "iphone 18 pro max": "2026-11-30T20:41:07+00:00",
-    "mini pc ryzen 7 h 255, 16gb ddr5, 512gb ssd": "2026-11-30T20:41:07+00:00",
     "samsung galaxy tab s11 ultra - 12/256gb + pro keyboard + book cover keyboard + cargador 25w": "2026-11-30T20:51:09+00:00",
     "videojuego nintendo switch bratz ritmo y estilo (moda, musica y baile, multijugador local 4 jugadores, espanol)": "2026-11-30T20:51:09+00:00",
     "figura amiibo oficial nintendo poplin & prince florian (super mario bros. wonder, nfc switch 2 y switch, coleccion mario)": "2026-11-30T21:11:10+00:00",
@@ -4035,20 +4026,10 @@
     "playseat formula instinct - f1 edition": "2026-12-14T20:01:13+00:00",
     "mortal shell ii - ps5": "2026-12-14T20:21:09+00:00",
     "wreckfest 2 (early access) - steam - minimo historico": "2026-12-14T20:21:09+00:00",
-    "disco duro ssd externo 4tb - sandisk extreme portable ssd, 2.5\", hasta 1050 mb/s, nvme, usb 3.2, ip65": "2026-12-14T20:31:12+00:00"
+    "disco duro ssd externo 4tb - sandisk extreme portable ssd, 2.5\", hasta 1050 mb/s, nvme, usb 3.2, ip65": "2026-12-14T20:31:12+00:00",
+    "epic games regala bunnyhop (pc)": "2026-12-14T20:41:10+00:00"
   },
   "directo_hashes": {
-    "a21aedfd0f7c4be9": "2026-11-30T20:31:15+00:00",
-    "451a12a9a559423f": "2026-11-30T20:31:15+00:00",
-    "ed29aa0ea3b61fda": "2026-11-30T20:41:07+00:00",
-    "dc2332c8c3a2e219": "2026-11-30T20:41:07+00:00",
-    "1008884fcbe96055": "2026-11-30T20:41:07+00:00",
-    "a92bbb3e21799486": "2026-11-30T20:41:07+00:00",
-    "b6250b96ed30e720": "2026-11-30T20:41:07+00:00",
-    "54a2a90e6796b59d": "2026-11-30T20:41:07+00:00",
-    "65f7d67c0ca8eeaa": "2026-11-30T20:41:07+00:00",
-    "9180f0824a5852ef": "2026-11-30T20:41:07+00:00",
-    "85233e048aaedd1c": "2026-11-30T20:41:07+00:00",
     "721652f4b326454d": "2026-11-30T20:51:09+00:00",
     "413d18d69a53ea62": "2026-11-30T20:51:09+00:00",
     "d6204883095e5257": "2026-11-30T21:01:09+00:00",
