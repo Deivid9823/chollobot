@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2097202|329.15": "2026-11-30T07:21:12+00:00",
-    "id:cm:2073655|479.00": "2026-11-30T07:21:12+00:00",
-    "asin:B0DBZX894N|21.00": "2026-11-30T07:21:12+00:00",
     "id:cm:2097256|18.99": "2026-11-30T07:41:11+00:00",
     "asin:B0GLHVP6G4|39.99": "2026-11-30T07:51:09+00:00",
     "asin:B0F8NZCVRD|8.49": "2026-11-30T08:01:08+00:00",
@@ -2086,14 +2083,13 @@
     "asin:B0DK9N2YSC|26.46": "2026-12-14T06:51:13+00:00",
     "asin:B0CD2RBQ68|14.79": "2026-12-14T06:51:13+00:00",
     "asin:B0DQWZCNB8|54.99": "2026-12-14T07:01:11+00:00",
-    "asin:B0G93NCWV3|9.50": "2026-12-14T07:01:11+00:00"
+    "asin:B0G93NCWV3|9.50": "2026-12-14T07:01:11+00:00",
+    "asin:B0F2MX4FJQ|29.98": "2026-12-14T07:21:20+00:00",
+    "id:cm:2115338|197.52": "2026-12-14T07:21:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "lg oled 65 pulgadas - oled65g66ls - 15% descuento (cupon lgrecomendados10 + lg74932) + cashback 200€ - total 1329,15€": "2026-11-30T07:21:12+00:00",
-    "canon eos r50 v: camara para vlogging y viajes": "2026-11-30T07:21:12+00:00",
-    "motorola moto charging adaptor, pc, tablets, smartphone, 68w": "2026-11-30T07:21:12+00:00",
     "crash bandicoot 4 - it s about time para nintendo swich": "2026-11-30T07:41:11+00:00",
     "dualsense wireless-controller": "2026-11-30T07:51:09+00:00",
     "cargador rapido belkin usb-c 25w blanco (pd 3.0 y pps, iphone 17/air/16/15, galaxy s25, pixel 9, ipad, switch)": "2026-11-30T08:01:08+00:00",
@@ -4047,15 +4043,11 @@
     "xiaomi c500 dual camara vigilancia wifi interior, doble 4mp barrera virtual": "2026-12-14T06:51:13+00:00",
     "videojuego playstation 4 ubisoft assassin's creed mirage": "2026-12-14T06:51:13+00:00",
     "nivian 2k recargable": "2026-12-14T07:01:11+00:00",
-    "cargador usb-c 45w yish gan pd 3.0 con cable usb-c a usb-c de 60w, carga rapida y diseno compacto": "2026-12-14T07:01:11+00:00"
+    "cargador usb-c 45w yish gan pd 3.0 con cable usb-c a usb-c de 60w, carga rapida y diseno compacto": "2026-12-14T07:01:11+00:00",
+    "wolfang camara de coche 2.5k fhd, dashcam de doble lente para coches 170o gran angular monitor de aparcamiento 24h con grabacion en bucle": "2026-12-14T07:21:20+00:00",
+    "dron dji neo 2 gris (151 g, sensor 1/2\" 12 mp, 4k, 19 min bateria, wifi, seguimiento ia, sin mando)": "2026-12-14T07:21:20+00:00"
   },
   "directo_hashes": {
-    "cb29f4dbcb0d9b3f": "2026-11-30T07:21:12+00:00",
-    "981571985d408ed8": "2026-11-30T07:21:12+00:00",
-    "fe7eabdadac51f73": "2026-11-30T07:21:12+00:00",
-    "5379f04db286d252": "2026-11-30T07:21:12+00:00",
-    "4ddcca3051f54927": "2026-11-30T07:21:12+00:00",
-    "3400f6438f31aa01": "2026-11-30T07:21:12+00:00",
     "85560e855f81c410": "2026-11-30T07:41:11+00:00",
     "86ea0aac3f962d2d": "2026-11-30T07:41:11+00:00",
     "8d94e270f378a0d8": "2026-11-30T07:41:11+00:00",
