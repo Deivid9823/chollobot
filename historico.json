@@ -49,11 +49,6 @@
     "ts": "2026-12-13T22:11:10+00:00",
     "title": "The Adventures of Elliot: The Millennium Tales ps5"
   },
-  "asin:B0HJ8VKG12": {
-    "min_price": 39.99,
-    "ts": "2026-11-30T06:51:09+00:00",
-    "title": "Stellar Blade Complete Edition - Switch 2"
-  },
   "asin:B0DBZX894N": {
     "min_price": 21.0,
     "ts": "2026-11-30T07:21:12+00:00",
@@ -4393,5 +4388,25 @@
     "min_price": 20.58,
     "ts": "2026-12-14T06:41:11+00:00",
     "title": "DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva"
+  },
+  "asin:B0DQ5WMN4H": {
+    "min_price": 19.75,
+    "ts": "2026-12-14T06:51:13+00:00",
+    "title": "Split Fiction PS5 | Disco |Videojuegos | Castellano"
+  },
+  "asin:B0GTQY3VNB": {
+    "min_price": 27.19,
+    "ts": "2026-12-14T06:51:13+00:00",
+    "title": "MOUSE: P.I. For Hire - Switch 2"
+  },
+  "asin:B0DK9N2YSC": {
+    "min_price": 26.46,
+    "ts": "2026-12-14T06:51:13+00:00",
+    "title": "XIAOMI C500 Dual Camara Vigilancia WiFi Interior, Doble 4MP Barrera Virtual"
+  },
+  "asin:B0CD2RBQ68": {
+    "min_price": 14.79,
+    "ts": "2026-12-14T06:51:13+00:00",
+    "title": "Videojuego PlayStation 4 Ubisoft Assassin's Creed Mirage"
   }
 }
