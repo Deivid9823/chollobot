@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2097326|30.95": "2026-11-30T09:51:13+00:00",
-    "asin:B0HH3PN5NK|6.99": "2026-11-30T09:51:13+00:00",
-    "id:cm:2078002|11.99": "2026-11-30T09:51:13+00:00",
-    "id:cm:2097461|95.40": "2026-11-30T09:51:13+00:00",
-    "id:cm:2095471|11.42": "2026-11-30T10:01:12+00:00",
     "id:cm:2097291|379.00": "2026-11-30T10:11:11+00:00",
     "id:cm:2096949|75.00": "2026-11-30T10:11:11+00:00",
     "id:cm:2096941|75.00": "2026-11-30T10:21:10+00:00",
@@ -2096,16 +2091,14 @@
     "asin:B0H3VQJY9M|23.88": "2026-12-14T09:51:08+00:00",
     "asin:B0H6B2D9G6|24.99": "2026-12-14T09:51:08+00:00",
     "id:cm:2115952|75.00": "2026-12-14T09:51:08+00:00",
-    "ali:1005013164141573|51.39": "2026-12-14T09:51:08+00:00"
+    "ali:1005013164141573|51.39": "2026-12-14T09:51:08+00:00",
+    "asin:B0B9HNR2LS|20.58": "2026-12-14T10:01:15+00:00",
+    "asin:B0GQHSZ3S2|23.88": "2026-12-14T10:01:15+00:00",
+    "asin:B0FWJMPHNV|33.88": "2026-12-14T10:01:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "qumox ventilador portatil con nebulizador": "2026-11-30T09:51:13+00:00",
-    "patagonia en deporvillage: recopilacion de pantalones, mallas y chaqueta hasta -63 % desde 30,95 €": "2026-11-30T09:51:13+00:00",
-    "raton silencioso bluetooth lenovo 600": "2026-11-30T09:51:13+00:00",
-    "cybermonday el corte ingles": "2026-11-30T09:51:13+00:00",
-    "tatybo cascos gaming con microfono para ps4 ps5 pc xboxone switch, auriculares gaming (varios colores)": "2026-11-30T10:01:12+00:00",
     "philips ambilight ambiscape qled 55\" 4k uhd 60hz, smart tv titan os, dolby atmos (negro)": "2026-11-30T10:11:11+00:00",
     "[pack] logitech - raton gaming g502 hero + auriculares gaming pro x": "2026-11-30T10:11:11+00:00",
     "[combo] logitech g - all-white gaming duo: raton g502 x + auriculares inalambricos g321": "2026-11-30T10:21:10+00:00",
@@ -4066,12 +4059,11 @@
     "ps5 tomb raider 1-2-3 remastered (lara croft)": "2026-12-14T09:51:08+00:00",
     "toy story: retro roundup! + toy story 3 complete edition double pack - ps4": "2026-12-14T09:51:08+00:00",
     "8bitdo flippad mobile gaming controller for iphone and android": "2026-12-14T09:51:08+00:00",
-    "suscripcion anual amigo de el pais (regalo 100 euros tarjeta el corte ingles)": "2026-12-14T09:51:08+00:00"
+    "suscripcion anual amigo de el pais (regalo 100 euros tarjeta el corte ingles)": "2026-12-14T09:51:08+00:00",
+    "drive rally special edition ps5": "2026-12-14T10:01:15+00:00",
+    "pack de 4 enchufes inteligentes zigbee sonoff s60zbtpf": "2026-12-14T10:01:15+00:00"
   },
   "directo_hashes": {
-    "43f8dfa2b3b5bb43": "2026-11-30T10:01:12+00:00",
-    "c41fd4b38a223b04": "2026-11-30T10:01:12+00:00",
-    "82abfa18d51c013d": "2026-11-30T10:01:12+00:00",
     "5bddfeaf559f8690": "2026-11-30T10:21:10+00:00",
     "1bd0845c7e0d73d2": "2026-11-30T10:21:10+00:00",
     "aea71575d05488e9": "2026-11-30T10:21:10+00:00",
