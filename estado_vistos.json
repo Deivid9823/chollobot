@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2096935|89.90": "2026-11-30T00:01:10+00:00",
     "ali:3256813185089093|329.00": "2026-11-30T00:11:18+00:00",
     "id:cm:2086538|1.79": "2026-11-30T00:11:18+00:00",
     "asin:B0DGHTNFLM|9.49": "2026-11-30T00:17:27+00:00",
@@ -2076,12 +2075,14 @@
     "id:cm:2115484|10.66": "2026-12-13T23:31:12+00:00",
     "asin:B0GKHD3X6Z|23.06": "2026-12-13T23:41:10+00:00",
     "id:cm:2115279|24.71": "2026-12-13T23:51:09+00:00",
-    "id:cm:2115531|10.55": "2026-12-13T23:51:09+00:00"
+    "id:cm:2115531|10.55": "2026-12-13T23:51:09+00:00",
+    "asin:B0H5S3JRDN|20.58": "2026-12-14T00:01:10+00:00",
+    "id:cm:2115342|238.02": "2026-12-14T00:01:10+00:00",
+    "asin:B07G6PNH6W|122.90": "2026-12-14T00:01:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "corsair rmx series rm850x pcie 5.1 atx 3.1 850w 80 plus gold modular - fuente alimentacion pc": "2026-11-30T00:01:10+00:00",
     "bajada de precio monitor curvo xiaomi g34wqi 2026": "2026-11-30T00:51:09+00:00",
     "nordvpn: 27 meses por 1,79€/mes (48,4€ total)": "2026-11-30T00:11:18+00:00",
     "funda apple iphone 16 plus": "2026-11-30T00:17:27+00:00",
@@ -4026,10 +4027,12 @@
     "hogwarts legacy ps4": "2026-12-13T23:31:12+00:00",
     "the disney afternoon collection - switch 2": "2026-12-13T23:41:10+00:00",
     "nintendo switch 2 split fiction (game key card).": "2026-12-13T23:51:09+00:00",
-    "pack de 2 elfos navidenos elfie y elvie (elves behavin' badly)": "2026-12-13T23:51:09+00:00"
+    "pack de 2 elfos navidenos elfie y elvie (elves behavin' badly)": "2026-12-13T23:51:09+00:00",
+    "maestro - nintendo switch": "2026-12-14T00:01:10+00:00",
+    "dron dji lito 1 gris (<249 g, sensor 1/2\" 48 mp, 4k/60fps, foto 8k, 36 min, obstaculos 360°, o4 15 km)": "2026-12-14T00:01:10+00:00",
+    "[chollazo] tablet huawei mediapad m5 lite 10 de 32 gb por 122,9€": "2026-12-14T00:01:10+00:00"
   },
   "directo_hashes": {
-    "f1d4ee53e55b9755": "2026-11-30T00:01:10+00:00",
     "e1c272647c75fd44": "2026-11-30T00:11:18+00:00",
     "00f51a635dfa55e2": "2026-11-30T00:11:18+00:00",
     "c4e8c1e862383801": "2026-11-30T00:11:18+00:00",
