@@ -4526,7 +4526,7 @@
   },
   "asin:B094R6BDN6": {
     "min_price": 10.4,
-    "ts": "2026-12-14T22:01:17+00:00",
+    "ts": "2026-12-14T23:01:13+00:00",
     "title": "DURACELL Plus AAA Pilas Alcalinas (Paquete de 18) 1.5V, LR03"
   },
   "asin:B0CXDYCKVS": {
@@ -4593,5 +4593,15 @@
     "min_price": 37.11,
     "ts": "2026-12-14T22:51:10+00:00",
     "title": "Dragon's Dogma 2: Dark Arisen (Edición Física PS5, Capcom) | Envío y Devolución Gratis con Amazon Pr"
+  },
+  "asin:B0HCL76WMV": {
+    "min_price": 37.99,
+    "ts": "2026-12-14T23:01:13+00:00",
+    "title": "Telescopio Astronómico Gaterda GA-DE-80400 (80/400 mm, 16X-120X, Trípode) | Envío y Devolución Grati"
+  },
+  "asin:B0H4QS28Z1": {
+    "min_price": 23.88,
+    "ts": "2026-12-14T23:01:13+00:00",
+    "title": "Hot Wheels Infinite Rush - XSRX"
   }
 }
