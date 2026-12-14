@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2096941|75.00": "2026-11-30T10:21:10+00:00",
-    "id:cm:2097506|27.90": "2026-11-30T10:21:10+00:00",
-    "asin:B0F5QBSRDR|14.96": "2026-11-30T10:21:10+00:00",
     "id:cm:2097192|59.79": "2026-11-30T10:31:12+00:00",
     "id:cm:2062897|80.10": "2026-11-30T10:31:12+00:00",
     "asin:B0D7D9BN9J|39.00": "2026-11-30T10:31:12+00:00",
@@ -2094,14 +2091,13 @@
     "asin:B0GQHSZ3S2|23.88": "2026-12-14T10:01:15+00:00",
     "asin:B0FWJMPHNV|33.88": "2026-12-14T10:01:15+00:00",
     "id:cm:2115974|4.89": "2026-12-14T10:11:17+00:00",
-    "id:cm:2115463|247.11": "2026-12-14T10:11:17+00:00"
+    "id:cm:2115463|247.11": "2026-12-14T10:11:17+00:00",
+    "asin:B0FCDNJB22|22.23": "2026-12-14T10:21:11+00:00",
+    "id:cm:2115573|23.88": "2026-12-14T10:21:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "[combo] logitech g - all-white gaming duo: raton g502 x + auriculares inalambricos g321": "2026-11-30T10:21:10+00:00",
-    "jordan en prive by zalando: recopilacion de zapatillas, chaquetas y ropa hasta -73 % desde 27,90 €": "2026-11-30T10:21:10+00:00",
-    "raton gaming steelseries rival 3 gen 2 - sensor optico truemove core 8500 dpi, 77g": "2026-11-30T10:21:10+00:00",
     "10 kg kingroon petg filamento para impresora 3d": "2026-11-30T10:31:12+00:00",
     "monitor gaming gigabyte gs25f2a 24,5\" full hd – ss ips, 240 hz, 1 ms, freesync premium y altavoces integrados": "2026-11-30T10:31:12+00:00",
     "donkey kong country returns hd - switch": "2026-11-30T10:31:12+00:00",
@@ -3382,7 +3378,7 @@
     "motorola edge 50 ultra (1tb) 16gb ram": "2026-12-10T08:31:12+00:00",
     "tv 65\" samsung oled s95h 4k 2026: pantalla antirreflejos 165hz, nq4 ai gen3, dolby atmos 70w one connect,g-sync [200€ de reembolso incluido]": "2026-12-10T08:41:14+00:00",
     "tcl s45he barra de sonido 2.0, 100w, dolby atmos, dts virtual:x, hdmi earc, bluetooth 5.2, mando unico, sound expansion": "2026-12-10T08:51:11+00:00",
-    "anno 117 pax romana ps5": "2026-12-10T09:01:12+00:00",
+    "anno 117 pax romana ps5": "2026-12-14T10:21:11+00:00",
     "dreame aqua10 ultra roller complete, robot aspirador con mopa aquaroll (30.000 pa) | envio gratis amazon prime": "2026-12-10T09:12:11+00:00",
     "pack amazon echo show 8 (ultima gen., 8,7\") + ring videotimbre bateria | gris grafito / moteado | envio gratis prime": "2026-12-10T09:12:11+00:00",
     "auriculares gaming corsair void v2 inalambricos dolby atmos negros - 89,99€ en pccomponentes (-25%)": "2026-12-10T09:21:40+00:00",
@@ -4061,12 +4057,10 @@
     "drive rally special edition ps5": "2026-12-14T10:01:15+00:00",
     "pack de 4 enchufes inteligentes zigbee sonoff s60zbtpf": "2026-12-14T10:01:15+00:00",
     "the walking dead: the telltale definitive series en steam por 4,89 €": "2026-12-14T10:11:17+00:00",
-    "ebook - kobo libra colour + stylus 2 negro, pantalla tactil a color de 7\", 32 gb": "2026-12-14T10:11:17+00:00"
+    "ebook - kobo libra colour + stylus 2 negro, pantalla tactil a color de 7\", 32 gb": "2026-12-14T10:11:17+00:00",
+    "gran turismo 7 (ps4)": "2026-12-14T10:21:11+00:00"
   },
   "directo_hashes": {
-    "5bddfeaf559f8690": "2026-11-30T10:21:10+00:00",
-    "1bd0845c7e0d73d2": "2026-11-30T10:21:10+00:00",
-    "aea71575d05488e9": "2026-11-30T10:21:10+00:00",
     "f1024930c1f3b783": "2026-11-30T10:51:10+00:00",
     "e5abe5b4c5a61da2": "2026-11-30T10:51:10+00:00",
     "6f292dc4eddcf5b3": "2026-11-30T11:01:11+00:00",
