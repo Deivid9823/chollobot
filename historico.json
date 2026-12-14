@@ -84,36 +84,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "ali:1005005875379717": {
-    "min_price": 68.13,
-    "ts": "2026-11-30T15:51:19+00:00",
-    "title": "CHOLLITO AURICULARES INALÁMBRICOS BASEUS GH02"
-  },
-  "asin:B0F8VZHXJM": {
-    "min_price": 233.1,
-    "ts": "2026-11-30T15:51:19+00:00",
-    "title": "Xiaomi TV A Pro 55, 55 Pulgadas (140 cm), 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+,"
-  },
-  "asin:B07FDKWPKV": {
-    "min_price": 25.95,
-    "ts": "2026-11-30T15:51:19+00:00",
-    "title": "Dark Souls Trilogy"
-  },
-  "asin:B0H7XKLNZR": {
-    "min_price": 54.95,
-    "ts": "2026-11-30T15:51:19+00:00",
-    "title": "MSI Pro A520M-S - Placa Base Micro-ATX, AM4 | , DDR4 Memory Boost (OC hasta 4600+ MT/s), PCIe 3.0x16"
-  },
-  "asin:B0DJ8YM1Z2": {
-    "min_price": 29.9,
-    "ts": "2026-11-30T16:01:09+00:00",
-    "title": "Amazfit Up OWS Auriculares Bluetooth 5.3, Oído Abierto y Control Táctil"
-  },
-  "asin:B004TRNL7E": {
-    "min_price": 3.57,
-    "ts": "2026-11-30T16:01:09+00:00",
-    "title": "X2 Pack de 3 alfajores Mardel de dulce de leche y chocolate negro (50 % en 2.ª ud) - Total 6 alfajor"
-  },
   "asin:B0F22914WP": {
     "min_price": 348.0,
     "ts": "2026-11-30T16:11:11+00:00",
@@ -4513,5 +4483,15 @@
     "min_price": 38.79,
     "ts": "2026-12-14T15:51:14+00:00",
     "title": "Death stranding 2: on the beach"
+  },
+  "asin:B0DJT98H53": {
+    "min_price": 251.73,
+    "ts": "2026-12-14T16:01:12+00:00",
+    "title": "ASUS ZenScreen Smart MS27UC - Monitor IPS UHD (3840 x 2160) de 27 Pulgadas con 99% sRGB, Google TV, "
+  },
+  "asin:B0H45G5VK3": {
+    "min_price": 71.2,
+    "ts": "2026-12-14T16:01:12+00:00",
+    "title": "LG 24U411B-B Monitor de Oficina 24\" Full HD (1920x1080), IPS, 144Hz, 1ms (MBR)"
   }
 }
