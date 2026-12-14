@@ -49,16 +49,6 @@
     "ts": "2026-12-13T22:11:10+00:00",
     "title": "The Adventures of Elliot: The Millennium Tales ps5"
   },
-  "asin:B09B33GMS4": {
-    "min_price": 259.89,
-    "ts": "2026-11-30T06:41:07+00:00",
-    "title": "ASUS Chromebook CM1505-15.6\" Laptop Full HD (MediaTek Kompanio 540, 4GB RAM, Ratón y Funda +3 Meses "
-  },
-  "asin:B0FFMZ9NT9": {
-    "min_price": 79.99,
-    "ts": "2026-11-30T06:41:07+00:00",
-    "title": "Gigabyte UD1000GM PG5 V2 - Fuente de alimentación 1000W ATX 3.1, PCIe 5.1, 80+ Gold, full modular"
-  },
   "asin:B0HJ8VKG12": {
     "min_price": 39.99,
     "ts": "2026-11-30T06:51:09+00:00",
@@ -4388,5 +4378,20 @@
     "min_price": 56.12,
     "ts": "2026-12-14T06:31:15+00:00",
     "title": "Donkey Kong Bananza (Nintendo Switch 2 · Edición Física)"
+  },
+  "asin:B09QQT2NWG": {
+    "min_price": 16.45,
+    "ts": "2026-12-14T06:41:11+00:00",
+    "title": "Elden Ring ps5"
+  },
+  "asin:B0GJDSW5GG": {
+    "min_price": 28.02,
+    "ts": "2026-12-14T06:41:11+00:00",
+    "title": "Long Gone Days Nintendo Switch"
+  },
+  "asin:B0H3B1MRGT": {
+    "min_price": 20.58,
+    "ts": "2026-12-14T06:41:11+00:00",
+    "title": "DRAGON QUEST XI S: Ecos de un pasado perdido – Edición definitiva"
   }
 }
