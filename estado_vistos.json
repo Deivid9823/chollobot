@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0H6Q7LWY3|24.90": "2026-11-30T23:21:11+00:00",
     "asin:B0HCWXPXPM|185.00": "2026-11-30T23:51:16+00:00",
     "asin:B08WLJTRPZ|8.04": "2026-12-01T00:21:09+00:00",
     "asin:B08QWFP985|8.04": "2026-12-01T00:41:25+00:00",
@@ -2077,7 +2076,9 @@
     "asin:B094R6BDN6|10.98": "2026-12-14T23:01:13+00:00",
     "id:cm:2116151|313.22": "2026-12-14T23:01:13+00:00",
     "asin:B0H4QS28Z1|23.88": "2026-12-14T23:01:13+00:00",
-    "asin:B0GTR33L2Y|205.79": "2026-12-14T23:11:12+00:00"
+    "asin:B0GTR33L2Y|205.79": "2026-12-14T23:11:12+00:00",
+    "asin:B005L0Z2BQ|129.99": "2026-12-14T23:31:15+00:00",
+    "asin:B0H875ZMKF|20.90": "2026-12-14T23:31:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -2085,7 +2086,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "panasonic tv-32s65c - smart tv 32 pulgadas, full hd, vivid qled+, fire tv, hdr10, sonido envolvente, game mode, airplay 2 & bluetooth": "2026-11-30T23:51:16+00:00",
-    "ps5 oh, demon! fix my tv - standard edition (preventa)": "2026-11-30T23:21:11+00:00",
     "it takes two standard | xbox one/series x|s - codigo de descarga. tambien para pc": "2026-12-01T00:41:25+00:00",
     "plancha de vapor rowenta is2464 lyp, 1800 w, golpe de vapor 200gr/m": "2026-12-01T00:51:11+00:00",
     "calendario de adviento dia 1) tomodachi life una vida de ensueno - nintendo switch": "2026-12-01T03:51:14+00:00",
@@ -4038,7 +4038,9 @@
     "telescopio astronomico gaterda ga-de-80400 (80/400 mm, 16x-120x, tripode) | envio y devolucion gratis con amazon prime": "2026-12-14T23:01:13+00:00",
     "portatil asus vivobook go 15 l1504fa-bq5441 15.6\" full hd (amd ryzen 5 40, 8gb ram, 256gb ssd, sin so, sin cargador)": "2026-12-14T23:01:13+00:00",
     "hot wheels infinite rush - xsrx": "2026-12-14T23:01:13+00:00",
-    "monitor gaming curvo 34\" xiaomi wqhd 21:9 (180 hz, 1 ms gtg, 1500r, freesync premium, hdr 400, 100% srgb, 2xdp/2xhdmi)": "2026-12-14T23:11:12+00:00"
+    "monitor gaming curvo 34\" xiaomi wqhd 21:9 (180 hz, 1 ms gtg, 1500r, freesync premium, hdr 400, 100% srgb, 2xdp/2xhdmi)": "2026-12-14T23:11:12+00:00",
+    "thrustmaster th8a add-on shifter - patron h y secuencial - ps5, xbox y pc dos estilos de conduccion, 7+1 marchas": "2026-12-14T23:31:15+00:00",
+    "sirena de interior zigbee sonoff snzb-09p": "2026-12-14T23:31:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
