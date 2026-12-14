@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2097192|59.79": "2026-11-30T10:31:12+00:00",
-    "id:cm:2062897|80.10": "2026-11-30T10:31:12+00:00",
-    "asin:B0D7D9BN9J|39.00": "2026-11-30T10:31:12+00:00",
-    "id:cm:2097522|83.54": "2026-11-30T10:31:12+00:00",
-    "asin:B0FKTRFWR7|24.90": "2026-11-30T10:41:12+00:00",
-    "id:tg:chollos100x100/944|39.90": "2026-11-30T10:41:12+00:00",
     "id:cm:2097529|215.10": "2026-11-30T11:01:11+00:00",
     "id:cm:2074459|141.99": "2026-11-30T11:11:09+00:00",
     "id:cm:2097497|6.00": "2026-11-30T11:21:12+00:00",
@@ -2097,17 +2091,15 @@
     "asin:B0HC3F36GH|20.58": "2026-12-14T10:31:11+00:00",
     "asin:B0FR4T3L3D|28.84": "2026-12-14T10:31:11+00:00",
     "asin:B0G498RH5K|51.99": "2026-12-14T10:31:11+00:00",
-    "asin:B0FX3CJ51Q|29.99": "2026-12-14T10:31:11+00:00"
+    "asin:B0FX3CJ51Q|29.99": "2026-12-14T10:31:11+00:00",
+    "asin:B0DH56DYJH|24.99": "2026-12-14T10:41:12+00:00",
+    "asin:B0GGCBQWG4|395.87": "2026-12-14T10:41:12+00:00",
+    "id:cm:2112966|152.15": "2026-12-14T10:41:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
-    "10 kg kingroon petg filamento para impresora 3d": "2026-11-30T10:31:12+00:00",
-    "monitor gaming gigabyte gs25f2a 24,5\" full hd – ss ips, 240 hz, 1 ms, freesync premium y altavoces integrados": "2026-11-30T10:31:12+00:00",
-    "donkey kong country returns hd - switch": "2026-11-30T10:31:12+00:00",
-    "monitor gaming - acer nitro kg270w3bmiipx, 27\" full-hd, 240 hz, 0.5 ms, ips, freesync premium, altavoces integrados": "2026-11-30T10:31:12+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
-    "preciazo difusor conectado": "2026-11-30T10:41:12+00:00",
     "silla gaming - razer enki x, reposabrazos 2d, carga maxima 136 kg, cuero sintetico, arco lumbar, negro/verde": "2026-11-30T11:01:11+00:00",
     "volante logitech g29 driving force con tres pedales, force feedback, giro de 900° y ps5/ps4/ps3/pc; cupon 12d1109": "2026-11-30T11:11:09+00:00",
     "15 kg filamento pla basic a 6€/kg. 10 kg a 6,88€/kg. 5kg a 7,71€/kg. 1kg a 8,96€/kg": "2026-11-30T11:21:12+00:00",
@@ -3407,7 +3399,7 @@
     "gratis :: 3 meses de spotify premium |": "2026-12-10T11:01:15+00:00",
     "logitech g102 lightsync raton gaming 8000dpi blanco": "2026-12-10T11:01:15+00:00",
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-10T11:01:15+00:00",
-    "ring intercom audio y video + ring camara": "2026-12-10T11:01:15+00:00",
+    "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "ubisoft mario + the lapins cretins sparks of hope nintendo switch": "2026-12-10T11:01:15+00:00",
     "consola portatil retro anbernic rg34xx (64 gb · 5.000 juegos)": "2026-12-10T11:21:12+00:00",
     "little live pets my walking pony twinkle (poni interactivo +25 sonidos, 16,7 cm) | envio y devolucion gratis con amazon prime": "2026-12-10T11:31:11+00:00",
@@ -4066,7 +4058,9 @@
     "two point hospital: full health collection - switch 2": "2026-12-14T10:31:11+00:00",
     "dragon quest vii: reimagined": "2026-12-14T10:31:11+00:00",
     "ring intercom audio y video + fire tv stick 4k plus": "2026-12-14T10:31:11+00:00",
-    "ring intercom de amazon + ring camara interior plus": "2026-12-14T10:31:11+00:00"
+    "ring intercom de amazon + ring camara interior plus": "2026-12-14T10:31:11+00:00",
+    "smartphone google pixel 10a 5g 128gb lavanda (oled 6,3\" 120hz, 5100 mah +30h, gemini live, ip68)": "2026-12-14T10:41:12+00:00",
+    "barra de sonido hisense ax3120q, 3.1.2, 440w con subwoofer": "2026-12-14T10:41:12+00:00"
   },
   "directo_hashes": {
     "f1024930c1f3b783": "2026-11-30T10:51:10+00:00",

@@ -49,11 +49,6 @@
     "ts": "2026-11-30T20:01:10+00:00",
     "title": "QUMOX Ventilador Portátil con Nebulizador"
   },
-  "asin:B0D7D9BN9J": {
-    "min_price": 39.0,
-    "ts": "2026-11-30T10:31:12+00:00",
-    "title": "Donkey Kong Country Returns HD - Switch"
-  },
   "asin:B0FKTRFWR7": {
     "min_price": 20.99,
     "ts": "2026-12-04T09:41:09+00:00",
@@ -4503,5 +4498,15 @@
     "min_price": 29.99,
     "ts": "2026-12-14T10:31:11+00:00",
     "title": "Ring Intercom de Amazon + Ring Cámara interior Plus"
+  },
+  "asin:B0DH56DYJH": {
+    "min_price": 24.99,
+    "ts": "2026-12-14T10:41:12+00:00",
+    "title": "Ring Intercom Audio y Video + Ring Cámara"
+  },
+  "asin:B0GGCBQWG4": {
+    "min_price": 395.87,
+    "ts": "2026-12-14T10:41:12+00:00",
+    "title": "Smartphone Google Pixel 10a 5G 128GB Lavanda (OLED 6,3\" 120Hz, 5100 mAh +30h, Gemini Live, IP68)"
   }
 }
