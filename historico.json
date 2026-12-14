@@ -1300,8 +1300,8 @@
     "title": "Chándal FC Barcelona | oferta tb en negro y dorado"
   },
   "ali:3256812977826821": {
-    "min_price": 51.46,
-    "ts": "2026-12-04T09:41:09+00:00",
+    "min_price": 51.39,
+    "ts": "2026-12-14T09:31:09+00:00",
     "title": "¡Chollazo!"
   },
   "asin:B093LT2N4Q": {
@@ -4458,5 +4458,15 @@
     "min_price": 924.79,
     "ts": "2026-12-14T09:21:13+00:00",
     "title": "Smartwatch Garmin fēnix 9 Pro 47mm Negro (AMOLED 1,4\", Titanio, Zafiro, Satélite/LTE, 64GB, 18 días)"
+  },
+  "asin:B0HBCFKY22": {
+    "min_price": 29.67,
+    "ts": "2026-12-14T09:31:09+00:00",
+    "title": "Tormented Souls II - Nintendo Switch 2"
+  },
+  "asin:B0DBJ5YPXZ": {
+    "min_price": 164.46,
+    "ts": "2026-12-14T09:31:09+00:00",
+    "title": "Auriculares gaming inalámbricos Logitech G ASTRO A50 Gen 5 LIGHTSPEED + Base de carga, PRO-G Graphen"
   }
 }
