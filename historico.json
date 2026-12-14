@@ -79,11 +79,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B07GS6ZB7T": {
-    "min_price": 59.99,
-    "ts": "2026-11-30T19:21:08+00:00",
-    "title": "LOGITECH G502 HERO"
-  },
   "asin:B0C3HCD34R": {
     "min_price": 49.99,
     "ts": "2026-11-30T19:31:11+00:00",
@@ -4538,5 +4533,15 @@
     "min_price": 47.02,
     "ts": "2026-12-14T19:16:49+00:00",
     "title": "Final Fantasy Resonance - Edición Física (PlayStation 5) | Envío y Devolución Gratis con Amazon Prim"
+  },
+  "asin:B0C7SCLZXJ": {
+    "min_price": 5.49,
+    "ts": "2026-12-14T19:21:09+00:00",
+    "title": "KontrolFreek FPS Freek Galaxy Black para PlayStation 4 (PS4) y PlayStation 5 (PS5)"
+  },
+  "asin:B00YMTNVEM": {
+    "min_price": 9.91,
+    "ts": "2026-12-14T19:21:09+00:00",
+    "title": "TP-Link TL-SG1005D-Switch Ethernet Gigabit, 5 Puertos, Plug&Play,Silencioso"
   }
 }
