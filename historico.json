@@ -4628,5 +4628,20 @@
     "min_price": 22.23,
     "ts": "2026-12-15T07:01:11+00:00",
     "title": "Star Wars Outlaws Gold Edition (Switch 2) Español"
+  },
+  "asin:B0H4RTWHD5": {
+    "min_price": 49.5,
+    "ts": "2026-12-15T07:31:19+00:00",
+    "title": "Xenoblade Chronicles 2 - Nintendo Switch 2"
+  },
+  "asin:B0GGJ8HTKS": {
+    "min_price": 20.58,
+    "ts": "2026-12-15T07:31:19+00:00",
+    "title": "High on Life 2 - Switch 2"
+  },
+  "asin:B01IBCJUGI": {
+    "min_price": 8.26,
+    "ts": "2026-12-15T07:31:19+00:00",
+    "title": "Tekken 7 - Standard Edition"
   }
 }

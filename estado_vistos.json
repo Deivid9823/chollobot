@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/975|69.99": "2026-12-01T07:31:09+00:00",
     "asin:B0CWY22136|35.99": "2026-12-01T07:41:14+00:00",
     "asin:B0FZK4QBPK|120.61": "2026-12-01T07:41:14+00:00",
     "id:cm:2098693|9.99": "2026-12-01T08:31:13+00:00",
@@ -2093,14 +2092,16 @@
     "asin:B0F7L7V7W3|22.23": "2026-12-15T07:01:11+00:00",
     "id:cm:2117328|11.99": "2026-12-15T07:01:11+00:00",
     "id:cm:2117331|30.00": "2026-12-15T07:01:11+00:00",
-    "id:cm:2116788|20.58": "2026-12-15T07:21:09+00:00"
+    "id:cm:2116788|20.58": "2026-12-15T07:21:09+00:00",
+    "asin:B0H4RTWHD5|49.50": "2026-12-15T07:31:19+00:00",
+    "asin:B0GGJ8HTKS|20.58": "2026-12-15T07:31:19+00:00",
+    "asin:B01IBCJUGI|8.26": "2026-12-15T07:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "oferton bateria magnetica": "2026-12-01T07:31:09+00:00",
     "symynelec 2k 360°": "2026-12-01T07:41:14+00:00",
     "aoc c32g42ze gaming monitor 32 pulgadas 260hz panel va, 4ms gtg, hdr10, (1920x1080 hdmi 1x 2.0 dp 1x 1.4) negro": "2026-12-01T07:41:14+00:00",
     "pack barbie 3 en 1 por 9,99 € (habitual 28,99 €) | teclado, raton y alfombrilla": "2026-12-01T08:31:13+00:00",
@@ -4071,7 +4072,10 @@
     "star wars outlaws gold edition (switch 2) espanol": "2026-12-15T07:01:11+00:00",
     "silla gaming trust gxt 704 roniq black rgb, apoyabrazos fijo, control remoto inalambrico.": "2026-12-15T07:01:11+00:00",
     "chaqueta cortavientos puma mercedes amg hombre - tallas xs a l": "2026-12-15T07:01:11+00:00",
-    "disney classic games collection nintendo switch": "2026-12-15T07:21:09+00:00"
+    "disney classic games collection nintendo switch": "2026-12-15T07:21:09+00:00",
+    "xenoblade chronicles 2 - nintendo switch 2": "2026-12-15T07:31:19+00:00",
+    "high on life 2 - switch 2": "2026-12-15T07:31:19+00:00",
+    "tekken 7 - standard edition": "2026-12-15T07:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
