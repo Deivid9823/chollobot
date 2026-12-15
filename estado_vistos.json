@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B07F6SVZW9|20.92": "2026-12-01T06:51:11+00:00",
     "asin:B07B9NY11H|2.28": "2026-12-01T07:01:17+00:00",
     "id:tg:chollos100x100/975|69.99": "2026-12-01T07:31:09+00:00",
     "asin:B0CWY22136|35.99": "2026-12-01T07:41:14+00:00",
@@ -2088,14 +2087,16 @@
     "asin:B0FR5DKLSX|18.10": "2026-12-15T06:41:14+00:00",
     "asin:B0F99Y2K4Z|11.49": "2026-12-15T06:41:14+00:00",
     "asin:B0H62R8537|890.91": "2026-12-15T06:41:14+00:00",
-    "asin:B0D3T4DMM4|5.20": "2026-12-15T06:41:14+00:00"
+    "asin:B0D3T4DMM4|5.20": "2026-12-15T06:41:14+00:00",
+    "id:cm:2117306|37.79": "2026-12-15T06:51:11+00:00",
+    "asin:B0FTFZG9TR|16.52": "2026-12-15T06:51:11+00:00",
+    "asin:B0C2281T9Q|34.99": "2026-12-15T06:51:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "warrior flapjack 12 pack": "2026-12-01T06:51:11+00:00",
     "sobrevivir a la modelo. ebook kindle": "2026-12-01T07:01:17+00:00",
     "oferton bateria magnetica": "2026-12-01T07:31:09+00:00",
     "symynelec 2k 360°": "2026-12-01T07:41:14+00:00",
@@ -4061,7 +4062,10 @@
     "el caballero de los siete reinos (4k uhd) edicion metalica steelbook | envio y devolucion gratis con amazon prime": "2026-12-15T06:31:12+00:00",
     "adventure of samsara ps5": "2026-12-15T06:41:14+00:00",
     "google pixel 11 pro xl – smartphone android libre - oliva, 256gb. -100€ prime student 790€": "2026-12-15T06:41:14+00:00",
-    "puzzle ravensburger xxl la festa dei mostri (100 piezas, +6 anos, 36x49 cm) | envio y devolucion gratis con amazon prime": "2026-12-15T06:41:14+00:00"
+    "puzzle ravensburger xxl la festa dei mostri (100 piezas, +6 anos, 36x49 cm) | envio y devolucion gratis con amazon prime": "2026-12-15T06:41:14+00:00",
+    "puma mb.05 stainless zapatillas baloncesto hombre tallas 40 a 49,5 codigo extra10": "2026-12-15T06:51:11+00:00",
+    "calefactor electrico jata jctv1191 (2000w, termostato y aire frio) | color blanco | envio y devolucion gratis con amazon prime": "2026-12-15T06:51:11+00:00",
+    "pack 2 camaras de vigilancia ring indoor camera (2.a gen., hd 1080p, blanco o negro) | tambien pack de 3 o 4 ud. | envio gratis con prime": "2026-12-15T06:51:11+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
