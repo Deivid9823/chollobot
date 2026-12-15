@@ -1,7 +1,5 @@
 {
   "keys": {
-    "ali:3256809801350937|125.29": "2026-12-01T13:51:14+00:00",
-    "id:cm:2099130|13.03": "2026-12-01T14:01:12+00:00",
     "id:cm:2099215|89.99": "2026-12-01T14:11:13+00:00",
     "id:cm:2098934|162.00": "2026-12-01T14:31:12+00:00",
     "id:cm:2099151|169.00": "2026-12-01T14:31:12+00:00",
@@ -2116,7 +2114,11 @@
     "id:cm:2117887|17.90": "2026-12-15T13:11:18+00:00",
     "asin:B0BV38K45H|65.29": "2026-12-15T13:21:09+00:00",
     "id:cm:2117425|17.95": "2026-12-15T13:31:14+00:00",
-    "id:cm:2117936|42.06": "2026-12-15T13:41:12+00:00"
+    "id:cm:2117936|42.06": "2026-12-15T13:41:12+00:00",
+    "asin:B0854XFLXR|23.27": "2026-12-15T14:01:23+00:00",
+    "asin:B0F9KS17QD|11.99": "2026-12-15T14:01:23+00:00",
+    "asin:B0HBXLHWKC|536.36": "2026-12-15T14:01:23+00:00",
+    "asin:B0DDL5ZYJ7|8.00": "2026-12-15T14:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2124,7 +2126,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "power bank leotec 20000 mah 22.5w": "2026-12-01T14:01:12+00:00",
     "tocadiscos record player studio pro. disponible en 5 colores": "2026-12-01T14:11:13+00:00",
     "xiaomi redmi 17 256gb 5g.": "2026-12-01T14:31:12+00:00",
     "samsung odyssey g5 g55h monitor gaming curvo de 32\", qhd, 180 hz, 1 ms, freesync, hdr10": "2026-12-01T14:31:12+00:00",
@@ -4119,7 +4120,11 @@
     "auriculares bluetooth jlab go air pop true wireless lila por 17,90€ en fnac": "2026-12-15T13:11:18+00:00",
     "instax mini 12 - camara instantanea, con autoexposicion y lente selfi incluida, morado (lilac purple)": "2026-12-15T13:21:09+00:00",
     "control ultimate edition edicion 2026 ps5": "2026-12-15T13:31:14+00:00",
-    "mando gamesir cyclone 2 inalambrico": "2026-12-15T13:41:12+00:00"
+    "mando gamesir cyclone 2 inalambrico": "2026-12-15T13:41:12+00:00",
+    "candado plegable para bicicleta fischer 110 cm (soporte y 2 llaves, negro) | envio y devolucion gratis con amazon prime": "2026-12-15T14:01:23+00:00",
+    "manta winthome doble capa franela y borreguito (130x170 cm, oeko-tex) | gris | envio y devolucion gratis con amazon prime": "2026-12-15T14:01:23+00:00",
+    "lenovo ideapad slim 3, ordenador portatil, core 5, 16gb, 512gb, sin so": "2026-12-15T14:01:23+00:00",
+    "juego de mesa ravensburger brilliant (1-6 jugadores, +8 anos, castellano) | envio y devolucion gratis con amazon prime": "2026-12-15T14:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
