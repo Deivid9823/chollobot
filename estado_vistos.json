@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2099774|38.99": "2026-12-01T21:51:13+00:00",
-    "ali:1005013137770109|699.00": "2026-12-01T21:51:13+00:00",
-    "asin:B0H4RTBZ3S|38.99": "2026-12-01T22:01:18+00:00",
-    "id:cm:2099853|19.99": "2026-12-01T22:01:18+00:00",
-    "ali:3256812951455357|699.00": "2026-12-01T22:01:18+00:00",
     "asin:B0F8BD8QYB|31.99": "2026-12-01T22:11:19+00:00",
     "asin:B0DNRBHY6G|16.80": "2026-12-01T22:21:12+00:00",
     "asin:B08T9VCJRS|24.00": "2026-12-01T22:31:08+00:00",
@@ -2126,7 +2121,8 @@
     "asin:B0H9XQ2B3M|61.90": "2026-12-15T21:11:09+00:00",
     "asin:B0DGFVKJWF|109.99": "2026-12-15T21:21:15+00:00",
     "asin:B0DX1FBXK1|47.45": "2026-12-15T21:31:21+00:00",
-    "id:cm:2118614|518.00": "2026-12-15T21:31:21+00:00"
+    "id:cm:2118614|518.00": "2026-12-15T21:31:21+00:00",
+    "id:cm:2118644|8.01": "2026-12-15T22:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2134,10 +2130,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "orbitals switch 2": "2026-12-01T21:51:13+00:00",
-    "chollazo smartphone vivo v70 5g eu": "2026-12-01T22:01:18+00:00",
-    "orbitals - nintendo switch 2": "2026-12-01T22:01:18+00:00",
-    "dead island 2 ultimate edition ps5": "2026-12-01T22:01:18+00:00",
     "ariel detergente liquido original pack 4x40 lavados (160 lavados, 0,20 €/lavado) | envio gratis con amazon prime": "2026-12-01T22:11:19+00:00",
     "adidas tastigo25 pantalones cortos hombre (tallas m, l y xl) | negro | envio y devolucion gratis con amazon prime": "2026-12-01T22:21:12+00:00",
     "sudadera con capucha nike park 20 fleece hombre (cw6894-657, tallas s y m) | rojo | envio y devolucion gratis con amazon prime": "2026-12-01T22:31:08+00:00",
@@ -4139,7 +4131,8 @@
     "joy-con (set izda/dcha) verde neon/rosa neon btr": "2026-12-15T21:11:09+00:00",
     "karaoke inalambrico doble": "2026-12-15T21:21:15+00:00",
     "denver vpl-130 retro retro turntable, 3 speed, built-in speakers, audio output, auto stop": "2026-12-15T21:31:21+00:00",
-    "¡21 dias en china! vuelos + hotel + equipaje por solo 518€ (junio) - salidas desde madrid": "2026-12-15T21:31:21+00:00"
+    "¡21 dias en china! vuelos + hotel + equipaje por solo 518€ (junio) - salidas desde madrid": "2026-12-15T21:31:21+00:00",
+    "adidas performance climacool (xs a xl)": "2026-12-15T22:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
