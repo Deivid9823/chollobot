@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B07F6SVZW9|10.20": "2026-12-01T11:31:16+00:00",
-    "id:cm:2099018|38.00": "2026-12-01T11:31:16+00:00",
-    "asin:B0GNB4CH65|10.20": "2026-12-01T11:41:19+00:00",
-    "ali:1005013600589406|159.98": "2026-12-01T11:41:19+00:00",
     "id:tg:chollos100x100/987|175.00": "2026-12-01T12:01:10+00:00",
     "asin:B09CZ7DXQ7|7.03": "2026-12-01T12:11:18+00:00",
     "id:cm:2099047|na": "2026-12-01T12:11:18+00:00",
@@ -2124,16 +2120,15 @@
     "id:cm:2117617|18.42": "2026-12-15T11:21:10+00:00",
     "id:cm:2117757|89.99": "2026-12-15T11:31:14+00:00",
     "asin:B0HGWKB2PG|11.50": "2026-12-15T11:31:14+00:00",
-    "id:cm:2117745|162.47": "2026-12-15T11:31:14+00:00"
+    "id:cm:2117745|162.47": "2026-12-15T11:31:14+00:00",
+    "id:cm:2117481|65.00": "2026-12-15T11:51:15+00:00",
+    "id:cm:2117780|12.99": "2026-12-15T11:51:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "chollazo pack 2 g502x g432": "2026-12-01T11:41:19+00:00",
-    "barritas de proteina cruda warrior flapjack (20 g) - 12 x 75 g (compra recurrente + cupon 10% al tramitar pedido)": "2026-12-01T11:41:19+00:00",
-    "ultimo finde antes de navidad (18–20 dic): vuelos i/v desde 38€ | turin, milan, venecia, oporto, malta, marrakech | desde 7 aeropuertos": "2026-12-01T11:31:16+00:00",
     "chollazos redmi": "2026-12-01T12:01:10+00:00",
     "applaws natural, comida humeda para gatos, seleccion de pescado en gelatina, 12 x 70 g": "2026-12-01T12:11:18+00:00",
     "licencias de software gratis (chip, compuiter bild, pc-welt, heise, aomei, snapfrog, videoproc, winxdvd)": "2026-12-01T12:11:18+00:00",
@@ -4133,7 +4128,9 @@
     "consola emuladora r36s 64gb [nuevos usuarios alibaba]": "2026-12-15T11:21:10+00:00",
     "auriculares soundcore sleep a20 para dormir (blancos) - 89,99 € en pccomponentes": "2026-12-15T11:31:14+00:00",
     "cascos inalambricos bluetooth auriculares inalambricos bluetooth deportivos | auriculare conduccion osea 5.4": "2026-12-15T11:31:14+00:00",
-    "oppo reno12 fs 4g 512gb": "2026-12-15T11:31:14+00:00"
+    "oppo reno12 fs 4g 512gb": "2026-12-15T11:31:14+00:00",
+    "2 noches (3 dias) en oporto + desayunos + crucero por los 6 puentes + visita bodega quinta da boeira. enero - febrero": "2026-12-15T11:51:15+00:00",
+    "movistar plus y de regalo disney+ estandar con anuncios": "2026-12-15T11:51:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
