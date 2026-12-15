@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0FQVHNSDC|89.99": "2026-12-01T17:01:13+00:00",
-    "id:cm:2096959|126.04": "2026-12-01T17:01:13+00:00",
     "asin:B0FBWZGSBL|10.10": "2026-12-01T17:31:16+00:00",
     "asin:B0DD4YJ2C5|129.00": "2026-12-01T17:31:16+00:00",
     "asin:B074PR74RP|10.39": "2026-12-01T17:41:10+00:00",
@@ -2129,7 +2127,10 @@
     "id:cm:2118139|58.01": "2026-12-15T16:41:13+00:00",
     "asin:B0G2MPGN8J|11.49": "2026-12-15T16:41:13+00:00",
     "asin:B08KTQPNN1|505.17": "2026-12-15T16:41:13+00:00",
-    "id:cm:2118067|375.00": "2026-12-15T16:51:10+00:00"
+    "id:cm:2118067|375.00": "2026-12-15T16:51:10+00:00",
+    "id:cm:2118276|48.95": "2026-12-15T17:11:17+00:00",
+    "id:cm:2118163|8.00": "2026-12-15T17:11:17+00:00",
+    "id:cm:2118080|na": "2026-12-15T17:11:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2137,8 +2138,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "vigilabebes doble camara": "2026-12-01T17:01:13+00:00",
-    "monitor gaming xiaomi g27qi 2026, 2k 27\"": "2026-12-01T17:01:13+00:00",
     "pack 4 chupetes philips avent ultra air (0-6 meses, tetina silicona + 2 estuches) scf087/19 | envio y devolucion gratis con amazon prime": "2026-12-01T17:31:16+00:00",
     "aspirador seco/humedo xiaomi truclean w20 (15 kpa, 500 rpm, autolimpieza) | envio y devolucion gratis con amazon prime": "2026-12-01T17:31:16+00:00",
     "gorra puma ess metal cat bb cap unisex (talla unica, logotipo metalico) | negro | envio y devolucion gratis con amazon prime": "2026-12-01T17:41:10+00:00",
@@ -4143,7 +4142,10 @@
     "grand theft auto vi (gta 6) + pack vintage vice city ps5": "2026-12-15T16:41:13+00:00",
     "resident evil 6 - codigo de descarga - switch": "2026-12-15T16:41:13+00:00",
     "arcade1up pinball haunted house": "2026-12-15T16:41:13+00:00",
-    "poco f7 ultra 5g version global 12gb/256gb amarillo - nuevopoco f7 ultra 5g version global 12gb/256gb amarillo - nuevo": "2026-12-15T16:51:10+00:00"
+    "poco f7 ultra 5g version global 12gb/256gb amarillo - nuevopoco f7 ultra 5g version global 12gb/256gb amarillo - nuevo": "2026-12-15T16:51:10+00:00",
+    "vaqueros boyfriend 2nd day flossy color tofu": "2026-12-15T17:11:17+00:00",
+    "prince of persia: the lost crown complete edition": "2026-12-15T17:11:17+00:00",
+    "unreal engine - recursos gratis en oferta": "2026-12-15T17:11:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
