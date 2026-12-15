@@ -74,16 +74,6 @@
     "ts": "2026-12-01T11:31:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (20 g) - 12 x 75 g (Compra recurrente + cupón 10% al tra"
   },
-  "asin:B0CWY22136": {
-    "min_price": 35.99,
-    "ts": "2026-12-01T07:41:14+00:00",
-    "title": "SYMYNELEC 2K 360°"
-  },
-  "asin:B0FZK4QBPK": {
-    "min_price": 120.61,
-    "ts": "2026-12-01T07:41:14+00:00",
-    "title": "AOC C32G42ZE Gaming Monitor 32 Pulgadas 260Hz Panel VA, 4ms GtG, HDR10, (1920x1080 HDMI 1x 2.0 DP 1x"
-  },
   "asin:B0BTDHCV7N": {
     "min_price": 9.59,
     "ts": "2026-12-01T09:11:13+00:00",
@@ -4653,5 +4643,15 @@
     "min_price": 3.95,
     "ts": "2026-12-15T07:41:13+00:00",
     "title": "Raid Líquido Eléctrico Mosquito Común y Tigre (1 Aparato + 2 Recambios, Sin Olor) desde 3,95€ | Enví"
+  },
+  "asin:B0H7K5Y8TS": {
+    "min_price": 23.06,
+    "ts": "2026-12-15T07:51:10+00:00",
+    "title": "EA SPORTS FC 27 - Edición Estándar - Nintendo Switch|Cartucho físico | Videojuegos | Castellano"
+  },
+  "asin:B0H44WGVQJ": {
+    "min_price": 42.89,
+    "ts": "2026-12-15T07:51:10+00:00",
+    "title": "Elden Ring Tarnished Edition"
   }
 }

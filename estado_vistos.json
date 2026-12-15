@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CWY22136|35.99": "2026-12-01T07:41:14+00:00",
-    "asin:B0FZK4QBPK|120.61": "2026-12-01T07:41:14+00:00",
     "id:cm:2098693|9.99": "2026-12-01T08:31:13+00:00",
     "id:cm:2097727|54.99": "2026-12-01T08:51:10+00:00",
     "id:cm:2098515|512.99": "2026-12-01T08:51:10+00:00",
@@ -2098,15 +2096,17 @@
     "asin:B01IBCJUGI|8.26": "2026-12-15T07:31:19+00:00",
     "id:cm:2117152|112.99": "2026-12-15T07:41:13+00:00",
     "asin:B0F44537FM|6.50": "2026-12-15T07:41:13+00:00",
-    "asin:B07QPVV1WF|3.95": "2026-12-15T07:41:13+00:00"
+    "asin:B07QPVV1WF|3.95": "2026-12-15T07:41:13+00:00",
+    "id:tg:chollos100x100/1466|57.50": "2026-12-15T07:51:10+00:00",
+    "asin:B0H7K5Y8TS|23.06": "2026-12-15T07:51:10+00:00",
+    "asin:B0H44WGVQJ|42.89": "2026-12-15T07:51:10+00:00",
+    "id:cm:2116626|39.00": "2026-12-15T07:51:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "symynelec 2k 360°": "2026-12-01T07:41:14+00:00",
-    "aoc c32g42ze gaming monitor 32 pulgadas 260hz panel va, 4ms gtg, hdr10, (1920x1080 hdmi 1x 2.0 dp 1x 1.4) negro": "2026-12-01T07:41:14+00:00",
     "pack barbie 3 en 1 por 9,99 € (habitual 28,99 €) | teclado, raton y alfombrilla": "2026-12-01T08:31:13+00:00",
     "mando ps5 - sony dualsense v2 - bluetooth, retroalimentacion haptica, blanco": "2026-12-01T08:51:10+00:00",
     "xiaomi poco f9 pro - 12/256gb, 6.59\" amoled 185hz 4500 nits, snapdragon 8 elite gen 5, camara 200mp ois, 6330mah, 100w || 512gb por 557€": "2026-12-01T08:51:10+00:00",
@@ -4081,7 +4081,11 @@
     "tekken 7 - standard edition": "2026-12-15T07:31:19+00:00",
     "ssd 1tb verbatim vi550 s3, sata, 2.5 pulgadas": "2026-12-15T07:41:13+00:00",
     "jack & jones jjelogo tee ss o-neck 2 col ss26": "2026-12-15T07:41:13+00:00",
-    "raid liquido electrico mosquito comun y tigre (1 aparato + 2 recambios, sin olor) desde 3,95€ | envio y devolucion gratis con amazon prime": "2026-12-15T07:41:13+00:00"
+    "raid liquido electrico mosquito comun y tigre (1 aparato + 2 recambios, sin olor) desde 3,95€ | envio y devolucion gratis con amazon prime": "2026-12-15T07:41:13+00:00",
+    "chollazo mando dualsense": "2026-12-15T07:51:10+00:00",
+    "ea sports fc 27 - edicion estandar - nintendo switch|cartucho fisico | videojuegos | castellano": "2026-12-15T07:51:10+00:00",
+    "elden ring tarnished edition": "2026-12-15T07:51:10+00:00",
+    "alojamiento en el hotel benikaktus 3* ubicado en benidorm, media pension, pxp 2p minimo diciembre": "2026-12-15T07:51:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
