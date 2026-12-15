@@ -69,11 +69,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B0HCWXPXPM": {
-    "min_price": 185.0,
-    "ts": "2026-11-30T23:51:16+00:00",
-    "title": "Panasonic TV-32S65C - Smart TV 32 pulgadas, Full HD, Vivid QLED+, Fire TV, HDR10, Sonido envolvente,"
-  },
   "asin:B08WLJTRPZ": {
     "min_price": 8.04,
     "ts": "2026-12-01T00:21:09+00:00",
@@ -4578,5 +4573,10 @@
     "min_price": 20.9,
     "ts": "2026-12-14T23:31:15+00:00",
     "title": "Sirena de interior Zigbee SONOFF SNZB-09P"
+  },
+  "ali:3256813435100981": {
+    "min_price": 78.39,
+    "ts": "2026-12-15T00:01:12+00:00",
+    "title": "CHOLLAZO GTA VI PARA PS5"
   }
 }
