@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098933|3.99": "2026-12-01T11:01:26+00:00",
-    "asin:B0HQQQ1GZ1|19.95": "2026-12-01T11:01:26+00:00",
     "id:tg:chollos100x100/983|39.99": "2026-12-01T11:11:13+00:00",
     "id:cm:2098942|28.37": "2026-12-01T11:11:13+00:00",
     "id:cm:2098998|365.85": "2026-12-01T11:21:10+00:00",
@@ -2122,15 +2120,15 @@
     "id:cm:2117659|na": "2026-12-15T11:01:13+00:00",
     "id:cm:2117661|135.00": "2026-12-15T11:01:13+00:00",
     "id:cm:2117651|na": "2026-12-15T11:01:13+00:00",
-    "asin:B0DT4F2NM9|59.99": "2026-12-15T11:01:13+00:00"
+    "asin:B0DT4F2NM9|59.99": "2026-12-15T11:01:13+00:00",
+    "id:cm:2117443|29.99": "2026-12-15T11:11:10+00:00",
+    "id:cm:2117406|49.99": "2026-12-15T11:11:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "vehiculos hot wheels pack 5": "2026-12-01T11:01:26+00:00",
-    "marpen slippers, zapatillas de casa de invierno oficiales del fc barcelona de futbol acolchadas para hombre": "2026-12-01T11:01:26+00:00",
     "oferton cascos inalambricos": "2026-12-01T11:11:13+00:00",
     "2kg whey fit masmusculo - varios sabores (envio desde espana)": "2026-12-01T11:11:13+00:00",
     "nintendo switch 2 + sports resort + 3 codigo online 3 meses. / desde espana.": "2026-12-01T11:21:10+00:00",
@@ -4128,7 +4126,9 @@
     "proteina hidrolizada beverly hydro protein 2kg (chocolate, fresa o galleta) con digezyme y tolerase l por 59,46€": "2026-12-15T11:01:13+00:00",
     "dia sin iva por nueva apertura de mediamarkt en figueres, girona - incluidas consolas y apple (dia 17 de diciembre)": "2026-12-15T11:01:13+00:00",
     "roma: vuelos directos + 3 noches hotel 4* con desayuno 135€/p enero": "2026-12-15T11:01:13+00:00",
-    "cave of treats gratis en steam (se retira el 15 de febrero)": "2026-12-15T11:01:13+00:00"
+    "cave of treats gratis en steam (se retira el 15 de febrero)": "2026-12-15T11:01:13+00:00",
+    "selecta lumo 2 collector s edition nintendo switch": "2026-12-15T11:11:10+00:00",
+    "the devil within satgat edicion coleccionista ps5": "2026-12-15T11:11:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
