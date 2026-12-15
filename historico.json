@@ -79,11 +79,6 @@
     "ts": "2026-12-03T20:01:12+00:00",
     "title": "GXTrust Dothix Teclado Inalámbrico TKL 80% QWERTY Español, Negro"
   },
-  "asin:B0H4QG8RHV": {
-    "min_price": 39.9,
-    "ts": "2026-12-01T14:31:12+00:00",
-    "title": "[CHOLLAZO] Altavoz Bluetooth portátil Wilody de 100 W por 39,9€"
-  },
   "asin:B0G6QGXWVL": {
     "min_price": 19.9,
     "ts": "2026-12-01T14:51:10+00:00",
@@ -4778,5 +4773,15 @@
     "min_price": 46.2,
     "ts": "2026-12-15T14:31:10+00:00",
     "title": "Black Myth: Wukong - PS5"
+  },
+  "asin:B0DDCFZBQD": {
+    "min_price": 21.4,
+    "ts": "2026-12-15T14:41:10+00:00",
+    "title": "Poppy Playtime Triple Pack (PS5, Edición Física Capítulos 1-3) | Envío y Devolución Gratis con Amazo"
+  },
+  "asin:B0BKQ51FWM": {
+    "min_price": 21.65,
+    "ts": "2026-12-15T14:41:10+00:00",
+    "title": "Gorro Helly Hansen Snowfall Mujer (100% Acrílico, Talla Única) | Blanco 2.0 | Envío y Devolución Gra"
   }
 }
