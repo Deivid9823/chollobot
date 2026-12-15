@@ -79,11 +79,6 @@
     "ts": "2026-12-03T20:01:12+00:00",
     "title": "GXTrust Dothix Teclado Inalámbrico TKL 80% QWERTY Español, Negro"
   },
-  "asin:B0G6QGXWVL": {
-    "min_price": 19.9,
-    "ts": "2026-12-01T14:51:10+00:00",
-    "title": "Polloliebre y el Tesoro de Barbapico - Nintendo Switch"
-  },
   "asin:B0GKHD3X6Z": {
     "min_price": 23.06,
     "ts": "2026-12-13T23:41:10+00:00",
@@ -4783,5 +4778,15 @@
     "min_price": 21.65,
     "ts": "2026-12-15T14:41:10+00:00",
     "title": "Gorro Helly Hansen Snowfall Mujer (100% Acrílico, Talla Única) | Blanco 2.0 | Envío y Devolución Gra"
+  },
+  "asin:B0GHSBX655": {
+    "min_price": 82.64,
+    "ts": "2026-12-15T14:51:17+00:00",
+    "title": "Google Fitbit Air - Pulsera de actividad - Lavanda frequência cardíaca e Sono, Personalizado baseado"
+  },
+  "asin:B09B8RF4PY": {
+    "min_price": 34.63,
+    "ts": "2026-12-15T14:51:17+00:00",
+    "title": "Echo Dot (modelo de 2022) con Acceso Anticipado a Alexa+"
   }
 }

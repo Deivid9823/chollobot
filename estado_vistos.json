@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2099278|na": "2026-12-01T14:41:15+00:00",
-    "asin:B0G6QGXWVL|19.90": "2026-12-01T14:51:10+00:00",
     "id:cm:2099034|766.00": "2026-12-01T15:01:11+00:00",
     "id:cm:2098913|24.98": "2026-12-01T15:11:14+00:00",
     "id:cm:2099131|25.00": "2026-12-01T15:21:12+00:00",
@@ -2123,7 +2121,10 @@
     "id:cm:2118006|289.00": "2026-12-15T14:41:10+00:00",
     "id:cm:2066509|1.00": "2026-12-15T14:41:10+00:00",
     "id:cm:2118037|649.90": "2026-12-15T14:41:10+00:00",
-    "asin:B0BKQ51FWM|21.65": "2026-12-15T14:41:10+00:00"
+    "asin:B0BKQ51FWM|21.65": "2026-12-15T14:41:10+00:00",
+    "id:cm:2117951|162.00": "2026-12-15T14:51:17+00:00",
+    "asin:B0GHSBX655|82.64": "2026-12-15T14:51:17+00:00",
+    "asin:B09B8RF4PY|34.63": "2026-12-15T14:51:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2131,8 +2132,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "[meta quest 3 / 3s] juego vr forbidden silenvil gratis (antes 6,99 €)": "2026-12-01T14:41:15+00:00",
-    "polloliebre y el tesoro de barbapico - nintendo switch": "2026-12-01T14:51:10+00:00",
     "sony alpha 7 iii full frame a 766 € con el codigo pixamigos30": "2026-12-01T15:01:11+00:00",
     "dragon quest iii hd-2d remake ps5": "2026-12-01T15:11:14+00:00",
     "ikea tillreda placa de induccion portatil 1 zona por 25€": "2026-12-01T15:21:12+00:00",
@@ -4133,7 +4132,10 @@
     "xiaomi redmi note 17 pro max 5g 8gb/512gb verde - nuevo": "2026-12-15T14:41:10+00:00",
     "saga rayman desde 1€, prince of persia": "2026-12-15T14:41:10+00:00",
     "casco de moto deportivo hjc rpha 1 v2 \"quartararo le mans 3-2025\" | carbono | fim2+ece22.06 | pinlock + 2 pantallas + aleron | de 2xs a 2xl": "2026-12-15T14:41:10+00:00",
-    "gorro helly hansen snowfall mujer (100% acrilico, talla unica) | blanco 2.0 | envio y devolucion gratis con amazon prime": "2026-12-15T14:41:10+00:00"
+    "gorro helly hansen snowfall mujer (100% acrilico, talla unica) | blanco 2.0 | envio y devolucion gratis con amazon prime": "2026-12-15T14:41:10+00:00",
+    "reloj inteligente huawei watch gt 7 46mm (2026) negro - nuevo": "2026-12-15T14:51:17+00:00",
+    "google fitbit air - pulsera de actividad - lavanda frequencia cardiaca e sono, personalizado baseado em ia - bateria de ate 7 dias": "2026-12-15T14:51:17+00:00",
+    "echo dot (modelo de 2022) con acceso anticipado a alexa+": "2026-12-15T14:51:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
