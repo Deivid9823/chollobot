@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0CVGZBYBQ|23.99": "2026-12-01T15:51:13+00:00",
-    "asin:B01A9GXEOI|7.90": "2026-12-01T15:51:13+00:00",
-    "asin:B0F9Z6RY84|34.90": "2026-12-01T16:01:13+00:00",
     "id:cm:2099078|629.10": "2026-12-01T16:11:10+00:00",
     "id:cm:2098838|35.80": "2026-12-01T16:31:09+00:00",
     "id:cm:2098804|29.95": "2026-12-01T16:31:09+00:00",
@@ -2129,7 +2126,8 @@
     "ali:1005013264659836|60.00": "2026-12-15T15:31:21+00:00",
     "id:cm:2118073|69.99": "2026-12-15T15:31:21+00:00",
     "ali:3256813078345084|60.00": "2026-12-15T15:41:13+00:00",
-    "asin:B0D6NLHV8N|23.06": "2026-12-15T15:51:11+00:00"
+    "asin:B0D6NLHV8N|23.06": "2026-12-15T15:51:11+00:00",
+    "id:cm:2117125|89.99": "2026-12-15T16:01:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2137,9 +2135,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "gxtrust rhox barra de sonido con iluminacion rgb 12w (6w rms), gris": "2026-12-01T15:51:13+00:00",
-    "[chollazo] raton inalambrico logitech m171 por 7,9€": "2026-12-01T15:51:13+00:00",
-    "dragon quest i & ii hd-2d remake - switch 2": "2026-12-01T16:01:13+00:00",
     "samsung tv 75\" mini led m73h 4k vision ai smart tv 2026": "2026-12-01T16:11:10+00:00",
     "oferta resident evil saga para pc en hundlebumdle! resident evil zero hd, 1 hd, 2 y 3 remake, 4 hd, 5,6,7 y village edicion completa.": "2026-12-01T16:31:09+00:00",
     "daemon x machina: titanic scion": "2026-12-01T16:31:09+00:00",
@@ -4144,7 +4139,8 @@
     "procesador amd ryzen 7 9800x3d, 8 nucleos, 16 hilos, 104mb, cache de juego, frecuencia de aceleracion, 9800x3d, v-cache, 5,2 ghz, cpu": "2026-12-15T15:26:02+00:00",
     "rebajon primal assault xxl mass gainer 3 kg con 25% de proteina": "2026-12-15T15:41:13+00:00",
     "mando pro de nintendo switch 2 edicion resident evil requiem": "2026-12-15T15:31:21+00:00",
-    "auriculares gaming jbl quantum 100m2 negro (drivers 40 mm, jack 3,5 mm, microfono desmontable, 220 g)": "2026-12-15T15:51:11+00:00"
+    "auriculares gaming jbl quantum 100m2 negro (drivers 40 mm, jack 3,5 mm, microfono desmontable, 220 g)": "2026-12-15T15:51:11+00:00",
+    "auriculares bluetooth marshall major v hendrix edition (edicion limitada, +100 h bateria, carga inalambrica, 186 g)": "2026-12-15T16:01:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
