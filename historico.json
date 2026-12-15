@@ -69,16 +69,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B09CZ7DXQ7": {
-    "min_price": 7.03,
-    "ts": "2026-12-01T12:11:18+00:00",
-    "title": "Applaws Natural, Comida húmeda para Gatos, selección de Pescado en gelatina, 12 x 70 g"
-  },
-  "asin:B0DV9GZ52X": {
-    "min_price": 22.52,
-    "ts": "2026-12-01T12:11:18+00:00",
-    "title": "Asterix Maxi Collection"
-  },
   "asin:B082YRCL4T": {
     "min_price": 37.49,
     "ts": "2026-12-09T05:41:11+00:00",
@@ -2286,7 +2276,7 @@
   },
   "asin:B0FHPXTN4S": {
     "min_price": 37.99,
-    "ts": "2026-12-08T17:41:09+00:00",
+    "ts": "2026-12-15T12:21:12+00:00",
     "title": "A4 Impresora portátil térmica C80 | Sin Tinta Bluetooth | Compatibles A4 A5 B5 & Carta"
   },
   "ali:3256813321629417": {
@@ -4753,5 +4743,10 @@
     "min_price": 11.5,
     "ts": "2026-12-15T11:31:14+00:00",
     "title": "Cascos Inalambricos Bluetooth Auriculares Inalambricos Bluetooth Deportivos | Auriculare Conduccion "
+  },
+  "asin:B0F94F27XV": {
+    "min_price": 239.95,
+    "ts": "2026-12-15T12:21:12+00:00",
+    "title": "Fanatec Sim Racing CSL Elite Pedals V2 – Juego de 3 Pedales Sim Racing (Embrague, Freno, Acelerador)"
   }
 }
