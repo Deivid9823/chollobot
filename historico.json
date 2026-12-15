@@ -74,16 +74,6 @@
     "ts": "2026-12-01T11:31:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (20 g) - 12 x 75 g (Compra recurrente + cupón 10% al tra"
   },
-  "asin:B0HPSJCPQ4": {
-    "min_price": 109.99,
-    "ts": "2026-12-01T09:21:08+00:00",
-    "title": "ATEEWON SMARTWATCH REBAJADO"
-  },
-  "asin:B0FQHZC68D": {
-    "min_price": 14.99,
-    "ts": "2026-12-01T09:21:08+00:00",
-    "title": "Baseus EP10 NC Auriculares Inalámbricos Blueooth 6.0, Auriculares Bluetooth Cancelación Activa de Ru"
-  },
   "asin:B0F7M3Y17W": {
     "min_price": 26.99,
     "ts": "2026-12-01T09:41:11+00:00",
@@ -4728,5 +4718,10 @@
     "min_price": 38.76,
     "ts": "2026-12-15T09:11:13+00:00",
     "title": "Super Mario Bros. Wonder"
+  },
+  "asin:B0BGL7BYKD": {
+    "min_price": 82.64,
+    "ts": "2026-12-15T09:21:10+00:00",
+    "title": "Ratón gaming inalámbrico Razer Basilisk V3 Pro Blanco (Focus Pro 30K, HyperScroll, 11 botones, RGB)"
   }
 }

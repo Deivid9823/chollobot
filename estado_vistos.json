@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2098818|44.95": "2026-12-01T09:21:08+00:00",
-    "id:cm:2098791|100.00": "2026-12-01T09:21:08+00:00",
-    "asin:B0HPSJCPQ4|109.99": "2026-12-01T09:21:08+00:00",
-    "asin:B0FQHZC68D|14.99": "2026-12-01T09:21:08+00:00",
     "id:cm:2050134|315.20": "2026-12-01T09:31:11+00:00",
     "id:cm:2098824|199.00": "2026-12-01T09:31:11+00:00",
     "id:cm:2098579|9.99": "2026-12-01T09:41:11+00:00",
@@ -2112,16 +2108,14 @@
     "asin:B0HLLB6229|57.77": "2026-12-15T09:01:08+00:00",
     "asin:B0H3B64272|84.70": "2026-12-15T09:01:08+00:00",
     "asin:B0C8YWGST8|38.76": "2026-12-15T09:11:13+00:00",
-    "id:cm:2117515|14.99": "2026-12-15T09:11:13+00:00"
+    "id:cm:2117515|14.99": "2026-12-15T09:11:13+00:00",
+    "asin:B0BGL7BYKD|82.64": "2026-12-15T09:21:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "the legend of zelda ocarina of time edicion standar switch 2 (sp)": "2026-12-01T09:21:08+00:00",
-    "death stranding 2 - edicion coleccionista ps5": "2026-12-01T09:21:08+00:00",
-    "ateewon smartwatch rebajado": "2026-12-01T09:21:08+00:00",
     "baseus ep10 nc auriculares inalambricos blueooth 6.0, auriculares bluetooth cancelacion activa de ruido -43 db, ip55, 41h": "2026-12-01T10:01:25+00:00",
     "nintendo switch 2, version actualizada con bateria extraible": "2026-12-01T09:31:11+00:00",
     "robot aspirador roborock qrevo s prox navegacion lidar 18.500 pa 60 w": "2026-12-01T09:31:11+00:00",
@@ -4109,7 +4103,8 @@
     "nilox, monitor pc 22'' full hd, panel va 144hz, 5 ms, hdmi y vga, negro": "2026-12-15T09:01:08+00:00",
     "lona impermeable de pvc transparente (2.5x5m, 450g/m2 con ojales) | tambien otras medidas | envio y devolucion gratis con amazon prime": "2026-12-15T09:01:08+00:00",
     "super mario bros. wonder": "2026-12-15T09:11:13+00:00",
-    "¡italia (bolonia)! vuelos directos por solo 14,99 € trayecto (enero-febrero) salidas desde madrid y barcelona": "2026-12-15T09:11:13+00:00"
+    "¡italia (bolonia)! vuelos directos por solo 14,99 € trayecto (enero-febrero) salidas desde madrid y barcelona": "2026-12-15T09:11:13+00:00",
+    "raton gaming inalambrico razer basilisk v3 pro blanco (focus pro 30k, hyperscroll, 11 botones, rgb)": "2026-12-15T09:21:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
