@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098579|9.99": "2026-12-01T09:41:11+00:00",
-    "asin:B0F7M3Y17W|26.99": "2026-12-01T09:41:11+00:00",
     "asin:B0DRV188ZD|69.99": "2026-12-01T10:01:25+00:00",
     "asin:B0FP297XD8|14.99": "2026-12-01T10:01:25+00:00",
     "id:cm:2098875|169.00": "2026-12-01T10:01:25+00:00",
@@ -2115,7 +2113,11 @@
     "asin:B09N437XBX|18.90": "2026-12-15T09:31:09+00:00",
     "asin:B0F3BG7BPZ|34.99": "2026-12-15T09:31:09+00:00",
     "id:cm:2117577|5.00": "2026-12-15T09:41:10+00:00",
-    "asin:B0FJY2ZWRH|29.99": "2026-12-15T09:41:10+00:00"
+    "asin:B0FJY2ZWRH|29.99": "2026-12-15T09:41:10+00:00",
+    "asin:B0F7HKTH4H|22.23": "2026-12-15T09:51:15+00:00",
+    "asin:B0F2MX4FJQ|49.99": "2026-12-15T09:51:15+00:00",
+    "id:cm:2117511|19.95": "2026-12-15T09:51:15+00:00",
+    "asin:B0H62L9Z1Z|746.49": "2026-12-15T09:51:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2123,8 +2125,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "baseus ep10 nc auriculares inalambricos blueooth 6.0, auriculares bluetooth cancelacion activa de ruido -43 db, ip55, 41h": "2026-12-01T10:01:25+00:00",
-    "nevera portatil 25l": "2026-12-01T09:41:11+00:00",
-    "pack 170 pastillas lavavajillas fairy platinum limon (todo en uno, poder antigrasa) - con compra recurrente y mas suscripciones a 25,64€": "2026-12-01T09:41:11+00:00",
     "camara coche 4k": "2026-12-01T10:01:25+00:00",
     "¡budapest entre aguas termales! ¡2 noches! vuelos+hotel 3* con desayuno+entradas a las termas szecheny | hungria (feb)": "2026-12-01T10:01:25+00:00",
     "1906 - galician irish red ale, cerveza premium, 24 botellas x 33 cl (21,84€ con suscripcion)": "2026-12-01T10:21:10+00:00",
@@ -4115,7 +4115,11 @@
     "cable baseus usb c a usb c, 140w max 2-en-1 1,5m, para iphone pro max/plus, galaxy s25-s22, macbook air/pro, lenovo, hp, ipad": "2026-12-15T09:31:09+00:00",
     "pack 6 botellas roche mazet merlot igp pays d'oc (6x 75cl, 3,15€/ud) | envio y devolucion gratis con amazon prime": "2026-12-15T09:31:09+00:00",
     "liquidacion juegos de mesa a 5€ y hasta -81% en abacus (urbion, cyberion, exploding kittens, crazy blocks, conecta 4 rebota y mas)": "2026-12-15T09:41:10+00:00",
-    "battlefield 6 phantom edition ps5 | videojuegos | castellano": "2026-12-15T09:41:10+00:00"
+    "battlefield 6 phantom edition ps5 | videojuegos | castellano": "2026-12-15T09:41:10+00:00",
+    "star wars outlaws gold edition switch 2 caratula alemana": "2026-12-15T09:51:15+00:00",
+    "wolfang 2.5k doble lente": "2026-12-15T09:51:15+00:00",
+    "double dragon revive deluxe edition switch (sp)": "2026-12-15T09:51:15+00:00",
+    "google pixel 11 pro, 256gb, 12gb ram, 6.34\" oled, google tensor g6, 4850 mah | 4 colores | prime student + cupon 50€": "2026-12-15T09:51:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

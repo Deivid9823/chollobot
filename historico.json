@@ -74,11 +74,6 @@
     "ts": "2026-12-01T11:31:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (20 g) - 12 x 75 g (Compra recurrente + cupón 10% al tra"
   },
-  "asin:B0F7M3Y17W": {
-    "min_price": 26.99,
-    "ts": "2026-12-01T09:41:11+00:00",
-    "title": "Pack 170 pastillas lavavajillas Fairy Platinum Limón (Todo en Uno, poder antigrasa) - Con compra rec"
-  },
   "asin:B0DRV188ZD": {
     "min_price": 69.99,
     "ts": "2026-12-01T10:01:25+00:00",
@@ -3966,7 +3961,7 @@
   },
   "asin:B0F2MX4FJQ": {
     "min_price": 29.98,
-    "ts": "2026-12-14T07:21:20+00:00",
+    "ts": "2026-12-15T09:51:15+00:00",
     "title": "WOLFANG Cámara de Coche 2.5K FHD, Dashcam de Doble Lente para Coches 170º Gran Angular Monitor de Ap"
   },
   "asin:B0HFP18YKP": {
@@ -4758,5 +4753,15 @@
     "min_price": 29.99,
     "ts": "2026-12-15T09:41:10+00:00",
     "title": "Battlefield 6 Phantom Edition PS5 | Videojuegos | Castellano"
+  },
+  "asin:B0F7HKTH4H": {
+    "min_price": 22.23,
+    "ts": "2026-12-15T09:51:15+00:00",
+    "title": "Star Wars Outlaws Gold Edition Switch 2 caratula alemana"
+  },
+  "asin:B0H62L9Z1Z": {
+    "min_price": 746.49,
+    "ts": "2026-12-15T09:51:15+00:00",
+    "title": "Google Pixel 11 Pro, 256GB, 12GB RAM, 6.34\" OLED, Google Tensor G6, 4850 mAh | 4 Colores | Prime Stu"
   }
 }
