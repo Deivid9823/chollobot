@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2098873|29.99": "2026-12-01T13:01:12+00:00",
-    "id:cm:2099038|190.00": "2026-12-01T13:01:12+00:00",
-    "id:cm:2098948|114.98": "2026-12-01T13:11:13+00:00",
     "id:tg:chollos100x100/990|80.00": "2026-12-01T13:21:07+00:00",
     "id:cm:2099169|24.99": "2026-12-01T13:21:07+00:00",
     "id:cm:2099116|495.00": "2026-12-01T13:21:07+00:00",
@@ -2122,7 +2119,8 @@
     "id:cm:2117531|536.36": "2026-12-15T12:51:11+00:00",
     "asin:B0H3VRRWQZ|30.50": "2026-12-15T13:01:11+00:00",
     "asin:B094B9C6R6|13.97": "2026-12-15T13:01:11+00:00",
-    "asin:B0GJ6DVVRR|519.00": "2026-12-15T13:01:11+00:00"
+    "asin:B0GJ6DVVRR|519.00": "2026-12-15T13:01:11+00:00",
+    "id:cm:2117887|17.90": "2026-12-15T13:11:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2130,9 +2128,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "cargador movil - xiaomi 120w hypercharge combo, usb tipo a a usb-c, blanco": "2026-12-01T13:01:12+00:00",
-    "dji osmo action 5 pro——camara de accion 4k sensor 1/1.3\"": "2026-12-01T13:01:12+00:00",
-    "xiaomi redmi 17 4g 128gb. en 256gb por 140€.": "2026-12-01T13:11:13+00:00",
     "preciazo zapatillas asics": "2026-12-01T13:21:07+00:00",
     "juego nintendo switch 2 dragon quest xi s: ecos de un pasado perdido edicion definitiva (game key card)": "2026-12-01T13:21:07+00:00",
     "smart tv 55\" xiaomi tv s pro mini led 2026 4k (144 hz, 1700 nits, 408 zonas, 30 w dolby atmos, hdr10+) instalacion incluida": "2026-12-01T13:21:07+00:00",
@@ -4130,7 +4125,8 @@
     "honor magicpad4 + teclado + pen + cafetera": "2026-12-15T12:51:11+00:00",
     "videojuego toy story: retro roundup! + toy story 3 complete edition double pack - nintendo switch 2": "2026-12-15T13:01:11+00:00",
     "metro exodus complete collection ps5": "2026-12-15T13:01:11+00:00",
-    "samsung tv 75 pulgadas crystal uhd u8075h 4k smart tv con vision ai companion processor dynamic sound pack tv plus, cine y series, 2026": "2026-12-15T13:01:11+00:00"
+    "samsung tv 75 pulgadas crystal uhd u8075h 4k smart tv con vision ai companion processor dynamic sound pack tv plus, cine y series, 2026": "2026-12-15T13:01:11+00:00",
+    "auriculares bluetooth jlab go air pop true wireless lila por 17,90€ en fnac": "2026-12-15T13:11:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
