@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2098693|9.99": "2026-12-01T08:31:13+00:00",
     "id:cm:2097727|54.99": "2026-12-01T08:51:10+00:00",
     "id:cm:2098515|512.99": "2026-12-01T08:51:10+00:00",
     "id:cm:2098373|38.00": "2026-12-01T08:51:10+00:00",
@@ -2110,14 +2109,16 @@
     "asin:B07SNX52PY|11.60": "2026-12-15T08:21:09+00:00",
     "asin:B0F9VR12LG|24.79": "2026-12-15T08:31:11+00:00",
     "id:cm:2113038|29.99": "2026-12-15T08:31:11+00:00",
-    "asin:B0F9FBH9M7|17.05": "2026-12-15T08:31:11+00:00"
+    "asin:B0F9FBH9M7|17.05": "2026-12-15T08:31:11+00:00",
+    "id:tg:chollos100x100/1468|19.99": "2026-12-15T08:41:09+00:00",
+    "asin:B0H3CCM6SL|25.54": "2026-12-15T08:41:09+00:00",
+    "asin:B0GXW3VSR2|49.50": "2026-12-15T08:41:09+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "pack barbie 3 en 1 por 9,99 € (habitual 28,99 €) | teclado, raton y alfombrilla": "2026-12-01T08:31:13+00:00",
     "mando ps5 - sony dualsense v2 - bluetooth, retroalimentacion haptica, blanco": "2026-12-01T08:51:10+00:00",
     "xiaomi poco f9 pro - 12/256gb, 6.59\" amoled 185hz 4500 nits, snapdragon 8 elite gen 5, camara 200mp ois, 6330mah, 100w || 512gb por 557€": "2026-12-01T08:51:10+00:00",
     "hotel coia de vigo 4★ +free tour incluido por las luces de navidad de vigo con mas de 12 millones de luces led y 500 calles iluminadas enero": "2026-12-01T08:51:10+00:00",
@@ -4105,7 +4106,10 @@
     "[ahorro] camiseta de hombre levi's original housemark por 11,6€": "2026-12-15T08:21:09+00:00",
     "webcam lenovo 310 full hd 1080p 30fps, doble microfono, gran angular 85°, usb (blanco)": "2026-12-15T08:31:11+00:00",
     "altavoz inteligente amazon echo dot 5.a generacion charcoal, alexa, wifi, bluetooth y sensor de temperatura": "2026-12-15T08:31:11+00:00",
-    "bloques magneticos de construccion graceduck (100 piezas, estilo minecraft) | envio y devolucion gratis con amazon prime": "2026-12-15T08:31:11+00:00"
+    "bloques magneticos de construccion graceduck (100 piezas, estilo minecraft) | envio y devolucion gratis con amazon prime": "2026-12-15T08:31:11+00:00",
+    "oferton dead space": "2026-12-15T08:41:09+00:00",
+    "star wars zero company standard edition playstation 5 | disco | videojuegos | idioma: multilingue": "2026-12-15T08:41:09+00:00",
+    "auriculares oppo enco air5 pro (bluetooth 6.0, anc 55db, hi-res lhdc) | blanco | envio y devolucion gratis con amazon prime": "2026-12-15T08:41:09+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
