@@ -74,11 +74,6 @@
     "ts": "2026-12-01T11:31:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (20 g) - 12 x 75 g (Compra recurrente + cupón 10% al tra"
   },
-  "asin:B0BTDHCV7N": {
-    "min_price": 9.59,
-    "ts": "2026-12-01T09:11:13+00:00",
-    "title": "Clementoni - 1000 piezas - El regreso del Bucintoro el día de la Ascensión"
-  },
   "asin:B0HPSJCPQ4": {
     "min_price": 109.99,
     "ts": "2026-12-01T09:21:08+00:00",
@@ -4728,5 +4723,10 @@
     "min_price": 84.7,
     "ts": "2026-12-15T09:01:08+00:00",
     "title": "Lona impermeable de PVC transparente (2.5x5m, 450g/m² con ojales) | También Otras Medidas | Envío y "
+  },
+  "asin:B0C8YWGST8": {
+    "min_price": 38.76,
+    "ts": "2026-12-15T09:11:13+00:00",
+    "title": "Super Mario Bros. Wonder"
   }
 }
