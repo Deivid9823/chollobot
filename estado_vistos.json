@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/983|39.99": "2026-12-01T11:11:13+00:00",
-    "id:cm:2098942|28.37": "2026-12-01T11:11:13+00:00",
-    "id:cm:2098998|365.85": "2026-12-01T11:21:10+00:00",
-    "ali:3256813414274654|159.98": "2026-12-01T11:21:10+00:00",
     "asin:B07F6SVZW9|10.20": "2026-12-01T11:31:16+00:00",
     "id:cm:2099018|38.00": "2026-12-01T11:31:16+00:00",
     "asin:B0GNB4CH65|10.20": "2026-12-01T11:41:19+00:00",
@@ -2122,16 +2118,16 @@
     "id:cm:2117651|na": "2026-12-15T11:01:13+00:00",
     "asin:B0DT4F2NM9|59.99": "2026-12-15T11:01:13+00:00",
     "id:cm:2117443|29.99": "2026-12-15T11:11:10+00:00",
-    "id:cm:2117406|49.99": "2026-12-15T11:11:10+00:00"
+    "id:cm:2117406|49.99": "2026-12-15T11:11:10+00:00",
+    "asin:B0GQHLFRMV|30.50": "2026-12-15T11:21:10+00:00",
+    "id:cm:2117715|49.95": "2026-12-15T11:21:10+00:00",
+    "id:cm:2117617|18.42": "2026-12-15T11:21:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "oferton cascos inalambricos": "2026-12-01T11:11:13+00:00",
-    "2kg whey fit masmusculo - varios sabores (envio desde espana)": "2026-12-01T11:11:13+00:00",
-    "nintendo switch 2 + sports resort + 3 codigo online 3 meses. / desde espana.": "2026-12-01T11:21:10+00:00",
     "chollazo pack 2 g502x g432": "2026-12-01T11:41:19+00:00",
     "barritas de proteina cruda warrior flapjack (20 g) - 12 x 75 g (compra recurrente + cupon 10% al tramitar pedido)": "2026-12-01T11:41:19+00:00",
     "ultimo finde antes de navidad (18–20 dic): vuelos i/v desde 38€ | turin, milan, venecia, oporto, malta, marrakech | desde 7 aeropuertos": "2026-12-01T11:31:16+00:00",
@@ -4128,7 +4124,10 @@
     "roma: vuelos directos + 3 noches hotel 4* con desayuno 135€/p enero": "2026-12-15T11:01:13+00:00",
     "cave of treats gratis en steam (se retira el 15 de febrero)": "2026-12-15T11:01:13+00:00",
     "selecta lumo 2 collector s edition nintendo switch": "2026-12-15T11:11:10+00:00",
-    "the devil within satgat edicion coleccionista ps5": "2026-12-15T11:11:10+00:00"
+    "the devil within satgat edicion coleccionista ps5": "2026-12-15T11:11:10+00:00",
+    "starfield: edicion estandar – playstation 5": "2026-12-15T11:21:10+00:00",
+    "teclado mecanico keychron q4 qmk iso-es con switches brown hot-swappable": "2026-12-15T11:21:10+00:00",
+    "consola emuladora r36s 64gb [nuevos usuarios alibaba]": "2026-12-15T11:21:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
