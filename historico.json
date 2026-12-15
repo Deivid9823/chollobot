@@ -89,16 +89,6 @@
     "ts": "2026-12-06T18:11:11+00:00",
     "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris"
   },
-  "asin:B08T9VCJRS": {
-    "min_price": 24.0,
-    "ts": "2026-12-01T22:31:08+00:00",
-    "title": "Sudadera con capucha Nike Park 20 Fleece Hombre (CW6894-657, Tallas S y M) | Rojo | Envío y Devoluci"
-  },
-  "asin:B0CZ9T48R1": {
-    "min_price": 11.5,
-    "ts": "2026-12-01T22:31:08+00:00",
-    "title": "Pantalón Corto adidas Squadra 25 Hombre (Tallas S, M, XL, XXL) | Azul Royal | Envío y Devolución Gra"
-  },
   "asin:B097F2PD7Q": {
     "min_price": 56.95,
     "ts": "2026-12-01T23:01:13+00:00",
@@ -4793,5 +4783,20 @@
     "min_price": 24.99,
     "ts": "2026-12-15T22:11:14+00:00",
     "title": "Juego Físico Lumo 2 Edición Estándar para Nintendo Switch (Aventura Isométrica de Plataformas y Puzl"
+  },
+  "asin:B0F6NZWPTC": {
+    "min_price": 89.99,
+    "ts": "2026-12-15T22:31:10+00:00",
+    "title": "HyperX Cloud III S - Auriculares Gaming inalámbricos, Bluetooth"
+  },
+  "asin:B0D14LYLYT": {
+    "min_price": 51.14,
+    "ts": "2026-12-15T22:31:10+00:00",
+    "title": "Roland GO:PODCAST sistema integrado de podcasting y livestreaming móvil"
+  },
+  "asin:B0FPCWCP8Z": {
+    "min_price": 489.25,
+    "ts": "2026-12-15T22:31:10+00:00",
+    "title": "SUUNTO Vertical 2 Reloj GPS Robusto, Pantalla AMOLED, Linterna, 20 días de batería"
   }
 }
