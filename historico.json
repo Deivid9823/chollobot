@@ -4595,9 +4595,9 @@
     "title": "Adventure of Samsara PS5"
   },
   "asin:B0H62R8537": {
-    "min_price": 890.91,
-    "ts": "2026-12-15T06:41:14+00:00",
-    "title": "Google Pixel 11 Pro XL – Smartphone Android Libre - Oliva, 256GB. -100€ Prime student 790€"
+    "min_price": 790.91,
+    "ts": "2026-12-15T08:11:10+00:00",
+    "title": "Google Pixel 11 Pro XL – Smartphone Android Libre - Oliva, 256GB con Prime student"
   },
   "asin:B0D3T4DMM4": {
     "min_price": 5.2,
@@ -4653,5 +4653,15 @@
     "min_price": 42.89,
     "ts": "2026-12-15T07:51:10+00:00",
     "title": "Elden Ring Tarnished Edition"
+  },
+  "asin:B0GZH9BJYD": {
+    "min_price": 66.03,
+    "ts": "2026-12-15T08:11:10+00:00",
+    "title": "Grand Theft Auto VI - PlayStation 5 (Código de descarga)"
+  },
+  "asin:B0D1YH4B2R": {
+    "min_price": 270.25,
+    "ts": "2026-12-15T08:11:10+00:00",
+    "title": "Pack Estándar dji Osmo Action 5 Pro, cámara de acción 4K para Uso Diario"
   }
 }
