@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2099128|38.95": "2026-12-01T21:11:12+00:00",
-    "asin:B00HS22QVO|4.60": "2026-12-01T21:11:12+00:00",
-    "id:tg:chollos100x100/1006|190.00": "2026-12-01T21:11:12+00:00",
-    "id:cm:2099748|26.99": "2026-12-01T21:21:14+00:00",
     "asin:B0F3NZB5QX|18.00": "2026-12-01T21:41:16+00:00",
     "asin:B0HK4ZBLGZ|14.99": "2026-12-01T21:41:16+00:00",
     "id:cm:2099774|38.99": "2026-12-01T21:51:13+00:00",
@@ -2129,7 +2125,8 @@
     "asin:B0H7KC2LYW|32.15": "2026-12-15T20:21:21+00:00",
     "id:tg:chollos100x100/1497|34.99": "2026-12-15T20:51:12+00:00",
     "id:cm:2118510|13.98": "2026-12-15T20:51:12+00:00",
-    "asin:B0H9XQ2B3M|61.90": "2026-12-15T21:11:09+00:00"
+    "asin:B0H9XQ2B3M|61.90": "2026-12-15T21:11:09+00:00",
+    "asin:B0DGFVKJWF|109.99": "2026-12-15T21:21:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2137,10 +2134,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "the legend of heroes: trails beyond the horizon deluxe edition switch 2": "2026-12-01T21:11:12+00:00",
-    "startech cable hdmi empotrable de 5m 4k 30hz cl3 - blanco (hd3mm5mw)": "2026-12-01T21:11:12+00:00",
-    "chollazo consola portatil": "2026-12-01T21:11:12+00:00",
-    "octopath traveler 0 switch 2 o ps5": "2026-12-01T21:21:14+00:00",
     "karma: the dark world - limited edition - ps5": "2026-12-01T21:41:16+00:00",
     "star wars outlaws (ps5)": "2026-12-01T21:41:16+00:00",
     "orbitals switch 2": "2026-12-01T21:51:13+00:00",
@@ -4145,7 +4138,8 @@
     "ea sports fc 27 - edicion estandar playstation 4| disco fisico": "2026-12-15T20:21:21+00:00",
     "preciazo mouse: p.i.": "2026-12-15T20:51:12+00:00",
     "humble bundle con 7 rpg tacticos, con gloomhaven y metal slug tactics": "2026-12-15T20:51:12+00:00",
-    "joy-con (set izda/dcha) verde neon/rosa neon btr": "2026-12-15T21:11:09+00:00"
+    "joy-con (set izda/dcha) verde neon/rosa neon btr": "2026-12-15T21:11:09+00:00",
+    "karaoke inalambrico doble": "2026-12-15T21:21:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -89,11 +89,6 @@
     "ts": "2026-12-06T18:11:11+00:00",
     "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris"
   },
-  "asin:B00HS22QVO": {
-    "min_price": 4.6,
-    "ts": "2026-12-01T21:11:12+00:00",
-    "title": "StarTech Cable HDMI Empotrable de 5m 4K 30Hz CL3 - Blanco (HD3MM5MW)"
-  },
   "asin:B0F3NZB5QX": {
     "min_price": 18.0,
     "ts": "2026-12-01T21:41:16+00:00",
@@ -4813,5 +4808,10 @@
     "min_price": 61.9,
     "ts": "2026-12-15T21:11:09+00:00",
     "title": "Joy-Con (set Izda/Dcha) Verde Neón/Rosa Neón BTR"
+  },
+  "asin:B0DGFVKJWF": {
+    "min_price": 109.99,
+    "ts": "2026-12-15T21:21:15+00:00",
+    "title": "KARAOKE INALÁMBRICO DOBLE"
   }
 }
