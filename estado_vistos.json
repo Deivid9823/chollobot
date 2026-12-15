@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0F6D5BS17|39.90": "2026-12-01T23:21:23+00:00",
     "asin:B083YDWDRR|44.90": "2026-12-02T00:01:10+00:00",
     "id:cm:2092352|301.22": "2026-12-02T01:01:15+00:00",
     "asin:B0HFWHQNNK|169.00": "2026-12-02T01:51:10+00:00",
@@ -2122,7 +2121,8 @@
     "asin:B0F6NZWPTC|89.99": "2026-12-15T22:31:10+00:00",
     "asin:B0D14LYLYT|51.14": "2026-12-15T22:31:10+00:00",
     "asin:B0FPCWCP8Z|489.25": "2026-12-15T22:31:10+00:00",
-    "id:cm:2118078|19.99": "2026-12-15T22:51:09+00:00"
+    "id:cm:2118078|19.99": "2026-12-15T22:51:09+00:00",
+    "id:cm:2118676|43.95": "2026-12-15T23:21:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2130,7 +2130,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "ghost of yotei - edicion estandar. playstation 5": "2026-12-01T23:21:23+00:00",
     "amd ryzen 9 9900x": "2026-12-02T01:01:15+00:00",
     "samsung monitor odyssey g5 g55h 32\" qhd con 180hz, display hdr y amd freesync": "2026-12-02T01:51:10+00:00",
     "lenovo ideapad slim 3, ordenador portatil, amd ryzen 5, 8gb, 512gb, sin so 15.6\" fhd, amd ryzen 5 5625u": "2026-12-02T02:01:08+00:00",
@@ -4133,7 +4132,8 @@
     "hyperx cloud iii s - auriculares gaming inalambricos, bluetooth": "2026-12-15T22:31:10+00:00",
     "roland go:podcast sistema integrado de podcasting y livestreaming movil": "2026-12-15T22:31:10+00:00",
     "suunto vertical 2 reloj gps robusto, pantalla amoled, linterna, 20 dias de bateria": "2026-12-15T22:31:10+00:00",
-    "ubisoft - 10€ descuento en compras superiores 19,99€": "2026-12-15T22:51:09+00:00"
+    "ubisoft - 10€ descuento en compras superiores 19,99€": "2026-12-15T22:51:09+00:00",
+    "ghost of yotei - playstation 5": "2026-12-15T23:21:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
