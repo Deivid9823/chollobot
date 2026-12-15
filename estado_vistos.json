@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2099561|699.00": "2026-12-01T19:51:13+00:00",
-    "asin:B0CRRZ8M6S|15.02": "2026-12-01T19:51:13+00:00",
-    "id:tg:tuschollos/105162|79.99": "2026-12-01T20:01:16+00:00",
     "id:cm:2098905|13.49": "2026-12-01T20:11:09+00:00",
     "id:cm:2099699|30.00": "2026-12-01T20:31:25+00:00",
     "asin:B00D6JM5EQ|19.99": "2026-12-01T20:41:11+00:00",
@@ -2130,7 +2127,8 @@
     "id:tg:chollos100x100/1491|59.99": "2026-12-15T19:01:11+00:00",
     "asin:B0FLDJPCYG|29.99": "2026-12-15T19:21:08+00:00",
     "asin:B0BYJ8H99V|3.70": "2026-12-15T19:31:21+00:00",
-    "id:cm:2118493|67.95": "2026-12-15T19:31:21+00:00"
+    "id:cm:2118493|67.95": "2026-12-15T19:31:21+00:00",
+    "id:cm:2118497|806.95": "2026-12-15T20:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2138,9 +2136,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "samsung tq83s91faexxc – televisor oled de 83\" 4k uhd": "2026-12-01T19:51:13+00:00",
-    "together plus super mario - bullet bill": "2026-12-01T19:51:13+00:00",
-    "mega oferta syberia: the world before ps5": "2026-12-01T20:01:16+00:00",
     "mini batidora de vaso portatil philips hr2600/80 350w (botella to-go 0,6 l, 2 velocidades, cuchillas 4 hojas extraibles)": "2026-12-01T20:11:09+00:00",
     "escapada relax a alhama de aragon ¡hotel 3* con desayunos y acceso a lago termal natural! dic,feb,mar y nov": "2026-12-01T20:31:25+00:00",
     "mis primeros juegos: primer frutal, juego infantil de mesa cooperativo. mas 2 anos": "2026-12-01T20:41:11+00:00",
@@ -4147,7 +4142,8 @@
     "preciazo battlefield 6": "2026-12-15T19:01:11+00:00",
     "lumo2 edicion coleccionista (nsw)": "2026-12-15T19:21:08+00:00",
     "cable hdmi 4k ultra high speed de 1 metro / 3.3 ft macho a macho (compatible con tv, monitor, ps5, xbox y pc)": "2026-12-15T19:31:21+00:00",
-    "torre atx lian li o11 dynamic mini v2 negra cristal templado": "2026-12-15T19:31:21+00:00"
+    "torre atx lian li o11 dynamic mini v2 negra cristal templado": "2026-12-15T19:31:21+00:00",
+    "samsung uhd signage box sbb-snowjmu/en 4k ultra hd": "2026-12-15T20:01:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
