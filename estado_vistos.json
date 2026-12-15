@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/997|29.99": "2026-12-01T16:41:10+00:00",
-    "id:cm:2099172|79.95": "2026-12-01T16:41:10+00:00",
-    "asin:B0F45CTLMM|209.40": "2026-12-01T16:41:10+00:00",
     "id:cm:2095588|95.00": "2026-12-01T16:51:13+00:00",
     "id:cm:2095332|82.00": "2026-12-01T16:51:13+00:00",
     "asin:B0CTCVW7ZG|10.39": "2026-12-01T16:51:13+00:00",
@@ -2131,7 +2128,10 @@
     "asin:B0GXFFJ72J|24.99": "2026-12-15T16:31:10+00:00",
     "asin:B0H7K1XGBS|28.84": "2026-12-15T16:31:10+00:00",
     "id:tg:tuschollos/105817|14.90": "2026-12-15T16:31:10+00:00",
-    "asin:B0D49PHXQG|12.95": "2026-12-15T16:31:10+00:00"
+    "asin:B0D49PHXQG|12.95": "2026-12-15T16:31:10+00:00",
+    "id:cm:2118139|58.01": "2026-12-15T16:41:13+00:00",
+    "asin:B0G2MPGN8J|11.49": "2026-12-15T16:41:13+00:00",
+    "asin:B08KTQPNN1|505.17": "2026-12-15T16:41:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2139,9 +2139,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "oferton auriculares baseus": "2026-12-01T16:41:10+00:00",
-    "monitor gaming curvo 24'' - va - full hd 144hz": "2026-12-01T16:41:10+00:00",
-    "auriculares bowers & wilkins px7 s3": "2026-12-01T16:41:10+00:00",
     "escapada a budapest, con vuelos y 2 noches en hotel 4* desde 95€/persona [enero-marzo]": "2026-12-01T16:51:13+00:00",
     "escapada a granada: hotel 4★ con desayuno + visita guiada alhambra y generalife desde 82 €/pers (30 nov, dic, ene, feb y mar)": "2026-12-01T16:51:13+00:00",
     "pack de 3 calcetines the north face multi sport cush crew (tallas xs a l) | tnf black | envio y devolucion gratis con amazon prime": "2026-12-01T16:51:13+00:00",
@@ -4147,7 +4144,10 @@
     "assassin's creed shadows, mirage, odyssey, origins y mas juegos de la saga": "2026-12-15T16:21:13+00:00",
     "videojuego ea sports fc 27 - edicion estandar nintendo switch 2 (game-key card, the grounds, espanol)": "2026-12-15T16:31:10+00:00",
     "ganga soporte ergonomico para portatil impreso en 3d": "2026-12-15T16:31:10+00:00",
-    "corsair rs140 argb 140 mm pwm ventilador – conexion en cadena – bajo nivel de ruido – rodamiento de cupula magnetica – paquete sencillo": "2026-12-15T16:31:10+00:00"
+    "corsair rs140 argb 140 mm pwm ventilador – conexion en cadena – bajo nivel de ruido – rodamiento de cupula magnetica – paquete sencillo": "2026-12-15T16:31:10+00:00",
+    "grand theft auto vi (gta 6) + pack vintage vice city ps5": "2026-12-15T16:41:13+00:00",
+    "resident evil 6 - codigo de descarga - switch": "2026-12-15T16:41:13+00:00",
+    "arcade1up pinball haunted house": "2026-12-15T16:41:13+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

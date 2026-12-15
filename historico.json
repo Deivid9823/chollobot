@@ -89,11 +89,6 @@
     "ts": "2026-12-06T18:11:11+00:00",
     "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris"
   },
-  "asin:B0F45CTLMM": {
-    "min_price": 209.4,
-    "ts": "2026-12-01T16:41:10+00:00",
-    "title": "Auriculares Bowers & Wilkins Px7 S3"
-  },
   "asin:B0CTCVW7ZG": {
     "min_price": 10.39,
     "ts": "2026-12-01T16:51:13+00:00",
@@ -4818,5 +4813,15 @@
     "min_price": 12.95,
     "ts": "2026-12-15T16:31:10+00:00",
     "title": "CORSAIR RS140 ARGB 140 mm PWM Ventilador – Conexión en Cadena – Bajo Nivel de Ruido – Rodamiento de "
+  },
+  "asin:B0G2MPGN8J": {
+    "min_price": 11.49,
+    "ts": "2026-12-15T16:41:13+00:00",
+    "title": "Resident Evil 6 - Código de descarga - Switch"
+  },
+  "asin:B08KTQPNN1": {
+    "min_price": 505.17,
+    "ts": "2026-12-15T16:41:13+00:00",
+    "title": "Arcade1Up Pinball Haunted House"
   }
 }
