@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0GHR6QF81|123.49": "2026-12-01T06:01:09+00:00",
     "asin:B0GJYW55Q1|123.49": "2026-12-01T06:21:25+00:00",
     "asin:B0H1JLRVHR|15.99": "2026-12-01T06:21:25+00:00",
     "asin:B0HHB62NWR|15.99": "2026-12-01T06:31:10+00:00",
@@ -2085,7 +2084,8 @@
     "asin:B088218T8T|15.62": "2026-12-15T03:11:23+00:00",
     "id:cm:2116959|156.20": "2026-12-15T03:31:14+00:00",
     "asin:B0H7K1XGBS|30.53": "2026-12-15T05:11:15+00:00",
-    "asin:B0FJXWB78M|18.99": "2026-12-15T05:31:09+00:00"
+    "asin:B0FJXWB78M|18.99": "2026-12-15T05:31:09+00:00",
+    "id:cm:2117092|16.45": "2026-12-15T06:01:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-11T10:51:12+00:00",
@@ -4054,7 +4054,8 @@
     "ubisoft assassin's creed valhalla, playstation 4": "2026-12-15T03:11:23+00:00",
     "cockpit playseat challenge actifit negro (dia sin iva)": "2026-12-15T03:31:14+00:00",
     "ea sports fc 27 - edicion estandar nintendo switch 2 llave de juego": "2026-12-15T05:11:15+00:00",
-    "battlefield 6 standard edition ps5": "2026-12-15T05:31:09+00:00"
+    "battlefield 6 standard edition ps5": "2026-12-15T05:31:09+00:00",
+    "nintendo switch grand theft auto: the trilogy – the definitive edition": "2026-12-15T06:01:13+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
