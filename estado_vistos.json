@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0DRV188ZD|69.99": "2026-12-01T10:01:25+00:00",
-    "asin:B0FP297XD8|14.99": "2026-12-01T10:01:25+00:00",
-    "id:cm:2098875|169.00": "2026-12-01T10:01:25+00:00",
     "asin:B08NCG1NBN|22.99": "2026-12-01T10:21:10+00:00",
     "id:cm:2098928|24.99": "2026-12-01T10:31:12+00:00",
     "asin:B0FNRFGSKY|495.00": "2026-12-01T10:41:11+00:00",
@@ -2118,16 +2115,15 @@
     "asin:B0F2MX4FJQ|49.99": "2026-12-15T09:51:15+00:00",
     "id:cm:2117511|19.95": "2026-12-15T09:51:15+00:00",
     "asin:B0H62L9Z1Z|746.49": "2026-12-15T09:51:15+00:00",
-    "asin:B0GJ6VM6TR|79.99": "2026-12-15T10:01:10+00:00"
+    "asin:B0GJ6VM6TR|79.99": "2026-12-15T10:01:10+00:00",
+    "asin:B0BHLH9BSC|13.97": "2026-12-15T10:11:11+00:00",
+    "asin:B07DM6YN7G|12.31": "2026-12-15T10:11:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "baseus ep10 nc auriculares inalambricos blueooth 6.0, auriculares bluetooth cancelacion activa de ruido -43 db, ip55, 41h": "2026-12-01T10:01:25+00:00",
-    "camara coche 4k": "2026-12-01T10:01:25+00:00",
-    "¡budapest entre aguas termales! ¡2 noches! vuelos+hotel 3* con desayuno+entradas a las termas szecheny | hungria (feb)": "2026-12-01T10:01:25+00:00",
     "1906 - galician irish red ale, cerveza premium, 24 botellas x 33 cl (21,84€ con suscripcion)": "2026-12-01T10:21:10+00:00",
     "pack 6 botellas cava codorniu cuvee barcelona 1872 brut 0,75 l (total 4,50 l)": "2026-12-01T10:31:12+00:00",
     "xiaomi tv s pro mini led 55\" 4k qled, 1700 nits, 144 hz, dolby vision y atmos, hdr10+, google tv, dts:x, airplay 2 y triple sintonizador": "2026-12-01T10:41:11+00:00",
@@ -4121,7 +4117,9 @@
     "wolfang 2.5k doble lente": "2026-12-15T09:51:15+00:00",
     "double dragon revive deluxe edition switch (sp)": "2026-12-15T09:51:15+00:00",
     "google pixel 11 pro, 256gb, 12gb ram, 6.34\" oled, google tensor g6, 4850 mah | 4 colores | prime student + cupon 50€": "2026-12-15T09:51:15+00:00",
-    "dell 27 monitor - se2726h, full hd (1920x1080), 144hz, ips, 1ms mprt": "2026-12-15T10:01:10+00:00"
+    "dell 27 monitor - se2726h, full hd (1920x1080), 144hz, ips, 1ms mprt": "2026-12-15T10:01:10+00:00",
+    "dragon ball z: kakarot ps5": "2026-12-15T10:11:11+00:00",
+    "resident evil 2": "2026-12-15T10:11:11+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

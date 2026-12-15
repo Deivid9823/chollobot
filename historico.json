@@ -74,16 +74,6 @@
     "ts": "2026-12-01T11:31:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (20 g) - 12 x 75 g (Compra recurrente + cupón 10% al tra"
   },
-  "asin:B0DRV188ZD": {
-    "min_price": 69.99,
-    "ts": "2026-12-01T10:01:25+00:00",
-    "title": "CÁMARA COCHE 4K"
-  },
-  "asin:B0FP297XD8": {
-    "min_price": 14.99,
-    "ts": "2026-12-01T10:01:25+00:00",
-    "title": "Baseus EP10 NC Auriculares Inalámbricos Blueooth 6.0, Auriculares Bluetooth Cancelación Activa de Ru"
-  },
   "asin:B08NCG1NBN": {
     "min_price": 22.99,
     "ts": "2026-12-01T10:21:10+00:00",
@@ -4768,5 +4758,15 @@
     "min_price": 79.99,
     "ts": "2026-12-15T10:01:10+00:00",
     "title": "DELL 27 Monitor - SE2726H, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT"
+  },
+  "asin:B0BHLH9BSC": {
+    "min_price": 13.97,
+    "ts": "2026-12-15T10:11:11+00:00",
+    "title": "Dragon Ball Z: Kakarot PS5"
+  },
+  "asin:B07DM6YN7G": {
+    "min_price": 12.31,
+    "ts": "2026-12-15T10:11:11+00:00",
+    "title": "Resident Evil 2"
   }
 }
