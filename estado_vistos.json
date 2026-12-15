@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098838|35.80": "2026-12-01T16:31:09+00:00",
-    "id:cm:2098804|29.95": "2026-12-01T16:31:09+00:00",
     "id:tg:chollos100x100/997|29.99": "2026-12-01T16:41:10+00:00",
     "id:cm:2099172|79.95": "2026-12-01T16:41:10+00:00",
     "asin:B0F45CTLMM|209.40": "2026-12-01T16:41:10+00:00",
@@ -2129,7 +2127,11 @@
     "id:cm:2117125|89.99": "2026-12-15T16:01:15+00:00",
     "id:cm:2117830|5.00": "2026-12-15T16:11:10+00:00",
     "asin:B0B1QPMNYR|164.46": "2026-12-15T16:21:13+00:00",
-    "id:cm:2118132|18.00": "2026-12-15T16:21:13+00:00"
+    "id:cm:2118132|18.00": "2026-12-15T16:21:13+00:00",
+    "asin:B0GXFFJ72J|24.99": "2026-12-15T16:31:10+00:00",
+    "asin:B0H7K1XGBS|28.84": "2026-12-15T16:31:10+00:00",
+    "id:tg:tuschollos/105817|14.90": "2026-12-15T16:31:10+00:00",
+    "asin:B0D49PHXQG|12.95": "2026-12-15T16:31:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2137,8 +2139,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "oferta resident evil saga para pc en hundlebumdle! resident evil zero hd, 1 hd, 2 y 3 remake, 4 hd, 5,6,7 y village edicion completa.": "2026-12-01T16:31:09+00:00",
-    "daemon x machina: titanic scion": "2026-12-01T16:31:09+00:00",
     "oferton auriculares baseus": "2026-12-01T16:41:10+00:00",
     "monitor gaming curvo 24'' - va - full hd 144hz": "2026-12-01T16:41:10+00:00",
     "auriculares bowers & wilkins px7 s3": "2026-12-01T16:41:10+00:00",
@@ -4045,7 +4045,7 @@
     "ea sports fc 27 - edicion estandar - nintendo switch|cartucho fisico | videojuegos | castellano": "2026-12-15T07:51:10+00:00",
     "elden ring tarnished edition": "2026-12-15T07:51:10+00:00",
     "alojamiento en el hotel benikaktus 3* ubicado en benidorm, media pension, pxp 2p minimo diciembre": "2026-12-15T07:51:10+00:00",
-    "red dead redemption ps5": "2026-12-15T08:01:13+00:00",
+    "red dead redemption ps5": "2026-12-15T16:31:10+00:00",
     "grand theft auto vi - playstation 5 (codigo de descarga)": "2026-12-15T08:11:10+00:00",
     "pack estandar dji osmo action 5 pro, camara de accion 4k para uso diario": "2026-12-15T08:11:10+00:00",
     "google pixel 11 pro xl – smartphone android libre - oliva, 256gb con prime student": "2026-12-15T08:11:10+00:00",
@@ -4144,7 +4144,10 @@
     "auriculares bluetooth marshall major v hendrix edition (edicion limitada, +100 h bateria, carga inalambrica, 186 g)": "2026-12-15T16:01:15+00:00",
     "pack de juegos para steam a elegir entre 30 titulos": "2026-12-15T16:11:10+00:00",
     "marshall acton iii altavoz bluetooth": "2026-12-15T16:21:13+00:00",
-    "assassin's creed shadows, mirage, odyssey, origins y mas juegos de la saga": "2026-12-15T16:21:13+00:00"
+    "assassin's creed shadows, mirage, odyssey, origins y mas juegos de la saga": "2026-12-15T16:21:13+00:00",
+    "videojuego ea sports fc 27 - edicion estandar nintendo switch 2 (game-key card, the grounds, espanol)": "2026-12-15T16:31:10+00:00",
+    "ganga soporte ergonomico para portatil impreso en 3d": "2026-12-15T16:31:10+00:00",
+    "corsair rs140 argb 140 mm pwm ventilador – conexion en cadena – bajo nivel de ruido – rodamiento de cupula magnetica – paquete sencillo": "2026-12-15T16:31:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

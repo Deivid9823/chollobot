@@ -4435,9 +4435,9 @@
     "title": "Ubisoft Assassin's Creed Valhalla, PlayStation 4"
   },
   "asin:B0H7K1XGBS": {
-    "min_price": 30.53,
-    "ts": "2026-12-15T05:11:15+00:00",
-    "title": "EA SPORTS FC 27 - Edición Estándar Nintendo Switch 2 Llave de Juego"
+    "min_price": 28.84,
+    "ts": "2026-12-15T16:31:10+00:00",
+    "title": "Videojuego EA SPORTS FC 27 - Edición Estándar Nintendo Switch 2 (Game-Key Card, The Grounds, Español"
   },
   "asin:B0FJXWB78M": {
     "min_price": 18.99,
@@ -4808,5 +4808,15 @@
     "min_price": 164.46,
     "ts": "2026-12-15T16:21:13+00:00",
     "title": "Marshall Acton III Altavoz Bluetooth"
+  },
+  "asin:B0GXFFJ72J": {
+    "min_price": 24.99,
+    "ts": "2026-12-15T16:31:10+00:00",
+    "title": "Red Dead Redemption PS5"
+  },
+  "asin:B0D49PHXQG": {
+    "min_price": 12.95,
+    "ts": "2026-12-15T16:31:10+00:00",
+    "title": "CORSAIR RS140 ARGB 140 mm PWM Ventilador – Conexión en Cadena – Bajo Nivel de Ruido – Rodamiento de "
   }
 }
