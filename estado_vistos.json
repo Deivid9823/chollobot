@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2098913|24.98": "2026-12-01T15:11:14+00:00",
-    "id:cm:2099131|25.00": "2026-12-01T15:21:12+00:00",
     "asin:B0GKHD3X6Z|28.40": "2026-12-01T15:31:10+00:00",
     "id:cm:2099340|246.00": "2026-12-01T15:31:10+00:00",
     "asin:B0G2CQ4HBC|17.00": "2026-12-01T15:31:10+00:00",
@@ -2127,7 +2125,9 @@
     "asin:B0DZ8B1XR8|169.99": "2026-12-15T15:01:20+00:00",
     "id:cm:2116955|679.15": "2026-12-15T15:01:20+00:00",
     "id:cm:2106143|23.71": "2026-12-15T15:11:09+00:00",
-    "id:cm:2117926|89.63": "2026-12-15T15:11:09+00:00"
+    "id:cm:2117926|89.63": "2026-12-15T15:11:09+00:00",
+    "asin:B0G64YKD4Q|37.59": "2026-12-15T15:21:17+00:00",
+    "asin:B0G658KWK4|18.94": "2026-12-15T15:21:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2135,8 +2135,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "dragon quest iii hd-2d remake ps5": "2026-12-01T15:11:14+00:00",
-    "ikea tillreda placa de induccion portatil 1 zona por 25€": "2026-12-01T15:21:12+00:00",
     "the disney afternoon collection - switch 2 en amazon": "2026-12-01T15:31:10+00:00",
     "cracovia + auschwitz: vuelos directos + hotel 4* con desayuno + excursion guiada desde 246€/persona [hasta abril 2027]": "2026-12-01T15:31:10+00:00",
     "the rogue prince of persia - switch": "2026-12-01T15:31:10+00:00",
@@ -4141,7 +4139,9 @@
     "ring spotlight cam 4k pro (ultima generacion) con zoom 10x y focos led por 169,99 € (-32%)": "2026-12-15T15:01:20+00:00",
     "haier h55c900ux tv oled 55\" 4k uhd - google tv, 120hz gaming hdmi 2.1, sonido harman kardon (dolby atmos), dolby vision, diseno premium": "2026-12-15T15:01:20+00:00",
     "kingdom come deliverance royal edition ps5 rol/rpg": "2026-12-15T15:11:09+00:00",
-    "shokz openrun pro 2 auriculares conduccion osea (desde espana)": "2026-12-15T15:11:09+00:00"
+    "shokz openrun pro 2 auriculares conduccion osea (desde espana)": "2026-12-15T15:11:09+00:00",
+    "pack 4 - ugreen finetrack mini duo 2 finder ios find my et android find hub": "2026-12-15T15:21:17+00:00",
+    "ugreen finetrack slim duo 2 tracker para ios y android con proteccion rfid": "2026-12-15T15:21:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
