@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2098928|24.99": "2026-12-01T10:31:12+00:00",
     "asin:B0FNRFGSKY|495.00": "2026-12-01T10:41:11+00:00",
     "id:cm:2098911|19.95": "2026-12-01T10:51:14+00:00",
     "id:cm:2098933|3.99": "2026-12-01T11:01:26+00:00",
@@ -2116,14 +2115,15 @@
     "asin:B0H62L9Z1Z|746.49": "2026-12-15T09:51:15+00:00",
     "asin:B0GJ6VM6TR|79.99": "2026-12-15T10:01:10+00:00",
     "asin:B0BHLH9BSC|13.97": "2026-12-15T10:11:11+00:00",
-    "asin:B07DM6YN7G|12.31": "2026-12-15T10:11:11+00:00"
+    "asin:B07DM6YN7G|12.31": "2026-12-15T10:11:11+00:00",
+    "id:cm:2117563|32.99": "2026-12-15T10:31:20+00:00",
+    "id:cm:2117384|25.99": "2026-12-15T10:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "pack 6 botellas cava codorniu cuvee barcelona 1872 brut 0,75 l (total 4,50 l)": "2026-12-01T10:31:12+00:00",
     "xiaomi tv s pro mini led 55\" 4k qled, 1700 nits, 144 hz, dolby vision y atmos, hdr10+, google tv, dts:x, airplay 2 y triple sintonizador": "2026-12-01T10:41:11+00:00",
     "the witcher 3 : complete edition ps5": "2026-12-01T10:51:14+00:00",
     "vehiculos hot wheels pack 5": "2026-12-01T11:01:26+00:00",
@@ -4117,7 +4117,9 @@
     "google pixel 11 pro, 256gb, 12gb ram, 6.34\" oled, google tensor g6, 4850 mah | 4 colores | prime student + cupon 50€": "2026-12-15T09:51:15+00:00",
     "dell 27 monitor - se2726h, full hd (1920x1080), 144hz, ips, 1ms mprt": "2026-12-15T10:01:10+00:00",
     "dragon ball z: kakarot ps5": "2026-12-15T10:11:11+00:00",
-    "resident evil 2": "2026-12-15T10:11:11+00:00"
+    "resident evil 2": "2026-12-15T10:11:11+00:00",
+    "auriculares logitech g321 lightspeed inalambricos bluetooth para gaming pc/ps4/ps5/switch negros": "2026-12-15T10:31:20+00:00",
+    "digimon story time stranger ps5": "2026-12-15T10:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
