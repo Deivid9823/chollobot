@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B074PR74RP|10.39": "2026-12-01T17:41:10+00:00",
-    "asin:B09YXSNZW6|28.95": "2026-12-01T17:41:10+00:00",
-    "asin:B0C74P87F1|16.99": "2026-12-01T17:51:10+00:00",
     "id:cm:2099560|51.20": "2026-12-01T18:11:11+00:00",
     "id:cm:2099588|12.99": "2026-12-01T18:21:10+00:00",
     "asin:B0GSBSJ54S|199.99": "2026-12-01T18:21:10+00:00",
@@ -2130,7 +2127,8 @@
     "id:cm:2118163|8.00": "2026-12-15T17:11:17+00:00",
     "id:cm:2118080|na": "2026-12-15T17:11:17+00:00",
     "id:cm:2117705|3.21": "2026-12-15T17:21:23+00:00",
-    "id:cm:2118172|12.00": "2026-12-15T17:41:09+00:00"
+    "id:cm:2118172|12.00": "2026-12-15T17:41:09+00:00",
+    "asin:B0HJCG5PLZ|30.41": "2026-12-15T17:51:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2138,9 +2136,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "gorra puma ess metal cat bb cap unisex (talla unica, logotipo metalico) | negro | envio y devolucion gratis con amazon prime": "2026-12-01T17:41:10+00:00",
-    "zapatillas puma carina street mujer (tallas 36 a 40 eu) | white-black-silver | envio y devolucion gratis con amazon prime": "2026-12-01T17:41:10+00:00",
-    "prince of persia: the lost crown (switch)": "2026-12-01T17:51:10+00:00",
     "soporte para volante de carreras ajustable y plegable, compatible con logitech g29, g27, g920 y g923, thrustmaster t300rs, t300gt...": "2026-12-01T18:11:11+00:00",
     "humble choice (doom the dark ages, echo point nova, neva y mas juegos)": "2026-12-01T18:21:10+00:00",
     "tv samsung 75\" (190,5 cm) crystal 4k u8075h": "2026-12-01T18:31:11+00:00",
@@ -4145,7 +4140,8 @@
     "prince of persia: the lost crown complete edition": "2026-12-15T17:11:17+00:00",
     "unreal engine - recursos gratis en oferta": "2026-12-15T17:11:17+00:00",
     "dying light 2 stay human: reloaded edition (steam)": "2026-12-15T17:21:23+00:00",
-    "lotes assassin's creed valhalla + assassin's creed mirage / watch dogs legion / immortals fenyx rising": "2026-12-15T17:41:09+00:00"
+    "lotes assassin's creed valhalla + assassin's creed mirage / watch dogs legion / immortals fenyx rising": "2026-12-15T17:41:09+00:00",
+    "little nightmares enhanced edition completed edition + little nightmares ii enhanced edition - nintendo switch 2": "2026-12-15T17:51:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
