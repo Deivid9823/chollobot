@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B07XZLN9KM|59.99": "2026-12-02T18:31:12+00:00",
-    "id:cm:2100883|25.00": "2026-12-02T18:31:12+00:00",
     "id:cm:2100837|28.99": "2026-12-02T18:41:12+00:00",
     "id:cm:2100913|22.99": "2026-12-02T18:51:12+00:00",
     "ali:3256813200625738|12.30": "2026-12-02T18:51:12+00:00",
@@ -2137,7 +2135,8 @@
     "id:cm:2119132|9.95": "2026-12-16T17:51:10+00:00",
     "id:cm:2119722|90.42": "2026-12-16T18:01:10+00:00",
     "id:cm:2119680|55.05": "2026-12-16T18:11:09+00:00",
-    "asin:B0H7J27HPD|205.39": "2026-12-16T18:11:09+00:00"
+    "asin:B0H7J27HPD|205.39": "2026-12-16T18:11:09+00:00",
+    "asin:B093Q8QYQ8|18.98": "2026-12-16T18:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2147,8 +2146,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "pny cs900 500gb ssd interno sata iii 2,5\" (hasta 550 mb/s) por 59,99€ en amazon": "2026-12-02T18:31:12+00:00",
-    "puma joggers core sportswear": "2026-12-02T18:31:12+00:00",
     "marvel's spider-man miles morales ps5": "2026-12-02T18:41:12+00:00",
     "chaqueta de chandal adidas entrada 26 para hombre": "2026-12-02T18:51:12+00:00",
     "[chollazo] tableta de escritura lcd xiaomi mi 13.5 por 12,3€": "2026-12-02T19:01:11+00:00",
@@ -4169,7 +4166,8 @@
     "adaptadores retro receiver 8bitdo para psx/ps2, nes y mega drive": "2026-12-16T17:51:10+00:00",
     "mini pc soyo y5 air intel core i5 (4.a gen) / 8gb / 128gb ssd / wi-fi / bt 4.2 / doble hdmi / usb-c / win 11 pro": "2026-12-16T18:01:10+00:00",
     "soundcore space one auriculares inalambricos con cancelacion activa de ruido negros": "2026-12-16T18:11:09+00:00",
-    "huawei watch gt 7 46mm smartwatch, gps, ios, 21 dias autonomia, amarillo": "2026-12-16T18:11:09+00:00"
+    "huawei watch gt 7 46mm smartwatch, gps, ios, 21 dias autonomia, amarillo": "2026-12-16T18:11:09+00:00",
+    "tales of arise ps5": "2026-12-16T18:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
