@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/1030|32.99": "2026-12-02T14:11:12+00:00",
-    "asin:B0F37WFJZ8|19.99": "2026-12-02T14:11:12+00:00",
     "id:cm:2100575|na": "2026-12-02T14:21:13+00:00",
     "asin:B0GJ6DTJVY|66.47": "2026-12-02T14:31:23+00:00",
     "id:cm:2100512|0.00": "2026-12-02T14:41:09+00:00",
@@ -2138,7 +2136,9 @@
     "asin:B0H3BX4FVY|19.90": "2026-12-16T13:41:12+00:00",
     "asin:B0GSXDQ7R5|149.99": "2026-12-16T14:01:12+00:00",
     "id:cm:2118750|72.99": "2026-12-16T14:01:12+00:00",
-    "id:cm:2119087|35.10": "2026-12-16T14:01:12+00:00"
+    "id:cm:2119087|35.10": "2026-12-16T14:01:12+00:00",
+    "asin:B0CXHM5RY2|68.58": "2026-12-16T14:11:13+00:00",
+    "id:cm:2119019|118.99": "2026-12-16T14:11:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2148,8 +2148,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "preciazo sonic superstars": "2026-12-02T14:11:12+00:00",
-    "dysmantle - ps5": "2026-12-02T14:11:12+00:00",
     "gratis :: overclocked: a history of violence | pc": "2026-12-02T14:21:13+00:00",
     "gigabyte b860m e gen5 placa base – cpus intel core ultra, vrm de 4+1+2 fases, hasta 8800 mhz ddr5 (o.c.), 2× m.2 pcie 4.0, lan 1 gbe usb 3.2": "2026-12-02T14:31:23+00:00",
     "lonely in the winter gratis (antes 2,74 €) — rpg indie para pc": "2026-12-02T14:41:09+00:00",
@@ -4172,7 +4170,9 @@
     "the cat in the hat: caos en el chaparron - switch": "2026-12-16T13:41:12+00:00",
     "monitor gaming aoc c32g4z 31,5\" curvo, va, fhd, 260hz, hdr10, 0,3 ms, altura ajustable": "2026-12-16T14:01:12+00:00",
     "escritorio gaming trust gxt 700 omnius 120x60 cm (soporte para auriculares, portavasos, hasta 150 kg)": "2026-12-16T14:01:12+00:00",
-    "auriculares inalambricos sony wh-ch535b (bluetooth 6.0, 55h bateria, multipunto)": "2026-12-16T14:01:12+00:00"
+    "auriculares inalambricos sony wh-ch535b (bluetooth 6.0, 55h bateria, multipunto)": "2026-12-16T14:01:12+00:00",
+    "ugreen nexode pro 200w power bank 25000mah bateria externa usb c pd3.1 140w carga rapida, 3 puertos 2c1a, pantalla tft": "2026-12-16T14:11:13+00:00",
+    "teclado mecanico de madera mu01 mountain seclusion": "2026-12-16T14:11:13+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

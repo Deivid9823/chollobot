@@ -109,11 +109,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0F37WFJZ8": {
-    "min_price": 19.99,
-    "ts": "2026-12-02T14:11:12+00:00",
-    "title": "Dysmantle - PS5"
-  },
   "ali:3256807801444848": {
     "min_price": 229.98,
     "ts": "2026-12-02T15:21:13+00:00",
@@ -4813,5 +4808,10 @@
     "min_price": 149.99,
     "ts": "2026-12-16T14:01:12+00:00",
     "title": "Monitor Gaming AOC C32G4Z 31,5\" Curvo, VA, FHD, 260Hz, HDR10, 0,3 ms, altura ajustable"
+  },
+  "asin:B0CXHM5RY2": {
+    "min_price": 68.58,
+    "ts": "2026-12-16T14:11:13+00:00",
+    "title": "UGREEN Nexode Pro 200W Power Bank 25000mAh Batería Externa USB C PD3.1 140W Carga Rápida, 3 Puertos "
   }
 }
