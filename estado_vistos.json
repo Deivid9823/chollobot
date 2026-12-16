@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100526|6.00": "2026-12-02T13:11:17+00:00",
     "id:tg:tuschollos/105197|59.90": "2026-12-02T13:41:13+00:00",
     "asin:B0FCYJ2B8C|105.98": "2026-12-02T14:01:11+00:00",
     "id:tg:chollos100x100/1030|32.99": "2026-12-02T14:11:12+00:00",
@@ -2132,7 +2131,8 @@
     "id:cm:2119078|17.99": "2026-12-16T12:31:11+00:00",
     "asin:B0FCMFCVL4|9.99": "2026-12-16T13:01:13+00:00",
     "asin:B0GWDKRZC8|60.73": "2026-12-16T13:01:13+00:00",
-    "id:cm:2119298|449.10": "2026-12-16T13:11:07+00:00"
+    "id:cm:2119298|449.10": "2026-12-16T13:11:07+00:00",
+    "asin:B0FPMF9LXB|720.66": "2026-12-16T13:21:12+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2142,7 +2142,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "6€ de descuento en compras de 40€ o mas": "2026-12-02T13:11:17+00:00",
     "preciazo top calvin klein jeans pack 2 camisetas basicas": "2026-12-02T13:41:13+00:00",
     "reloj g-shock gris": "2026-12-02T14:01:11+00:00",
     "preciazo sonic superstars": "2026-12-02T14:11:12+00:00",
@@ -4160,7 +4159,8 @@
     "edens zero - day one edition ps5": "2026-12-16T12:31:11+00:00",
     "mini impresora termica + 1rollo": "2026-12-16T13:01:13+00:00",
     "corsair 2800x rs-r carcasa para pc micro-atx – negro ventilador inverso argb, 3 ventiladores incluidos, cristal panoramico,": "2026-12-16T13:01:13+00:00",
-    "samsung tv 65\" m80h mini led 4k samsung vision ai (2026) / estudiantes / 55\" a 386€": "2026-12-16T13:11:07+00:00"
+    "samsung tv 65\" m80h mini led 4k samsung vision ai (2026) / estudiantes / 55\" a 386€": "2026-12-16T13:11:07+00:00",
+    "smartwatch gps garmin fenix 8 pro zafiro 51mm grafito (amoled 1,4\", titanio, lte/inreach, 27 dias, 10atm)": "2026-12-16T13:21:12+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
