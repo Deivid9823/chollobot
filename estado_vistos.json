@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0GX6QGFD8|24.90": "2026-12-02T06:11:09+00:00",
-    "asin:B0DL6FNXXT|19.99": "2026-12-02T06:11:09+00:00",
     "asin:B0H1N7YF14|14.95": "2026-12-02T06:51:16+00:00",
     "id:cm:2099947|8.99": "2026-12-02T07:01:23+00:00",
     "id:cm:2099605|34.00": "2026-12-02T07:01:23+00:00",
@@ -2125,7 +2123,8 @@
     "asin:B0C6F5RJ5N|12.31": "2026-12-16T02:21:12+00:00",
     "asin:B0G5ZLCS8S|38.89": "2026-12-16T03:51:15+00:00",
     "asin:B082B7MCQP|6.15": "2026-12-16T03:51:15+00:00",
-    "id:cm:2118475|129.00": "2026-12-16T06:01:20+00:00"
+    "id:cm:2118475|129.00": "2026-12-16T06:01:20+00:00",
+    "id:cm:2118853|129.99": "2026-12-16T06:21:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2133,8 +2132,6 @@
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
-    "motogp 26 - ps5": "2026-12-02T06:11:09+00:00",
-    "snow bros wonderland nintendo switch": "2026-12-02T06:11:09+00:00",
     "control ultimate edition ps5 – formato fisico, edicion espanola con todos los dlc": "2026-12-02T06:51:16+00:00",
     "ps5 forspoken": "2026-12-02T07:01:23+00:00",
     "vall d'aran desde el centro de vielha en hotel 3*+desayuno (dic)": "2026-12-02T07:01:23+00:00",
@@ -4140,7 +4137,8 @@
     "assassins creed ezio collection (codigo de descarga) - nintendo switch": "2026-12-16T02:21:12+00:00",
     "invincible vs (playstation 5)": "2026-12-16T03:51:15+00:00",
     "philips srp3011/10 - mando a distancia universal para tv": "2026-12-16T03:51:15+00:00",
-    "amd ryzen 7 8700f 5,0 ghz am5 formato tray reacondicionado": "2026-12-16T06:01:20+00:00"
+    "amd ryzen 7 8700f 5,0 ghz am5 formato tray reacondicionado": "2026-12-16T06:01:20+00:00",
+    "cockpit de simracing plegable next level racing gtlite air (asiento de malla simaero, compatible con direct drive de entrada)": "2026-12-16T06:21:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
