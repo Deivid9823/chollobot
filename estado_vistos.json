@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B07W5JKWTF|70.93": "2026-12-02T17:21:13+00:00",
-    "id:cm:2100635|15.07": "2026-12-02T17:21:13+00:00",
-    "id:cm:2100523|301.00": "2026-12-02T17:31:08+00:00",
     "id:cm:2100328|21.39": "2026-12-02T18:01:17+00:00",
     "asin:B0DF84JPCW|199.99": "2026-12-02T18:01:17+00:00",
     "asin:B0GHMGHRGD|699.00": "2026-12-02T18:21:12+00:00",
@@ -2138,7 +2135,9 @@
     "id:cm:2119677|144.00": "2026-12-16T17:01:43+00:00",
     "id:cm:2119666|124.00": "2026-12-16T17:01:43+00:00",
     "id:cm:2119459|80.10": "2026-12-16T17:01:43+00:00",
-    "id:cm:2115174|44.99": "2026-12-16T17:11:12+00:00"
+    "id:cm:2115174|44.99": "2026-12-16T17:11:12+00:00",
+    "id:cm:2119690|699.00": "2026-12-16T17:31:26+00:00",
+    "asin:B0CJ3G7DBS|99.00": "2026-12-16T17:31:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2148,9 +2147,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "logitech mx keys mini teclado inalambrico minimalista compacto, bluetooth, retroiluminado, usb-c, qwerty espanol - gris oscuro": "2026-12-02T17:21:13+00:00",
-    "mando gaming gamesir x5 lite para android y iphone, joysticks hall effect, usb-c y carga simultanea (envio gratis para nuevos usuarios)": "2026-12-02T17:21:13+00:00",
-    "tv grundig 55\" led 55ggu7960b 4k ultra hd smart tv android tv (hdr10+, dolby digital 20w, dvb-t2, peana central, negro) instalacion incluida": "2026-12-02T17:31:08+00:00",
     "el padrino 1-3,peliculas completas en 4k uhd bd,disco blu-ray compatible con ps5 xsx,dolby vision, ingles,mandarin,alta definicion bd": "2026-12-02T18:01:17+00:00",
     "chollito monitor lenovo l27h-4a 27 qhd ips": "2026-12-02T18:01:17+00:00",
     "aferiy 1800w ultrarrapido": "2026-12-02T18:21:12+00:00",
@@ -4171,7 +4167,9 @@
     "ebook - amazon kindle paperwhite, 7\", 16 gb, 300 ppi, con publicidad, sin reflejos, autonomia de semanas, verde jade": "2026-12-16T17:01:43+00:00",
     "ebook - amazon kindle 2026 (16 gb, ultima generacion), pantalla 6\", 16gb, wifi 5, fino, ligero y rapido, grafito": "2026-12-16T17:01:43+00:00",
     "beats studio buds +, auriculares true wireless, cancelacion de ruido, apple, android, negro / oro": "2026-12-16T17:01:43+00:00",
-    "[reacondicionado] elgato wave:3 microfono de condensador cardioide usb 24 bits/96 khz negro": "2026-12-16T17:11:12+00:00"
+    "[reacondicionado] elgato wave:3 microfono de condensador cardioide usb 24 bits/96 khz negro": "2026-12-16T17:11:12+00:00",
+    "lumix s9 fotograma completo mirrorless solo cuerpo - azul oceano plata parte superior": "2026-12-16T17:31:26+00:00",
+    "sony inzone buds": "2026-12-16T17:31:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
