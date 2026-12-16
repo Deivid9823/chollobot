@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100250|11.95": "2026-12-02T09:11:14+00:00",
     "id:cm:2100141|12.00": "2026-12-02T09:21:11+00:00",
     "ali:3256811366328878|500.00": "2026-12-02T09:31:10+00:00",
     "asin:B0F5BVVYY5|19.99": "2026-12-02T09:31:10+00:00",
@@ -2118,7 +2117,13 @@
     "id:cm:2118890|64.99": "2026-12-16T07:51:11+00:00",
     "id:cm:2119030|56.00": "2026-12-16T08:41:12+00:00",
     "id:cm:2115065|16.52": "2026-12-16T08:51:22+00:00",
-    "id:cm:2118774|33.95": "2026-12-16T08:51:22+00:00"
+    "id:cm:2118774|33.95": "2026-12-16T08:51:22+00:00",
+    "id:cm:2117117|44.99": "2026-12-16T09:11:14+00:00",
+    "id:cm:2117493|24.90": "2026-12-16T09:11:14+00:00",
+    "asin:B0CHVTW5YH|16.45": "2026-12-16T09:11:14+00:00",
+    "asin:B0C14FS8FP|19.99": "2026-12-16T09:11:14+00:00",
+    "asin:B0FCG57NNL|220.66": "2026-12-16T09:11:14+00:00",
+    "asin:B07PC3V9F2|17.90": "2026-12-16T09:11:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2127,7 +2132,6 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
-    "hotel barcelona ps5 (sp)": "2026-12-02T09:11:14+00:00",
     "figura amiibo - sylux - metroid prime 4: beyond series (nintendo)": "2026-12-02T09:21:11+00:00",
     "ps5 star overdrive | incluye banda sonora digital, manga digital y extras digitales": "2026-12-02T09:31:10+00:00",
     "nacon - greedfall: the dying world - videojuego para ps5 [version subtitulada espanola]": "2026-12-02T09:41:11+00:00",
@@ -4127,7 +4131,13 @@
     "bateria externa power bank ugreen nexode 48.000 mah 300 w gris (lifepo4, pd 3.1 140w, 5 puertos, pantalla)": "2026-12-16T07:51:11+00:00",
     "escapada a barcelona: 1 noche con desayuno en abba garden 4* por 56€/pers. (112€/2 pers.) de dic. 2026 a enero 2027": "2026-12-16T08:41:12+00:00",
     "auriculares true wireless - xiaomi redmi buds 8 active, 37 h autonomia, reduccion de ruido con doble microfono, negro": "2026-12-16T08:51:22+00:00",
-    "raton gaming razer cobra pokemon kanto starters edition (58g, 8.500 dpi, switches opticos gen-3, chroma rgb, usb)": "2026-12-16T08:51:22+00:00"
+    "raton gaming razer cobra pokemon kanto starters edition (58g, 8.500 dpi, switches opticos gen-3, chroma rgb, usb)": "2026-12-16T08:51:22+00:00",
+    "call of duty: modern warfare 4 ps5": "2026-12-16T09:11:14+00:00",
+    "moto gp 26 para switch 2 pegi 3 - milestone": "2026-12-16T09:11:14+00:00",
+    "bluey el videojuego nintendo switch": "2026-12-16T09:11:14+00:00",
+    "auriculares con microfono hyperx cloud earbuds ii": "2026-12-16T09:11:14+00:00",
+    "smartwatch samsung galaxy watch8 44mm bluetooth gris oscuro (exynos 3nm, galaxy ai, gps dual, 32gb, esp.)": "2026-12-16T09:11:14+00:00",
+    "hollow knigh. playstation 4": "2026-12-16T09:11:14+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
