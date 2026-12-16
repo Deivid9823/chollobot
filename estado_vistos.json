@@ -1,10 +1,5 @@
 {
   "keys": {
-    "ali:1005012648163482|31.41": "2026-12-02T19:51:15+00:00",
-    "asin:B01LYS4IJR|221.06": "2026-12-02T19:51:15+00:00",
-    "id:cm:2100870|68.81": "2026-12-02T20:01:14+00:00",
-    "asin:B0DX2D8XPM|122.00": "2026-12-02T20:01:14+00:00",
-    "id:cm:2100934|48.50": "2026-12-02T20:01:14+00:00",
     "id:cm:2100997|15.98": "2026-12-02T20:11:12+00:00",
     "ali:1005006974265310|173.98": "2026-12-02T20:21:12+00:00",
     "id:cm:2100990|19.99": "2026-12-02T20:31:14+00:00",
@@ -2145,7 +2140,8 @@
     "id:cm:2119707|145.93": "2026-12-16T19:31:13+00:00",
     "asin:B0BSXP8PVY|19.99": "2026-12-16T19:31:13+00:00",
     "id:cm:2119745|15.00": "2026-12-16T19:31:13+00:00",
-    "id:tg:tuschollos/105871|79.99": "2026-12-16T19:41:23+00:00"
+    "id:tg:tuschollos/105871|79.99": "2026-12-16T19:41:23+00:00",
+    "id:cm:2119741|20.00": "2026-12-16T20:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2155,11 +2151,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "chollazo xiaomi sound pocket 5w": "2026-12-02T19:51:15+00:00",
-    "samyang sa1420 - objetivo para video vdslr ii para sony e (20 mm, t1.9 ed, as umc), negro": "2026-12-02T19:51:15+00:00",
-    "tarjeta playstation network 80 eur (es) psn key spain": "2026-12-02T20:01:14+00:00",
-    "barra de sonido 5.1 hisense ax5100q en negro - 580w, 8 altavoces": "2026-12-02T20:01:14+00:00",
-    "gigabyte aorus waterforce ii 360 g2 con 3 ventiladores argb de 120 mm": "2026-12-02T20:01:14+00:00",
     "cronos the new dawn + layers of fear": "2026-12-02T20:11:12+00:00",
     "chollazo baseus 3k dash cam vd1": "2026-12-02T20:21:12+00:00",
     "until dawn ps5": "2026-12-02T20:31:14+00:00",
@@ -4186,7 +4177,8 @@
     "chollazo beats studio": "2026-12-16T19:28:01+00:00",
     "thinkpad a6, qualcomm 845 (2,80 ghz), android 8.1, 4 gb, 64 gb ufs, wi-fi, bt 5.0, 13 mp, 6.800 mah": "2026-12-16T19:31:13+00:00",
     "bateria externa cellularline pocket 10.000 mah verde (carga rapida 20w, usb-c, cable integrado y pantalla lcd)": "2026-12-16T19:31:13+00:00",
-    "ofertaza: call of duty modern warfare iv ps5": "2026-12-16T19:41:23+00:00"
+    "ofertaza: call of duty modern warfare iv ps5": "2026-12-16T19:41:23+00:00",
+    "bateria externa cellularline elite 20.000 mah negra (carga rapida 20w pd, 2x usb-c + usb-a, pantalla, cable usb-c)": "2026-12-16T20:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
