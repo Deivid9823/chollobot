@@ -104,11 +104,6 @@
     "ts": "2026-12-09T21:01:10+00:00",
     "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE"
   },
-  "ali:3256806491670200": {
-    "min_price": 22.38,
-    "ts": "2026-12-02T10:31:13+00:00",
-    "title": "A MITAD DE PRECIO LENOVO GM2 PRO TWS INALÁMBRICOS"
-  },
   "asin:B0CGVPR2PT": {
     "min_price": 17.95,
     "ts": "2026-12-03T23:21:13+00:00",
@@ -4753,5 +4748,10 @@
     "min_price": 19.99,
     "ts": "2026-12-16T09:51:10+00:00",
     "title": "Auriculares Creative Zen Air Plus crema con ANC híbrida"
+  },
+  "asin:B0BYZP8NK2": {
+    "min_price": 9.91,
+    "ts": "2026-12-16T10:41:13+00:00",
+    "title": "SONOFF SNZB-02D Zigbee LCD Sensor Inteligente de Temperatura y Humedad,Termómetro"
   }
 }
