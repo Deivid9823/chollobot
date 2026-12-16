@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100502|9.99": "2026-12-02T23:31:11+00:00",
     "asin:B0D49Q4CGM|19.90": "2026-12-03T00:11:14+00:00",
     "id:cm:2100936|135.50": "2026-12-03T00:11:14+00:00",
     "id:cm:2101235|0.00": "2026-12-03T00:11:14+00:00",
@@ -2142,7 +2141,9 @@
     "id:cm:2120019|89.99": "2026-12-16T23:01:16+00:00",
     "id:cm:2119999|3.99": "2026-12-16T23:01:16+00:00",
     "id:cm:2120020|899.10": "2026-12-16T23:01:16+00:00",
-    "id:cm:2120066|649.00": "2026-12-16T23:01:16+00:00"
+    "id:cm:2120066|649.00": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120095|161.00": "2026-12-16T23:31:21+00:00",
+    "id:cm:2120091|204.00": "2026-12-16T23:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2152,7 +2153,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "mando juegos bluetooth/cable": "2026-12-02T23:31:11+00:00",
     "corsair rs120 argb 120 mm pwm ventiladores – paquete triple, negro": "2026-12-03T00:11:14+00:00",
     "adata sd810 ssd 1tb externo ip68 negro, 2000 mb/s": "2026-12-03T00:11:14+00:00",
     "software gratuito magix music maker premium 2025 - licencia de por vida gratis (antes 50 €)": "2026-12-03T00:11:14+00:00",
@@ -4176,7 +4176,9 @@
     "monitor lenovo loq 27-10 27\" full hd fast ips 200hz, 0,5ms mprt, 99% srgb, hdr10, freesync premium, hdmi 2.1 + dp 1.4": "2026-12-16T23:01:16+00:00",
     "star wars battlefront ii: celebration edition (pc / epic games store)": "2026-12-16T23:01:16+00:00",
     "tv oled samsung s93h 55\" 4k glare free sin reflejos, 165hz vrr, nq4 ai gen3, 4x hdmi 2.1, g-sync y freesync premium pro, dolby atmos (2026)": "2026-12-16T23:01:16+00:00",
-    "apple macbook neo 13\" – chip a18 pro, 8 gb, liquid retina 2408×1506 500 nits, hasta 16 h de bateria, wi‐fi 6e, apple intelligence": "2026-12-16T23:01:16+00:00"
+    "apple macbook neo 13\" – chip a18 pro, 8 gb, liquid retina 2408×1506 500 nits, hasta 16 h de bateria, wi‐fi 6e, apple intelligence": "2026-12-16T23:01:16+00:00",
+    "¡la costa de barcelona con pension completa y -50% en ninos! desde 4 noches: hotel 4* en 1a linea de playa | malgrat del mar (abr-may)": "2026-12-16T23:31:21+00:00",
+    "¡3 noches! rumania con bucarest y transilvania. vuelos+hotel 3* o 4* con desayuno+excursion 1 dia a castillos+brasov (feb) desde 204€/pers": "2026-12-16T23:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
