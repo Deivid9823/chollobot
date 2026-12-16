@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2094960|48.00": "2026-12-02T15:11:14+00:00",
-    "ali:3256807801444848|229.98": "2026-12-02T15:21:13+00:00",
-    "id:tg:chollos100x100/1034|24.95": "2026-12-02T15:21:13+00:00",
     "asin:B0G7WXFX3X|36.99": "2026-12-02T15:51:12+00:00",
     "asin:B0CPJRRCPS|24.99": "2026-12-02T16:01:15+00:00",
     "id:cm:2100564|6.70": "2026-12-02T16:01:15+00:00",
@@ -2142,7 +2139,10 @@
     "id:cm:2119180|143.20": "2026-12-16T14:41:11+00:00",
     "id:cm:2119512|138.00": "2026-12-16T15:01:19+00:00",
     "id:cm:2119419|583.20": "2026-12-16T15:11:10+00:00",
-    "id:cm:2119384|na": "2026-12-16T15:11:10+00:00"
+    "id:cm:2119384|na": "2026-12-16T15:11:10+00:00",
+    "id:tg:chollos100x100/1512|279.00": "2026-12-16T15:21:16+00:00",
+    "id:cm:2119542|19.99": "2026-12-16T15:21:16+00:00",
+    "id:cm:2119531|76.99": "2026-12-16T15:21:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2152,9 +2152,7 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "reebok zapatillas de baloncesto engine a 26 se.": "2026-12-02T15:11:14+00:00",
     "chollito router be6500 wifi7": "2026-12-02T16:21:11+00:00",
-    "chollazo gaming mouse": "2026-12-02T15:21:13+00:00",
     "impresiones instantaneas gofunly": "2026-12-02T15:51:12+00:00",
     "chollazo pack teclado y raton": "2026-12-02T16:01:15+00:00",
     "sushi striker way of sushido - nintendo switch": "2026-12-02T16:01:15+00:00",
@@ -4178,7 +4176,10 @@
     "televisor smart tv s80g series h32s80gfx qled, tamano de pantalla 32, resolucion full hd": "2026-12-16T14:41:11+00:00",
     "¡2 noches! ¡viena imperial! vuelos+hotel 4* con desayuno, junto al metro y cerca del centro | austria (feb)": "2026-12-16T15:01:19+00:00",
     "recopilacion 20% extra en haier | tv mini-led 65\" a 583,20€, qled 65\" a 399,20€, lavadora 10kg a 311,20€ y mas": "2026-12-16T15:11:10+00:00",
-    "¡nueva seleccion de ofertas en amazon segunda mano! (electronica, juguetes, bricolaje y mas en estado \"como nuevo\" y \"muy bueno\")": "2026-12-16T15:11:10+00:00"
+    "¡nueva seleccion de ofertas en amazon segunda mano! (electronica, juguetes, bricolaje y mas en estado \"como nuevo\" y \"muy bueno\")": "2026-12-16T15:11:10+00:00",
+    "chollazo volante logitech": "2026-12-16T15:21:16+00:00",
+    "razer blackshark v2 x auriculares gaming 7.1 blancos": "2026-12-16T15:21:16+00:00",
+    "switch tp-link tl-sg116p 16 puertos gigabit poe apilable montaje en pared metal": "2026-12-16T15:21:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
