@@ -104,16 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0CJ3F37F3": {
-    "min_price": 99.0,
-    "ts": "2026-12-02T21:41:11+00:00",
-    "title": "(−28 % bajo lo habitual)"
-  },
-  "asin:B0DZXV7L2F": {
-    "min_price": 29.99,
-    "ts": "2026-12-02T21:51:08+00:00",
-    "title": "Paper Ghost Stories: Third Eye Open Collector's Edition (PS5)"
-  },
   "asin:B096Z7QJLF": {
     "min_price": 449.0,
     "ts": "2026-12-02T22:21:11+00:00",
@@ -4772,6 +4762,21 @@
   "asin:B0F95TFMSY": {
     "min_price": 34.99,
     "ts": "2026-12-16T21:31:29+00:00",
+    "title": "¡Súper oferta!"
+  },
+  "asin:B0H4CBDRNF": {
+    "min_price": 29.9,
+    "ts": "2026-12-16T22:01:17+00:00",
+    "title": "Godzilla: Destroy All Monsters Melee Remastered - Switch 2"
+  },
+  "asin:B0DZCJCKHV": {
+    "min_price": 156.99,
+    "ts": "2026-12-16T22:01:17+00:00",
+    "title": "SwitchBot Lock Ultra, Cerradura Inteligente WiFi con Teclado De Pantalla Táctil, Huella Dactilar"
+  },
+  "asin:B07W5JKPK4": {
+    "min_price": 44.99,
+    "ts": "2026-12-16T22:01:17+00:00",
     "title": "¡Súper oferta!"
   }
 }
