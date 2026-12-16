@@ -109,11 +109,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0CRWKX115": {
-    "min_price": 19.99,
-    "ts": "2026-12-02T11:31:12+00:00",
-    "title": "Bullet Hell Collection: Volume 1 - Nintendo Switch"
-  },
   "asin:B0HJ1DMPWY": {
     "min_price": 65.99,
     "ts": "2026-12-02T11:41:34+00:00",
@@ -4788,5 +4783,15 @@
     "min_price": 499.0,
     "ts": "2026-12-16T11:31:10+00:00",
     "title": "GOOGLE PIXEL WATCH 4"
+  },
+  "asin:B0H9S978FM": {
+    "min_price": 29.67,
+    "ts": "2026-12-16T11:41:15+00:00",
+    "title": "MIO: MEMORIES IN ORBIT - Playstation 5"
+  },
+  "asin:B0GH8QBCTY": {
+    "min_price": 24.99,
+    "ts": "2026-12-16T11:41:15+00:00",
+    "title": "GXTrust Rexxa Ratón Semi Vertical Gaming con Iluminación RGB"
   }
 }
