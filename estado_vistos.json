@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100096|72.99": "2026-12-02T07:41:11+00:00",
     "asin:B0DQLF4JW3|14.99": "2026-12-02T08:21:11+00:00",
     "id:cm:2088459|6.88": "2026-12-02T08:21:11+00:00",
     "id:cm:2099967|9.99": "2026-12-02T08:41:15+00:00",
@@ -2121,7 +2120,8 @@
     "id:cm:2118886|14.30": "2026-12-16T06:51:12+00:00",
     "asin:B0HJH8BB6Y|30.50": "2026-12-16T07:11:22+00:00",
     "id:cm:2118874|19.90": "2026-12-16T07:11:22+00:00",
-    "id:cm:2118918|7.50": "2026-12-16T07:21:12+00:00"
+    "id:cm:2118918|7.50": "2026-12-16T07:21:12+00:00",
+    "id:cm:2118890|64.99": "2026-12-16T07:51:11+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2130,7 +2130,6 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
-    "russell hobbs - multicooker - pantalla led - 5l - 11 programas - acero inoxidable - 900watt": "2026-12-02T07:41:11+00:00",
     "shadow labyrinth - ps5": "2026-12-02T08:21:11+00:00",
     "cargador rapido sitecom 65w (usb-c + usb-a, pd 3.0 y pps) por 6,88 € en action (desde el 2 de diciembre). negro o blanco.": "2026-12-02T08:21:11+00:00",
     "recopilatorio videojuegos ps5 y unos pocos de ps4 (mirar lista en descripcion)": "2026-12-02T08:41:15+00:00",
@@ -4133,7 +4132,8 @@
     "nintendo switch online individual membership 12 months key - eu": "2026-12-16T06:51:12+00:00",
     "marvel`s guardians of the galaxy encore edition nintendo switch 2": "2026-12-16T07:11:22+00:00",
     "videojuego the rogue prince of persia para ps5, nintendo switch y nintendo switch 2 (edicion fisica)": "2026-12-16T07:11:22+00:00",
-    "entradas dali boulevard cibernetico barcelona. 2x1": "2026-12-16T07:21:12+00:00"
+    "entradas dali boulevard cibernetico barcelona. 2x1": "2026-12-16T07:21:12+00:00",
+    "bateria externa power bank ugreen nexode 48.000 mah 300 w gris (lifepo4, pd 3.1 140w, 5 puertos, pantalla)": "2026-12-16T07:51:11+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
