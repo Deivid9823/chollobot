@@ -34,11 +34,6 @@
     "ts": "2026-12-07T09:11:12+00:00",
     "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
   },
-  "asin:B0GJ6DTJVY": {
-    "min_price": 66.47,
-    "ts": "2026-12-02T14:31:23+00:00",
-    "title": "GIGABYTE B860M E GEN5 Placa Base – CPUs Intel Core Ultra, VRM de 4+1+2 Fases, hasta 8800 MHz DDR5 (O"
-  },
   "asin:B0GM769PCG": {
     "min_price": 37.93,
     "ts": "2026-12-13T22:11:10+00:00",
@@ -4813,5 +4808,15 @@
     "min_price": 68.58,
     "ts": "2026-12-16T14:11:13+00:00",
     "title": "UGREEN Nexode Pro 200W Power Bank 25000mAh Batería Externa USB C PD3.1 140W Carga Rápida, 3 Puertos "
+  },
+  "asin:B0F5W14FBT": {
+    "min_price": 18.99,
+    "ts": "2026-12-16T14:31:23+00:00",
+    "title": "Amazon Basics Colchón Hinchable Eléctrico - Bomba Incorporada, Colchón de Aire Portátil con Bolsa de"
+  },
+  "asin:B0H3W91W6P": {
+    "min_price": 19.9,
+    "ts": "2026-12-16T14:31:23+00:00",
+    "title": "The Cat in the Hat: Caos En El Chaparrón - Switch"
   }
 }
