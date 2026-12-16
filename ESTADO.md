@@ -1,5 +1,5 @@
 # ESTADO · CholloBot
-Actualizado: 2026-12-02 10:05 · Claude
+Actualizado: 2026-12-16 21:14 · Antigravity
 
 ## Hecho
 - Fase 1 y 2 (`bf_radar.py`, `bot.py --once [--dry-run]`, `config.json`, `.github/workflows/chollobot.yml`, `deploy/`): rastreo 24/7 en GitHub Actions con estado en rama huérfana `bot-state`.
@@ -7,11 +7,11 @@ Actualizado: 2026-12-02 10:05 · Claude
 - Disparador exacto en Cloudflare Workers (`deploy/cf-cron/`, `chollobot-cron.tu-cuenta.workers.dev` con Cron Trigger `*/10 * * * *` + `GH_PAT` configurado) verificado en producción: primer disparo automático `45851504632` en verde (`48s`) con `origin/bot-state` actualizado (`d2e2e32`, `16:41 CET`). Cron nativo de GitHub Actions en respaldo cada 3 h (`17 */3 * * *`).
 - Tests en verde (`14/14` Python + `3/3` Worker Node).
 - Fin de la campaña de Black Friday (2/12): el bot pasa a mirar ofertas cada 30 min en vez de cada 10, para no pasarse del límite gratis de GitHub, y deja de seguir el hilo en directo de Black Friday
+- 16/12: Worker de Cloudflare desplegado en producción con el horario cada 30 min y copia al día en GitHub
 
 ## En curso
 
 ## Siguiente
-- David: lanzar deploy/cf-cron/desplegar.bat y hacer push en GitHub Desktop (hasta entonces sigue a cada 10 min)
 
 ## No tocar
 - `.env` (token de Telegram): nunca leer, imprimir ni commitear.
