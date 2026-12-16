@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2098127|153.99": "2026-12-02T22:41:14+00:00",
-    "id:cm:2101130|0.00": "2026-12-02T22:41:14+00:00",
-    "id:cm:2101078|536.03": "2026-12-02T22:51:11+00:00",
-    "id:cm:2101076|1.99": "2026-12-02T23:01:12+00:00",
-    "id:cm:2100948|135.59": "2026-12-02T23:01:12+00:00",
     "id:cm:2100502|9.99": "2026-12-02T23:31:11+00:00",
     "asin:B0D49Q4CGM|19.90": "2026-12-03T00:11:14+00:00",
     "id:cm:2100936|135.50": "2026-12-03T00:11:14+00:00",
@@ -2140,7 +2135,14 @@
     "asin:B07W5JKPK4|44.99": "2026-12-16T22:01:17+00:00",
     "asin:B0F3P3X5P2|49.90": "2026-12-16T22:31:18+00:00",
     "ali:3256812968154953|73.01": "2026-12-16T22:31:18+00:00",
-    "id:cm:2119416|3.99": "2026-12-16T22:31:18+00:00"
+    "id:cm:2119416|3.99": "2026-12-16T22:31:18+00:00",
+    "ali:1005013154469705|73.01": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120076|399.00": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120027|799.00": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120019|89.99": "2026-12-16T23:01:16+00:00",
+    "id:cm:2119999|3.99": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120020|899.10": "2026-12-16T23:01:16+00:00",
+    "id:cm:2120066|649.00": "2026-12-16T23:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2150,11 +2152,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "logitech g29 driving force – volante de carreras con force feedback y pedales para ps5, ps4 y pc": "2026-12-02T22:41:14+00:00",
-    "juego gratis para pc: father's day (emika_games) al 100 % de descuento en itch.io (antes 6,99 $)": "2026-12-02T22:41:14+00:00",
-    "nas synology diskstation ds425+ 4 bahias 2gb ddr4 2.5gbe intel celeron j4125 m.2 nvme torre": "2026-12-02T22:51:11+00:00",
-    "metro: last light redux": "2026-12-02T23:01:12+00:00",
-    "adata se880 ssd externo 1tb gris titanio, ultra compacto, 2000 mb/s": "2026-12-02T23:01:12+00:00",
     "mando juegos bluetooth/cable": "2026-12-02T23:31:11+00:00",
     "corsair rs120 argb 120 mm pwm ventiladores – paquete triple, negro": "2026-12-03T00:11:14+00:00",
     "adata sd810 ssd 1tb externo ip68 negro, 2000 mb/s": "2026-12-03T00:11:14+00:00",
@@ -4172,8 +4169,14 @@
     "ea sports pga tour deluxe edition (pc digital, windows) | epic games store": "2026-12-16T22:01:17+00:00",
     "switchbot lock ultra, cerradura inteligente wifi con teclado de pantalla tactil, huella dactilar": "2026-12-16T22:01:17+00:00",
     "sandisk micro sd express card para nintendo switch 2": "2026-12-16T22:31:18+00:00",
-    "chollazo cmf watch 3 pro gps dual": "2026-12-16T22:31:18+00:00",
-    "cargador gan 20w.": "2026-12-16T22:31:18+00:00"
+    "chollazo cmf watch 3 pro gps dual": "2026-12-16T23:01:16+00:00",
+    "cargador gan 20w.": "2026-12-16T22:31:18+00:00",
+    "portatil gaming asus rog strix g16 g614fr-ts421, ryzen 9-9955hx, 16gb, 1tb ssd, nvidia geforce rtx 5070 ti 12gb, 16\", sin sistema operativo": "2026-12-16T23:01:16+00:00",
+    "asus rog strix g18 g815lr-tt281w, intel core ultra 9-290hx, 16gb, 1tb ssd, nvidia geforce rtx 5070 ti 12gb, 18\", sin sistema operativo": "2026-12-16T23:01:16+00:00",
+    "monitor lenovo loq 27-10 27\" full hd fast ips 200hz, 0,5ms mprt, 99% srgb, hdr10, freesync premium, hdmi 2.1 + dp 1.4": "2026-12-16T23:01:16+00:00",
+    "star wars battlefront ii: celebration edition (pc / epic games store)": "2026-12-16T23:01:16+00:00",
+    "tv oled samsung s93h 55\" 4k glare free sin reflejos, 165hz vrr, nq4 ai gen3, 4x hdmi 2.1, g-sync y freesync premium pro, dolby atmos (2026)": "2026-12-16T23:01:16+00:00",
+    "apple macbook neo 13\" – chip a18 pro, 8 gb, liquid retina 2408×1506 500 nits, hasta 16 h de bateria, wi‐fi 6e, apple intelligence": "2026-12-16T23:01:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
