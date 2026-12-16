@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2099967|9.99": "2026-12-02T08:41:15+00:00",
-    "asin:B0FN4BNPVL|29.22": "2026-12-02T08:41:15+00:00",
-    "id:tg:chollos100x100/1013|499.00": "2026-12-02T08:41:15+00:00",
-    "asin:B0CFYJSQ62|39.99": "2026-12-02T08:41:15+00:00",
     "id:cm:2100250|11.95": "2026-12-02T09:11:14+00:00",
     "id:cm:2100141|12.00": "2026-12-02T09:21:11+00:00",
     "ali:3256811366328878|500.00": "2026-12-02T09:31:10+00:00",
@@ -2120,7 +2116,9 @@
     "id:cm:2118874|19.90": "2026-12-16T07:11:22+00:00",
     "id:cm:2118918|7.50": "2026-12-16T07:21:12+00:00",
     "id:cm:2118890|64.99": "2026-12-16T07:51:11+00:00",
-    "id:cm:2119030|56.00": "2026-12-16T08:41:12+00:00"
+    "id:cm:2119030|56.00": "2026-12-16T08:41:12+00:00",
+    "id:cm:2115065|16.52": "2026-12-16T08:51:22+00:00",
+    "id:cm:2118774|33.95": "2026-12-16T08:51:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2129,10 +2127,6 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
-    "recopilatorio videojuegos ps5 y unos pocos de ps4 (mirar lista en descripcion)": "2026-12-02T08:41:15+00:00",
-    "[ps5] call of duty: black ops 7 (formato fisico) — (vendedor externo; envio gratis con prime o desde 35 €)": "2026-12-02T08:41:15+00:00",
-    "chollazo lenovo ideapad": "2026-12-02T08:41:15+00:00",
-    "tp-link archer ax18 - router wifi 6 ax1500 doble banda, 4 puertos ge": "2026-12-02T08:41:15+00:00",
     "hotel barcelona ps5 (sp)": "2026-12-02T09:11:14+00:00",
     "figura amiibo - sylux - metroid prime 4: beyond series (nintendo)": "2026-12-02T09:21:11+00:00",
     "ps5 star overdrive | incluye banda sonora digital, manga digital y extras digitales": "2026-12-02T09:31:10+00:00",
@@ -4131,7 +4125,9 @@
     "videojuego the rogue prince of persia para ps5, nintendo switch y nintendo switch 2 (edicion fisica)": "2026-12-16T07:11:22+00:00",
     "entradas dali boulevard cibernetico barcelona. 2x1": "2026-12-16T07:21:12+00:00",
     "bateria externa power bank ugreen nexode 48.000 mah 300 w gris (lifepo4, pd 3.1 140w, 5 puertos, pantalla)": "2026-12-16T07:51:11+00:00",
-    "escapada a barcelona: 1 noche con desayuno en abba garden 4* por 56€/pers. (112€/2 pers.) de dic. 2026 a enero 2027": "2026-12-16T08:41:12+00:00"
+    "escapada a barcelona: 1 noche con desayuno en abba garden 4* por 56€/pers. (112€/2 pers.) de dic. 2026 a enero 2027": "2026-12-16T08:41:12+00:00",
+    "auriculares true wireless - xiaomi redmi buds 8 active, 37 h autonomia, reduccion de ruido con doble microfono, negro": "2026-12-16T08:51:22+00:00",
+    "raton gaming razer cobra pokemon kanto starters edition (58g, 8.500 dpi, switches opticos gen-3, chroma rgb, usb)": "2026-12-16T08:51:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
