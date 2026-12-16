@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2100328|21.39": "2026-12-02T18:01:17+00:00",
-    "asin:B0DF84JPCW|199.99": "2026-12-02T18:01:17+00:00",
     "asin:B0GHMGHRGD|699.00": "2026-12-02T18:21:12+00:00",
     "id:cm:2100874|0.00": "2026-12-02T18:21:12+00:00",
     "asin:B07XZLN9KM|59.99": "2026-12-02T18:31:12+00:00",
@@ -2139,7 +2137,9 @@
     "id:cm:2119690|699.00": "2026-12-16T17:31:26+00:00",
     "asin:B0CJ3G7DBS|99.00": "2026-12-16T17:31:26+00:00",
     "id:cm:2119132|9.95": "2026-12-16T17:51:10+00:00",
-    "id:cm:2119722|90.42": "2026-12-16T18:01:10+00:00"
+    "id:cm:2119722|90.42": "2026-12-16T18:01:10+00:00",
+    "id:cm:2119680|55.05": "2026-12-16T18:11:09+00:00",
+    "asin:B0H7J27HPD|205.39": "2026-12-16T18:11:09+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2149,8 +2149,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "el padrino 1-3,peliculas completas en 4k uhd bd,disco blu-ray compatible con ps5 xsx,dolby vision, ingles,mandarin,alta definicion bd": "2026-12-02T18:01:17+00:00",
-    "chollito monitor lenovo l27h-4a 27 qhd ips": "2026-12-02T18:01:17+00:00",
     "aferiy 1800w ultrarrapido": "2026-12-02T18:21:12+00:00",
     "fn de semana juega online a multijugador en play station sin suscripcion a ps plus": "2026-12-02T18:21:12+00:00",
     "pny cs900 500gb ssd interno sata iii 2,5\" (hasta 550 mb/s) por 59,99€ en amazon": "2026-12-02T18:31:12+00:00",
@@ -4173,7 +4171,9 @@
     "lumix s9 fotograma completo mirrorless solo cuerpo - azul oceano plata parte superior": "2026-12-16T17:31:26+00:00",
     "sony inzone buds": "2026-12-16T17:31:26+00:00",
     "adaptadores retro receiver 8bitdo para psx/ps2, nes y mega drive": "2026-12-16T17:51:10+00:00",
-    "mini pc soyo y5 air intel core i5 (4.a gen) / 8gb / 128gb ssd / wi-fi / bt 4.2 / doble hdmi / usb-c / win 11 pro": "2026-12-16T18:01:10+00:00"
+    "mini pc soyo y5 air intel core i5 (4.a gen) / 8gb / 128gb ssd / wi-fi / bt 4.2 / doble hdmi / usb-c / win 11 pro": "2026-12-16T18:01:10+00:00",
+    "soundcore space one auriculares inalambricos con cancelacion activa de ruido negros": "2026-12-16T18:11:09+00:00",
+    "huawei watch gt 7 46mm smartwatch, gps, ios, 21 dias autonomia, amarillo": "2026-12-16T18:11:09+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
