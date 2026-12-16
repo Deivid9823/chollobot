@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100416|129.99": "2026-12-02T11:21:12+00:00",
     "asin:B0CRWKX115|19.99": "2026-12-02T11:31:12+00:00",
     "asin:B0HJ1DMPWY|65.99": "2026-12-02T11:41:34+00:00",
     "asin:B0H32W1VGZ|175.00": "2026-12-02T11:51:25+00:00",
@@ -2126,7 +2125,8 @@
     "asin:B0H8DDTKTF|49.99": "2026-12-16T11:21:11+00:00",
     "id:cm:2119174|359.20": "2026-12-16T11:21:11+00:00",
     "asin:B0DSKVL42G|389.00": "2026-12-16T11:21:11+00:00",
-    "asin:B0H87Q3TQ8|555.14": "2026-12-16T11:21:11+00:00"
+    "asin:B0H87Q3TQ8|555.14": "2026-12-16T11:21:11+00:00",
+    "asin:B0FJFVDXSG|499.00": "2026-12-16T11:31:10+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2137,7 +2137,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "a mitad de precio lenovo gm2 pro tws inalambricos": "2026-12-02T12:01:11+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "set lego playstation (72306) nuevo por 129,99 € (o 87,99 € con caja deteriorada) con envio gratis a espana en tsoto.net": "2026-12-02T11:21:12+00:00",
     "bullet hell collection: volume 1 - nintendo switch": "2026-12-02T11:31:12+00:00",
     "pantalla curva hd": "2026-12-02T11:41:34+00:00",
     "barra de sonido tcl a65k 3.1.2 canales dolby atmos — 460 w, subwoofer inalambrico y bang & olufsen": "2026-12-02T11:51:25+00:00",
@@ -4148,7 +4147,8 @@
     "soplador electrico 3 en 1": "2026-12-16T11:21:11+00:00",
     "televisor haier smart tv s90 series h65s900ux qled, tamano de pantalla 65, google tv, resolucion 4k": "2026-12-16T11:21:11+00:00",
     "om system m.zuiko digital ed 60mm f2.8 macro - lente micro four thirds": "2026-12-16T11:21:11+00:00",
-    "samsung galaxy s26 fe, 128 gb, color grafito": "2026-12-16T11:21:11+00:00"
+    "samsung galaxy s26 fe, 128 gb, color grafito": "2026-12-16T11:21:11+00:00",
+    "google pixel watch 4": "2026-12-16T11:31:10+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
