@@ -104,11 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0C813CQ2Y": {
-    "min_price": 29.99,
-    "ts": "2026-12-02T19:01:11+00:00",
-    "title": "Soporte Auriculares y Soporte Mando PS5, Mano Zombi"
-  },
   "asin:B07W6JKH17": {
     "min_price": 7.95,
     "ts": "2026-12-02T19:11:26+00:00",
@@ -4793,5 +4788,15 @@
     "min_price": 6.5,
     "ts": "2026-12-16T18:41:11+00:00",
     "title": "[OCASIÓN] Camiseta de hombre JACK & JONES Jjelogo SS por 6,5€"
+  },
+  "asin:B0C3HCD34R": {
+    "min_price": 49.99,
+    "ts": "2026-12-16T19:01:16+00:00",
+    "title": "SOUNDCORE Q20i OFERTA"
+  },
+  "asin:B0GXVR452T": {
+    "min_price": 699.0,
+    "ts": "2026-12-16T19:01:16+00:00",
+    "title": "Flashforge Creator 5 Pro, impresora 3D con carcasa, 4 cabezales multicolor y multimaterial"
   }
 }
