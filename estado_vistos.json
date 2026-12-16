@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2101113|28.39": "2026-12-02T22:11:12+00:00",
-    "id:tg:chollos100x100/1047|21.99": "2026-12-02T22:21:11+00:00",
-    "asin:B096Z7QJLF|449.00": "2026-12-02T22:21:11+00:00",
-    "id:cm:2100932|27.90": "2026-12-02T22:31:11+00:00",
-    "id:cm:2101030|19.99": "2026-12-02T22:31:11+00:00",
     "id:cm:2098127|153.99": "2026-12-02T22:41:14+00:00",
     "id:cm:2101130|0.00": "2026-12-02T22:41:14+00:00",
     "id:cm:2101078|536.03": "2026-12-02T22:51:11+00:00",
@@ -2142,7 +2137,10 @@
     "id:cm:2119910|26.90": "2026-12-16T22:01:17+00:00",
     "id:cm:2120018|8.49": "2026-12-16T22:01:17+00:00",
     "asin:B0DZCJCKHV|156.99": "2026-12-16T22:01:17+00:00",
-    "asin:B07W5JKPK4|44.99": "2026-12-16T22:01:17+00:00"
+    "asin:B07W5JKPK4|44.99": "2026-12-16T22:01:17+00:00",
+    "asin:B0F3P3X5P2|49.90": "2026-12-16T22:31:18+00:00",
+    "ali:3256812968154953|73.01": "2026-12-16T22:31:18+00:00",
+    "id:cm:2119416|3.99": "2026-12-16T22:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2152,11 +2150,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "nordvpn basic - 1 ano - 10 dispositivos (pc/mac/mobile) vpn suscripcion espana": "2026-12-02T22:11:12+00:00",
-    "chollazo minecraft legends": "2026-12-02T22:21:11+00:00",
-    "bajada de precio monitor msi 346cqrf x24": "2026-12-02T22:21:11+00:00",
-    "ps5 - dead cells return to castlevania edition": "2026-12-02T22:31:11+00:00",
-    "epic mickey: rebrushed para nintendo switch carcasa aleman": "2026-12-02T22:31:11+00:00",
     "logitech g29 driving force – volante de carreras con force feedback y pedales para ps5, ps4 y pc": "2026-12-02T22:41:14+00:00",
     "juego gratis para pc: father's day (emika_games) al 100 % de descuento en itch.io (antes 6,99 $)": "2026-12-02T22:41:14+00:00",
     "nas synology diskstation ds425+ 4 bahias 2gb ddr4 2.5gbe intel celeron j4125 m.2 nvme torre": "2026-12-02T22:51:11+00:00",
@@ -4177,7 +4170,10 @@
     "godzilla: destroy all monsters melee remastered - switch 2": "2026-12-16T22:01:17+00:00",
     "runescape: dragonwilds (ps5) edicion fisica por 26,90€": "2026-12-16T22:01:17+00:00",
     "ea sports pga tour deluxe edition (pc digital, windows) | epic games store": "2026-12-16T22:01:17+00:00",
-    "switchbot lock ultra, cerradura inteligente wifi con teclado de pantalla tactil, huella dactilar": "2026-12-16T22:01:17+00:00"
+    "switchbot lock ultra, cerradura inteligente wifi con teclado de pantalla tactil, huella dactilar": "2026-12-16T22:01:17+00:00",
+    "sandisk micro sd express card para nintendo switch 2": "2026-12-16T22:31:18+00:00",
+    "chollazo cmf watch 3 pro gps dual": "2026-12-16T22:31:18+00:00",
+    "cargador gan 20w.": "2026-12-16T22:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
