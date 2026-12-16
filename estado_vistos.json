@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0H32W1VGZ|175.00": "2026-12-02T11:51:25+00:00",
-    "ali:1005006677984952|22.38": "2026-12-02T12:01:11+00:00",
     "id:cm:2098817|9.99": "2026-12-02T12:21:11+00:00",
     "id:tg:chollos100x100/1025|120.00": "2026-12-02T12:21:11+00:00",
     "asin:B0DKFG8KZP|9.17": "2026-12-02T12:21:11+00:00",
@@ -2127,7 +2125,11 @@
     "asin:B0FJFVDXSG|499.00": "2026-12-16T11:31:10+00:00",
     "asin:B0H9S978FM|29.67": "2026-12-16T11:41:15+00:00",
     "asin:B0GH8QBCTY|24.99": "2026-12-16T11:41:15+00:00",
-    "id:cm:2119270|229.90": "2026-12-16T11:51:09+00:00"
+    "id:cm:2119270|229.90": "2026-12-16T11:51:09+00:00",
+    "asin:B0FMGXH38Q|99.99": "2026-12-16T12:01:24+00:00",
+    "id:cm:2119106|40.50": "2026-12-16T12:01:24+00:00",
+    "id:cm:2119250|367.20": "2026-12-16T12:01:24+00:00",
+    "id:cm:2119278|159.00": "2026-12-16T12:01:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2136,9 +2138,7 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
-    "a mitad de precio lenovo gm2 pro tws inalambricos": "2026-12-02T12:01:11+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "barra de sonido tcl a65k 3.1.2 canales dolby atmos — 460 w, subwoofer inalambrico y bang & olufsen": "2026-12-02T11:51:25+00:00",
     "descuentos saga tales of en nintendo eshop. symphony (75%), grace f (65%), xillia(50%) y berseria(40%)edicion remastered": "2026-12-02T12:21:11+00:00",
     "chollazo terrex hiking": "2026-12-02T12:21:11+00:00",
     "2 unidades - iniu cargador usb c, 30w - pd gan cargador carga rapida y cable 60w": "2026-12-02T12:21:11+00:00",
@@ -4150,7 +4150,11 @@
     "google pixel watch 4": "2026-12-16T11:31:10+00:00",
     "mio: memories in orbit - playstation 5": "2026-12-16T11:41:15+00:00",
     "gxtrust rexxa raton semi vertical gaming con iluminacion rgb": "2026-12-16T11:41:15+00:00",
-    "camara vlog canon powershot v10 plata 4k": "2026-12-16T11:51:09+00:00"
+    "camara vlog canon powershot v10 plata 4k": "2026-12-16T11:51:09+00:00",
+    "chollito: altavoz bluetooth jbl grip": "2026-12-16T12:01:24+00:00",
+    "auriculares inalambricos apple beats solo buds beige (18h autonomia, bluetooth clase 1, apple/android)": "2026-12-16T12:01:24+00:00",
+    "qled, tamano de pantalla 65, google tv, resolucion 4k": "2026-12-16T12:01:24+00:00",
+    "¡2 noches! berlin ¡historia, cultura y mil planes! vuelos+hotel 4* con desayuno y cerca de los principales puntos de interes+free tour (feb)": "2026-12-16T12:01:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

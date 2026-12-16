@@ -109,16 +109,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0H32W1VGZ": {
-    "min_price": 175.0,
-    "ts": "2026-12-02T11:51:25+00:00",
-    "title": "Barra de sonido TCL A65K 3.1.2 canales Dolby Atmos — 460 W, subwoofer inalámbrico y Bang & Olufsen"
-  },
-  "ali:1005006677984952": {
-    "min_price": 22.38,
-    "ts": "2026-12-02T12:01:11+00:00",
-    "title": "A MITAD DE PRECIO LENOVO GM2 PRO TWS INALÁMBRICOS"
-  },
   "asin:B0DKFG8KZP": {
     "min_price": 9.17,
     "ts": "2026-12-02T12:21:11+00:00",
@@ -4788,5 +4778,10 @@
     "min_price": 24.99,
     "ts": "2026-12-16T11:41:15+00:00",
     "title": "GXTrust Rexxa Ratón Semi Vertical Gaming con Iluminación RGB"
+  },
+  "asin:B0FMGXH38Q": {
+    "min_price": 99.99,
+    "ts": "2026-12-16T12:01:24+00:00",
+    "title": "CHOLLITO: ALTAVOZ BLUETOOTH JBL GRIP"
   }
 }
