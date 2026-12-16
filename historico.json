@@ -109,11 +109,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0F8HQ5SBX": {
-    "min_price": 19.99,
-    "ts": "2026-12-02T10:41:14+00:00",
-    "title": "PS5 Teslagrad Power Pack | incluye Teslagrad Remastered & Teslagrad 2"
-  },
   "asin:B0CRWKX115": {
     "min_price": 19.99,
     "ts": "2026-12-02T11:31:12+00:00",
@@ -4753,5 +4748,10 @@
     "min_price": 9.91,
     "ts": "2026-12-16T10:41:13+00:00",
     "title": "SONOFF SNZB-02D Zigbee LCD Sensor Inteligente de Temperatura y Humedad,Termómetro"
+  },
+  "asin:B0D9GTLB4J": {
+    "min_price": 49.49,
+    "ts": "2026-12-16T10:51:12+00:00",
+    "title": "bomba eléctrica portátil woowind nw10 (20 psi · paddle surf, kayak, colchones y botes)"
   }
 }
