@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B07W6JKH17|7.95": "2026-12-02T19:11:26+00:00",
     "ali:3256812461848730|31.41": "2026-12-02T19:31:11+00:00",
     "asin:B0HB6PZSL2|10.99": "2026-12-02T19:31:11+00:00",
     "asin:B0CR433N4R|17.90": "2026-12-02T19:41:13+00:00",
@@ -2137,7 +2136,10 @@
     "id:cm:2119764|98.10": "2026-12-16T19:01:16+00:00",
     "id:cm:2119800|44.10": "2026-12-16T19:01:16+00:00",
     "asin:B0GXVR452T|699.00": "2026-12-16T19:01:16+00:00",
-    "asin:B0G4SM81G1|124.00": "2026-12-16T19:11:13+00:00"
+    "asin:B0G4SM81G1|124.00": "2026-12-16T19:11:13+00:00",
+    "id:cm:2119002|1.79": "2026-12-16T19:21:14+00:00",
+    "id:cm:2119845|34.99": "2026-12-16T19:21:14+00:00",
+    "id:cm:2119840|95.51": "2026-12-16T19:21:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2147,7 +2149,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "logitech usb unifying receptor": "2026-12-02T19:11:26+00:00",
     "chollazo xiaomi sound pocket 5w": "2026-12-02T19:51:15+00:00",
     "gatos contra pepinos | juego de cartas familiar | humor y tension en cada ronda | a partir de 8 anos | 3-6 jugadores": "2026-12-02T19:31:11+00:00",
     "tekken 8 ps5 (standard edition)": "2026-12-02T19:41:13+00:00",
@@ -4170,7 +4171,10 @@
     "monitor gaming - samsung odyssey g3 ls27hg302euxen, 27 \" full-hd, 200 hz, 1 ms, ips": "2026-12-16T19:01:16+00:00",
     "beats solo buds – auriculares inalambricos, 18 h de autonomia, bluetooth clase 1, ios y android, find my (3 colores)": "2026-12-16T19:01:16+00:00",
     "flashforge creator 5 pro, impresora 3d con carcasa, 4 cabezales multicolor y multimaterial": "2026-12-16T19:01:16+00:00",
-    "amazon kindle (ultima generacion): ahora mas fino, ligero y rapido, con pantalla de 6\" | 16 gb | con publicidad | colores: morado y grafito": "2026-12-16T19:11:13+00:00"
+    "amazon kindle (ultima generacion): ahora mas fino, ligero y rapido, con pantalla de 6\" | 16 gb | con publicidad | colores: morado y grafito": "2026-12-16T19:11:13+00:00",
+    "pilas de boton varta cr2032": "2026-12-16T19:21:14+00:00",
+    "ea sports fc 27 team of the year edition para ps4 y ps5 [precio con ps plus]": "2026-12-16T19:21:14+00:00",
+    "soundcore space one pro": "2026-12-16T19:21:14+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
