@@ -1,7 +1,5 @@
 {
   "keys": {
-    "ali:3256812461848730|31.41": "2026-12-02T19:31:11+00:00",
-    "asin:B0HB6PZSL2|10.99": "2026-12-02T19:31:11+00:00",
     "asin:B0CR433N4R|17.90": "2026-12-02T19:41:13+00:00",
     "ali:1005012648163482|31.41": "2026-12-02T19:51:15+00:00",
     "asin:B01LYS4IJR|221.06": "2026-12-02T19:51:15+00:00",
@@ -2144,7 +2142,10 @@
     "id:cm:2119754|44.91": "2026-12-16T19:28:01+00:00",
     "asin:B09DTF3YGC|19.99": "2026-12-16T19:28:01+00:00",
     "id:tg:chollos100x100/1526|89.95": "2026-12-16T19:28:01+00:00",
-    "id:tg:chollos100x100/1527|299.00": "2026-12-16T19:28:01+00:00"
+    "id:tg:chollos100x100/1527|299.00": "2026-12-16T19:28:01+00:00",
+    "id:cm:2119707|145.93": "2026-12-16T19:31:13+00:00",
+    "asin:B0BSXP8PVY|19.99": "2026-12-16T19:31:13+00:00",
+    "id:cm:2119745|15.00": "2026-12-16T19:31:13+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-15T09:31:09+00:00",
@@ -2155,7 +2156,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "chollazo xiaomi sound pocket 5w": "2026-12-02T19:51:15+00:00",
-    "gatos contra pepinos | juego de cartas familiar | humor y tension en cada ronda | a partir de 8 anos | 3-6 jugadores": "2026-12-02T19:31:11+00:00",
     "tekken 8 ps5 (standard edition)": "2026-12-02T19:41:13+00:00",
     "samyang sa1420 - objetivo para video vdslr ii para sony e (20 mm, t1.9 ed, as umc), negro": "2026-12-02T19:51:15+00:00",
     "tarjeta playstation network 80 eur (es) psn key spain": "2026-12-02T20:01:14+00:00",
@@ -4182,9 +4182,11 @@
     "soundcore space one pro": "2026-12-16T19:21:14+00:00",
     "nintendo switch 2 the legend of zelda: ocarina of time - foil cover - pal eu (caratula en otro idioma, textos y voces en espanol)": "2026-12-16T19:28:01+00:00",
     "xiaomi redmi buds 8 pro - triple driver 11mm+2x6.7mm, anc 55db/5khz, hi-res, ldac, dolby audio, bt 5.4, multipunto, 35h || todos los colores": "2026-12-16T19:28:01+00:00",
-    "mini olliebuho asistente del sueno de viaje": "2026-12-16T19:28:01+00:00",
+    "mini olliebuho asistente del sueno de viaje": "2026-12-16T19:31:13+00:00",
     "chollazo beats inalambricos": "2026-12-16T19:28:01+00:00",
-    "chollazo beats studio": "2026-12-16T19:28:01+00:00"
+    "chollazo beats studio": "2026-12-16T19:28:01+00:00",
+    "thinkpad a6, qualcomm 845 (2,80 ghz), android 8.1, 4 gb, 64 gb ufs, wi-fi, bt 5.0, 13 mp, 6.800 mah": "2026-12-16T19:31:13+00:00",
+    "bateria externa cellularline pocket 10.000 mah verde (carga rapida 20w, usb-c, cable integrado y pantalla lcd)": "2026-12-16T19:31:13+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

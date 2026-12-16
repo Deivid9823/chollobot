@@ -104,16 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "ali:3256812461848730": {
-    "min_price": 31.41,
-    "ts": "2026-12-02T19:31:11+00:00",
-    "title": "CHOLLAZO XIAOMI SOUND POCKET 5W"
-  },
-  "asin:B0HB6PZSL2": {
-    "min_price": 10.99,
-    "ts": "2026-12-02T19:31:11+00:00",
-    "title": "Gatos contra Pepinos | Juego de Cartas Familiar | Humor y Tensión en Cada Ronda | A Partir de 8 Años"
-  },
   "asin:B0CR433N4R": {
     "min_price": 17.9,
     "ts": "2026-12-02T19:41:13+00:00",
@@ -4802,6 +4792,11 @@
   "asin:B09DTF3YGC": {
     "min_price": 19.99,
     "ts": "2026-12-16T19:28:01+00:00",
+    "title": "Mini OllieBúho Asistente del sueño de viaje"
+  },
+  "asin:B0BSXP8PVY": {
+    "min_price": 19.99,
+    "ts": "2026-12-16T19:31:13+00:00",
     "title": "Mini OllieBúho Asistente del sueño de viaje"
   }
 }
