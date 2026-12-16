@@ -104,16 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0D2R6Y8NG": {
-    "min_price": 27.0,
-    "ts": "2026-12-02T21:11:13+00:00",
-    "title": "PUMA Pantalones de chándal Essentials"
-  },
-  "asin:B0F3KT4FNS": {
-    "min_price": 29.99,
-    "ts": "2026-12-02T21:31:14+00:00",
-    "title": "Daemon X Machina: Titanic Scion - PS5"
-  },
   "asin:B0CJ3F37F3": {
     "min_price": 99.0,
     "ts": "2026-12-02T21:41:11+00:00",
@@ -4778,5 +4768,10 @@
     "min_price": 32.95,
     "ts": "2026-12-16T21:01:13+00:00",
     "title": "Under Armour Ua Rival Knit Track Suit Traje de chándal Niños. Varios colores y tallas"
+  },
+  "asin:B0F95TFMSY": {
+    "min_price": 34.99,
+    "ts": "2026-12-16T21:31:29+00:00",
+    "title": "¡Súper oferta!"
   }
 }

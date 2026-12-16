@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0D2R6Y8NG|27.00": "2026-12-02T21:11:13+00:00",
-    "asin:B0F3KT4FNS|29.99": "2026-12-02T21:31:14+00:00",
-    "id:cm:2101028|38.97": "2026-12-02T21:31:14+00:00",
     "asin:B0CJ3F37F3|99.00": "2026-12-02T21:41:11+00:00",
     "asin:B0DZXV7L2F|29.99": "2026-12-02T21:51:08+00:00",
     "id:cm:2100636|28.00": "2026-12-02T21:51:08+00:00",
@@ -2142,19 +2139,19 @@
     "id:cm:2119898|4.00": "2026-12-16T21:01:13+00:00",
     "id:cm:2119935|198.99": "2026-12-16T21:01:13+00:00",
     "asin:B0D5RG82BM|32.95": "2026-12-16T21:01:13+00:00",
-    "id:tg:chollos100x100/1532|55.09": "2026-12-16T21:01:13+00:00"
+    "id:tg:chollos100x100/1532|55.09": "2026-12-16T21:01:13+00:00",
+    "id:cm:2119932|60.09": "2026-12-16T21:31:29+00:00",
+    "id:cm:2119913|99.00": "2026-12-16T21:31:29+00:00",
+    "asin:B0F95TFMSY|34.99": "2026-12-16T21:31:29+00:00"
   },
   "titles": {
-    "¡super oferta!": "2026-12-15T09:31:09+00:00",
+    "¡super oferta!": "2026-12-16T21:31:29+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "mortal kombat: legacy kollection - switch": "2026-12-04T09:41:09+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "puma pantalones de chandal essentials": "2026-12-02T21:11:13+00:00",
-    "daemon x machina: titanic scion - ps5": "2026-12-02T21:31:14+00:00",
-    "mando inalambrico 8bitdo ultimate 2 [envio desde europa]": "2026-12-02T21:31:14+00:00",
     "(−28 % bajo lo habitual)": "2026-12-02T21:41:11+00:00",
     "paper ghost stories: third eye open collector's edition (ps5)": "2026-12-02T21:51:08+00:00",
     "¡confort 4* a un paso de sevilla! hotel 4* en sanlucar la mayor con desayuno (dic)": "2026-12-02T21:51:08+00:00",
@@ -4180,7 +4177,8 @@
     "juego de mesa exit: la tumba del faraon": "2026-12-16T21:01:13+00:00",
     "amazon kindle colorsoft signature edition 32gb e-reader color wifi con carga inalambrica y luz": "2026-12-16T21:01:13+00:00",
     "under armour ua rival knit track suit traje de chandal ninos. varios colores y tallas": "2026-12-16T21:01:13+00:00",
-    "chollazo soundcore space": "2026-12-16T21:01:13+00:00"
+    "chollazo soundcore space": "2026-12-16T21:01:13+00:00",
+    "portatil lg gram book 16u55u-g.au85bn, copilot+ pc, ryzen ai 7-445, 32 gb, 512 gb ssd, 16\", w11 - negro carbon": "2026-12-16T21:31:29+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
