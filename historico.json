@@ -119,11 +119,6 @@
     "ts": "2026-12-03T22:21:12+00:00",
     "title": "Uten Secadora de Ropa Eléctrica Portátil 1.7m, 1500W"
   },
-  "asin:B09JSGSTNL": {
-    "min_price": 20.99,
-    "ts": "2026-12-03T22:01:15+00:00",
-    "title": "NEWSKILL Sobek 7.1 V2 Auriculares Gaming Sonido Virtual 7.1 RGB Negros"
-  },
   "asin:B0CZS82G6W": {
     "min_price": 74.9,
     "ts": "2026-12-03T22:11:11+00:00",
@@ -4858,5 +4853,10 @@
     "min_price": 21.36,
     "ts": "2026-12-17T21:31:21+00:00",
     "title": "Cámara Forestal El Home HC-06G6"
+  },
+  "asin:B0GL2FV9F9": {
+    "min_price": 39.99,
+    "ts": "2026-12-17T22:01:20+00:00",
+    "title": "CHOLLAZO FORMULA LEGENDS LEGACY EDITION PS5"
   }
 }
