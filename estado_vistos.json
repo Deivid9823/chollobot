@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2100228|19.99": "2026-12-03T01:21:13+00:00",
     "id:cm:2100908|0.99": "2026-12-03T05:01:10+00:00",
     "id:cm:2101153|24.00": "2026-12-03T05:01:10+00:00",
     "asin:B0G6ZHJ9X9|38.99": "2026-12-03T06:11:13+00:00",
@@ -2146,7 +2145,8 @@
     "asin:B0H7KH6117|79.99": "2026-12-17T00:31:13+00:00",
     "id:cm:2120134|197.00": "2026-12-17T00:31:13+00:00",
     "asin:B082W64GTZ|18.04": "2026-12-17T01:01:35+00:00",
-    "asin:B0D2JFV7XC|22.50": "2026-12-17T01:01:35+00:00"
+    "asin:B0D2JFV7XC|22.50": "2026-12-17T01:01:35+00:00",
+    "asin:B0CZ7W2R4L|22.50": "2026-12-17T01:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2156,7 +2156,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "the guild 3 aristocratic edition pc - pc software": "2026-12-03T01:21:13+00:00",
     "saga sherlock holmes desde 0.99€, bridge constructor, the medium, observer, maid of sker, fallout 76 (steam)": "2026-12-03T05:01:10+00:00",
     "benicarlo, hotel + desayuno + entradas al castillo de peniscola. centrico. desde 24€ pp. hasta marzo.": "2026-12-03T05:01:10+00:00",
     "saros- edicion estandar ps5": "2026-12-03T06:11:13+00:00",
@@ -4183,7 +4182,7 @@
     "vuelos directos desde 7€ para empezar viajando en 2027": "2026-12-17T00:01:24+00:00",
     "ea sports fc 27 physical": "2026-12-17T00:31:13+00:00",
     "semana santa en cerdena. ferry + alojamiento + embarque de tu coche gratis": "2026-12-17T00:31:13+00:00",
-    "pantalon de entrenamiento adidas squadra para hombre": "2026-12-17T01:01:35+00:00"
+    "pantalon de entrenamiento adidas squadra para hombre": "2026-12-17T01:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
