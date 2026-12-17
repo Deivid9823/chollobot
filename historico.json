@@ -109,16 +109,6 @@
     "ts": "2026-12-14T19:51:10+00:00",
     "title": "Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)"
   },
-  "asin:B0H6Y7CMDY": {
-    "min_price": 44.99,
-    "ts": "2026-12-03T11:41:10+00:00",
-    "title": "Blasphemous: Martyrs’ Edition - Nintendo Switch. Edición limitada"
-  },
-  "asin:B0DHL7R6XQ": {
-    "min_price": 19.99,
-    "ts": "2026-12-03T12:01:11+00:00",
-    "title": "Two Point Museum Explorer Edition PS5"
-  },
   "asin:B0DB899XLS": {
     "min_price": 19.99,
     "ts": "2026-12-05T18:31:11+00:00",
@@ -4843,5 +4833,20 @@
     "min_price": 74.37,
     "ts": "2026-12-17T11:31:17+00:00",
     "title": "Corsair Void v2 Auriculares Inalámbricos para Juegos – Blanco Bluetooth, Dolby Atmos, Batería 70 Hor"
+  },
+  "asin:B0DKLDMHYB": {
+    "min_price": 54.46,
+    "ts": "2026-12-17T12:01:21+00:00",
+    "title": "amazon echo dot max (última generación · color amatista)"
+  },
+  "asin:B0DYF3Y2FM": {
+    "min_price": 742.98,
+    "ts": "2026-12-17T12:01:21+00:00",
+    "title": "Microsoft Surface Laptop, 13\""
+  },
+  "asin:B0CHFVVR3P": {
+    "min_price": 11.99,
+    "ts": "2026-12-17T12:01:21+00:00",
+    "title": "Auricular Mono Bluetooth Ergonómico con Soporte Desmontable - Tiempo de Juego: 4 Horas"
   }
 }
