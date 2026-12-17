@@ -1,12 +1,5 @@
 {
   "keys": {
-    "asin:B0CJ9MYD68|28.99": "2026-12-03T18:01:31+00:00",
-    "asin:B0GSC5NMX9|8.40": "2026-12-03T18:01:31+00:00",
-    "asin:B0CBQZFPL2|79.51": "2026-12-03T18:01:31+00:00",
-    "asin:B0FQ3QSQJD|28.96": "2026-12-03T18:01:31+00:00",
-    "id:cm:2099809|129.63": "2026-12-03T18:01:31+00:00",
-    "id:cm:2102343|na": "2026-12-03T18:31:13+00:00",
-    "id:tg:chollos100x100/1081|232.00": "2026-12-03T18:31:13+00:00",
     "id:cm:2102341|na": "2026-12-03T18:51:14+00:00",
     "asin:B07K73HT6G|13.00": "2026-12-03T18:51:14+00:00",
     "asin:B098JSW4TH|12.91": "2026-12-03T19:01:12+00:00",
@@ -2180,7 +2173,10 @@
     "id:cm:2121069|28.90": "2026-12-17T17:55:43+00:00",
     "id:cm:2120438|476.10": "2026-12-17T17:55:43+00:00",
     "asin:B084GMZYS4|10.95": "2026-12-17T17:55:43+00:00",
-    "asin:B0CZ7JQ67W|22.50": "2026-12-17T17:55:43+00:00"
+    "asin:B0CZ7JQ67W|22.50": "2026-12-17T17:55:43+00:00",
+    "id:cm:2121109|15.70": "2026-12-17T18:31:17+00:00",
+    "id:cm:2121091|179.99": "2026-12-17T18:31:17+00:00",
+    "id:cm:2121145|9.99": "2026-12-17T18:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2191,13 +2187,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
-    "juego final fantasy vii rebirth nintendo switch 2 (mundo abierto, combate tactico, textos en espanol)": "2026-12-03T18:01:31+00:00",
-    "thermaltake toughpower gx3 se 1200w | fuente de alimentacion atx 3.1": "2026-12-03T18:01:31+00:00",
-    "it takes two pcwin | codigo de descarga inmediato ea app - origin | castellano": "2026-12-03T18:01:31+00:00",
-    "objetivo viltrox af 25mm f/1.7 nikon (fuji y sony por 135,15€)": "2026-12-03T18:01:31+00:00",
-    "gratis :: warhammer 40,000: space marine, bloodshed, abriss, the coma 2b, unrailed, construction simulator 3 | luna space marine 2": "2026-12-03T18:31:13+00:00",
-    "chollazo redmi note": "2026-12-03T18:31:13+00:00",
     "world of warships — paquete de principiante: ishizuchi": "2026-12-03T18:51:14+00:00",
     "alfombrilla gaming steelseries qck hard (320 x 270 x 3 mm, superficie dura) | envio gratis con amazon prime": "2026-12-03T18:51:14+00:00",
     "mickey mouse coleccionista - 38cm - denim": "2026-12-03T19:01:12+00:00",
@@ -4258,7 +4247,10 @@
     "palanca de cambios logitech driving force shifter para volantes g29/g920/g923 - envio gratis": "2026-12-17T17:55:43+00:00",
     "tv neo qled 55\" - samsung tq55qn73hauxxc, uhd 4k mini led, nq4 ai gen1, smart tv, full ai, negro": "2026-12-17T17:55:43+00:00",
     "u-power bateria agm 12v 7ah vrla para sai/ups, faston f1 4,8 mm": "2026-12-17T17:55:43+00:00",
-    "adidas men's pantalon entrenamiento squadra 25 (3 colores).": "2026-12-17T17:55:43+00:00"
+    "adidas men's pantalon entrenamiento squadra 25 (3 colores).": "2026-12-17T17:55:43+00:00",
+    "camiseta estampada pepe jeans m basic big empty logo antique white para hombre": "2026-12-17T18:31:17+00:00",
+    "auriculares gaming logitech g astro a50 x negros (939-002128, estacion base playsync hdmi 4k, lightspeed, bluetooth)": "2026-12-17T18:31:17+00:00",
+    "hell is us (steam)": "2026-12-17T18:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
