@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2102034|9.99": "2026-12-03T16:01:19+00:00",
-    "asin:B0H637BSQR|9.99": "2026-12-03T16:01:19+00:00",
-    "asin:B0FR41JTD6|12.00": "2026-12-03T16:01:19+00:00",
-    "id:cm:2101914|185.00": "2026-12-03T16:01:19+00:00",
-    "id:cm:2091228|na": "2026-12-03T16:21:16+00:00",
-    "id:cm:2102167|na": "2026-12-03T16:31:14+00:00",
     "asin:B0GTQB3PRQ|79.51": "2026-12-03T17:31:12+00:00",
     "asin:B08T6M8S7Y|8.40": "2026-12-03T17:41:10+00:00",
     "asin:B0CJ9MYD68|28.99": "2026-12-03T18:01:31+00:00",
@@ -2174,7 +2168,11 @@
     "id:cm:2120569|20.99": "2026-12-17T16:01:15+00:00",
     "id:cm:2120874|1.00": "2026-12-17T16:01:15+00:00",
     "id:cm:2120882|na": "2026-12-17T16:01:15+00:00",
-    "asin:B0FNMQCRCV|29.07": "2026-12-17T16:01:15+00:00"
+    "asin:B0FNMQCRCV|29.07": "2026-12-17T16:01:15+00:00",
+    "id:cm:2080540|161.31": "2026-12-17T16:31:17+00:00",
+    "id:cm:2120926|49.99": "2026-12-17T16:31:17+00:00",
+    "id:cm:2120838|29.00": "2026-12-17T16:31:17+00:00",
+    "id:cm:2120982|70.00": "2026-12-17T16:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2187,12 +2185,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
     "juego final fantasy vii rebirth nintendo switch 2 (mundo abierto, combate tactico, textos en espanol)": "2026-12-03T18:01:31+00:00",
-    "disco elysium, the wolf among us remastered, cronos: the new dawn, flashback, los pitufos, asterix & obelix, para nintendo switch": "2026-12-03T16:01:19+00:00",
-    "chollito alfombrilla raton trust yeddi ergonomica": "2026-12-03T16:01:19+00:00",
-    "amiibo sylux (metroid prime 4)": "2026-12-03T16:01:19+00:00",
-    "realme 16 5g smartphone, 8/256gb.": "2026-12-03T16:01:19+00:00",
-    "epic games regala strange antiquities [jueves 3]": "2026-12-03T16:21:16+00:00",
-    "epic games regala hidden around the world [android/ios]": "2026-12-03T16:31:14+00:00",
     "thermaltake toughpower gx3 se 1200w | fuente de alimentacion atx 3.1": "2026-12-03T18:01:31+00:00",
     "it takes two pcwin | codigo de descarga inmediato ea app - origin | castellano": "2026-12-03T18:01:31+00:00",
     "objetivo viltrox af 25mm f/1.7 nikon (fuji y sony por 135,15€)": "2026-12-03T18:01:31+00:00",
@@ -4244,7 +4236,11 @@
     "¡capcom! dragon's dogma 2 juego ps5 fisico, el rpg de mundo abierto del arisen y su peon": "2026-12-17T16:01:15+00:00",
     "movistar+ primer mes solo 1€ en lugar de 9.99€": "2026-12-17T16:01:15+00:00",
     "epic games regala the dark meadow (android / ios)": "2026-12-17T16:01:15+00:00",
-    "camara bebe coche asiento trasero hd 1080p, espejo retrovisor camara bebe pantalla 4.3": "2026-12-17T16:01:15+00:00"
+    "camara bebe coche asiento trasero hd 1080p, espejo retrovisor camara bebe pantalla 4.3": "2026-12-17T16:01:15+00:00",
+    "logitech g -pack: volante g29 driving force + auriculares g432 gaming 7.1 (desde espana)": "2026-12-17T16:31:17+00:00",
+    "estatua the legend of zelda breath of the wild hylian shield": "2026-12-17T16:31:17+00:00",
+    "¡sevilla no se puede explicar, se debe vivir! alojamiento+desayuno (posibilidad crucero por el guadalquivir)(desde 29€/pers dic-ene)": "2026-12-17T16:31:17+00:00",
+    "lisboa low cost con vuelos directos desde sevilla y hostel centrico - 2 noches desde 70€/pers (enero)": "2026-12-17T16:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
