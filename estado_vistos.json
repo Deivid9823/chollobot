@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0D265FV7F|20.79": "2026-12-03T19:41:10+00:00",
-    "asin:B0GTW78BS4|39.99": "2026-12-03T20:01:12+00:00",
-    "id:cm:2102208|1.49": "2026-12-03T20:01:12+00:00",
     "asin:B0CD1DWBVH|109.99": "2026-12-03T20:11:14+00:00",
     "id:cm:2101943|0.99": "2026-12-03T20:11:14+00:00",
     "id:cm:2102421|246.78": "2026-12-03T20:51:23+00:00",
@@ -2180,7 +2177,13 @@
     "id:cm:2121207|38.00": "2026-12-17T19:31:19+00:00",
     "id:cm:2121143|1.99": "2026-12-17T19:31:19+00:00",
     "id:cm:2121166|0.99": "2026-12-17T19:31:19+00:00",
-    "asin:B009R85JGG|14.40": "2026-12-17T19:31:19+00:00"
+    "asin:B009R85JGG|14.40": "2026-12-17T19:31:19+00:00",
+    "id:cm:2121260|54.50": "2026-12-17T20:01:15+00:00",
+    "id:tg:chollos100x100/1575|14.95": "2026-12-17T20:01:15+00:00",
+    "id:cm:2121102|0.00": "2026-12-17T20:01:15+00:00",
+    "id:cm:2121190|0.00": "2026-12-17T20:01:15+00:00",
+    "id:cm:2121116|17.49": "2026-12-17T20:01:15+00:00",
+    "id:cm:2121257|92.29": "2026-12-17T20:01:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2192,8 +2195,6 @@
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "nutribullet batidora portatil en color blanco, potente hoja extractora, taza de 475 ml, tapa para llevar, cable de carga usb-c": "2026-12-03T20:51:23+00:00",
-    "chollazo gxtrust dothix teclado inalambrico tkl 80%": "2026-12-03T20:01:12+00:00",
-    "crypt necrodancer, rift of the necrodancer, rift: la coleccion, super meat boy, dead risin franchise, dragon's dogma, across the obelisk": "2026-12-03T20:01:12+00:00",
     "secadora utek doble capa": "2026-12-03T20:11:14+00:00",
     "correa apple watch silicona 38-40 mm / 42-44mm": "2026-12-03T20:11:14+00:00",
     "xiaomi redmi note 17 pro 5g version europea 6gb ram 256gb rom, nfc, 50 mp ois, ip68, amoled 1,5k 6,83\", 120 hz, snapdragon 6s gen 4, 8340 ma": "2026-12-03T20:51:23+00:00",
@@ -4258,7 +4259,13 @@
     "¡estrena el 2027 junto al mar en vera, almeria en hotel 4*! media pension -50% ninos (desde 38€/pers feb, 47€ mar-abr, 44€ may)": "2026-12-17T19:31:19+00:00",
     "dead space 3 pc": "2026-12-17T19:31:19+00:00",
     "heavy rain, beyond: two souls, detroit: become human, fahrenheit / quantic dream collection": "2026-12-17T19:31:19+00:00",
-    "camiseta de manga larga pepe jeans eggo long n (100% algodon, tallas s y m) | negro": "2026-12-17T19:31:19+00:00"
+    "camiseta de manga larga pepe jeans eggo long n (100% algodon, tallas s y m) | negro": "2026-12-17T19:31:19+00:00",
+    "mochila dbramante1928 ginza duo azul para portatil de 16\", de nylon reciclado": "2026-12-17T20:01:15+00:00",
+    "oferton altavoz mini": "2026-12-17T20:01:15+00:00",
+    "steam - 3 pegatinas gratis por revisar tu lista de descubrimientos": "2026-12-17T20:01:15+00:00",
+    "train sim world 7: metrolink holiday train pack dlc": "2026-12-17T20:01:15+00:00",
+    "battlefield 6, saga battlefield (steam)": "2026-12-17T20:01:15+00:00",
+    "switch gestionado zyxel gs2220-10 de 10 puertos gigabit, sin ventilador y con gestion nebulaflex pro": "2026-12-17T20:01:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
