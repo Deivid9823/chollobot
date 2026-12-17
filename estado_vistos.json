@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CD1DWBVH|109.99": "2026-12-03T20:11:14+00:00",
-    "id:cm:2101943|0.99": "2026-12-03T20:11:14+00:00",
     "id:cm:2102421|246.78": "2026-12-03T20:51:23+00:00",
     "asin:B0CSZ6KYBR|20.79": "2026-12-03T20:51:23+00:00",
     "id:cm:2102023|29.99": "2026-12-03T21:01:11+00:00",
@@ -2183,7 +2181,13 @@
     "id:cm:2121102|0.00": "2026-12-17T20:01:15+00:00",
     "id:cm:2121190|0.00": "2026-12-17T20:01:15+00:00",
     "id:cm:2121116|17.49": "2026-12-17T20:01:15+00:00",
-    "id:cm:2121257|92.29": "2026-12-17T20:01:15+00:00"
+    "id:cm:2121257|92.29": "2026-12-17T20:01:15+00:00",
+    "id:tg:chollos100x100/1576|79.99": "2026-12-17T20:31:23+00:00",
+    "id:cm:2121296|na": "2026-12-17T20:31:23+00:00",
+    "id:cm:2121113|2.92": "2026-12-17T20:31:23+00:00",
+    "asin:B00JDVX4QE|25.32": "2026-12-17T20:31:23+00:00",
+    "id:cm:2121286|9.59": "2026-12-17T20:31:23+00:00",
+    "asin:B0FMQSD78Z|2.99": "2026-12-17T20:31:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2195,8 +2199,6 @@
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "nutribullet batidora portatil en color blanco, potente hoja extractora, taza de 475 ml, tapa para llevar, cable de carga usb-c": "2026-12-03T20:51:23+00:00",
-    "secadora utek doble capa": "2026-12-03T20:11:14+00:00",
-    "correa apple watch silicona 38-40 mm / 42-44mm": "2026-12-03T20:11:14+00:00",
     "xiaomi redmi note 17 pro 5g version europea 6gb ram 256gb rom, nfc, 50 mp ois, ip68, amoled 1,5k 6,83\", 120 hz, snapdragon 6s gen 4, 8340 ma": "2026-12-03T20:51:23+00:00",
     "calendario de adviento de star trek": "2026-12-03T21:01:11+00:00",
     "vaqueros jack&jones jjiglenn jjdylan sbd 159 sn": "2026-12-03T21:01:11+00:00",
@@ -4265,7 +4267,13 @@
     "steam - 3 pegatinas gratis por revisar tu lista de descubrimientos": "2026-12-17T20:01:15+00:00",
     "train sim world 7: metrolink holiday train pack dlc": "2026-12-17T20:01:15+00:00",
     "battlefield 6, saga battlefield (steam)": "2026-12-17T20:01:15+00:00",
-    "switch gestionado zyxel gs2220-10 de 10 puertos gigabit, sin ventilador y con gestion nebulaflex pro": "2026-12-17T20:01:15+00:00"
+    "switch gestionado zyxel gs2220-10 de 10 puertos gigabit, sin ventilador y con gestion nebulaflex pro": "2026-12-17T20:01:15+00:00",
+    "oferton arkham horror": "2026-12-17T20:31:23+00:00",
+    "rebajas de invierno steam: macro recopilacion con las 200 mejores ofertas (elden ring, baldur's gate 3, rdr2, cyberpunk...) hasta -90%": "2026-12-17T20:31:23+00:00",
+    "black mesa, red dead redemption, grand theft auto iv: the complete edition, dead island series, kena: bridge of spirits": "2026-12-17T20:31:23+00:00",
+    "communique, vinilo, dire straits": "2026-12-17T20:31:23+00:00",
+    "ni no kuni ii: revenant kingdom | steam minimo historico": "2026-12-17T20:31:23+00:00",
+    "medidor de ph digital yinmik para agua (0-14 ph, atc, pantalla lcd horizontal) | color blanco": "2026-12-17T20:31:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
