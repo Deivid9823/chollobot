@@ -114,11 +114,6 @@
     "ts": "2026-12-05T18:31:11+00:00",
     "title": "Trust Yuno Ratón Vertical Inalámbrico, Ratón Ergonómico Recargable"
   },
-  "asin:B0DXKR56ND": {
-    "min_price": 89.9,
-    "ts": "2026-12-03T15:21:11+00:00",
-    "title": "JBL Flip 7, Altavoz Bluetooth portátil inalámbrico Potente, 16h de batería, Resistente al Agua IP68."
-  },
   "asin:B0GM7HYHKQ": {
     "min_price": 24.71,
     "ts": "2026-12-15T11:01:13+00:00",
@@ -4863,5 +4858,10 @@
     "min_price": 14.99,
     "ts": "2026-12-17T15:01:25+00:00",
     "title": "Prince of Persia: The Lost Crown (PS5"
+  },
+  "asin:B011N78DMA": {
+    "min_price": 135.99,
+    "ts": "2026-12-17T15:31:17+00:00",
+    "title": "Logitech G G920 Driving Force Racing Wheel, Pedales y Volante Gaming PC"
   }
 }

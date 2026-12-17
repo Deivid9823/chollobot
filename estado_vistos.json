@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0DXKR56ND|89.90": "2026-12-03T15:21:11+00:00",
-    "id:cm:2102095|147.00": "2026-12-03T15:21:11+00:00",
-    "id:cm:2102008|3.94": "2026-12-03T15:31:12+00:00",
     "id:cm:2102113|95.00": "2026-12-03T15:41:11+00:00",
     "id:tg:chollos100x100/1078|69.99": "2026-12-03T15:51:26+00:00",
     "asin:B0GM7HYHKQ|28.99": "2026-12-03T15:51:26+00:00",
@@ -2174,7 +2171,12 @@
     "id:tg:chollos100x100/1560|69.99": "2026-12-17T15:01:25+00:00",
     "asin:B0C7CMS8CS|14.99": "2026-12-17T15:01:25+00:00",
     "id:cm:2120829|23.00": "2026-12-17T15:01:25+00:00",
-    "id:cm:2120832|4.29": "2026-12-17T15:01:25+00:00"
+    "id:cm:2120832|4.29": "2026-12-17T15:01:25+00:00",
+    "id:cm:2120834|5.00": "2026-12-17T15:31:17+00:00",
+    "id:cm:2120875|na": "2026-12-17T15:31:17+00:00",
+    "asin:B011N78DMA|135.99": "2026-12-17T15:31:17+00:00",
+    "id:cm:2120701|799.00": "2026-12-17T15:31:17+00:00",
+    "id:cm:2120625|16.99": "2026-12-17T15:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2186,9 +2188,6 @@
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
-    "jbl flip 7, altavoz bluetooth portatil inalambrico potente, 16h de bateria, resistente al agua ip68. muchos colores": "2026-12-03T15:21:11+00:00",
-    "lisboa: vuelos directos + hotel 4* con desayuno, habitacion deluxe, mirador 360o y free tour desde 147€/persona [hasta abril]": "2026-12-03T15:21:11+00:00",
-    "altavoz bluetooth oryx gts-1867": "2026-12-03T15:31:12+00:00",
     "escapada low cost a sofia: vuelos directos + 2 noches de alojamiento centrico desde 95€/persona [febrero]": "2026-12-03T15:41:11+00:00",
     "oferton auriculares gaming": "2026-12-03T15:51:26+00:00",
     "juego final fantasy vii rebirth nintendo switch 2 (mundo abierto, combate tactico, textos en espanol)": "2026-12-03T18:01:31+00:00",
@@ -4243,7 +4242,12 @@
     "oferton telescopio principiante": "2026-12-17T15:01:25+00:00",
     "prince of persia: the lost crown (ps5": "2026-12-17T15:01:25+00:00",
     "cyberpunk 2077: ultimate edition (es 27€ / sud: 23€)": "2026-12-17T15:01:25+00:00",
-    "hollow knight ( es 7€, sud 4€) / hollow knight: silksong": "2026-12-17T15:01:25+00:00"
+    "hollow knight ( es 7€, sud 4€) / hollow knight: silksong": "2026-12-17T15:01:25+00:00",
+    "mario + rabbids kingdom battle, sparks of hope, red dead redemption, streets of rage 4, return to monkey island, trine, gris": "2026-12-17T15:31:17+00:00",
+    "epic games regala my time at sandroc [jueves 17, 17:00]": "2026-12-17T15:31:17+00:00",
+    "logitech g g920 driving force racing wheel, pedales y volante gaming pc": "2026-12-17T15:31:17+00:00",
+    "tv qled 85\" - xiaomi tv max 85, qled 4k, smart tv con google, 120-240hz, dolby vision - atmos, gris oscuro": "2026-12-17T15:31:17+00:00",
+    "d-link dap-1620 repetidor wi-fi ac1200": "2026-12-17T15:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
