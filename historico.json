@@ -114,16 +114,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B0DWZ2JPTF": {
-    "min_price": 23.94,
-    "ts": "2026-12-03T22:41:12+00:00",
-    "title": "be quiet! Pure Rock 3 Black disipador CPU de 120 mm"
-  },
-  "asin:B0H37GSCV8": {
-    "min_price": 19.99,
-    "ts": "2026-12-03T22:41:12+00:00",
-    "title": "Belkin SoundForm Mini 2 Auriculares Inalámbricos Supraaurales Niños - Negro"
-  },
   "asin:B0DXKJR81C": {
     "min_price": 89.9,
     "ts": "2026-12-03T23:21:13+00:00",
@@ -4843,5 +4833,10 @@
     "min_price": 39.99,
     "ts": "2026-12-17T22:01:20+00:00",
     "title": "CHOLLAZO FORMULA LEGENDS LEGACY EDITION PS5"
+  },
+  "asin:B07DVNMNWM": {
+    "min_price": 7.79,
+    "ts": "2026-12-17T23:01:21+00:00",
+    "title": "Adaptador con protección contra sobretensiones Brennenstuhl 13.500 A"
   }
 }

@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/105276|1999.00": "2026-12-03T22:41:12+00:00",
-    "id:cm:2102107|7.75": "2026-12-03T22:41:12+00:00",
-    "asin:B0DWZ2JPTF|23.94": "2026-12-03T22:41:12+00:00",
-    "asin:B0H37GSCV8|19.99": "2026-12-03T22:41:12+00:00",
-    "id:tg:chollos100x100/1091|18.99": "2026-12-03T22:51:09+00:00",
     "asin:B0CGVPR2PT|17.95": "2026-12-03T23:21:13+00:00",
     "asin:B0DXKJR81C|89.90": "2026-12-03T23:21:13+00:00",
     "asin:B002ZCZ0F6|4.99": "2026-12-03T23:21:13+00:00",
@@ -2182,7 +2177,10 @@
     "id:cm:2121342|44.99": "2026-12-17T22:31:24+00:00",
     "id:cm:2120901|14.95": "2026-12-17T22:31:24+00:00",
     "id:cm:2121131|499.00": "2026-12-17T22:31:24+00:00",
-    "id:cm:2121436|99.99": "2026-12-17T22:31:24+00:00"
+    "id:cm:2121436|99.99": "2026-12-17T22:31:24+00:00",
+    "asin:B07DVNMNWM|7.79": "2026-12-17T23:01:21+00:00",
+    "id:cm:2121176|0.98": "2026-12-17T23:01:21+00:00",
+    "id:cm:2121295|179.99": "2026-12-17T23:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2193,11 +2191,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "chollazo top lg oled evo ai oled55c64la 55\" 4k 120hz": "2026-12-03T22:41:12+00:00",
-    "automobilista 2 (europe) (pc) - steam - digital key": "2026-12-03T22:41:12+00:00",
-    "be quiet! pure rock 3 black disipador cpu de 120 mm": "2026-12-03T22:41:12+00:00",
-    "belkin soundform mini 2 auriculares inalambricos supraaurales ninos - negro": "2026-12-03T22:41:12+00:00",
-    "preciazo caja llaves": "2026-12-03T22:51:09+00:00",
     "jbl flip 7 (varios colores)": "2026-12-04T05:21:19+00:00",
     "hot wheels pack de 5 coches a escala 1:64 (ref. 01806, +3 anos) | modelos aleatorios | envio y devolucion gratis con amazon prime": "2026-12-03T23:21:13+00:00",
     "duracell plus 12 pilas aa o 12 pilas aaa": "2026-12-03T23:31:12+00:00",
@@ -4264,7 +4257,10 @@
     "crimson desert ps5": "2026-12-17T22:31:24+00:00",
     "corsair qx140 rgb 140mm doble pack blanco - ventilador": "2026-12-17T22:31:24+00:00",
     "egipto en 8 dias. crucero, hotel 4, vuelos y excursiones": "2026-12-17T22:31:24+00:00",
-    "altavoz portatil soundcore motion x600 negro con audio espacial": "2026-12-17T22:31:24+00:00"
+    "altavoz portatil soundcore motion x600 negro con audio espacial": "2026-12-17T22:31:24+00:00",
+    "adaptador con proteccion contra sobretensiones brennenstuhl 13.500 a": "2026-12-17T23:01:21+00:00",
+    "saga tomb raider, tomb raider adventure, tomb raider definitive survivor trilogy, new beginnings": "2026-12-17T23:01:21+00:00",
+    "logitech g astro a50 x estacion base multidispositivo hdmi 4k lightspeed": "2026-12-17T23:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
