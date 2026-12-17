@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/105235|140.00": "2026-12-03T09:41:12+00:00",
-    "id:cm:2101658|19.95": "2026-12-03T09:41:12+00:00",
-    "asin:B0GTZRJMX9|999.00": "2026-12-03T09:41:12+00:00",
-    "id:cm:2101716|583.00": "2026-12-03T09:41:12+00:00",
-    "ali:3256812406726908|74.39": "2026-12-03T09:41:12+00:00",
     "id:cm:2101749|9.88": "2026-12-03T10:01:26+00:00",
     "id:cm:2101733|533.00": "2026-12-03T10:01:26+00:00",
     "ali:1005012593041660|74.39": "2026-12-03T10:01:26+00:00",
@@ -2161,7 +2156,10 @@
     "id:cm:2120439|63.00": "2026-12-17T09:31:14+00:00",
     "id:cm:2120476|2.99": "2026-12-17T09:31:14+00:00",
     "id:cm:2120455|39.39": "2026-12-17T09:31:14+00:00",
-    "id:tg:chollos100x100/1542|899.00": "2026-12-17T09:31:14+00:00"
+    "id:tg:chollos100x100/1542|899.00": "2026-12-17T09:31:14+00:00",
+    "id:tg:chollos100x100/1545|161.30": "2026-12-17T09:51:20+00:00",
+    "id:cm:2120481|na": "2026-12-17T09:51:20+00:00",
+    "asin:B0DDKVTX15|22.99": "2026-12-17T09:51:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2171,10 +2169,7 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "chollazo pepe jeans rocker bomber verde": "2026-12-03T09:41:12+00:00",
-    "streets of rage 4 anniversary edition switch (sp)": "2026-12-03T09:41:12+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "¡turquia! estambul y capadocia - 6 dias y 5 noches con vuelos directos + visitas + traslados y hoteles 4★ + 5 desayunos y 3 cenas": "2026-12-03T09:41:12+00:00",
     "chaqueta adidas amarilla chandal": "2026-12-03T10:01:26+00:00",
     "¡egipto! 8 dias y 7 noches vuelos + crucero por el nilo y + cairo con visitas incluidas y opcion de abu simbel ¡hasta marzo!": "2026-12-03T10:01:26+00:00",
     "final fantasy tactics: ivalice chronicles nintendo switch": "2026-12-03T10:21:13+00:00",
@@ -4210,7 +4205,10 @@
     "¡2 noches! oporto hotel 3* + desayunos + crucero + cata de vinos en visita a bodega. vila nova de gaia. hasta marzo": "2026-12-17T09:31:14+00:00",
     "crunchyroll (fan, megafan)": "2026-12-17T09:31:14+00:00",
     "xbox game pass ultimate 3 meses (eu & uk) xbox/pc en loaded": "2026-12-17T09:31:14+00:00",
-    "chollazo macbook neo": "2026-12-17T09:31:14+00:00"
+    "chollazo macbook neo": "2026-12-17T09:31:14+00:00",
+    "chollazo pack simracing": "2026-12-17T09:51:20+00:00",
+    "recopilacion carhartt wip en prive by zalando: camisetas, camisas, pantalones, vaqueros, sudaderas y gorras (hasta -70 %)": "2026-12-17T09:51:20+00:00",
+    "mini camara xilecam hd": "2026-12-17T09:51:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -109,11 +109,6 @@
     "ts": "2026-12-14T19:51:10+00:00",
     "title": "Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)"
   },
-  "ali:3256812406726908": {
-    "min_price": 74.39,
-    "ts": "2026-12-03T09:41:12+00:00",
-    "title": "¡Chollazo!"
-  },
   "ali:1005012593041660": {
     "min_price": 74.39,
     "ts": "2026-12-03T10:01:26+00:00",
@@ -4848,5 +4843,10 @@
     "min_price": 19.99,
     "ts": "2026-12-17T09:31:14+00:00",
     "title": "Grimoire Groves Deluxe Edition (Switch)"
+  },
+  "asin:B0DDKVTX15": {
+    "min_price": 22.99,
+    "ts": "2026-12-17T09:51:20+00:00",
+    "title": "MINI CÁMARA XILECAM HD"
   }
 }
