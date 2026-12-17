@@ -114,26 +114,6 @@
     "ts": "2026-12-05T18:31:11+00:00",
     "title": "Trust Yuno Ratón Vertical Inalámbrico, Ratón Ergonómico Recargable"
   },
-  "ali:1005013196602141": {
-    "min_price": 79.9,
-    "ts": "2026-12-03T13:21:26+00:00",
-    "title": "CHOLLAZO MARVEL'S WOLVERINE LOBEZNO PS5"
-  },
-  "asin:B0DHHJR7VS": {
-    "min_price": 19.99,
-    "ts": "2026-12-03T13:21:26+00:00",
-    "title": "Two Point Museum Explorer Edition PS5"
-  },
-  "asin:B084VC5C2Y": {
-    "min_price": 44.99,
-    "ts": "2026-12-03T13:21:26+00:00",
-    "title": "Blasphemous: Martyrs’ Edition - Nintendo Switch. Edición limitada"
-  },
-  "asin:B0CVN89FQD": {
-    "min_price": 19.99,
-    "ts": "2026-12-03T13:21:26+00:00",
-    "title": "Trust Yuno Ratón Vertical Inalámbrico, Ratón Ergonómico Recargable"
-  },
   "ali:3256813010287389": {
     "min_price": 79.9,
     "ts": "2026-12-03T13:41:13+00:00",
@@ -4868,5 +4848,15 @@
     "min_price": 9.67,
     "ts": "2026-12-17T13:01:18+00:00",
     "title": "Consola Interactiva Lexibook Stitch My Best-E"
+  },
+  "asin:B0HN5BBXQC": {
+    "min_price": 299.99,
+    "ts": "2026-12-17T13:31:16+00:00",
+    "title": "TABLET 10 PULGADAS CHOLLO"
+  },
+  "asin:B07JPWXW4Z": {
+    "min_price": 20.0,
+    "ts": "2026-12-17T13:31:16+00:00",
+    "title": "¡Súper oferta!"
   }
 }
