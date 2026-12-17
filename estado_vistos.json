@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2102421|246.78": "2026-12-03T20:51:23+00:00",
-    "asin:B0CSZ6KYBR|20.79": "2026-12-03T20:51:23+00:00",
-    "id:cm:2102023|29.99": "2026-12-03T21:01:11+00:00",
-    "asin:B0GHVB9GLH|29.99": "2026-12-03T21:01:11+00:00",
-    "asin:B0FPNV7H69|109.00": "2026-12-03T21:01:11+00:00",
     "id:cm:2102394|35.00": "2026-12-03T21:11:15+00:00",
     "id:cm:2102282|0.00": "2026-12-03T21:11:15+00:00",
     "id:tg:tuschollos/105273|13.33": "2026-12-03T21:41:10+00:00",
@@ -2187,7 +2182,12 @@
     "id:cm:2121113|2.92": "2026-12-17T20:31:23+00:00",
     "asin:B00JDVX4QE|25.32": "2026-12-17T20:31:23+00:00",
     "id:cm:2121286|9.59": "2026-12-17T20:31:23+00:00",
-    "asin:B0FMQSD78Z|2.99": "2026-12-17T20:31:23+00:00"
+    "asin:B0FMQSD78Z|2.99": "2026-12-17T20:31:23+00:00",
+    "id:cm:2121332|12.67": "2026-12-17T21:01:18+00:00",
+    "id:cm:2121125|7.19": "2026-12-17T21:01:18+00:00",
+    "asin:B0F2JL8MWM|39.16": "2026-12-17T21:01:18+00:00",
+    "id:cm:2121199|63.50": "2026-12-17T21:01:18+00:00",
+    "id:cm:2121213|1.99": "2026-12-17T21:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2198,10 +2198,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "nutribullet batidora portatil en color blanco, potente hoja extractora, taza de 475 ml, tapa para llevar, cable de carga usb-c": "2026-12-03T20:51:23+00:00",
-    "xiaomi redmi note 17 pro 5g version europea 6gb ram 256gb rom, nfc, 50 mp ois, ip68, amoled 1,5k 6,83\", 120 hz, snapdragon 6s gen 4, 8340 ma": "2026-12-03T20:51:23+00:00",
-    "calendario de adviento de star trek": "2026-12-03T21:01:11+00:00",
-    "vaqueros jack&jones jjiglenn jjdylan sbd 159 sn": "2026-12-03T21:01:11+00:00",
     "ninja gaiden 4 para ps5": "2026-12-03T21:11:15+00:00",
     "recopilatorio plugins de audio gratis por tiempo limitado (0 €): air vocal distortion, bloom palette object lite, sxp choir y mas": "2026-12-03T21:11:15+00:00",
     "chollazo pantalones jogger rayados verano ligeros": "2026-12-03T21:41:10+00:00",
@@ -4273,7 +4269,12 @@
     "black mesa, red dead redemption, grand theft auto iv: the complete edition, dead island series, kena: bridge of spirits": "2026-12-17T20:31:23+00:00",
     "communique, vinilo, dire straits": "2026-12-17T20:31:23+00:00",
     "ni no kuni ii: revenant kingdom | steam minimo historico": "2026-12-17T20:31:23+00:00",
-    "medidor de ph digital yinmik para agua (0-14 ph, atc, pantalla lcd horizontal) | color blanco": "2026-12-17T20:31:23+00:00"
+    "medidor de ph digital yinmik para agua (0-14 ph, atc, pantalla lcd horizontal) | color blanco": "2026-12-17T20:31:23+00:00",
+    "x universe - soundtrack collection (pc steam, lote flac y mp3) por 12,67€ (-90% sobre 129,87€)": "2026-12-17T21:01:18+00:00",
+    "saga final fantasy remake intergrade, rebirth, stranger of paradise final fantasy origin": "2026-12-17T21:01:18+00:00",
+    "bright starts, centro de actividades plegable pop 'n jump de disney baby buscando a nemo,desde 6 meses,con juguetes sensoriales": "2026-12-17T21:01:18+00:00",
+    "cooler master masterbox 600 blanco": "2026-12-17T21:01:18+00:00",
+    "yakuza kiwami, total war: warhammer iii, mass effect legendary edition": "2026-12-17T21:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
