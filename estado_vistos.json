@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2101141|699.00": "2026-12-03T12:41:11+00:00",
-    "id:cm:2101518|132.99": "2026-12-03T12:51:17+00:00",
     "ali:1005013196602141|79.90": "2026-12-03T13:21:26+00:00",
     "asin:B0DHHJR7VS|19.99": "2026-12-03T13:21:26+00:00",
     "id:cm:2101936|135.20": "2026-12-03T13:21:26+00:00",
@@ -2170,7 +2168,10 @@
     "id:cm:2120656|14.90": "2026-12-17T12:31:17+00:00",
     "asin:B0FF9X31B6|44.99": "2026-12-17T12:31:17+00:00",
     "id:tg:tuschollos/105899|25.95": "2026-12-17T12:31:17+00:00",
-    "asin:B0GR1C47GR|499.00": "2026-12-17T12:31:17+00:00"
+    "asin:B0GR1C47GR|499.00": "2026-12-17T12:31:17+00:00",
+    "id:cm:2100635|14.75": "2026-12-17T13:01:18+00:00",
+    "asin:B0DCNW5C8H|39.99": "2026-12-17T13:01:18+00:00",
+    "asin:B0FVY2KJJD|9.67": "2026-12-17T13:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2184,8 +2185,6 @@
     "blasphemous: martyrs’ edition - nintendo switch. edicion limitada": "2026-12-03T13:21:26+00:00",
     "two point museum explorer edition ps5": "2026-12-03T13:21:26+00:00",
     "trust yuno raton vertical inalambrico, raton ergonomico recargable": "2026-12-03T13:21:26+00:00",
-    "tv mini led 75\" - xiaomi tv s mini led 75 2025, uhd 4k, smart tv con google, 144 hz, gris cepillado": "2026-12-03T12:41:11+00:00",
-    "tablet xiaomi redmi pad 2 (9,7\" 2k 120 hz, snapdragon 6s 4g gen 2, 7600 mah) + funda gratis | envio gratis en aliexpress": "2026-12-03T12:51:17+00:00",
     "chollazo marvel's wolverine lobezno ps5": "2026-12-03T13:41:13+00:00",
     "samsung monitor 34\" viewfinity s5 s55gh ultra wqhd 120hz curvo - black": "2026-12-03T13:21:26+00:00",
     "silla gaming nacon my throne gris y azul (tapizado en tela, cojin lumbar, reposabrazos, base de 5 ruedas, escritorio)": "2026-12-03T13:21:26+00:00",
@@ -4235,7 +4234,10 @@
     "chomagun 2: dye hard nintendo switch 2": "2026-12-17T12:31:17+00:00",
     "anima gate of memories i&ii remaster - ps5 - collector's edition": "2026-12-17T12:31:17+00:00",
     "chollazo batidora portatil con vaso": "2026-12-17T12:31:17+00:00",
-    "apple macbook air de 13,6 pulgadas con chip m5 16gb 1tb": "2026-12-17T12:31:17+00:00"
+    "apple macbook air de 13,6 pulgadas con chip m5 16gb 1tb": "2026-12-17T12:31:17+00:00",
+    "mando gaming gamesir x5 lite para android y iphone, joysticks hall effect, usb-c y carga simultanea (envio gratis para nuevos usuarios)": "2026-12-17T13:01:18+00:00",
+    "final fantasy anniversary edition ps4": "2026-12-17T13:01:18+00:00",
+    "consola interactiva lexibook stitch my best-e": "2026-12-17T13:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
