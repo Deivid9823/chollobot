@@ -104,11 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0D49Q4CGM": {
-    "min_price": 19.9,
-    "ts": "2026-12-03T00:11:14+00:00",
-    "title": "CORSAIR RS120 ARGB 120 mm PWM Ventiladores – Paquete Triple, Negro"
-  },
   "asin:B0G6ZHJ9X9": {
     "min_price": 38.99,
     "ts": "2026-12-03T06:11:13+00:00",
@@ -4793,5 +4788,10 @@
     "min_price": 18.04,
     "ts": "2026-12-17T00:01:24+00:00",
     "title": "Filamento PLA rápido OVERTUTE"
+  },
+  "asin:B0H7KH6117": {
+    "min_price": 79.99,
+    "ts": "2026-12-17T00:31:13+00:00",
+    "title": "EA SPORTS FC 27 PHYSICAL"
   }
 }
