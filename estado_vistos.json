@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:tg:tuschollos/105232|0.00": "2026-12-03T08:41:11+00:00",
-    "id:cm:2101620|117.99": "2026-12-03T09:01:10+00:00",
     "id:tg:tuschollos/105235|140.00": "2026-12-03T09:41:12+00:00",
     "id:cm:2101658|19.95": "2026-12-03T09:41:12+00:00",
     "asin:B0GTZRJMX9|999.00": "2026-12-03T09:41:12+00:00",
@@ -2152,7 +2150,10 @@
     "asin:B0FX9RKDD5|11.99": "2026-12-17T08:31:26+00:00",
     "id:cm:2120249|12.90": "2026-12-17T08:31:26+00:00",
     "id:cm:2120366|73.49": "2026-12-17T08:31:26+00:00",
-    "asin:B0BXBC26X8|37.99": "2026-12-17T08:31:26+00:00"
+    "asin:B0BXBC26X8|37.99": "2026-12-17T08:31:26+00:00",
+    "asin:B0HCY9FTLP|39.99": "2026-12-17T09:01:26+00:00",
+    "id:cm:2120417|23.85": "2026-12-17T09:01:26+00:00",
+    "asin:B07ZFXK2B1|76.55": "2026-12-17T09:01:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2162,8 +2163,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "chollazo vaqueros hombre d-staq 3d slim": "2026-12-03T08:41:11+00:00",
-    "forgeon reactor 1200w cybenetics gold - fuente atx 3.1 pcie 5.1 full modular": "2026-12-03T09:01:10+00:00",
     "chollazo pepe jeans rocker bomber verde": "2026-12-03T09:41:12+00:00",
     "streets of rage 4 anniversary edition switch (sp)": "2026-12-03T09:41:12+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
@@ -4192,7 +4191,10 @@
     "heystop carcasa protectora para nintendo switch 2": "2026-12-17T08:31:26+00:00",
     "d-link dap-1620 ac1200 - extensor de cobertura dual band": "2026-12-17T08:31:26+00:00",
     "proyector smart2.0 - smart sketcher": "2026-12-17T08:31:26+00:00",
-    "raton gaming razer basilisk v3 x hyperspeed (inalambrico 2.4ghz/bluetooth, 18.000 ppp, 9 botones) | negro": "2026-12-17T08:31:26+00:00"
+    "raton gaming razer basilisk v3 x hyperspeed (inalambrico 2.4ghz/bluetooth, 18.000 ppp, 9 botones) | negro": "2026-12-17T08:31:26+00:00",
+    "turtle beach rematch mando de juego inalambrico para nintendo switch 2": "2026-12-17T09:01:26+00:00",
+    "juego ps5 nba 2k27": "2026-12-17T09:01:26+00:00",
+    "altavoz bluetooth ultimate ears boom 4 (sonido 360°, ipx7, 15h de bateria) | negro": "2026-12-17T09:01:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
