@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0GTQB3PRQ|79.51": "2026-12-03T17:31:12+00:00",
     "asin:B08T6M8S7Y|8.40": "2026-12-03T17:41:10+00:00",
     "asin:B0CJ9MYD68|28.99": "2026-12-03T18:01:31+00:00",
     "asin:B0GSC5NMX9|8.40": "2026-12-03T18:01:31+00:00",
@@ -2174,7 +2173,11 @@
     "id:cm:2120838|29.00": "2026-12-17T16:31:17+00:00",
     "id:cm:2120982|70.00": "2026-12-17T16:31:17+00:00",
     "asin:B08J41QTNN|9.92": "2026-12-17T17:01:23+00:00",
-    "asin:B0DFQH3MVJ|24.90": "2026-12-17T17:01:23+00:00"
+    "asin:B0DFQH3MVJ|24.90": "2026-12-17T17:01:23+00:00",
+    "id:cm:2121051|49.95": "2026-12-17T17:31:21+00:00",
+    "id:tg:chollos100x100/1562|119.99": "2026-12-17T17:31:21+00:00",
+    "id:cm:2121014|19.90": "2026-12-17T17:31:21+00:00",
+    "id:cm:2121010|99.99": "2026-12-17T17:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -4244,7 +4247,11 @@
     "¡sevilla no se puede explicar, se debe vivir! alojamiento+desayuno (posibilidad crucero por el guadalquivir)(desde 29€/pers dic-ene)": "2026-12-17T16:31:17+00:00",
     "lisboa low cost con vuelos directos desde sevilla y hostel centrico - 2 noches desde 70€/pers (enero)": "2026-12-17T16:31:17+00:00",
     "iniu cable usb c a usb c 100w, 2m+2m cable usb c pd carga rapida cargador": "2026-12-17T17:01:23+00:00",
-    "polti vaporella vertical styler gsm50b, plancha de vapor vertical portatil": "2026-12-17T17:01:23+00:00"
+    "polti vaporella vertical styler gsm50b, plancha de vapor vertical portatil": "2026-12-17T17:01:23+00:00",
+    "zapatillas pepe jeans savile racer m pearly grey para hombre": "2026-12-17T17:31:21+00:00",
+    "chollazo altavoz portatil": "2026-12-17T17:31:21+00:00",
+    "cargador honor 100w + cupones sin compromiso para comprar el honor magic 9 pro max": "2026-12-17T17:31:21+00:00",
+    "placa base asus prime h810m-a wifi h810 lga 1851 ddr5 micro atx wi-fi 6 m.2": "2026-12-17T17:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
