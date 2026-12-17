@@ -109,11 +109,6 @@
     "ts": "2026-12-14T19:51:10+00:00",
     "title": "Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)"
   },
-  "asin:B0FWKWXJ9F": {
-    "min_price": 16.4,
-    "ts": "2026-12-03T11:21:11+00:00",
-    "title": "[SÚPER PRECIO] Chaqueta bomber JACK & JONES Jjecharge por 16,4€"
-  },
   "asin:B0H6Y7CMDY": {
     "min_price": 44.99,
     "ts": "2026-12-03T11:41:10+00:00",
@@ -4843,5 +4838,10 @@
     "min_price": 47.99,
     "ts": "2026-12-17T11:01:14+00:00",
     "title": "Fantasy Flight Games | Arkham Horror 3ª Edición | Juego de Mesa Cooperativo"
+  },
+  "asin:B0DYV9NTG5": {
+    "min_price": 74.37,
+    "ts": "2026-12-17T11:31:17+00:00",
+    "title": "Corsair Void v2 Auriculares Inalámbricos para Juegos – Blanco Bluetooth, Dolby Atmos, Batería 70 Hor"
   }
 }

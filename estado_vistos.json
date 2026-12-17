@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0FWKWXJ9F|16.40": "2026-12-03T11:21:11+00:00",
-    "id:cm:2070578|12.38": "2026-12-03T11:31:09+00:00",
-    "id:cm:2101726|278.10": "2026-12-03T11:31:09+00:00",
-    "id:cm:2101761|16.71": "2026-12-03T11:31:09+00:00",
     "asin:B0H6Y7CMDY|44.99": "2026-12-03T11:41:10+00:00",
     "id:cm:2101866|329.00": "2026-12-03T11:41:10+00:00",
     "id:cm:2101868|1.49": "2026-12-03T11:51:13+00:00",
@@ -2163,7 +2159,14 @@
     "id:cm:2120195|6.40": "2026-12-17T11:01:14+00:00",
     "asin:B07MXS7DVL|47.99": "2026-12-17T11:01:14+00:00",
     "id:cm:2120580|109.00": "2026-12-17T11:01:14+00:00",
-    "id:cm:2120615|150.00": "2026-12-17T11:01:14+00:00"
+    "id:cm:2120615|150.00": "2026-12-17T11:01:14+00:00",
+    "id:cm:2120633|na": "2026-12-17T11:31:17+00:00",
+    "asin:B07XDD7GYT|na": "2026-12-17T11:31:17+00:00",
+    "id:cm:2120614|14.99": "2026-12-17T11:31:17+00:00",
+    "asin:B0DYV9NTG5|74.37": "2026-12-17T11:31:17+00:00",
+    "id:cm:2100645|12.77": "2026-12-17T11:31:17+00:00",
+    "id:cm:2120638|17.99": "2026-12-17T11:31:17+00:00",
+    "id:cm:2120626|442.80": "2026-12-17T11:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2174,10 +2177,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "[super precio] chaqueta bomber jack & jones jjecharge por 16,4€": "2026-12-03T11:21:11+00:00",
-    "xiaomi power bank 10000mah 22.5w lite (envio desde espana)": "2026-12-03T11:31:09+00:00",
-    "xiaomi tv a pro 50\" qled 4k 120hz. (con mi points 264€)": "2026-12-03T11:31:09+00:00",
-    "raton gaming inalambrico steelseries rival 3 wireless gen 2 aqua (18.000 dpi, 2,4ghz + bt, rgb, 6 botones, 60m clics)": "2026-12-03T11:31:09+00:00",
     "blasphemous: martyrs’ edition - nintendo switch. edicion limitada": "2026-12-03T13:21:26+00:00",
     "tv oled 65\" - lg oled65c65la, oled evo 4k": "2026-12-03T11:41:10+00:00",
     "[pc] reco rebajas (sin drm): beyond good & evil 1,49€, hitman absolution 1,99€, assassin's creed 2,49€, crysis 4,55€, soul reaver 1&2 7,25€": "2026-12-03T11:51:13+00:00",
@@ -4218,7 +4217,14 @@
     "death stranding: director's cut, it takes two, a way out, prince of persia, titanfall, mass effect": "2026-12-17T11:01:14+00:00",
     "fantasy flight games | arkham horror 3a edicion | juego de mesa cooperativo": "2026-12-17T11:01:14+00:00",
     "xiaomi tv f 32 2026": "2026-12-17T11:01:14+00:00",
-    "crucero reyes mediterraneo 6 dias 150€ (300€ pareja) en balcon": "2026-12-17T11:01:14+00:00"
+    "crucero reyes mediterraneo 6 dias 150€ (300€ pareja) en balcon": "2026-12-17T11:01:14+00:00",
+    "recopilacion fila y reebok en prive by zalando: sudaderas, pantalones, chaquetas y zapatillas (hasta -79 %)": "2026-12-17T11:31:17+00:00",
+    "3 meses gratis de apple tv (propietarios dispositivos)": "2026-12-17T11:31:17+00:00",
+    "tp-link tapo tc70 camara vigilancia wifi 360o interior 1080p ia": "2026-12-17T11:31:17+00:00",
+    "corsair void v2 auriculares inalambricos para juegos – blanco bluetooth, dolby atmos, bateria 70 horas, doble banda, carga rapida": "2026-12-17T11:31:17+00:00",
+    "panel solar portatil plegable smaraad 60w con cargador usb, 6 paneles y diseno camuflaje (envio gratis cuentas nuevas)": "2026-12-17T11:31:17+00:00",
+    "mando inalambrico pc/switch/ios/android gamesir nova lite. minimo historico en tienda espanola, sticks hall, incluye adaptador usb": "2026-12-17T11:31:17+00:00",
+    "motorola edge 70 plus 5g 8gb/256gb gris lila (gray lilac) dual sim": "2026-12-17T11:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
