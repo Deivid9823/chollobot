@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2102394|35.00": "2026-12-03T21:11:15+00:00",
-    "id:cm:2102282|0.00": "2026-12-03T21:11:15+00:00",
     "id:tg:tuschollos/105273|13.33": "2026-12-03T21:41:10+00:00",
     "id:cm:2102464|119.20": "2026-12-03T21:41:10+00:00",
     "id:cm:2102365|4.90": "2026-12-03T21:41:10+00:00",
@@ -2187,7 +2185,12 @@
     "id:cm:2121125|7.19": "2026-12-17T21:01:18+00:00",
     "asin:B0F2JL8MWM|39.16": "2026-12-17T21:01:18+00:00",
     "id:cm:2121199|63.50": "2026-12-17T21:01:18+00:00",
-    "id:cm:2121213|1.99": "2026-12-17T21:01:18+00:00"
+    "id:cm:2121213|1.99": "2026-12-17T21:01:18+00:00",
+    "id:cm:2121289|37.90": "2026-12-17T21:31:21+00:00",
+    "id:cm:2121326|389.40": "2026-12-17T21:31:21+00:00",
+    "asin:B0F66MW4BS|3.99": "2026-12-17T21:31:21+00:00",
+    "id:cm:2121020|59.00": "2026-12-17T21:31:21+00:00",
+    "asin:B0BTPFTVT8|21.36": "2026-12-17T21:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2198,8 +2201,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "ninja gaiden 4 para ps5": "2026-12-03T21:11:15+00:00",
-    "recopilatorio plugins de audio gratis por tiempo limitado (0 €): air vocal distortion, bloom palette object lite, sxp choir y mas": "2026-12-03T21:11:15+00:00",
     "chollazo pantalones jogger rayados verano ligeros": "2026-12-03T21:41:10+00:00",
     "samsung smart monitor 27\" m5 m50f fhd blanco plano - white": "2026-12-03T21:41:10+00:00",
     "juegos resident evil desde 4.9€/ trilogy, raccoon city, reload collection y mas / dino crisis / capcom": "2026-12-03T21:41:10+00:00",
@@ -4274,7 +4275,12 @@
     "saga final fantasy remake intergrade, rebirth, stranger of paradise final fantasy origin": "2026-12-17T21:01:18+00:00",
     "bright starts, centro de actividades plegable pop 'n jump de disney baby buscando a nemo,desde 6 meses,con juguetes sensoriales": "2026-12-17T21:01:18+00:00",
     "cooler master masterbox 600 blanco": "2026-12-17T21:01:18+00:00",
-    "yakuza kiwami, total war: warhammer iii, mass effect legendary edition": "2026-12-17T21:01:18+00:00"
+    "yakuza kiwami, total war: warhammer iii, mass effect legendary edition": "2026-12-17T21:01:18+00:00",
+    "nintendo switch 2 brigandine abyss. deluxe edition (game key card)": "2026-12-17T21:31:21+00:00",
+    "tv led 75\" - samsung tu75u7025fkxxc, uhd 4k, procesador crystal 4k, smart tv, negro": "2026-12-17T21:31:21+00:00",
+    "medidor de ph digital yinmik (rango 0-14, pantalla brillante lcd con cambio de color, atc y polvos de calibracion) | negro": "2026-12-17T21:31:21+00:00",
+    "auriculares logitech g g325 inalambricos bluetooth y rf para gaming con microfono negro": "2026-12-17T21:31:21+00:00",
+    "camara forestal el home hc-06g6": "2026-12-17T21:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
