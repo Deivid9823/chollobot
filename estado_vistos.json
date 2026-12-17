@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2102038|1.70": "2026-12-03T19:21:13+00:00",
     "asin:B0D265FV7F|20.79": "2026-12-03T19:41:10+00:00",
     "asin:B0GTW78BS4|39.99": "2026-12-03T20:01:12+00:00",
     "id:cm:2102208|1.49": "2026-12-03T20:01:12+00:00",
@@ -2177,7 +2176,11 @@
     "asin:B0H5L1J5BG|1599.99": "2026-12-17T19:01:16+00:00",
     "id:cm:2121104|0.00": "2026-12-17T19:01:16+00:00",
     "asin:B0CMJ3F2DC|7.40": "2026-12-17T19:01:16+00:00",
-    "asin:B003PPCZT6|49.90": "2026-12-17T19:01:16+00:00"
+    "asin:B003PPCZT6|49.90": "2026-12-17T19:01:16+00:00",
+    "id:cm:2121207|38.00": "2026-12-17T19:31:19+00:00",
+    "id:cm:2121143|1.99": "2026-12-17T19:31:19+00:00",
+    "id:cm:2121166|0.99": "2026-12-17T19:31:19+00:00",
+    "asin:B009R85JGG|14.40": "2026-12-17T19:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2188,7 +2191,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "tomb raider goty, shadow of the tomb raider definitive edition (steam)": "2026-12-03T19:21:13+00:00",
     "nutribullet batidora portatil en color blanco, potente hoja extractora, taza de 475 ml, tapa para llevar, cable de carga usb-c": "2026-12-03T20:51:23+00:00",
     "chollazo gxtrust dothix teclado inalambrico tkl 80%": "2026-12-03T20:01:12+00:00",
     "crypt necrodancer, rift of the necrodancer, rift: la coleccion, super meat boy, dead risin franchise, dragon's dogma, across the obelisk": "2026-12-03T20:01:12+00:00",
@@ -4252,7 +4254,11 @@
     "ryzen 7 gaming xpress": "2026-12-17T19:01:16+00:00",
     "train simulator: the holiday express dlc": "2026-12-17T19:01:16+00:00",
     "draper probador de bateria universal": "2026-12-17T19:01:16+00:00",
-    "mochila eastpak provider 33l (portatil 15\", 44x31x25 cm) | sunday grey": "2026-12-17T19:01:16+00:00"
+    "mochila eastpak provider 33l (portatil 15\", 44x31x25 cm) | sunday grey": "2026-12-17T19:01:16+00:00",
+    "¡estrena el 2027 junto al mar en vera, almeria en hotel 4*! media pension -50% ninos (desde 38€/pers feb, 47€ mar-abr, 44€ may)": "2026-12-17T19:31:19+00:00",
+    "dead space 3 pc": "2026-12-17T19:31:19+00:00",
+    "heavy rain, beyond: two souls, detroit: become human, fahrenheit / quantic dream collection": "2026-12-17T19:31:19+00:00",
+    "camiseta de manga larga pepe jeans eggo long n (100% algodon, tallas s y m) | negro": "2026-12-17T19:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
