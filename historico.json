@@ -114,16 +114,6 @@
     "ts": "2026-12-05T18:31:11+00:00",
     "title": "Trust Yuno Ratón Vertical Inalámbrico, Ratón Ergonómico Recargable"
   },
-  "asin:B0BWDYY9Y7": {
-    "min_price": 16.62,
-    "ts": "2026-12-03T14:31:12+00:00",
-    "title": "Gillette ProGlide Maquinilla de Afeitar (Con 4 Recambios, Tecnología FlexBall) | Negro | Envío y Dev"
-  },
-  "asin:B0CKS56PQW": {
-    "min_price": 28.96,
-    "ts": "2026-12-03T14:31:12+00:00",
-    "title": "Skechers Ultra Flex 3.0 Never Netter Slip-ins Sandalia Niñas (36 a 40 EU) | Envío y Devolución Grati"
-  },
   "asin:B0DXKR56ND": {
     "min_price": 89.9,
     "ts": "2026-12-03T15:21:11+00:00",
@@ -4853,5 +4843,15 @@
     "min_price": 20.0,
     "ts": "2026-12-17T13:31:16+00:00",
     "title": "¡Súper oferta!"
+  },
+  "asin:B0FPNPLH52": {
+    "min_price": 44.99,
+    "ts": "2026-12-17T14:31:15+00:00",
+    "title": "Videojuego 007 First Light para PS5 (Edición Estándar Física, Acción y Sigilo, IO Interactive, Texto"
+  },
+  "asin:B01GGKZ1VA": {
+    "min_price": 7.08,
+    "ts": "2026-12-17T14:31:15+00:00",
+    "title": "Amazon Basics Cable de carga rápida USB-C a USB-C 2.0, velocidad de 480 Mbps, certificado USB-IF, pa"
   }
 }

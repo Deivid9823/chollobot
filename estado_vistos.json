@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2101949|29.90": "2026-12-03T14:21:39+00:00",
-    "asin:B0BWDYY9Y7|16.62": "2026-12-03T14:31:12+00:00",
-    "asin:B0CKS56PQW|28.96": "2026-12-03T14:31:12+00:00",
     "id:cm:2101972|29.00": "2026-12-03T14:41:13+00:00",
     "id:cm:2101993|13.00": "2026-12-03T14:51:12+00:00",
     "asin:B0DXKR56ND|89.90": "2026-12-03T15:21:11+00:00",
@@ -2167,7 +2164,14 @@
     "id:tg:chollos100x100/1556|149.99": "2026-12-17T14:01:15+00:00",
     "id:cm:2120781|281.00": "2026-12-17T14:01:15+00:00",
     "id:cm:2120776|162.99": "2026-12-17T14:01:15+00:00",
-    "id:cm:2120202|5.99": "2026-12-17T14:01:15+00:00"
+    "id:cm:2120202|5.99": "2026-12-17T14:01:15+00:00",
+    "id:cm:2120831|8.99": "2026-12-17T14:31:15+00:00",
+    "asin:B0FPNPLH52|44.99": "2026-12-17T14:31:15+00:00",
+    "id:cm:2120844|33.70": "2026-12-17T14:31:15+00:00",
+    "id:cm:2120828|13.04": "2026-12-17T14:31:15+00:00",
+    "id:cm:2120765|125.10": "2026-12-17T14:31:15+00:00",
+    "id:cm:2120833|548.10": "2026-12-17T14:31:15+00:00",
+    "asin:B01GGKZ1VA|7.08": "2026-12-17T14:31:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2178,8 +2182,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "pack toy story edition y toy story retro roundup! para ps5": "2026-12-03T14:21:39+00:00",
-    "gillette proglide maquinilla de afeitar (con 4 recambios, tecnologia flexball) | negro | envio y devolucion gratis con amazon prime": "2026-12-03T14:31:12+00:00",
     "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
     "perlim ¡el parque de la navidad mas grande de portugall! hotel con desayuno+entradas al parque | a 30 min de oporto (desde 29€/pers en dic)": "2026-12-03T14:41:13+00:00",
     "alfombrilla gaming rigida steelseries qck hard pad negra (320×270×3 mm, baja friccion, nucleo polimero, antideslizante)": "2026-12-03T14:51:12+00:00",
@@ -4228,7 +4230,14 @@
     "oferton monitor lenovo": "2026-12-17T14:01:15+00:00",
     "seagate skyhawk ai st8000ve001 8tb 3,5 pulgadas 7200rpm": "2026-12-17T14:01:15+00:00",
     "memoria ram kingston kvr56s46bs8-16bk 16gb 1x16gb ddr5 5600mhz cl46 so-dimm on-die ecc": "2026-12-17T14:01:15+00:00",
-    "mass effect, titanfall, need for speed, battlefield, dead space, saga star wars triple bundle , dragon age": "2026-12-17T14:01:15+00:00"
+    "mass effect, titanfall, need for speed, battlefield, dead space, saga star wars triple bundle , dragon age": "2026-12-17T14:01:15+00:00",
+    "final fantasy vii remake intergrade, rebirth / ofertas en la saga": "2026-12-17T14:31:15+00:00",
+    "videojuego 007 first light para ps5 (edicion estandar fisica, accion y sigilo, io interactive, textos en espanol)": "2026-12-17T14:31:15+00:00",
+    "camisa pepe jeans solid oxford shirt blanca para hombre": "2026-12-17T14:31:15+00:00",
+    "camiseta estampada pepe jeans stamped signature tee blanca para hombre": "2026-12-17T14:31:15+00:00",
+    "xiaomi tv a pro de 32\" con panel qled + altavoz bluetooth xiaomi sound gratis. (con mi points 118€)": "2026-12-17T14:31:15+00:00",
+    "samsung tv 75\" mini led m73h 4k vision ai smart tv 2026": "2026-12-17T14:31:15+00:00",
+    "amazon basics cable de carga rapida usb-c a usb-c 2.0, velocidad de 480 mbps, certificado usb-if, para apple iphone 16/15, ipad y + 1.8 m": "2026-12-17T14:31:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
