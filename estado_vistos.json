@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2101115|39.95": "2026-12-03T07:21:11+00:00",
-    "id:cm:2100365|58.00": "2026-12-03T07:31:12+00:00",
     "asin:B07G78QQFX|14.99": "2026-12-03T08:01:12+00:00",
     "asin:B0FF9FR2KD|18.04": "2026-12-03T08:11:11+00:00",
     "id:cm:2101532|64.99": "2026-12-03T08:21:12+00:00",
@@ -2149,7 +2147,11 @@
     "id:cm:2120163|22.49": "2026-12-17T07:01:24+00:00",
     "asin:B0D73KCD5Q|9.99": "2026-12-17T07:01:24+00:00",
     "asin:B0DDMD7K7K|18.99": "2026-12-17T07:01:24+00:00",
-    "asin:B0FL7BYC5M|20.88": "2026-12-17T07:01:24+00:00"
+    "asin:B0FL7BYC5M|20.88": "2026-12-17T07:01:24+00:00",
+    "id:cm:2120063|49.90": "2026-12-17T07:31:18+00:00",
+    "asin:B0HK4B92PM|149.99": "2026-12-17T07:31:18+00:00",
+    "id:cm:2120264|159.00": "2026-12-17T07:31:18+00:00",
+    "asin:B0D1CQ53RT|20.00": "2026-12-17T07:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2159,8 +2161,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "jata cocina de gas portatil jata jecg2703 de 3 fuegos con parrilla con tapa protectora extraible - negro": "2026-12-03T07:21:11+00:00",
-    "estabilizador de gimbal para telefono inteligente dji osmo mobile 7, gimbal de 3 ejes": "2026-12-03T07:31:12+00:00",
     "ssd integral v2 480gb": "2026-12-03T08:01:12+00:00",
     "microscopio para ninos": "2026-12-03T08:11:11+00:00",
     "steelseries arctis nova 3p inalambricos (2,4 ghz + bluetooth) - negro": "2026-12-03T08:21:12+00:00",
@@ -4186,7 +4186,11 @@
     "poperfun pizarra magnetica infantil lcd, tableta escritura ninos de doodle color 16 pulgadas (varios colores)": "2026-12-17T07:01:24+00:00",
     "marvel's spiderman 2 ps5, videojuego original de playstation sony interactive": "2026-12-17T07:01:24+00:00",
     "mini consola \"my arcade pixel pocket tetris\"": "2026-12-17T07:01:24+00:00",
-    "overture filamento pla mate impresora 3d, lote de 2kg matte, negro +marron": "2026-12-17T07:01:24+00:00"
+    "overture filamento pla mate impresora 3d, lote de 2kg matte, negro +marron": "2026-12-17T07:01:24+00:00",
+    "micro sd samsung express 256gb": "2026-12-17T07:31:18+00:00",
+    "reloj militar bluetooth": "2026-12-17T07:31:18+00:00",
+    "kindle paperwhite signature edition 32 gb": "2026-12-17T07:31:18+00:00",
+    "jack & jones jjirick jjfox - pantalones cortos.tallas s, m y xl.": "2026-12-17T07:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
