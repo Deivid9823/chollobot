@@ -104,21 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0FF9FR2KD": {
-    "min_price": 18.04,
-    "ts": "2026-12-03T08:11:11+00:00",
-    "title": "Microscopio para Niños"
-  },
-  "asin:B0DTKD4KNR": {
-    "min_price": 19.99,
-    "ts": "2026-12-03T08:31:10+00:00",
-    "title": "Umurangi Generation (PS5) (PSVR2 Compatible)"
-  },
-  "asin:B0GZ4JMN1L": {
-    "min_price": 44.9,
-    "ts": "2026-12-03T08:31:10+00:00",
-    "title": "Star Wars Galactic Racer XSRX"
-  },
   "asin:B0GTZRJMX9": {
     "min_price": 941.32,
     "ts": "2026-12-14T19:51:10+00:00",
@@ -4838,5 +4823,15 @@
     "min_price": 20.0,
     "ts": "2026-12-17T07:31:18+00:00",
     "title": "JACK & JONES Jjirick Jjfox - Pantalones Cortos.Tallas S, M y XL."
+  },
+  "asin:B0FX9RKDD5": {
+    "min_price": 11.99,
+    "ts": "2026-12-17T08:31:26+00:00",
+    "title": "HEYSTOP Carcasa Protectora para Nintendo Switch 2"
+  },
+  "asin:B0BXBC26X8": {
+    "min_price": 37.99,
+    "ts": "2026-12-17T08:31:26+00:00",
+    "title": "Ratón Gaming Razer Basilisk V3 X HyperSpeed (Inalámbrico 2.4GHz/Bluetooth, 18.000 PPP, 9 Botones) | "
   }
 }

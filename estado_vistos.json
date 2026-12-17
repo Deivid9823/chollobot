@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0FF9FR2KD|18.04": "2026-12-03T08:11:11+00:00",
-    "id:cm:2101532|64.99": "2026-12-03T08:21:12+00:00",
-    "asin:B0DTKD4KNR|19.99": "2026-12-03T08:31:10+00:00",
-    "asin:B0GZ4JMN1L|44.90": "2026-12-03T08:31:10+00:00",
-    "id:cm:2101548|111.00": "2026-12-03T08:31:10+00:00",
     "id:tg:tuschollos/105232|0.00": "2026-12-03T08:41:11+00:00",
     "id:cm:2101620|117.99": "2026-12-03T09:01:10+00:00",
     "id:tg:tuschollos/105235|140.00": "2026-12-03T09:41:12+00:00",
@@ -2153,7 +2148,11 @@
     "asin:B0D1CQ53RT|20.00": "2026-12-17T07:31:18+00:00",
     "asin:B0GVP719SW|49.99": "2026-12-17T08:01:17+00:00",
     "id:cm:2120165|17.59": "2026-12-17T08:01:17+00:00",
-    "id:cm:2120304|1.00": "2026-12-17T08:01:17+00:00"
+    "id:cm:2120304|1.00": "2026-12-17T08:01:17+00:00",
+    "asin:B0FX9RKDD5|11.99": "2026-12-17T08:31:26+00:00",
+    "id:cm:2120249|12.90": "2026-12-17T08:31:26+00:00",
+    "id:cm:2120366|73.49": "2026-12-17T08:31:26+00:00",
+    "asin:B0BXBC26X8|37.99": "2026-12-17T08:31:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2163,11 +2162,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "microscopio para ninos": "2026-12-03T08:11:11+00:00",
-    "steelseries arctis nova 3p inalambricos (2,4 ghz + bluetooth) - negro": "2026-12-03T08:21:12+00:00",
-    "umurangi generation (ps5) (psvr2 compatible)": "2026-12-03T08:31:10+00:00",
-    "star wars galactic racer xsrx": "2026-12-03T08:31:10+00:00",
-    "20 kg de filamento 3d geeetech (2 packs de 10 kg · varios colores y materiales: petg/pla/mate/silk/tpu/abs) por 111,84 € en aliexpress": "2026-12-03T08:31:10+00:00",
     "chollazo vaqueros hombre d-staq 3d slim": "2026-12-03T08:41:11+00:00",
     "forgeon reactor 1200w cybenetics gold - fuente atx 3.1 pcie 5.1 full modular": "2026-12-03T09:01:10+00:00",
     "chollazo pepe jeans rocker bomber verde": "2026-12-03T09:41:12+00:00",
@@ -4194,7 +4188,11 @@
     "jack & jones jjirick jjfox - pantalones cortos.tallas s, m y xl.": "2026-12-17T07:31:18+00:00",
     "chollazo mortal shell ii para ps5": "2026-12-17T08:01:17+00:00",
     "sony, marvel's spider-man: miles morales para ps5": "2026-12-17T08:01:17+00:00",
-    "avila - real madrid en movistar plus 1€": "2026-12-17T08:01:17+00:00"
+    "avila - real madrid en movistar plus 1€": "2026-12-17T08:01:17+00:00",
+    "heystop carcasa protectora para nintendo switch 2": "2026-12-17T08:31:26+00:00",
+    "d-link dap-1620 ac1200 - extensor de cobertura dual band": "2026-12-17T08:31:26+00:00",
+    "proyector smart2.0 - smart sketcher": "2026-12-17T08:31:26+00:00",
+    "raton gaming razer basilisk v3 x hyperspeed (inalambrico 2.4ghz/bluetooth, 18.000 ppp, 9 botones) | negro": "2026-12-17T08:31:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
