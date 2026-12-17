@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2101972|29.00": "2026-12-03T14:41:13+00:00",
-    "id:cm:2101993|13.00": "2026-12-03T14:51:12+00:00",
     "asin:B0DXKR56ND|89.90": "2026-12-03T15:21:11+00:00",
     "id:cm:2102095|147.00": "2026-12-03T15:21:11+00:00",
     "id:cm:2102008|3.94": "2026-12-03T15:31:12+00:00",
@@ -2171,7 +2169,12 @@
     "id:cm:2120828|13.04": "2026-12-17T14:31:15+00:00",
     "id:cm:2120765|125.10": "2026-12-17T14:31:15+00:00",
     "id:cm:2120833|548.10": "2026-12-17T14:31:15+00:00",
-    "asin:B01GGKZ1VA|7.08": "2026-12-17T14:31:15+00:00"
+    "asin:B01GGKZ1VA|7.08": "2026-12-17T14:31:15+00:00",
+    "asin:B0F1X7M9GT|69.99": "2026-12-17T15:01:25+00:00",
+    "id:tg:chollos100x100/1560|69.99": "2026-12-17T15:01:25+00:00",
+    "asin:B0C7CMS8CS|14.99": "2026-12-17T15:01:25+00:00",
+    "id:cm:2120829|23.00": "2026-12-17T15:01:25+00:00",
+    "id:cm:2120832|4.29": "2026-12-17T15:01:25+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2183,8 +2186,6 @@
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
-    "perlim ¡el parque de la navidad mas grande de portugall! hotel con desayuno+entradas al parque | a 30 min de oporto (desde 29€/pers en dic)": "2026-12-03T14:41:13+00:00",
-    "alfombrilla gaming rigida steelseries qck hard pad negra (320×270×3 mm, baja friccion, nucleo polimero, antideslizante)": "2026-12-03T14:51:12+00:00",
     "jbl flip 7, altavoz bluetooth portatil inalambrico potente, 16h de bateria, resistente al agua ip68. muchos colores": "2026-12-03T15:21:11+00:00",
     "lisboa: vuelos directos + hotel 4* con desayuno, habitacion deluxe, mirador 360o y free tour desde 147€/persona [hasta abril]": "2026-12-03T15:21:11+00:00",
     "altavoz bluetooth oryx gts-1867": "2026-12-03T15:31:12+00:00",
@@ -4237,7 +4238,12 @@
     "camiseta estampada pepe jeans stamped signature tee blanca para hombre": "2026-12-17T14:31:15+00:00",
     "xiaomi tv a pro de 32\" con panel qled + altavoz bluetooth xiaomi sound gratis. (con mi points 118€)": "2026-12-17T14:31:15+00:00",
     "samsung tv 75\" mini led m73h 4k vision ai smart tv 2026": "2026-12-17T14:31:15+00:00",
-    "amazon basics cable de carga rapida usb-c a usb-c 2.0, velocidad de 480 mbps, certificado usb-if, para apple iphone 16/15, ipad y + 1.8 m": "2026-12-17T14:31:15+00:00"
+    "amazon basics cable de carga rapida usb-c a usb-c 2.0, velocidad de 480 mbps, certificado usb-if, para apple iphone 16/15, ipad y + 1.8 m": "2026-12-17T14:31:15+00:00",
+    "telescopio principiantes ganga": "2026-12-17T15:01:25+00:00",
+    "oferton telescopio principiante": "2026-12-17T15:01:25+00:00",
+    "prince of persia: the lost crown (ps5": "2026-12-17T15:01:25+00:00",
+    "cyberpunk 2077: ultimate edition (es 27€ / sud: 23€)": "2026-12-17T15:01:25+00:00",
+    "hollow knight ( es 7€, sud 4€) / hollow knight: silksong": "2026-12-17T15:01:25+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
