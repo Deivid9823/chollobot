@@ -109,11 +109,6 @@
     "ts": "2026-12-14T19:51:10+00:00",
     "title": "Smart TV QNED MiniLED 85\" LG 85QNED72B6A 2026 4K UHD (Sin reflejos 94%, α7 AI Gen9, webOS 26, HDR10)"
   },
-  "ali:3256813200737496": {
-    "min_price": 39.99,
-    "ts": "2026-12-03T10:31:16+00:00",
-    "title": "CHOLLAZO XIAOMI ROUTER AX1500 WI-FI 6"
-  },
   "asin:B0FWKWXJ9F": {
     "min_price": 16.4,
     "ts": "2026-12-03T11:21:11+00:00",
@@ -4843,5 +4838,10 @@
     "min_price": 399.0,
     "ts": "2026-12-17T10:31:15+00:00",
     "title": "HP Chromebook Plus x360 - Ordenador portátil Google 14\" FHD + Suscripción Google AI Pro con Gemini P"
+  },
+  "asin:B07MXS7DVL": {
+    "min_price": 47.99,
+    "ts": "2026-12-17T11:01:14+00:00",
+    "title": "Fantasy Flight Games | Arkham Horror 3ª Edición | Juego de Mesa Cooperativo"
   }
 }
