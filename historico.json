@@ -119,16 +119,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B07K73HT6G": {
-    "min_price": 13.0,
-    "ts": "2026-12-03T18:51:14+00:00",
-    "title": "Alfombrilla Gaming SteelSeries QcK Hard (320 x 270 x 3 mm, Superficie Dura) | Envío Gratis con Amazo"
-  },
-  "asin:B098JSW4TH": {
-    "min_price": 12.91,
-    "ts": "2026-12-03T19:01:12+00:00",
-    "title": "Mickey Mouse Coleccionista - 38cm - Denim"
-  },
   "asin:B0D265FV7F": {
     "min_price": 20.79,
     "ts": "2026-12-03T19:41:10+00:00",
@@ -4848,5 +4838,20 @@
     "min_price": 22.5,
     "ts": "2026-12-17T17:55:43+00:00",
     "title": "Adidas Men's Pantalón Entrenamiento Squadra 25 (3 colores)."
+  },
+  "asin:B0H5L1J5BG": {
+    "min_price": 1599.99,
+    "ts": "2026-12-17T19:01:16+00:00",
+    "title": "RYZEN 7 GAMING XPRESS"
+  },
+  "asin:B0CMJ3F2DC": {
+    "min_price": 7.4,
+    "ts": "2026-12-17T19:01:16+00:00",
+    "title": "Draper Probador de batería universal"
+  },
+  "asin:B003PPCZT6": {
+    "min_price": 49.9,
+    "ts": "2026-12-17T19:01:16+00:00",
+    "title": "Mochila Eastpak Provider 33L (Portátil 15\", 44x31x25 cm) | Sunday Grey"
   }
 }
