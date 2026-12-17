@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2079050|99.00": "2026-12-03T22:11:11+00:00",
-    "asin:B0CZS82G6W|74.90": "2026-12-03T22:11:11+00:00",
-    "id:cm:2102540|6.49": "2026-12-03T22:11:11+00:00",
-    "id:cm:2102563|75.00": "2026-12-03T22:21:12+00:00",
-    "asin:B0GW8X7BNL|21.84": "2026-12-03T22:21:12+00:00",
-    "asin:B0CD1DWBVH|69.99": "2026-12-03T22:21:12+00:00",
     "id:tg:tuschollos/105276|1999.00": "2026-12-03T22:41:12+00:00",
     "id:cm:2102107|7.75": "2026-12-03T22:41:12+00:00",
     "asin:B0DWZ2JPTF|23.94": "2026-12-03T22:41:12+00:00",
@@ -2184,7 +2178,11 @@
     "id:cm:2121020|59.00": "2026-12-17T21:31:21+00:00",
     "asin:B0BTPFTVT8|21.36": "2026-12-17T21:31:21+00:00",
     "asin:B0GL2FV9F9|39.99": "2026-12-17T22:01:20+00:00",
-    "id:cm:2121156|1.93": "2026-12-17T22:01:20+00:00"
+    "id:cm:2121156|1.93": "2026-12-17T22:01:20+00:00",
+    "id:cm:2121342|44.99": "2026-12-17T22:31:24+00:00",
+    "id:cm:2120901|14.95": "2026-12-17T22:31:24+00:00",
+    "id:cm:2121131|499.00": "2026-12-17T22:31:24+00:00",
+    "id:cm:2121436|99.99": "2026-12-17T22:31:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2195,12 +2193,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "apple airpods 4, bluetooth, estuche carga - blanco": "2026-12-03T22:11:11+00:00",
-    "enermax revolution d.f. 12 750w, 80+ gold, cybenetics platinum, atx 3.1, pcie 5.1, modular - fuente de alimentacion pc": "2026-12-03T22:11:11+00:00",
-    "livarno home soporte para pantalla o portatil con compartimento. (blanca)": "2026-12-03T22:11:11+00:00",
-    "tarjetas prepago playstation network espana (psn key spain) hasta un 25 % mas baratas en eneba (50 €, 100 € y 150 €)": "2026-12-03T22:21:12+00:00",
-    "smart tracker tags 4 pack, localizador de objetos bluetooth finder, compatible buscar apple (solo ios), 365 dias de uso, baterias reemplazo": "2026-12-03T22:21:12+00:00",
-    "uten secadora de ropa electrica portatil 1.7m, 1500w": "2026-12-03T22:21:12+00:00",
     "chollazo top lg oled evo ai oled55c64la 55\" 4k 120hz": "2026-12-03T22:41:12+00:00",
     "automobilista 2 (europe) (pc) - steam - digital key": "2026-12-03T22:41:12+00:00",
     "be quiet! pure rock 3 black disipador cpu de 120 mm": "2026-12-03T22:41:12+00:00",
@@ -4268,7 +4260,11 @@
     "auriculares logitech g g325 inalambricos bluetooth y rf para gaming con microfono negro": "2026-12-17T21:31:21+00:00",
     "camara forestal el home hc-06g6": "2026-12-17T21:31:21+00:00",
     "chollazo formula legends legacy edition ps5": "2026-12-17T22:01:20+00:00",
-    "counter-strike, half-life, orange box, portal, left 4 dead, valve complete pack": "2026-12-17T22:01:20+00:00"
+    "counter-strike, half-life, orange box, portal, left 4 dead, valve complete pack": "2026-12-17T22:01:20+00:00",
+    "crimson desert ps5": "2026-12-17T22:31:24+00:00",
+    "corsair qx140 rgb 140mm doble pack blanco - ventilador": "2026-12-17T22:31:24+00:00",
+    "egipto en 8 dias. crucero, hotel 4, vuelos y excursiones": "2026-12-17T22:31:24+00:00",
+    "altavoz portatil soundcore motion x600 negro con audio espacial": "2026-12-17T22:31:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
