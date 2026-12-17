@@ -1,12 +1,5 @@
 {
   "keys": {
-    "id:cm:2101998|45.00": "2026-12-03T13:31:27+00:00",
-    "ali:3256813010287389|79.90": "2026-12-03T13:41:13+00:00",
-    "id:cm:2102001|24.99": "2026-12-03T13:41:13+00:00",
-    "id:cm:2101956|12.99": "2026-12-03T13:41:13+00:00",
-    "id:cm:2101977|69.00": "2026-12-03T13:51:11+00:00",
-    "id:cm:2101675|na": "2026-12-03T14:01:12+00:00",
-    "id:cm:2101988|89.90": "2026-12-03T14:01:12+00:00",
     "id:cm:2101949|29.90": "2026-12-03T14:21:39+00:00",
     "asin:B0BWDYY9Y7|16.62": "2026-12-03T14:31:12+00:00",
     "asin:B0CKS56PQW|28.96": "2026-12-03T14:31:12+00:00",
@@ -2169,7 +2162,12 @@
     "asin:B0HN5BBXQC|299.99": "2026-12-17T13:31:16+00:00",
     "id:cm:2120788|15.70": "2026-12-17T13:31:16+00:00",
     "id:cm:2120769|15.70": "2026-12-17T13:31:16+00:00",
-    "asin:B07JPWXW4Z|20.00": "2026-12-17T13:31:16+00:00"
+    "asin:B07JPWXW4Z|20.00": "2026-12-17T13:31:16+00:00",
+    "id:cm:2120777|13.99": "2026-12-17T14:01:15+00:00",
+    "id:tg:chollos100x100/1556|149.99": "2026-12-17T14:01:15+00:00",
+    "id:cm:2120781|281.00": "2026-12-17T14:01:15+00:00",
+    "id:cm:2120776|162.99": "2026-12-17T14:01:15+00:00",
+    "id:cm:2120202|5.99": "2026-12-17T14:01:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2180,13 +2178,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "chollazo marvel's wolverine lobezno ps5": "2026-12-03T13:41:13+00:00",
-    "movistar fibra 600mb, 1 linea movil con 65 gb + 2a linea + tv todo el futbol, cine y series [ clientes digi ]": "2026-12-03T13:31:27+00:00",
-    "code vein 2 ps5": "2026-12-03T13:41:13+00:00",
-    "fr-tec advanced pro gaming controller mando compatible para nintendo switch/oled": "2026-12-03T13:41:13+00:00",
-    "¡granada y la magia de la alhambra! hotel 4*+desayuno+visita guiada a la alhambra, generalife y palacios nazaries (enero)": "2026-12-03T13:51:11+00:00",
-    "edge of memories - legacy costume pack": "2026-12-03T14:01:12+00:00",
-    "altavoz inalambrico - jbl flip 7, 35w potencia total, bluetooth, 16h autonomia, ip68, sonido pro, ai sound boost, auracast, negro": "2026-12-03T14:01:12+00:00",
     "pack toy story edition y toy story retro roundup! para ps5": "2026-12-03T14:21:39+00:00",
     "gillette proglide maquinilla de afeitar (con 4 recambios, tecnologia flexball) | negro | envio y devolucion gratis con amazon prime": "2026-12-03T14:31:12+00:00",
     "skechers ultra flex 3.0 never netter slip-ins sandalia ninas (36 a 40 eu) | envio y devolucion gratis con amazon prime": "2026-12-03T18:01:31+00:00",
@@ -4233,7 +4224,11 @@
     "consola interactiva lexibook stitch my best-e": "2026-12-17T13:01:18+00:00",
     "tablet 10 pulgadas chollo": "2026-12-17T13:31:16+00:00",
     "camiseta estampada pepe jeans chest flag tee navy": "2026-12-17T13:31:16+00:00",
-    "camiseta estampada pepe jeans new flag tee soft yellow": "2026-12-17T13:31:16+00:00"
+    "camiseta estampada pepe jeans new flag tee soft yellow": "2026-12-17T13:31:16+00:00",
+    "oferton monitor lenovo": "2026-12-17T14:01:15+00:00",
+    "seagate skyhawk ai st8000ve001 8tb 3,5 pulgadas 7200rpm": "2026-12-17T14:01:15+00:00",
+    "memoria ram kingston kvr56s46bs8-16bk 16gb 1x16gb ddr5 5600mhz cl46 so-dimm on-die ecc": "2026-12-17T14:01:15+00:00",
+    "mass effect, titanfall, need for speed, battlefield, dead space, saga star wars triple bundle , dragon age": "2026-12-17T14:01:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
