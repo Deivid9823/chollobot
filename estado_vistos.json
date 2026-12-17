@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0CGVPR2PT|17.95": "2026-12-03T23:21:13+00:00",
-    "asin:B0DXKJR81C|89.90": "2026-12-03T23:21:13+00:00",
-    "asin:B002ZCZ0F6|4.99": "2026-12-03T23:21:13+00:00",
-    "id:cm:2102495|7.49": "2026-12-03T23:31:12+00:00",
-    "id:cm:2102470|499.00": "2026-12-03T23:31:12+00:00",
     "id:cm:2102586|64.99": "2026-12-03T23:41:24+00:00",
     "asin:B0D9MKD2K8|12.49": "2026-12-04T05:11:17+00:00",
     "asin:B0DYK53MBZ|89.90": "2026-12-04T05:21:19+00:00",
@@ -2180,7 +2175,8 @@
     "id:cm:2121436|99.99": "2026-12-17T22:31:24+00:00",
     "asin:B07DVNMNWM|7.79": "2026-12-17T23:01:21+00:00",
     "id:cm:2121176|0.98": "2026-12-17T23:01:21+00:00",
-    "id:cm:2121295|179.99": "2026-12-17T23:01:21+00:00"
+    "id:cm:2121295|179.99": "2026-12-17T23:01:21+00:00",
+    "asin:B0FS7X413F|44.99": "2026-12-17T23:31:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2189,12 +2185,8 @@
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
-    "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "jbl flip 7 (varios colores)": "2026-12-04T05:21:19+00:00",
-    "hot wheels pack de 5 coches a escala 1:64 (ref. 01806, +3 anos) | modelos aleatorios | envio y devolucion gratis con amazon prime": "2026-12-03T23:21:13+00:00",
-    "duracell plus 12 pilas aa o 12 pilas aaa": "2026-12-03T23:31:12+00:00",
-    "portatil alurin flex advance amd ryzen 5 7430 15.6\" / 16 gb / 512gb / windows 11 home": "2026-12-03T23:31:12+00:00",
     "teclado yamaha psr-f52": "2026-12-03T23:41:24+00:00",
     "otterbox - funda symmetry clear para google pixel 9/9 pro": "2026-12-04T05:11:17+00:00",
     "auriculares de diadema sennheiser hd 450 bt negros bluetooth con cancelacion": "2026-12-04T06:41:15+00:00",
@@ -4260,7 +4252,8 @@
     "altavoz portatil soundcore motion x600 negro con audio espacial": "2026-12-17T22:31:24+00:00",
     "adaptador con proteccion contra sobretensiones brennenstuhl 13.500 a": "2026-12-17T23:01:21+00:00",
     "saga tomb raider, tomb raider adventure, tomb raider definitive survivor trilogy, new beginnings": "2026-12-17T23:01:21+00:00",
-    "logitech g astro a50 x estacion base multidispositivo hdmi 4k lightspeed": "2026-12-17T23:01:21+00:00"
+    "logitech g astro a50 x estacion base multidispositivo hdmi 4k lightspeed": "2026-12-17T23:01:21+00:00",
+    "voidwrought - edicion coleccionista (ps5)": "2026-12-17T23:31:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -94,11 +94,6 @@
     "ts": "2026-12-09T21:01:10+00:00",
     "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE"
   },
-  "asin:B0CGVPR2PT": {
-    "min_price": 17.95,
-    "ts": "2026-12-03T23:21:13+00:00",
-    "title": "Tormented Souls 2 (PS5)"
-  },
   "asin:B0GTZRJMX9": {
     "min_price": 941.32,
     "ts": "2026-12-14T19:51:10+00:00",
@@ -113,16 +108,6 @@
     "min_price": 24.71,
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
-  },
-  "asin:B0DXKJR81C": {
-    "min_price": 89.9,
-    "ts": "2026-12-03T23:21:13+00:00",
-    "title": "JBL Flip 7 (varios colores)"
-  },
-  "asin:B002ZCZ0F6": {
-    "min_price": 4.99,
-    "ts": "2026-12-03T23:21:13+00:00",
-    "title": "Hot Wheels Pack de 5 Coches a Escala 1:64 (Ref. 01806, +3 Años) | Modelos Aleatorios | Envío y Devol"
   },
   "asin:B0D9MKD2K8": {
     "min_price": 12.49,
@@ -4838,5 +4823,10 @@
     "min_price": 7.79,
     "ts": "2026-12-17T23:01:21+00:00",
     "title": "Adaptador con protección contra sobretensiones Brennenstuhl 13.500 A"
+  },
+  "asin:B0FS7X413F": {
+    "min_price": 44.99,
+    "ts": "2026-12-17T23:31:17+00:00",
+    "title": "Voidwrought - Edición Coleccionista (PS5)"
   }
 }
