@@ -119,11 +119,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B08T6M8S7Y": {
-    "min_price": 8.4,
-    "ts": "2026-12-03T17:41:10+00:00",
-    "title": "It Takes Two PCWin | Codigo de descarga inmediato EA App - Origin | Castellano"
-  },
   "asin:B0CJ9MYD68": {
     "min_price": 28.99,
     "ts": "2026-12-03T18:01:31+00:00",
@@ -4863,5 +4858,15 @@
     "min_price": 24.9,
     "ts": "2026-12-17T17:01:23+00:00",
     "title": "Polti Vaporella Vertical Styler GSM50B, Plancha de Vapor Vertical Portátil"
+  },
+  "asin:B084GMZYS4": {
+    "min_price": 10.95,
+    "ts": "2026-12-17T17:55:43+00:00",
+    "title": "U-Power Batería AGM 12V 7Ah VRLA para SAI/UPS, Faston F1 4,8 mm"
+  },
+  "asin:B0CZ7JQ67W": {
+    "min_price": 22.5,
+    "ts": "2026-12-17T17:55:43+00:00",
+    "title": "Adidas Men's Pantalón Entrenamiento Squadra 25 (3 colores)."
   }
 }

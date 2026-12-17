@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B08T6M8S7Y|8.40": "2026-12-03T17:41:10+00:00",
     "asin:B0CJ9MYD68|28.99": "2026-12-03T18:01:31+00:00",
     "asin:B0GSC5NMX9|8.40": "2026-12-03T18:01:31+00:00",
     "asin:B0CBQZFPL2|79.51": "2026-12-03T18:01:31+00:00",
@@ -2177,7 +2176,11 @@
     "id:cm:2121051|49.95": "2026-12-17T17:31:21+00:00",
     "id:tg:chollos100x100/1562|119.99": "2026-12-17T17:31:21+00:00",
     "id:cm:2121014|19.90": "2026-12-17T17:31:21+00:00",
-    "id:cm:2121010|99.99": "2026-12-17T17:31:21+00:00"
+    "id:cm:2121010|99.99": "2026-12-17T17:31:21+00:00",
+    "id:cm:2121069|28.90": "2026-12-17T17:55:43+00:00",
+    "id:cm:2120438|476.10": "2026-12-17T17:55:43+00:00",
+    "asin:B084GMZYS4|10.95": "2026-12-17T17:55:43+00:00",
+    "asin:B0CZ7JQ67W|22.50": "2026-12-17T17:55:43+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -4251,7 +4254,11 @@
     "zapatillas pepe jeans savile racer m pearly grey para hombre": "2026-12-17T17:31:21+00:00",
     "chollazo altavoz portatil": "2026-12-17T17:31:21+00:00",
     "cargador honor 100w + cupones sin compromiso para comprar el honor magic 9 pro max": "2026-12-17T17:31:21+00:00",
-    "placa base asus prime h810m-a wifi h810 lga 1851 ddr5 micro atx wi-fi 6 m.2": "2026-12-17T17:31:21+00:00"
+    "placa base asus prime h810m-a wifi h810 lga 1851 ddr5 micro atx wi-fi 6 m.2": "2026-12-17T17:31:21+00:00",
+    "palanca de cambios logitech driving force shifter para volantes g29/g920/g923 - envio gratis": "2026-12-17T17:55:43+00:00",
+    "tv neo qled 55\" - samsung tq55qn73hauxxc, uhd 4k mini led, nq4 ai gen1, smart tv, full ai, negro": "2026-12-17T17:55:43+00:00",
+    "u-power bateria agm 12v 7ah vrla para sai/ups, faston f1 4,8 mm": "2026-12-17T17:55:43+00:00",
+    "adidas men's pantalon entrenamiento squadra 25 (3 colores).": "2026-12-17T17:55:43+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
