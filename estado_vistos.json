@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2101749|9.88": "2026-12-03T10:01:26+00:00",
-    "id:cm:2101733|533.00": "2026-12-03T10:01:26+00:00",
-    "ali:1005012593041660|74.39": "2026-12-03T10:01:26+00:00",
-    "asin:B0FC32RHDJ|24.90": "2026-12-03T10:21:13+00:00",
-    "ali:1005013387052248|39.99": "2026-12-03T10:21:13+00:00",
     "ali:3256813200737496|39.99": "2026-12-03T10:31:16+00:00",
     "id:cm:2101718|679.32": "2026-12-03T10:41:13+00:00",
     "id:cm:2101697|46.95": "2026-12-03T10:51:14+00:00",
@@ -2163,7 +2158,12 @@
     "id:cm:2120518|9.99": "2026-12-17T10:01:14+00:00",
     "id:cm:2119446|1.90": "2026-12-17T10:01:14+00:00",
     "asin:B0CVBGJW8Q|49.99": "2026-12-17T10:01:14+00:00",
-    "id:cm:2120524|95.00": "2026-12-17T10:01:14+00:00"
+    "id:cm:2120524|95.00": "2026-12-17T10:01:14+00:00",
+    "id:tg:cholloterapia/230281|89.99": "2026-12-17T10:31:15+00:00",
+    "id:cm:2120548|0.00": "2026-12-17T10:31:15+00:00",
+    "id:cm:2120571|64.00": "2026-12-17T10:31:15+00:00",
+    "id:cm:2120572|175.99": "2026-12-17T10:31:15+00:00",
+    "asin:B0DNMM4JTX|399.00": "2026-12-17T10:31:15+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2174,9 +2174,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "chaqueta adidas amarilla chandal": "2026-12-03T10:01:26+00:00",
-    "¡egipto! 8 dias y 7 noches vuelos + crucero por el nilo y + cairo con visitas incluidas y opcion de abu simbel ¡hasta marzo!": "2026-12-03T10:01:26+00:00",
-    "final fantasy tactics: ivalice chronicles nintendo switch": "2026-12-03T10:21:13+00:00",
     "chollazo xiaomi router ax1500 wi-fi 6": "2026-12-03T10:31:16+00:00",
     "portatil hp omnibook x 14-fe1004ns copilot+ pc 14\" 2.2k (snapdragon x plus, 16gb lpddr5x, 512gb ssd, w11, 1,34kg)": "2026-12-03T10:41:13+00:00",
     "lies of p: edicion completa - switch 2": "2026-12-03T10:51:14+00:00",
@@ -4216,7 +4213,12 @@
     "we love katamari reroll+ royal reverie special edition ps4 y ps5 por 9,99 € en playstation store (antes 39,99 €)": "2026-12-17T10:01:14+00:00",
     "kingdom two crowns, bloodstained, crysis trilogy, azure striker, gunvolt chronicles, blaster master, mighty gunvolt, sigi, human: fall flat": "2026-12-17T10:01:14+00:00",
     "chollazo raton vertical inalambrico trust bayo+": "2026-12-17T10:01:14+00:00",
-    "cracovia ¡con banos termales! vuelos + 2 noches de hotel + excursion termas de chochołow y teleferico. marzo. desde barcelona mas barato": "2026-12-17T10:01:14+00:00"
+    "cracovia ¡con banos termales! vuelos + 2 noches de hotel + excursion termas de chochołow y teleferico. marzo. desde barcelona mas barato": "2026-12-17T10:01:14+00:00",
+    "altavoz rgb portatil": "2026-12-17T10:31:15+00:00",
+    "movistar plus gratis para todos sus clientes a partir de hoy durante estas navidades": "2026-12-17T10:31:15+00:00",
+    "menorca ¡3 noches! hotel cerca de la playa. opcion a ferry desde barcelona. mayo": "2026-12-17T10:31:15+00:00",
+    "logitech pack: volante g29 driving force + auriculares gaming pro x + cable y microfono con blue vo!ce": "2026-12-17T10:31:15+00:00",
+    "hp chromebook plus x360 - ordenador portatil google 14\" fhd + suscripcion google ai pro con gemini pro y 5tb de almacenamiento durante 1 ano": "2026-12-17T10:31:15+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
