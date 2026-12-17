@@ -104,11 +104,6 @@
     "ts": "2026-12-03T23:21:13+00:00",
     "title": "Tormented Souls 2 (PS5)"
   },
-  "asin:B0G6ZHJ9X9": {
-    "min_price": 38.99,
-    "ts": "2026-12-03T06:11:13+00:00",
-    "title": "Saros- Edición Estándar PS5"
-  },
   "asin:B0HFJS2GQM": {
     "min_price": 31.99,
     "ts": "2026-12-03T07:01:12+00:00",
@@ -4818,5 +4813,15 @@
     "min_price": 22.23,
     "ts": "2026-12-17T05:31:15+00:00",
     "title": "Legacy of Kain: Defiance Remastered ps5"
+  },
+  "asin:B0HHG294B1": {
+    "min_price": 22.23,
+    "ts": "2026-12-17T06:31:26+00:00",
+    "title": "Legacy of Kain: Defiance Remastered ps5"
+  },
+  "asin:B0FDL1BFPX": {
+    "min_price": 9.99,
+    "ts": "2026-12-17T06:31:26+00:00",
+    "title": "POPERFUN Pizarra Magnetica Infantil LCD, Tableta Escritura Niños De Doodle Color 16 Pulgadas (varios"
   }
 }

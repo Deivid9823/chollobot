@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0G6ZHJ9X9|38.99": "2026-12-03T06:11:13+00:00",
-    "id:cm:2101184|15.97": "2026-12-03T06:11:13+00:00",
-    "id:cm:2101233|355.11": "2026-12-03T06:11:13+00:00",
     "id:cm:2101136|29.99": "2026-12-03T06:41:11+00:00",
     "asin:B0HFJS2GQM|31.99": "2026-12-03T07:01:12+00:00",
     "id:cm:2101115|39.95": "2026-12-03T07:21:11+00:00",
@@ -2148,7 +2145,9 @@
     "id:cm:2120143|699.00": "2026-12-17T02:01:13+00:00",
     "asin:B0F6W94FL4|631.65": "2026-12-17T05:01:16+00:00",
     "asin:B0HG12YGNH|22.23": "2026-12-17T05:31:15+00:00",
-    "id:cm:2120038|15.00": "2026-12-17T06:01:16+00:00"
+    "id:cm:2120038|15.00": "2026-12-17T06:01:16+00:00",
+    "asin:B0HHG294B1|22.23": "2026-12-17T06:31:26+00:00",
+    "asin:B0FDL1BFPX|9.99": "2026-12-17T06:31:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-16T22:01:17+00:00",
@@ -2158,9 +2157,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "tormented souls 2 (ps5)": "2026-12-03T23:21:13+00:00",
-    "saros- edicion estandar ps5": "2026-12-03T06:11:13+00:00",
-    "teclado mecanico ajazz ak680 [precio para nuevos usuarios]": "2026-12-03T06:11:13+00:00",
-    "huawei nova 14 pro - 12/512gb, oled ltpo 6.78\", kirin 8020, camara 50mp ois + teleobjetivo 3x, dual selfie 50mp, 5100mah 100w - smartphone": "2026-12-03T06:11:13+00:00",
     "monster hunter wilds - nintendo switch 2": "2026-12-03T06:41:11+00:00",
     "translator stecei 164 idiomas": "2026-12-03T07:01:12+00:00",
     "jata cocina de gas portatil jata jecg2703 de 3 fuegos con parrilla con tapa protectora extraible - negro": "2026-12-03T07:21:11+00:00",
@@ -4185,8 +4181,9 @@
     "pantalon de entrenamiento adidas squadra para hombre": "2026-12-17T01:31:17+00:00",
     "portatil gaming asus rog strix g18 g8, in12gb": "2026-12-17T02:01:13+00:00",
     "pack dji mini 5 pro vuela mas con dji rc-n3, dron 4k, cmos de 1 pulgada, deteccion de obstaculos, activetrack 360° | reaco - como nuevo": "2026-12-17T05:01:16+00:00",
-    "legacy of kain: defiance remastered ps5": "2026-12-17T05:31:15+00:00",
-    "tarjetero magnetico cellular line pocket stand mag compatible con magsafe negro": "2026-12-17T06:01:16+00:00"
+    "legacy of kain: defiance remastered ps5": "2026-12-17T06:31:26+00:00",
+    "tarjetero magnetico cellular line pocket stand mag compatible con magsafe negro": "2026-12-17T06:01:16+00:00",
+    "poperfun pizarra magnetica infantil lcd, tableta escritura ninos de doodle color 16 pulgadas (varios colores)": "2026-12-17T06:31:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
