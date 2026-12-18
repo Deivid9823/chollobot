@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2102386|79.99": "2026-12-04T07:31:11+00:00",
-    "asin:B0F8RB1FHZ|14.00": "2026-12-04T07:31:11+00:00",
     "asin:B0HHMJQNG1|59.46": "2026-12-04T08:01:09+00:00",
     "id:cm:2102820|56.05": "2026-12-04T08:11:12+00:00",
     "id:cm:2102755|17.99": "2026-12-04T08:21:12+00:00",
@@ -2179,7 +2177,13 @@
     "asin:B0F58HXKG3|24.99": "2026-12-18T06:31:23+00:00",
     "id:cm:2121526|5.99": "2026-12-18T07:01:20+00:00",
     "asin:B0F5B56X84|36.95": "2026-12-18T07:01:20+00:00",
-    "id:cm:2121508|169.00": "2026-12-18T07:01:20+00:00"
+    "id:cm:2121508|169.00": "2026-12-18T07:01:20+00:00",
+    "id:cm:2107540|75.06": "2026-12-18T07:31:14+00:00",
+    "id:cm:2121544|36.90": "2026-12-18T07:31:14+00:00",
+    "id:cm:2121632|2.99": "2026-12-18T07:31:14+00:00",
+    "id:cm:2121522|0.00": "2026-12-18T07:31:14+00:00",
+    "id:cm:2121568|1.59": "2026-12-18T07:31:14+00:00",
+    "asin:B0D9YWCXL8|14.92": "2026-12-18T07:31:14+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2189,8 +2193,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "corsair rm1000x atx 2.4 fuente de alimentacion 1000w modular, 80plus gold reacondicionado (no hay envio gratis)": "2026-12-04T07:31:11+00:00",
-    "under armour ua m challenger train short - pantalones cortos hombre. s a xxl": "2026-12-04T07:31:11+00:00",
     "chandal fc barcelona | oferta tb en negro y dorado": "2026-12-04T08:01:09+00:00",
     "tarjeta psn - 80 eur": "2026-12-04T08:11:12+00:00",
     "tekken 8 ps5": "2026-12-04T08:21:12+00:00",
@@ -4258,7 +4260,13 @@
     "adidas men's pantalon de punto workout essentials all-set 3 bandas tallas s, m, xl": "2026-12-18T06:31:23+00:00",
     "megarecopilatorio de rebajas de navidad en la eshop de nintendo: 200 juegos para switch y switch 2 (hogwarts legacy,bioshock, overcooked...)": "2026-12-18T07:01:20+00:00",
     "auriculares inalambricos cmf by nothing buds pro 2 (anc 50 db, hifi, 6 micros hd)": "2026-12-18T07:01:20+00:00",
-    "mini proyector - xiaomi smart projector l1 pro, 1920 x 1080, 400 lumens, full-hd, negro": "2026-12-18T07:01:20+00:00"
+    "mini proyector - xiaomi smart projector l1 pro, 1920 x 1080, 400 lumens, full-hd, negro": "2026-12-18T07:01:20+00:00",
+    "tarjeta playstation network 100 eur (es) psn key spain": "2026-12-18T07:31:14+00:00",
+    "stellar blade para ps5": "2026-12-18T07:31:14+00:00",
+    "steam - juegos en minimo historico con metacritic +80": "2026-12-18T07:31:14+00:00",
+    "si tienes un chromebook: google ai pro gratis hasta 12 meses, 3 meses de youtube premium, 12 meses de geforce now y 100 gb de google one": "2026-12-18T07:31:14+00:00",
+    "alan wake collector's edition": "2026-12-18T07:31:14+00:00",
+    "hp mochila para ordenador portatil de 15,6 pulgadas, resistente al agua": "2026-12-18T07:31:14+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -109,11 +109,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B0F8RB1FHZ": {
-    "min_price": 14.0,
-    "ts": "2026-12-04T07:31:11+00:00",
-    "title": "Under Armour UA M Challenger Train Short - Pantalones Cortos Hombre. S a XXL"
-  },
   "asin:B0HHMJQNG1": {
     "min_price": 59.46,
     "ts": "2026-12-04T08:01:09+00:00",
@@ -4838,5 +4833,10 @@
     "min_price": 36.95,
     "ts": "2026-12-18T07:01:20+00:00",
     "title": "Auriculares inalámbricos CMF by Nothing Buds Pro 2 (ANC 50 dB, HiFi, 6 micros HD)"
+  },
+  "asin:B0D9YWCXL8": {
+    "min_price": 14.92,
+    "ts": "2026-12-18T07:31:14+00:00",
+    "title": "HP Mochila para Ordenador Portátil de 15,6 pulgadas, Resistente al Agua"
   }
 }
