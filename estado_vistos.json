@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0HJB61WH1|255.00": "2026-12-04T10:11:16+00:00",
-    "asin:B0DJ2H88PZ|24.99": "2026-12-04T10:11:16+00:00",
-    "asin:B0F79WTPQH|104.68": "2026-12-04T10:21:11+00:00",
-    "ali:1005013164141573|51.46": "2026-12-04T10:21:11+00:00",
     "id:cm:2102742|1.56": "2026-12-04T10:41:12+00:00",
     "id:cm:2102951|24.95": "2026-12-04T10:51:11+00:00",
     "id:cm:2103000|441.00": "2026-12-04T11:01:13+00:00",
@@ -2191,7 +2187,9 @@
     "id:tg:chollos100x100/1590|507.00": "2026-12-18T09:31:39+00:00",
     "id:cm:2121553|7.99": "2026-12-18T10:01:19+00:00",
     "id:cm:2121807|21.32": "2026-12-18T10:01:19+00:00",
-    "id:cm:2121793|575.28": "2026-12-18T10:01:19+00:00"
+    "id:cm:2121793|575.28": "2026-12-18T10:01:19+00:00",
+    "asin:B0FKN1RM1N|249.00": "2026-12-18T10:31:22+00:00",
+    "id:cm:2121639|399.77": "2026-12-18T10:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2200,9 +2198,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "apple watch se 3 gps 44 mm, caja de aluminio en color medianoche": "2026-12-04T10:11:16+00:00",
-    "adidas essential three stripes fleece - hombre tallas m y l. ofertas en otros colores oliva/azul dif tallas": "2026-12-04T10:11:16+00:00",
-    "maquina arcade con 9800 titulos. consola arcade que incluye 6 botones por jugador": "2026-12-04T10:21:11+00:00",
     "yakuza 6: the song of life (stema)": "2026-12-04T10:41:12+00:00",
     "nioh 3 launch edition ps5": "2026-12-04T10:51:11+00:00",
     "lanzarote: 5 noches con vuelos + hotel todo incluido 441€/persona | abril": "2026-12-04T11:01:13+00:00",
@@ -4281,7 +4276,9 @@
     "chollazo televisor tcl": "2026-12-18T09:31:39+00:00",
     "it takes two, mass effect legendary, red dead redemption, battlefield 6, a way out, assassin's creed valhalla, lego star wars, broforce": "2026-12-18T10:01:19+00:00",
     "filtro de privacidad startech 2269 para monitor 22\" 16:9 antirreflejos y luz azul": "2026-12-18T10:01:19+00:00",
-    "receptor estereo en red yamaha r-n600a musiccast plata, 80w/canal, dac ess sabre, phono, optica, wifi, airplay 2, spotify connect, bluetooth": "2026-12-18T10:01:19+00:00"
+    "receptor estereo en red yamaha r-n600a musiccast plata, 80w/canal, dac ess sabre, phono, optica, wifi, airplay 2, spotify connect, bluetooth": "2026-12-18T10:01:19+00:00",
+    "chollazo: auriculares gaming sony inzone h9 ii": "2026-12-18T10:31:22+00:00",
+    "television 165,1 cm (65\") hisense qled 65e7s, 4k, vidaa smart tv, dolby vision/atmos, 3hdmi, 2usb, 60 hz.": "2026-12-18T10:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

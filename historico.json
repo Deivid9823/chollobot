@@ -109,21 +109,6 @@
     "ts": "2026-12-14T09:31:09+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0HJB61WH1": {
-    "min_price": 255.0,
-    "ts": "2026-12-04T10:11:16+00:00",
-    "title": "Apple Watch SE 3 GPS 44 mm, Caja de Aluminio en Color Medianoche"
-  },
-  "asin:B0DJ2H88PZ": {
-    "min_price": 24.99,
-    "ts": "2026-12-04T10:11:16+00:00",
-    "title": "adidas Essential Three Stripes Fleece - Hombre tallas M y L. Ofertas en otros colores oliva/azul dif"
-  },
-  "asin:B0F79WTPQH": {
-    "min_price": 104.68,
-    "ts": "2026-12-04T10:21:11+00:00",
-    "title": "Maquina Arcade con 9800 Titulos. Consola Arcade Que Incluye 6 Botones por Jugador"
-  },
   "ali:1005013164141573": {
     "min_price": 51.39,
     "ts": "2026-12-14T09:51:08+00:00",
@@ -4853,5 +4838,10 @@
     "min_price": 184.0,
     "ts": "2026-12-18T09:01:41+00:00",
     "title": "DJI Osmo Action 4 Pack Estándar, cámara de acción 4K/120 fps"
+  },
+  "asin:B0FKN1RM1N": {
+    "min_price": 249.0,
+    "ts": "2026-12-18T10:31:22+00:00",
+    "title": "CHOLLAZO: AURICULARES GAMING SONY INZONE H9 II"
   }
 }
