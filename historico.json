@@ -109,11 +109,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B0HHMJQNG1": {
-    "min_price": 59.46,
-    "ts": "2026-12-04T08:01:09+00:00",
-    "title": "Chándal FC Barcelona | oferta tb en negro y dorado"
-  },
   "ali:3256812977826821": {
     "min_price": 51.39,
     "ts": "2026-12-14T09:31:09+00:00",
@@ -4838,5 +4833,20 @@
     "min_price": 14.92,
     "ts": "2026-12-18T07:31:14+00:00",
     "title": "HP Mochila para Ordenador Portátil de 15,6 pulgadas, Resistente al Agua"
+  },
+  "asin:B07W7KMK4W": {
+    "min_price": 69.99,
+    "ts": "2026-12-18T08:01:18+00:00",
+    "title": "CHOLLITO TECLADO GAMING LOGITECH G413 TKL SE"
+  },
+  "asin:B089QYVV82": {
+    "min_price": 14.92,
+    "ts": "2026-12-18T08:01:18+00:00",
+    "title": "HP Mochila para Ordenador Portátil de 15,6 pulgadas, Resistente al Agua"
+  },
+  "asin:B0G5N98LBK": {
+    "min_price": 49.9,
+    "ts": "2026-12-18T08:01:18+00:00",
+    "title": "Xiaomi REDMI Buds 8 Pro"
   }
 }
