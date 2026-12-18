@@ -114,26 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0CCNYDGS6": {
-    "min_price": 64.46,
-    "ts": "2026-12-04T21:41:19+00:00",
-    "title": "Eaton SAI 5E Gen2 900 USB DIN Sistema de Alimentación Ininterrumpida, Line Interactive, 900 VA 2 Tom"
-  },
-  "asin:B0FB2XPTKC": {
-    "min_price": 536.03,
-    "ts": "2026-12-04T22:01:19+00:00",
-    "title": "Synology DiskStation DS425+ Servidor de Almacenamiento Intel Celeron"
-  },
-  "asin:B0HGR5J4HV": {
-    "min_price": 899.99,
-    "ts": "2026-12-04T22:11:13+00:00",
-    "title": "Celeron N5095 14"
-  },
-  "asin:B0D2665PM7": {
-    "min_price": 20.79,
-    "ts": "2026-12-04T22:21:14+00:00",
-    "title": "Batidora portátil 475 ml, tapa para llevar, cable de carga USB-C"
-  },
   "asin:B0CYLSKK8P": {
     "min_price": 26.0,
     "ts": "2026-12-04T22:41:10+00:00",
@@ -4948,5 +4928,10 @@
     "min_price": 21.05,
     "ts": "2026-12-18T21:31:20+00:00",
     "title": "Logitech Keys-To-Go Teclado Inalámbrico Bluetooth para iPhone iPad, Apple TV, Disposición QWERTY Pan"
+  },
+  "asin:B0C69GKDH3": {
+    "min_price": 59.0,
+    "ts": "2026-12-18T22:31:21+00:00",
+    "title": "Panasonic RF-D15EG-K Radio Digital Portátil Dab+/FM con Bluetooth"
   }
 }
