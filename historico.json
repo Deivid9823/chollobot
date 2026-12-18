@@ -4848,5 +4848,20 @@
     "min_price": 49.9,
     "ts": "2026-12-18T08:01:18+00:00",
     "title": "Xiaomi REDMI Buds 8 Pro"
+  },
+  "asin:B0FHHSZ8WM": {
+    "min_price": 129.99,
+    "ts": "2026-12-18T09:01:41+00:00",
+    "title": "GANGA: LOGITECH MX MASTER 4 INALÁMBRICO"
+  },
+  "asin:B0D5437K6H": {
+    "min_price": 36.95,
+    "ts": "2026-12-18T09:01:41+00:00",
+    "title": "Auriculares inalámbricos CMF by Nothing Buds Pro 2 (ANC 50 dB, HiFi, 6 micros HD)"
+  },
+  "asin:B0C783YNW7": {
+    "min_price": 184.0,
+    "ts": "2026-12-18T09:01:41+00:00",
+    "title": "DJI Osmo Action 4 Pack Estándar, cámara de acción 4K/120 fps"
   }
 }
