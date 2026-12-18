@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2102867|76.16": "2026-12-04T09:11:13+00:00",
-    "id:cm:2102471|239.00": "2026-12-04T09:31:16+00:00",
     "asin:B0FKTRFWR7|20.99": "2026-12-04T09:41:09+00:00",
     "ali:3256812977826821|51.46": "2026-12-04T09:41:09+00:00",
     "id:cm:2102866|74.99": "2026-12-04T09:51:11+00:00",
@@ -2191,7 +2189,12 @@
     "asin:B0D5437K6H|36.95": "2026-12-18T09:01:41+00:00",
     "asin:B0C783YNW7|184.00": "2026-12-18T09:01:41+00:00",
     "id:cm:2121542|9.90": "2026-12-18T09:01:41+00:00",
-    "id:cm:2120814|149.99": "2026-12-18T09:01:41+00:00"
+    "id:cm:2120814|149.99": "2026-12-18T09:01:41+00:00",
+    "id:cm:2121732|45.59": "2026-12-18T09:31:39+00:00",
+    "id:cm:2120994|698.00": "2026-12-18T09:31:39+00:00",
+    "id:cm:2121600|4.87": "2026-12-18T09:31:39+00:00",
+    "id:cm:2121601|46.90": "2026-12-18T09:31:39+00:00",
+    "id:tg:chollos100x100/1590|507.00": "2026-12-18T09:31:39+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2201,8 +2204,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "playstation network eur 100 card es (gastos incluidos)": "2026-12-04T09:11:13+00:00",
-    "monitor gaming lg ultragear 34'' , wqhd, 240 hz, 1 ms, curvo 1500r": "2026-12-04T09:31:16+00:00",
     "volante - hori mario kart pro deluxe, para nintendo switch 1 y 2, pc, pedales, usb, rojo": "2026-12-04T09:51:11+00:00",
     "cabernet switch /ps5 a 11.95 /collectors edition switch /ps5 a 24.95": "2026-12-04T09:51:11+00:00",
     "duracell plus aaa pilas alcalinas (paquete de 12)": "2026-12-04T09:51:11+00:00",
@@ -4280,7 +4281,12 @@
     "carcasonne (francia) hotel ibis 3* con desayuno. enero, febrero, marzo": "2026-12-18T09:01:41+00:00",
     "dji osmo action 4 pack estandar, camara de accion 4k/120 fps": "2026-12-18T09:01:41+00:00",
     "¡world of goo 2! juego fisico para nintendo switch": "2026-12-18T09:01:41+00:00",
-    "silla gaming de tela trust gxt723 ruya gris, reposabrazos 3d y soporte lumbar/cervical": "2026-12-18T09:01:41+00:00"
+    "silla gaming de tela trust gxt723 ruya gris, reposabrazos 3d y soporte lumbar/cervical": "2026-12-18T09:01:41+00:00",
+    "torre corsair frame 4000d rs wood blanco/roble": "2026-12-18T09:31:39+00:00",
+    "portatil samsung galaxy book6 np744vjk-kg1es (14\" wuxga ips, intel core 5 315, 16 gb ram, 512 gb ssd, windows 11 pro)": "2026-12-18T09:31:39+00:00",
+    "papers, please": "2026-12-18T09:31:39+00:00",
+    "asus rog gladius iii aimpoint - raton gaming inalambrico": "2026-12-18T09:31:39+00:00",
+    "chollazo televisor tcl": "2026-12-18T09:31:39+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
