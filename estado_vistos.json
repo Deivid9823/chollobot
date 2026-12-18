@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B09GPMCYYN|29.90": "2026-12-04T18:21:11+00:00",
     "id:cm:2103508|20.49": "2026-12-04T18:51:10+00:00",
     "id:cm:2103181|143.20": "2026-12-04T18:51:10+00:00",
     "id:cm:2103358|36.00": "2026-12-04T18:51:10+00:00",
@@ -2219,7 +2218,12 @@
     "id:cm:2122258|73.20": "2026-12-18T18:01:44+00:00",
     "id:tg:chollos100x100/1604|12.99": "2026-12-18T18:01:44+00:00",
     "asin:B0GC7GZL4G|215.59": "2026-12-18T18:01:44+00:00",
-    "asin:B0B7NY5TSY|15.92": "2026-12-18T18:01:44+00:00"
+    "asin:B0B7NY5TSY|15.92": "2026-12-18T18:01:44+00:00",
+    "id:cm:2122088|2.99": "2026-12-18T18:31:30+00:00",
+    "id:cm:2121644|76.99": "2026-12-18T18:31:30+00:00",
+    "id:cm:2122117|3.07": "2026-12-18T18:31:30+00:00",
+    "id:cm:2121937|43.10": "2026-12-18T18:31:30+00:00",
+    "asin:B08K3SCWGH|35.05": "2026-12-18T18:31:30+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2228,7 +2232,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "nacon revolution x pro controller for xbox series x | s": "2026-12-04T18:21:11+00:00",
     "elden ring para pc (clave steam europa) por 20,49 € en instant gaming": "2026-12-04T18:51:10+00:00",
     "monitor curvo 32\" essential g3 g35h fhd 144 hz": "2026-12-04T18:51:10+00:00",
     "escapada a venecia: vuelos directos + 2 noches en hotel 3* desde 93€ por persona | marzo": "2026-12-04T18:51:10+00:00",
@@ -4337,7 +4340,12 @@
     "playstation store 100 eur tarjeta regalo": "2026-12-18T18:01:44+00:00",
     "chollazo soporte monitor": "2026-12-18T18:01:44+00:00",
     "overmax proyector 4k full hd 1080p multipic 5.2 google tv, wi fi y bluetooth correccion automatica keystone de 30° zoom electrico, miracast": "2026-12-18T18:01:44+00:00",
-    "cooler master kit de soporte vertical para gpu v3, para cajas pc e-atx/atx/matx y dispositivos pci-e 4.0": "2026-12-18T18:01:44+00:00"
+    "cooler master kit de soporte vertical para gpu v3, para cajas pc e-atx/atx/matx y dispositivos pci-e 4.0": "2026-12-18T18:01:44+00:00",
+    "new super lucky's tale [ nintendo switch ]": "2026-12-18T18:31:30+00:00",
+    "geforce now ultimate 6 meses a 76,99€ (-30%) + truco para otro 30% al renovar | performance a 38,49€": "2026-12-18T18:31:30+00:00",
+    "stardew valley (steam)": "2026-12-18T18:31:30+00:00",
+    "amazon fire tv stick 4k max (ultima generacion, sin capar). streaming en 4k, dolby vision/atmos, wi-fi 6e. precio devolviendo el mando": "2026-12-18T18:31:30+00:00",
+    "teclado bluetooth logitech keys-to-go (iphone, ipad, apple tv | qwerty pan nordic) - azul": "2026-12-18T18:31:30+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
