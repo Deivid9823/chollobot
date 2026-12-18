@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0DVGLFSZQ|19.99": "2026-12-04T13:41:18+00:00",
-    "id:cm:2102916|1.69": "2026-12-04T14:01:12+00:00",
-    "asin:B09WDK7GGJ|49.90": "2026-12-04T14:01:12+00:00",
-    "id:cm:2102908|12.00": "2026-12-04T14:01:12+00:00",
-    "id:cm:2102594|12.90": "2026-12-04T14:01:12+00:00",
     "id:cm:2103296|899.00": "2026-12-04T14:11:08+00:00",
     "id:cm:2085166|7.90": "2026-12-04T14:21:20+00:00",
     "asin:B0HQZM71ZJ|969.00": "2026-12-04T14:31:09+00:00",
@@ -2206,7 +2201,10 @@
     "asin:B0FTGBXQC6|24.00": "2026-12-18T13:01:16+00:00",
     "id:tg:chollos100x100/1599|548.00": "2026-12-18T13:31:23+00:00",
     "id:cm:2121009|18.00": "2026-12-18T13:31:23+00:00",
-    "id:tg:tuschollos/105942|19.70": "2026-12-18T13:31:23+00:00"
+    "id:tg:tuschollos/105942|19.70": "2026-12-18T13:31:23+00:00",
+    "id:cm:2121635|14.99": "2026-12-18T14:01:33+00:00",
+    "asin:B0CJ3G7DBS|138.00": "2026-12-18T14:01:33+00:00",
+    "asin:B0DH5BPPQ6|9.99": "2026-12-18T14:01:33+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2215,11 +2213,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "vieta pro altavoz portatil bluetooth solaris bt - sonido potente de 15w, radio fm, resistente al agua ipx4, entrada aux y usb, microfono": "2026-12-04T13:41:18+00:00",
-    "cartucho de tinta negro canon cli-571xl": "2026-12-04T14:01:12+00:00",
-    "sennheiser sport true wireless - auriculares intraurales bluetooth": "2026-12-04T14:01:12+00:00",
-    "red dead redemption 2 (rockstar)": "2026-12-04T14:01:12+00:00",
-    "raton gaming glorious model d- glossy pixart 3360 12000dpi 1k blanco": "2026-12-04T14:01:12+00:00",
     "portatil gaming - asus a16 fa608uhi-tu124w, 16\" wuxga, amd ryzen 7 260, 16 gb ram, 512 gb ssd, geforce rtxm 5050, windows 11 home": "2026-12-04T14:11:08+00:00",
     "webcam hd logitech c270i (720p/30fps, microfono con reduccion de ruido, clip universal)": "2026-12-04T14:21:20+00:00",
     "aferiy nomad1800w rapida": "2026-12-04T14:31:09+00:00",
@@ -4313,7 +4306,10 @@
     "recopilacion de ropa y calzado adidas, nike, calvin klein, tommy hilfiger, joma y mas en amazon": "2026-12-18T13:01:16+00:00",
     "chollazo estacion portatil": "2026-12-18T13:31:23+00:00",
     "auriculares de diadema belkin soundform surround aud009hqbk (bluetooth 5.4, hasta 60 horas)": "2026-12-18T13:31:23+00:00",
-    "chollazo packs de perchas antideslizantes a preciazo": "2026-12-18T13:31:23+00:00"
+    "chollazo packs de perchas antideslizantes a preciazo": "2026-12-18T13:31:23+00:00",
+    "test drive unlimited solar crown para ps5": "2026-12-18T14:01:33+00:00",
+    "chollazo sony inzone buds gaming": "2026-12-18T14:01:33+00:00",
+    "energy sistem streetplay altavoz portatil bluetooth 5.4. 8w": "2026-12-18T14:01:33+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
