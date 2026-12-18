@@ -114,11 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "ali:1005013601272526": {
-    "min_price": 28.2,
-    "ts": "2026-12-04T21:11:08+00:00",
-    "title": "[CHOLLAZO] Cámara de acción portátil HD con lente giratoria por 28,2€"
-  },
   "asin:B0CCNYDGS6": {
     "min_price": 64.46,
     "ts": "2026-12-04T21:41:19+00:00",
@@ -4938,5 +4933,20 @@
     "min_price": 89.99,
     "ts": "2026-12-18T21:01:21+00:00",
     "title": "LIGE MILITAR SMARTWATCH"
+  },
+  "asin:B0C3R4NVRV": {
+    "min_price": 3.86,
+    "ts": "2026-12-18T21:31:20+00:00",
+    "title": "Cable USB Type-C 240w 1M carga rápida"
+  },
+  "asin:B0CH9NGWMY": {
+    "min_price": 44.33,
+    "ts": "2026-12-18T21:31:20+00:00",
+    "title": "CRKD Nitro Deck Edición Limitada Retro Purple (Nintendo Switch/OLED, Hall Effect, Funda Rígida + Cab"
+  },
+  "asin:B07W6HKRDN": {
+    "min_price": 21.05,
+    "ts": "2026-12-18T21:31:20+00:00",
+    "title": "Logitech Keys-To-Go Teclado Inalámbrico Bluetooth para iPhone iPad, Apple TV, Disposición QWERTY Pan"
   }
 }

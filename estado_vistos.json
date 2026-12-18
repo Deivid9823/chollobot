@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2092868|189.00": "2026-12-04T21:11:08+00:00",
-    "ali:1005013601272526|28.20": "2026-12-04T21:11:08+00:00",
-    "id:cm:2103558|47.95": "2026-12-04T21:21:09+00:00",
     "asin:B0CCNYDGS6|64.46": "2026-12-04T21:41:19+00:00",
     "asin:B0FB2XPTKC|536.03": "2026-12-04T22:01:19+00:00",
     "asin:B0HGR5J4HV|899.99": "2026-12-04T22:11:13+00:00",
@@ -2231,7 +2228,12 @@
     "id:cm:2122522|30.00": "2026-12-18T20:31:27+00:00",
     "id:cm:2122517|481.00": "2026-12-18T20:31:27+00:00",
     "asin:B0H7C55QP3|89.99": "2026-12-18T21:01:21+00:00",
-    "id:cm:2121985|722.41": "2026-12-18T21:01:21+00:00"
+    "id:cm:2121985|722.41": "2026-12-18T21:01:21+00:00",
+    "id:cm:2122566|94.95": "2026-12-18T21:31:20+00:00",
+    "asin:B0C3R4NVRV|3.86": "2026-12-18T21:31:20+00:00",
+    "id:cm:2122360|719.99": "2026-12-18T21:31:20+00:00",
+    "asin:B0CH9NGWMY|44.33": "2026-12-18T21:31:20+00:00",
+    "asin:B07W6HKRDN|21.05": "2026-12-18T21:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2240,9 +2242,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "[chollazo] camara de accion portatil hd con lente giratoria por 28,2€": "2026-12-04T21:11:08+00:00",
-    "pccom ready amd ryzen 5 5600xt / 16gb / 1tb ssd / rtx 5060 ti 8gb / windows 11 home": "2026-12-04T21:11:08+00:00",
-    "fuente/psu seasonic core gx 650w 80 plus gold modular atx 3.1 pcie": "2026-12-04T21:21:09+00:00",
     "eaton sai 5e gen2 900 usb din sistema de alimentacion ininterrumpida, line interactive, 900 va 2 tomas din, silencioso, software de apagado": "2026-12-04T21:41:19+00:00",
     "synology diskstation ds425+ servidor de almacenamiento intel celeron": "2026-12-04T22:01:19+00:00",
     "celeron n5095 14": "2026-12-04T22:11:13+00:00",
@@ -4359,7 +4358,12 @@
     "vuelo a edimburgo desde barcelona, 1 semana en febrero desde 30 €": "2026-12-18T20:31:27+00:00",
     "¡vuelo a tailandia en enero 2027! ida y vuelta, desde barcelona": "2026-12-18T20:31:27+00:00",
     "lige militar smartwatch": "2026-12-18T21:01:21+00:00",
-    "motorola signature pantone carbon 512 gb + 16 gb ram": "2026-12-18T21:01:21+00:00"
+    "motorola signature pantone carbon 512 gb + 16 gb ram": "2026-12-18T21:01:21+00:00",
+    "horno de pizza a gas toboli 350 °c con piedra de 33 cm": "2026-12-18T21:31:20+00:00",
+    "cable usb type-c 240w 1m carga rapida": "2026-12-18T21:31:20+00:00",
+    "asus zenbook 14\" oled copilot+ pc, snapdragon x, 16gb ram, ssd 256gb, 1,1kg + raton de regalo": "2026-12-18T21:31:20+00:00",
+    "crkd nitro deck edicion limitada retro purple (nintendo switch/oled, hall effect, funda rigida + cable usb-c 1,5m)": "2026-12-18T21:31:20+00:00",
+    "logitech keys-to-go teclado inalambrico bluetooth para iphone ipad, apple tv, disposicion qwerty pan nordic - rosa": "2026-12-18T21:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
