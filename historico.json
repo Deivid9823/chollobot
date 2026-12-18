@@ -114,11 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0FDBKWHWK": {
-    "min_price": 19.9,
-    "ts": "2026-12-04T23:31:10+00:00",
-    "title": "Borderlands 4 PS5"
-  },
   "asin:B0FKTLLNR3": {
     "min_price": 25.0,
     "ts": "2026-12-05T00:01:10+00:00",
@@ -4943,5 +4938,25 @@
     "min_price": 18.67,
     "ts": "2026-12-18T23:01:20+00:00",
     "title": "SteelSeries Prime Mini - Ratón USB de Gaming Esports Performance - Interruptores óptico magnéticos -"
+  },
+  "asin:B0CYQ7KHX2": {
+    "min_price": 3.86,
+    "ts": "2026-12-18T23:31:39+00:00",
+    "title": "Cable USB Type-C 240w 1M carga rápida"
+  },
+  "asin:B00005PJYA": {
+    "min_price": 59.0,
+    "ts": "2026-12-18T23:31:39+00:00",
+    "title": "Panasonic RF-D15EG-K Radio Digital Portátil Dab+/FM con Bluetooth"
+  },
+  "asin:B097VF71MT": {
+    "min_price": 15.44,
+    "ts": "2026-12-18T23:31:39+00:00",
+    "title": "KOCH Media SAS Demon Slayer HINOKAMI. PS4 VF"
+  },
+  "asin:B0D8QKB7W2": {
+    "min_price": 58.0,
+    "ts": "2026-12-18T23:31:39+00:00",
+    "title": "(−24 % bajo lo habitual)"
   }
 }

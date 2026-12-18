@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2103712|7.00": "2026-12-04T23:21:10+00:00",
-    "asin:B0FDBKWHWK|19.90": "2026-12-04T23:31:10+00:00",
-    "id:cm:2103359|11.89": "2026-12-04T23:31:10+00:00",
     "asin:B0FKTLLNR3|25.00": "2026-12-05T00:01:10+00:00",
     "id:cm:2103740|786.21": "2026-12-05T00:01:10+00:00",
     "id:cm:2103724|259.00": "2026-12-05T00:01:10+00:00",
@@ -2235,7 +2232,11 @@
     "asin:B098657853|15.44": "2026-12-18T23:01:20+00:00",
     "asin:B0H6QCMXDC|29.90": "2026-12-18T23:01:20+00:00",
     "asin:B09BRFBSNV|18.67": "2026-12-18T23:01:20+00:00",
-    "id:cm:2122534|na": "2026-12-18T23:01:20+00:00"
+    "id:cm:2122534|na": "2026-12-18T23:01:20+00:00",
+    "asin:B0CYQ7KHX2|3.86": "2026-12-18T23:31:39+00:00",
+    "asin:B00005PJYA|59.00": "2026-12-18T23:31:39+00:00",
+    "asin:B097VF71MT|15.44": "2026-12-18T23:31:39+00:00",
+    "asin:B0D8QKB7W2|58.00": "2026-12-18T23:31:39+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2244,9 +2245,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "vuelos baratos desde espana a europa y marruecos desde 7€": "2026-12-04T23:21:10+00:00",
-    "borderlands 4 ps5": "2026-12-04T23:31:10+00:00",
-    "overcooked! + overcooked! 2 ps4 y ps5": "2026-12-04T23:31:10+00:00",
     "mortal kombat: legacy kollection - switch 2": "2026-12-05T00:01:10+00:00",
     "smart tv lg oled evo ai c6 83 pulgadas 4k 2026": "2026-12-05T00:01:10+00:00",
     "honor watch 6 pro - 1.5\" amoled tandem ltpo 5500 nits, gps l1+l5, ip69k + correa adicional + earbuds clip 2 pro + garantia total 12 meses": "2026-12-05T00:01:10+00:00",
@@ -4355,19 +4353,20 @@
     "lige militar smartwatch": "2026-12-18T21:01:21+00:00",
     "motorola signature pantone carbon 512 gb + 16 gb ram": "2026-12-18T21:01:21+00:00",
     "horno de pizza a gas toboli 350 °c con piedra de 33 cm": "2026-12-18T21:31:20+00:00",
-    "cable usb type-c 240w 1m carga rapida": "2026-12-18T21:31:20+00:00",
+    "cable usb type-c 240w 1m carga rapida": "2026-12-18T23:31:39+00:00",
     "asus zenbook 14\" oled copilot+ pc, snapdragon x, 16gb ram, ssd 256gb, 1,1kg + raton de regalo": "2026-12-18T21:31:20+00:00",
     "crkd nitro deck edicion limitada retro purple (nintendo switch/oled, hall effect, funda rigida + cable usb-c 1,5m)": "2026-12-18T21:31:20+00:00",
     "logitech keys-to-go teclado inalambrico bluetooth para iphone ipad, apple tv, disposicion qwerty pan nordic - rosa": "2026-12-18T21:31:20+00:00",
     "little nightmares iii ed coleccionista mirror edition switch y switch 2": "2026-12-18T22:31:21+00:00",
     "cargador rapido 65w pd 3 puertos con cable usb-c": "2026-12-18T22:31:21+00:00",
     "werewolf: the apocalypse - earthblood - gratis con tu cuenta de amazon prime; reclamalo para tu biblioteca epic games": "2026-12-18T22:31:21+00:00",
-    "panasonic rf-d15eg-k radio digital portatil dab+/fm con bluetooth": "2026-12-18T22:31:21+00:00",
+    "panasonic rf-d15eg-k radio digital portatil dab+/fm con bluetooth": "2026-12-18T23:31:39+00:00",
     "corsair frame 4000x rs mid-tower blanca": "2026-12-18T22:31:21+00:00",
-    "koch media sas demon slayer hinokami. ps4 vf": "2026-12-18T23:01:20+00:00",
+    "koch media sas demon slayer hinokami. ps4 vf": "2026-12-18T23:31:39+00:00",
     "videojuego hasbro games junior collection nintendo switch (monopoly, cluedo y la vida junior, 1-4 jug.)": "2026-12-18T23:01:20+00:00",
     "steelseries prime mini - raton usb de gaming esports performance - interruptores optico magneticos - diseno mini": "2026-12-18T23:01:20+00:00",
-    "clem gratis con tu cuenta amazon prime reclamalo gratis para tu biblioteca de epic games": "2026-12-18T23:01:20+00:00"
+    "clem gratis con tu cuenta amazon prime reclamalo gratis para tu biblioteca de epic games": "2026-12-18T23:01:20+00:00",
+    "(−24 % bajo lo habitual)": "2026-12-18T23:31:39+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
