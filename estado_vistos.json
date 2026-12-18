@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2102710|2.00": "2026-12-04T15:41:11+00:00",
     "id:cm:2103315|12.60": "2026-12-04T16:11:13+00:00",
     "id:cm:2103150|na": "2026-12-04T16:11:13+00:00",
     "id:tg:tuschollos/105302|259.00": "2026-12-04T16:31:10+00:00",
@@ -2207,7 +2206,10 @@
     "id:cm:2122126|9.90": "2026-12-18T15:01:35+00:00",
     "id:cm:2122155|35.00": "2026-12-18T15:31:40+00:00",
     "asin:B0HSVSX7Z6|786.00": "2026-12-18T15:31:40+00:00",
-    "id:cm:2122157|na": "2026-12-18T15:31:40+00:00"
+    "id:cm:2122157|na": "2026-12-18T15:31:40+00:00",
+    "asin:B0F7CCTMGD|61.30": "2026-12-18T16:01:49+00:00",
+    "id:cm:2121698|8.99": "2026-12-18T16:01:49+00:00",
+    "id:cm:2122187|180.00": "2026-12-18T16:01:49+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2216,7 +2218,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "green hell - anniversary edition, saga monster hunter, phoenix wright: ace attorney trilogy (steam)": "2026-12-04T15:41:11+00:00",
     "cat quest: una trilogia miauravillosa, plateup!": "2026-12-04T16:11:13+00:00",
     "recopilacion juegos en oferta gog / saga tomb raider, the walking dead, warhammer y mas": "2026-12-04T16:11:13+00:00",
     "mega oferta hyperx cloud iii s auriculares + pulsefire haste 2 wireless": "2026-12-04T16:31:10+00:00",
@@ -4315,7 +4316,10 @@
     "against the storm - carrefour (edicion fisica pal espana + dlc keepers of the stone) - nintendo switch": "2026-12-18T15:01:35+00:00",
     "¡madrid a la vista! hotel 3*+desayuno (desde 35€/pers en enero)": "2026-12-18T15:31:40+00:00",
     "amazon | google pixel 11 pro para todos por 786€ (devolviendo la pulsera)": "2026-12-18T15:31:40+00:00",
-    "epic games regala plateup! [hoy 17:00, 24h]": "2026-12-18T15:31:40+00:00"
+    "epic games regala plateup! [hoy 17:00, 24h]": "2026-12-18T15:31:40+00:00",
+    "darkest dungeon 2: anniversary edition (nintendo switch)": "2026-12-18T16:01:49+00:00",
+    "test drive unlimited solar crown - gold edition": "2026-12-18T16:01:49+00:00",
+    "norte de cerdena con ferry y tu coche incluido, estudio con piscina en badesi - 5 noches desde 180€/pers (marzo)": "2026-12-18T16:01:49+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
