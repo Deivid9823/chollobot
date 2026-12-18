@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0BFRWYBJ1|28.66": "2026-12-04T12:51:12+00:00",
-    "id:cm:2103123|2.49": "2026-12-04T12:51:12+00:00",
-    "id:cm:2102928|14.90": "2026-12-04T12:51:12+00:00",
-    "asin:B0H5WY4M79|11.41": "2026-12-04T13:01:10+00:00",
-    "id:cm:2103230|49.00": "2026-12-04T13:01:10+00:00",
-    "id:cm:2103222|248.00": "2026-12-04T13:01:10+00:00",
     "asin:B0F7HN3NP4|14.90": "2026-12-04T13:21:11+00:00",
     "id:cm:2103253|36.00": "2026-12-04T13:21:11+00:00",
     "asin:B0DVGLFSZQ|19.99": "2026-12-04T13:41:18+00:00",
@@ -2208,7 +2202,10 @@
     "asin:B0DPM3RBTX|15.99": "2026-12-18T12:31:17+00:00",
     "id:cm:2122008|4.20": "2026-12-18T12:31:17+00:00",
     "asin:B0028R3B90|30.80": "2026-12-18T12:46:12+00:00",
-    "asin:B0FHL1P65V|219.99": "2026-12-18T12:46:12+00:00"
+    "asin:B0FHL1P65V|219.99": "2026-12-18T12:46:12+00:00",
+    "id:cm:2122042|4.99": "2026-12-18T13:01:16+00:00",
+    "asin:B0HJ52VNXK|99.99": "2026-12-18T13:01:16+00:00",
+    "asin:B0FTGBXQC6|24.00": "2026-12-18T13:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2217,10 +2214,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "kirby’s return to dream land deluxe - nintendo switch - ed. italiana": "2026-12-04T12:51:12+00:00",
-    "mega recopilacion carrefour | 16 ideas de regalo para navidad desde 9 € | hasta un 70 % de descuento | dyson, rowenta, revlon, jbl y mas": "2026-12-04T12:51:12+00:00",
-    "tarjeta regalo futbol europeo movistar plus": "2026-12-04T13:01:10+00:00",
-    "[traventia] escapada a londres + entradas harry potter warner bros (vuelos + hotel 3★ centrico + traslado estudio) desde 248€/pers.": "2026-12-04T13:01:10+00:00",
     "proyecto de carreras de motor para ps5": "2026-12-04T13:21:11+00:00",
     "vuelos directos de ida y vuelta a marruecos [tanger y marrakech]: barcelona 36€ - madrid 35€ - malaga 30€ - (de diciembre a marzo)": "2026-12-04T13:21:11+00:00",
     "vieta pro altavoz portatil bluetooth solaris bt - sonido potente de 15w, radio fm, resistente al agua ipx4, entrada aux y usb, microfono": "2026-12-04T13:41:18+00:00",
@@ -4315,7 +4308,10 @@
     "receptor yamaha rx-v6a bk a/v 7.2 con receptor bluetooth y wifi - negro": "2026-12-18T12:31:17+00:00",
     "[steam] banishers: ghosts of new eden complete edition - error de precio, doble descuento del bundle": "2026-12-18T12:31:17+00:00",
     "radio cd portatil lenco scd-24 estereo, color rosa": "2026-12-18T12:46:12+00:00",
-    "lenovo monitor gaming legion 27u‐10 27\" 4k uhd (160hz, ips, 0.5ms, hdr10, g‐sync compatible, freesync premium, hdmi 2.1, ergonomico": "2026-12-18T12:46:12+00:00"
+    "lenovo monitor gaming legion 27u‐10 27\" 4k uhd (160hz, ips, 0.5ms, hdr10, g‐sync compatible, freesync premium, hdmi 2.1, ergonomico": "2026-12-18T12:46:12+00:00",
+    "trine: ultimate collection (nintendo switch) -90% por 4,99 € @ nintendo eshop": "2026-12-18T13:01:16+00:00",
+    "smartwatch multideportes xiaomi apple samsung": "2026-12-18T13:01:16+00:00",
+    "recopilacion de ropa y calzado adidas, nike, calvin klein, tommy hilfiger, joma y mas en amazon": "2026-12-18T13:01:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
