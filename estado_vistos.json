@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2103238|26.99": "2026-12-04T19:11:13+00:00",
-    "asin:B0H73N8R1X|149.99": "2026-12-04T19:11:13+00:00",
-    "asin:B01L6L44NU|39.99": "2026-12-04T19:21:12+00:00",
-    "asin:B0F9JZXF6B|49.40": "2026-12-04T19:31:12+00:00",
-    "id:cm:2103534|11.89": "2026-12-04T19:31:12+00:00",
     "id:cm:2103482|67.99": "2026-12-04T20:01:14+00:00",
     "id:cm:2103574|288.15": "2026-12-04T20:11:13+00:00",
     "id:cm:2103514|39.00": "2026-12-04T20:21:12+00:00",
@@ -2226,7 +2221,13 @@
     "asin:B0C86P5BC2|562.82": "2026-12-18T19:01:22+00:00",
     "asin:B0B6WQ9RG7|148.78": "2026-12-18T19:01:22+00:00",
     "asin:B0FNX3B7FK|215.59": "2026-12-18T19:01:22+00:00",
-    "asin:B0FX9SFX21|43.10": "2026-12-18T19:01:22+00:00"
+    "asin:B0FX9SFX21|43.10": "2026-12-18T19:01:22+00:00",
+    "id:cm:2122135|9.99": "2026-12-18T19:32:26+00:00",
+    "id:cm:2122340|39.95": "2026-12-18T19:32:26+00:00",
+    "asin:B09XBJLWCL|32.47": "2026-12-18T19:32:26+00:00",
+    "asin:B0DZX3GN88|3.76": "2026-12-18T19:32:26+00:00",
+    "asin:B0G495FGLD|29.35": "2026-12-18T19:32:26+00:00",
+    "id:cm:2122458|0.00": "2026-12-18T19:32:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2235,11 +2236,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "battlefield 6 ps5 accion": "2026-12-04T19:11:13+00:00",
-    "tablet 10” octacore": "2026-12-04T19:11:13+00:00",
-    "logitech g g213 prodigy teclado gaming rgb lightsync": "2026-12-04T19:21:12+00:00",
-    "auriculares abiertos panasonic rb-f10de-k (ipx4, 25h, negro) para escuchar sin aislar del entorno": "2026-12-04T19:31:12+00:00",
-    "cyberpunk 2077": "2026-12-04T19:31:12+00:00",
     "tarjeta regalo de playstation store 80€": "2026-12-04T20:01:14+00:00",
     "haier televisor smart tv h6 series 55h6gux qled, tamano de pantalla 55, google tv ( 50\" a 271€ / 55\" a 288€ / 65\" a 390€ / 75\" a 543€ )": "2026-12-04T20:11:13+00:00",
     "¡una escapada digna de un cesar! descubre merida en hotel 4*+desayuno (hasta marzo)": "2026-12-04T20:21:12+00:00",
@@ -4348,7 +4344,13 @@
     "teclado bluetooth logitech keys-to-go (iphone, ipad, apple tv | qwerty pan nordic) - azul": "2026-12-18T18:31:30+00:00",
     "hitman woa - the undying pack dlc (steam)": "2026-12-18T19:01:22+00:00",
     "samsung galaxy z flip5, 512 gb + cargador 45w - telefono movil plegable con ia, smartphone android libre, 8gb de ram, diseno plegable": "2026-12-18T19:01:22+00:00",
-    "google fitbit sense 2 - amoled 40.5mm, gorilla glass 3, ecg, spo2, ceda, gps, nfc, llamadas bt, 5atm, +6 dias, blanco marfil - smartwatch": "2026-12-18T19:01:22+00:00"
+    "google fitbit sense 2 - amoled 40.5mm, gorilla glass 3, ecg, spo2, ceda, gps, nfc, llamadas bt, 5atm, +6 dias, blanco marfil - smartwatch": "2026-12-18T19:01:22+00:00",
+    "marvel's midnight suns edicion legendaria ps5": "2026-12-18T19:32:26+00:00",
+    "elden ring: edicion tarnished - gkc switch 2": "2026-12-18T19:32:26+00:00",
+    "chollito: raton gaming acer predator 19.000 dpi": "2026-12-18T19:32:26+00:00",
+    "pack 4 cables usb-c pd carga rapida 60w 0.5m+1m+1m+2m": "2026-12-18T19:32:26+00:00",
+    "fire tv stick 4k plus (modelo que puedes descargar todo tipo de apps). precio devolviendo el ring intercom": "2026-12-18T19:32:26+00:00",
+    "1 mes de dazn gratis": "2026-12-18T19:32:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

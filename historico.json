@@ -114,21 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0H73N8R1X": {
-    "min_price": 149.99,
-    "ts": "2026-12-04T19:11:13+00:00",
-    "title": "TABLET 10” OCTACORE"
-  },
-  "asin:B01L6L44NU": {
-    "min_price": 39.99,
-    "ts": "2026-12-04T19:21:12+00:00",
-    "title": "Logitech G G213 Prodigy Teclado Gaming RGB LIGHTSYNC"
-  },
-  "asin:B0F9JZXF6B": {
-    "min_price": 49.4,
-    "ts": "2026-12-04T19:31:12+00:00",
-    "title": "Auriculares abiertos Panasonic RB-F10DE-K (IPX4, 25h, negro) para escuchar sin aislar del entorno"
-  },
   "ali:3256813414957774": {
     "min_price": 28.2,
     "ts": "2026-12-04T21:01:08+00:00",
@@ -4918,5 +4903,20 @@
     "min_price": 43.1,
     "ts": "2026-12-18T19:01:22+00:00",
     "title": "Amazon Fire TV Stick 4K Max (última generación, sin capar). Streaming en 4K, Dolby Vision/Atmos, Wi-"
+  },
+  "asin:B09XBJLWCL": {
+    "min_price": 32.47,
+    "ts": "2026-12-18T19:32:26+00:00",
+    "title": "CHOLLITO: RATÓN GAMING ACER PREDATOR 19.000 DPI"
+  },
+  "asin:B0DZX3GN88": {
+    "min_price": 3.76,
+    "ts": "2026-12-18T19:32:26+00:00",
+    "title": "Pack 4 cables USB-C PD Carga rápida 60w 0.5M+1M+1M+2M"
+  },
+  "asin:B0G495FGLD": {
+    "min_price": 29.35,
+    "ts": "2026-12-18T19:32:26+00:00",
+    "title": "Fire TV Stick 4K Plus (Modelo que puedes descargar todo tipo de Apps). Precio Devolviendo el Ring In"
   }
 }
