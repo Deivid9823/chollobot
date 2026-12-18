@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2103210|79.99": "2026-12-04T15:01:16+00:00",
     "asin:B0GS6V139D|13.95": "2026-12-04T15:21:13+00:00",
     "asin:B0FWRM1YK6|37.99": "2026-12-04T15:21:13+00:00",
     "id:cm:2103079|9.99": "2026-12-04T15:21:13+00:00",
@@ -2202,7 +2201,13 @@
     "id:cm:2121635|14.99": "2026-12-18T14:01:33+00:00",
     "asin:B0CJ3G7DBS|138.00": "2026-12-18T14:01:33+00:00",
     "asin:B0DH5BPPQ6|9.99": "2026-12-18T14:01:33+00:00",
-    "id:cm:2122099|na": "2026-12-18T14:31:19+00:00"
+    "id:cm:2122099|na": "2026-12-18T14:31:19+00:00",
+    "id:cm:2121942|53.00": "2026-12-18T15:01:35+00:00",
+    "id:cm:2122113|3.49": "2026-12-18T15:01:35+00:00",
+    "id:cm:2122132|43.95": "2026-12-18T15:01:35+00:00",
+    "id:cm:2118503|67.95": "2026-12-18T15:01:35+00:00",
+    "asin:B0GH1X3619|36.78": "2026-12-18T15:01:35+00:00",
+    "id:cm:2122126|9.90": "2026-12-18T15:01:35+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2211,7 +2216,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "tempest aerogamer silla gaming con tela transpirable blanca": "2026-12-04T15:01:16+00:00",
     "murky divers: pharmacorps edition - playstation 5": "2026-12-04T15:21:13+00:00",
     "compresor servomaster digital": "2026-12-04T15:21:13+00:00",
     "core keeper switch (agotado web, todavia quedan en algunas tiendas)": "2026-12-04T15:21:13+00:00",
@@ -4305,7 +4309,13 @@
     "test drive unlimited solar crown para ps5": "2026-12-18T14:01:33+00:00",
     "chollazo sony inzone buds gaming": "2026-12-18T14:01:33+00:00",
     "energy sistem streetplay altavoz portatil bluetooth 5.4. 8w": "2026-12-18T14:01:33+00:00",
-    "gratis :: circle empires | pc": "2026-12-18T14:31:19+00:00"
+    "gratis :: circle empires | pc": "2026-12-18T14:31:19+00:00",
+    "mando inalambrico sony dualsense blanco para ps5": "2026-12-18T15:01:35+00:00",
+    "my friend pedro, among us, dave the diver, rollercoaster tycoon, undertale, bud spencer & terence hil, the general saga, superhot": "2026-12-18T15:01:35+00:00",
+    "pampas & selene collector's edition nintendo switch": "2026-12-18T15:01:35+00:00",
+    "biostar 2.0 intel h810 lga1851 ddr5 matx negro h810mt-e placa base": "2026-12-18T15:01:35+00:00",
+    "amazon echo spot, negro": "2026-12-18T15:01:35+00:00",
+    "against the storm - carrefour (edicion fisica pal espana + dlc keepers of the stone) - nintendo switch": "2026-12-18T15:01:35+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
