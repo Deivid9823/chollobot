@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2103124|24.00": "2026-12-04T11:41:13+00:00",
-    "id:cm:2103065|39.95": "2026-12-04T11:51:09+00:00",
-    "id:cm:2097988|381.00": "2026-12-04T11:51:09+00:00",
     "id:tg:chollos100x100/1102|129.99": "2026-12-04T12:11:12+00:00",
     "id:cm:2103182|69.00": "2026-12-04T12:41:21+00:00",
     "asin:B0BFRWYBJ1|28.66": "2026-12-04T12:51:12+00:00",
@@ -2200,7 +2197,10 @@
     "id:cm:2121917|0.00": "2026-12-18T11:31:19+00:00",
     "id:cm:2121006|440.00": "2026-12-18T11:31:19+00:00",
     "id:cm:2121915|0.00": "2026-12-18T11:31:19+00:00",
-    "id:tg:chollos100x100/1595|245.00": "2026-12-18T11:31:19+00:00"
+    "id:tg:chollos100x100/1595|245.00": "2026-12-18T11:31:19+00:00",
+    "id:cm:2121947|72.37": "2026-12-18T12:01:18+00:00",
+    "asin:B0DR3C42B6|15.99": "2026-12-18T12:01:18+00:00",
+    "asin:B00J8RXJAY|2.34": "2026-12-18T12:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2209,9 +2209,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "pantalon de entrenamiento de invierno para hombre ac milan.": "2026-12-04T11:41:13+00:00",
-    "stellar blade edicion completa - switch 2": "2026-12-04T11:51:09+00:00",
-    "televisor smart tv haier s90 series h65s900ux. 4k 120 hz nativos.": "2026-12-04T11:51:09+00:00",
     "chollazo gigabyte monitor": "2026-12-04T12:11:12+00:00",
     "altavoz inalambrico - lg xboom grab, 30w, bluetooth, hasta 20h bateria, resistencia militar, ip67. 5 anos de garantia. en amazon quedan 3": "2026-12-04T12:41:21+00:00",
     "kirby’s return to dream land deluxe - nintendo switch - ed. italiana": "2026-12-04T12:51:12+00:00",
@@ -4300,7 +4297,10 @@
     "gratis :: breathedge | steam": "2026-12-18T11:31:19+00:00",
     "sobremesa asus expertcenter d9 sff d901sdres-514500055x (intel core i5-14500, 16 gb ram, 512 gb ssd, windows 11 pro)": "2026-12-18T11:31:19+00:00",
     "1 mes de dazn gratis | phonehouse": "2026-12-18T11:31:19+00:00",
-    "chollazo tablet blackview": "2026-12-18T11:31:19+00:00"
+    "chollazo tablet blackview": "2026-12-18T11:31:19+00:00",
+    "tarjeta playstation network (psn) de 100 € (espana)": "2026-12-18T12:01:18+00:00",
+    "2x tonoshark auriculares ninos con cable, volumen limitado 85/94 db (blanco)": "2026-12-18T12:01:18+00:00",
+    "chilly gel intimo - 250 ml (con suscripcion a 2,22€)": "2026-12-18T12:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
