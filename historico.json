@@ -109,11 +109,6 @@
     "ts": "2026-12-15T11:01:13+00:00",
     "title": "Final Fantasy VII Rebirth - Nintendo Switch 2"
   },
-  "asin:B0GL967NR8": {
-    "min_price": 19.99,
-    "ts": "2026-12-04T07:01:17+00:00",
-    "title": "CHOLLOS PARA TU ESCRITORIO TRUST"
-  },
   "asin:B0F8RB1FHZ": {
     "min_price": 14.0,
     "ts": "2026-12-04T07:31:11+00:00",
@@ -4838,5 +4833,10 @@
     "min_price": 24.99,
     "ts": "2026-12-18T06:31:23+00:00",
     "title": "adidas Men's PANTALÓN DE Punto Workout Essentials All-Set 3 Bandas tallas S, M, XL"
+  },
+  "asin:B0F5B56X84": {
+    "min_price": 36.95,
+    "ts": "2026-12-18T07:01:20+00:00",
+    "title": "Auriculares inalámbricos CMF by Nothing Buds Pro 2 (ANC 50 dB, HiFi, 6 micros HD)"
   }
 }
