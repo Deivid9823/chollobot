@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2103476|3.99": "2026-12-04T17:11:11+00:00",
-    "id:cm:2103099|699.00": "2026-12-04T17:11:11+00:00",
     "id:cm:2103488|na": "2026-12-04T17:31:27+00:00",
     "asin:B0DZJ3X5KV|70.02": "2026-12-04T18:01:14+00:00",
     "asin:B09GPMCYYN|29.90": "2026-12-04T18:21:11+00:00",
@@ -2213,7 +2211,12 @@
     "asin:B0DVTDJ7TH|49.58": "2026-12-18T17:01:21+00:00",
     "id:cm:2121175|12.49": "2026-12-18T17:01:21+00:00",
     "id:cm:2121714|19.95": "2026-12-18T17:01:21+00:00",
-    "id:tg:chollos100x100/1603|116.00": "2026-12-18T17:01:21+00:00"
+    "id:tg:chollos100x100/1603|116.00": "2026-12-18T17:01:21+00:00",
+    "id:cm:2122232|49.00": "2026-12-18T17:31:23+00:00",
+    "id:cm:2122295|na": "2026-12-18T17:31:23+00:00",
+    "asin:B0DHL6DSRP|49.58": "2026-12-18T17:31:23+00:00",
+    "asin:B0FN4C2X8H|14.99": "2026-12-18T17:31:23+00:00",
+    "asin:B0GGZQ25F3|2.25": "2026-12-18T17:31:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2222,8 +2225,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "[pc] metro exodus - gold edition (incluye dos expansiones the two colonels & sam's story) sin drm": "2026-12-04T17:11:11+00:00",
-    "samsung galaxy z flip7 5g, 12 gb ram y 256 gb": "2026-12-04T17:11:11+00:00",
     "grandes chollos de outlet pc | monitor gaming, vinoteca, relojes y mas | ultimas unidades | no hay envio gratis": "2026-12-04T17:31:27+00:00",
     "konix naruto shippuden raton gaming cable/inalambrico pc - edicion pro collector numerada - 26 000 dpi": "2026-12-04T18:01:14+00:00",
     "nacon revolution x pro controller for xbox series x | s": "2026-12-04T18:21:11+00:00",
@@ -4322,12 +4323,15 @@
     "borderlands 4 (pc steam)": "2026-12-18T16:31:20+00:00",
     "[steam] yakuza kiwami 2 por 1,99€ (-90%)": "2026-12-18T16:31:20+00:00",
     "auriculares diadema ziu halo (carrefour, compras + 50€, con cupon)": "2026-12-18T16:31:20+00:00",
-    "vampire: the masquerade - bloodlines 2 day 1 edition - xsrx": "2026-12-18T16:31:20+00:00",
+    "vampire: the masquerade - bloodlines 2 day 1 edition - xsrx": "2026-12-18T17:31:23+00:00",
     "¡dublin! vuelos directos desde barcelona + 2 noches hotel 3* centrico por 126 €/persona en enero": "2026-12-18T16:31:20+00:00",
-    "jbl endurance race 2, earbuds true wireless bluetooth, blanco": "2026-12-18T17:01:21+00:00",
+    "jbl endurance race 2, earbuds true wireless bluetooth, blanco": "2026-12-18T17:31:23+00:00",
     "hellblade ii: senua’s": "2026-12-18T17:01:21+00:00",
     "crash team racing nitro fueled": "2026-12-18T17:01:21+00:00",
-    "chollazo tablet excitpower": "2026-12-18T17:01:21+00:00"
+    "chollazo tablet excitpower": "2026-12-18T17:01:21+00:00",
+    "barra de sonido thomson sb600bts - negro": "2026-12-18T17:31:23+00:00",
+    "gratis :: vampire party": "2026-12-18T17:31:23+00:00",
+    "fisura - cenicero portatil de bolsillo “out of the office”. cenicero para coche, aire libre y de viaje. en azul tmb. reutilizable. 8 x 8 cm": "2026-12-18T17:31:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
