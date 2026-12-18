@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2102820|56.05": "2026-12-04T08:11:12+00:00",
-    "id:cm:2102755|17.99": "2026-12-04T08:21:12+00:00",
-    "id:cm:2102863|14.99": "2026-12-04T08:31:10+00:00",
     "id:cm:2102829|45.88": "2026-12-04T09:01:25+00:00",
     "id:cm:2102867|76.16": "2026-12-04T09:11:13+00:00",
     "id:cm:2102471|239.00": "2026-12-04T09:31:16+00:00",
@@ -2188,7 +2185,8 @@
     "asin:B089QYVV82|14.92": "2026-12-18T08:01:18+00:00",
     "id:cm:2121566|3.99": "2026-12-18T08:01:18+00:00",
     "asin:B0G5N98LBK|49.90": "2026-12-18T08:01:18+00:00",
-    "id:cm:2121338|419.40": "2026-12-18T08:01:18+00:00"
+    "id:cm:2121338|419.40": "2026-12-18T08:01:18+00:00",
+    "id:cm:2120320|13.00": "2026-12-18T08:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2198,9 +2196,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "tarjeta psn - 80 eur": "2026-12-04T08:11:12+00:00",
-    "tekken 8 ps5": "2026-12-04T08:21:12+00:00",
-    "red dead redemption 2 para pc (steam) por 14,99 €": "2026-12-04T08:31:10+00:00",
     "microsoft 365 personal licencia de 1 ano": "2026-12-04T09:01:25+00:00",
     "playstation network eur 100 card es (gastos incluidos)": "2026-12-04T09:11:13+00:00",
     "monitor gaming lg ultragear 34'' , wqhd, 240 hz, 1 ms, curvo 1500r": "2026-12-04T09:31:16+00:00",
@@ -4275,7 +4270,8 @@
     "disco elysium - the final cut": "2026-12-18T08:01:18+00:00",
     "control ultimate edition": "2026-12-18T08:01:18+00:00",
     "xiaomi redmi buds 8 pro": "2026-12-18T08:01:18+00:00",
-    "tv qled 75\" - samsung tq75q7f5auxxc, qled 4k, q4 ai processor, smart tv full ai, negro": "2026-12-18T08:01:18+00:00"
+    "tv qled 75\" - samsung tq75q7f5auxxc, qled 4k, q4 ai processor, smart tv full ai, negro": "2026-12-18T08:01:18+00:00",
+    "filamento kingroon tpu 1kg - varios colores": "2026-12-18T08:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
