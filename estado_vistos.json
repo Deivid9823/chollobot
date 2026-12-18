@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2103574|288.15": "2026-12-04T20:11:13+00:00",
-    "id:cm:2103514|39.00": "2026-12-04T20:21:12+00:00",
-    "id:tg:chollos100x100/1118|69.00": "2026-12-04T20:31:11+00:00",
     "ali:3256813414957774|28.20": "2026-12-04T21:01:08+00:00",
     "id:cm:2092868|189.00": "2026-12-04T21:11:08+00:00",
     "ali:1005013601272526|28.20": "2026-12-04T21:11:08+00:00",
@@ -2227,7 +2224,13 @@
     "asin:B0DZX3GN88|3.76": "2026-12-18T19:32:26+00:00",
     "asin:B0G495FGLD|29.35": "2026-12-18T19:32:26+00:00",
     "id:cm:2122458|0.00": "2026-12-18T19:32:26+00:00",
-    "asin:B0CGVSLM1C|481.61": "2026-12-18T19:45:53+00:00"
+    "asin:B0CGVSLM1C|481.61": "2026-12-18T19:45:53+00:00",
+    "id:cm:2122482|34.95": "2026-12-18T20:31:27+00:00",
+    "asin:B0GTRJX4VW|29.15": "2026-12-18T20:31:27+00:00",
+    "asin:B0CT8Z6VHC|790.13": "2026-12-18T20:31:27+00:00",
+    "asin:B0CW9VSLYH|26.39": "2026-12-18T20:31:27+00:00",
+    "id:cm:2122522|30.00": "2026-12-18T20:31:27+00:00",
+    "id:cm:2122517|481.00": "2026-12-18T20:31:27+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2236,9 +2239,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "haier televisor smart tv h6 series 55h6gux qled, tamano de pantalla 55, google tv ( 50\" a 271€ / 55\" a 288€ / 65\" a 390€ / 75\" a 543€ )": "2026-12-04T20:11:13+00:00",
-    "¡una escapada digna de un cesar! descubre merida en hotel 4*+desayuno (hasta marzo)": "2026-12-04T20:21:12+00:00",
-    "chollazo altavoz lg": "2026-12-04T20:31:11+00:00",
     "[chollazo] camara de accion portatil hd con lente giratoria por 28,2€": "2026-12-04T21:11:08+00:00",
     "pccom ready amd ryzen 5 5600xt / 16gb / 1tb ssd / rtx 5060 ti 8gb / windows 11 home": "2026-12-04T21:11:08+00:00",
     "fuente/psu seasonic core gx 650w 80 plus gold modular atx 3.1 pcie": "2026-12-04T21:21:09+00:00",
@@ -4350,7 +4350,13 @@
     "pack 4 cables usb-c pd carga rapida 60w 0.5m+1m+1m+2m": "2026-12-18T19:32:26+00:00",
     "fire tv stick 4k plus (modelo que puedes descargar todo tipo de apps). precio devolviendo el ring intercom": "2026-12-18T19:32:26+00:00",
     "1 mes de dazn gratis": "2026-12-18T19:32:26+00:00",
-    "google pixel 8 pro (512gb)": "2026-12-18T19:45:53+00:00"
+    "google pixel 8 pro (512gb)": "2026-12-18T19:45:53+00:00",
+    "digimon story: time stranger (switch 2) [game-key card]": "2026-12-18T20:31:27+00:00",
+    "keylocker, turn based cyberpunk action - ps5": "2026-12-18T20:31:27+00:00",
+    "pccom pc de sobremesa icue nvidia geforce rtx 4080 intel core i7-13700kf 32 gb ram 2 tb ssd": "2026-12-18T20:31:27+00:00",
+    "fuente de alimentacion aerocool luxpro750 750w (80+ bronze 230v eu, +88%, condensador japones 105°c, 14cm fdb, 5 anos)": "2026-12-18T20:31:27+00:00",
+    "vuelo a edimburgo desde barcelona, 1 semana en febrero desde 30 €": "2026-12-18T20:31:27+00:00",
+    "¡vuelo a tailandia en enero 2027! ida y vuelta, desde barcelona": "2026-12-18T20:31:27+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
