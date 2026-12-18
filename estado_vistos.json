@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2103488|na": "2026-12-04T17:31:27+00:00",
-    "asin:B0DZJ3X5KV|70.02": "2026-12-04T18:01:14+00:00",
     "asin:B09GPMCYYN|29.90": "2026-12-04T18:21:11+00:00",
     "id:cm:2103508|20.49": "2026-12-04T18:51:10+00:00",
     "id:cm:2103181|143.20": "2026-12-04T18:51:10+00:00",
@@ -2216,7 +2214,12 @@
     "id:cm:2122295|na": "2026-12-18T17:31:23+00:00",
     "asin:B0DHL6DSRP|49.58": "2026-12-18T17:31:23+00:00",
     "asin:B0FN4C2X8H|14.99": "2026-12-18T17:31:23+00:00",
-    "asin:B0GGZQ25F3|2.25": "2026-12-18T17:31:23+00:00"
+    "asin:B0GGZQ25F3|2.25": "2026-12-18T17:31:23+00:00",
+    "asin:B00I1EBQPK|8.74": "2026-12-18T18:01:44+00:00",
+    "id:cm:2122258|73.20": "2026-12-18T18:01:44+00:00",
+    "id:tg:chollos100x100/1604|12.99": "2026-12-18T18:01:44+00:00",
+    "asin:B0GC7GZL4G|215.59": "2026-12-18T18:01:44+00:00",
+    "asin:B0B7NY5TSY|15.92": "2026-12-18T18:01:44+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2225,8 +2228,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "grandes chollos de outlet pc | monitor gaming, vinoteca, relojes y mas | ultimas unidades | no hay envio gratis": "2026-12-04T17:31:27+00:00",
-    "konix naruto shippuden raton gaming cable/inalambrico pc - edicion pro collector numerada - 26 000 dpi": "2026-12-04T18:01:14+00:00",
     "nacon revolution x pro controller for xbox series x | s": "2026-12-04T18:21:11+00:00",
     "elden ring para pc (clave steam europa) por 20,49 € en instant gaming": "2026-12-04T18:51:10+00:00",
     "monitor curvo 32\" essential g3 g35h fhd 144 hz": "2026-12-04T18:51:10+00:00",
@@ -4331,7 +4332,12 @@
     "chollazo tablet excitpower": "2026-12-18T17:01:21+00:00",
     "barra de sonido thomson sb600bts - negro": "2026-12-18T17:31:23+00:00",
     "gratis :: vampire party": "2026-12-18T17:31:23+00:00",
-    "fisura - cenicero portatil de bolsillo “out of the office”. cenicero para coche, aire libre y de viaje. en azul tmb. reutilizable. 8 x 8 cm": "2026-12-18T17:31:23+00:00"
+    "fisura - cenicero portatil de bolsillo “out of the office”. cenicero para coche, aire libre y de viaje. en azul tmb. reutilizable. 8 x 8 cm": "2026-12-18T17:31:23+00:00",
+    "tomb raider: definitive edition para ps4 (edicion fisica, retrocompatible con ps5, incluye dlcs)": "2026-12-18T18:01:44+00:00",
+    "playstation store 100 eur tarjeta regalo": "2026-12-18T18:01:44+00:00",
+    "chollazo soporte monitor": "2026-12-18T18:01:44+00:00",
+    "overmax proyector 4k full hd 1080p multipic 5.2 google tv, wi fi y bluetooth correccion automatica keystone de 30° zoom electrico, miracast": "2026-12-18T18:01:44+00:00",
+    "cooler master kit de soporte vertical para gpu v3, para cajas pc e-atx/atx/matx y dispositivos pci-e 4.0": "2026-12-18T18:01:44+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

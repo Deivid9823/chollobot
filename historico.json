@@ -114,11 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0DZJ3X5KV": {
-    "min_price": 70.02,
-    "ts": "2026-12-04T18:01:14+00:00",
-    "title": "Konix Naruto Shippuden Ratón Gaming Cable/inalámbrico PC - Edición Pro Collector Numerada - 26 000 d"
-  },
   "asin:B09GPMCYYN": {
     "min_price": 29.9,
     "ts": "2026-12-04T18:21:11+00:00",
@@ -4888,5 +4883,20 @@
     "min_price": 2.25,
     "ts": "2026-12-18T17:31:23+00:00",
     "title": "Fisura - Cenicero portátil de bolsillo “Out of the office”. Cenicero para coche, aire libre y de via"
+  },
+  "asin:B00I1EBQPK": {
+    "min_price": 8.74,
+    "ts": "2026-12-18T18:01:44+00:00",
+    "title": "Tomb Raider: Definitive Edition para PS4 (Edición Física, Retrocompatible con PS5, Incluye DLCs)"
+  },
+  "asin:B0GC7GZL4G": {
+    "min_price": 215.59,
+    "ts": "2026-12-18T18:01:44+00:00",
+    "title": "OVERMAX Proyector 4K Full HD 1080P Multipic 5.2 Google TV, Wi Fi y Bluetooth Corrección automática K"
+  },
+  "asin:B0B7NY5TSY": {
+    "min_price": 15.92,
+    "ts": "2026-12-18T18:01:44+00:00",
+    "title": "Cooler Master Kit de Soporte Vertical para GPU V3, Para Cajas PC E-ATX/ATX/mATX y Dispositivos PCI-E"
   }
 }
