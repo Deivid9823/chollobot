@@ -2470,9 +2470,9 @@
     "title": "RayNeo Air 4 Pro (gafas AR/XR, HDR10, pantalla 201\", audio B&O) – A 1 € de su mínimo histórico"
   },
   "asin:B00H8L15OE": {
-    "min_price": 12.2,
-    "ts": "2026-12-12T09:51:10+00:00",
-    "title": "Videojuego físico Tomb Raider: Definitive Edition - PS4 (Incluye todos los DLC, doblaje en español)"
+    "min_price": 8.74,
+    "ts": "2026-12-18T19:01:22+00:00",
+    "title": "Tomb Raider: Definitive Edition para PS4 (Edición Física, Retrocompatible con PS5, Incluye DLCs)"
   },
   "asin:B0DJ3TP31C": {
     "min_price": 31.14,
@@ -4898,5 +4898,25 @@
     "min_price": 35.05,
     "ts": "2026-12-18T18:31:30+00:00",
     "title": "Teclado Bluetooth Logitech Keys-To-Go (iPhone, iPad, Apple TV | QWERTY Pan Nordic) - Azul"
+  },
+  "asin:B0C86P5BC2": {
+    "min_price": 562.82,
+    "ts": "2026-12-18T19:01:22+00:00",
+    "title": "Samsung Galaxy Z Flip5, 512 GB + Cargador 45W - Teléfono Móvil Plegable con IA, Smartphone Android L"
+  },
+  "asin:B0B6WQ9RG7": {
+    "min_price": 148.78,
+    "ts": "2026-12-18T19:01:22+00:00",
+    "title": "Google Fitbit Sense 2 - AMOLED 40.5mm, Gorilla Glass 3, ECG, SpO2, cEDA, GPS, NFC, Llamadas BT, 5ATM"
+  },
+  "asin:B0FNX3B7FK": {
+    "min_price": 215.59,
+    "ts": "2026-12-18T19:01:22+00:00",
+    "title": "OVERMAX Proyector 4K Full HD 1080P Multipic 5.2 Google TV, Wi Fi y Bluetooth Corrección automática K"
+  },
+  "asin:B0FX9SFX21": {
+    "min_price": 43.1,
+    "ts": "2026-12-18T19:01:22+00:00",
+    "title": "Amazon Fire TV Stick 4K Max (última generación, sin capar). Streaming en 4K, Dolby Vision/Atmos, Wi-"
   }
 }

@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2103508|20.49": "2026-12-04T18:51:10+00:00",
-    "id:cm:2103181|143.20": "2026-12-04T18:51:10+00:00",
-    "id:cm:2103358|36.00": "2026-12-04T18:51:10+00:00",
     "id:cm:2103238|26.99": "2026-12-04T19:11:13+00:00",
     "asin:B0H73N8R1X|149.99": "2026-12-04T19:11:13+00:00",
     "asin:B01L6L44NU|39.99": "2026-12-04T19:21:12+00:00",
@@ -2223,7 +2220,13 @@
     "id:cm:2121644|76.99": "2026-12-18T18:31:30+00:00",
     "id:cm:2122117|3.07": "2026-12-18T18:31:30+00:00",
     "id:cm:2121937|43.10": "2026-12-18T18:31:30+00:00",
-    "asin:B08K3SCWGH|35.05": "2026-12-18T18:31:30+00:00"
+    "asin:B08K3SCWGH|35.05": "2026-12-18T18:31:30+00:00",
+    "asin:B00H8L15OE|8.74": "2026-12-18T19:01:22+00:00",
+    "id:cm:2122392|0.00": "2026-12-18T19:01:22+00:00",
+    "asin:B0C86P5BC2|562.82": "2026-12-18T19:01:22+00:00",
+    "asin:B0B6WQ9RG7|148.78": "2026-12-18T19:01:22+00:00",
+    "asin:B0FNX3B7FK|215.59": "2026-12-18T19:01:22+00:00",
+    "asin:B0FX9SFX21|43.10": "2026-12-18T19:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2232,9 +2235,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "elden ring para pc (clave steam europa) por 20,49 € en instant gaming": "2026-12-04T18:51:10+00:00",
-    "monitor curvo 32\" essential g3 g35h fhd 144 hz": "2026-12-04T18:51:10+00:00",
-    "escapada a venecia: vuelos directos + 2 noches en hotel 3* desde 93€ por persona | marzo": "2026-12-04T18:51:10+00:00",
     "battlefield 6 ps5 accion": "2026-12-04T19:11:13+00:00",
     "tablet 10” octacore": "2026-12-04T19:11:13+00:00",
     "logitech g g213 prodigy teclado gaming rgb lightsync": "2026-12-04T19:21:12+00:00",
@@ -4336,16 +4336,19 @@
     "barra de sonido thomson sb600bts - negro": "2026-12-18T17:31:23+00:00",
     "gratis :: vampire party": "2026-12-18T17:31:23+00:00",
     "fisura - cenicero portatil de bolsillo “out of the office”. cenicero para coche, aire libre y de viaje. en azul tmb. reutilizable. 8 x 8 cm": "2026-12-18T17:31:23+00:00",
-    "tomb raider: definitive edition para ps4 (edicion fisica, retrocompatible con ps5, incluye dlcs)": "2026-12-18T18:01:44+00:00",
+    "tomb raider: definitive edition para ps4 (edicion fisica, retrocompatible con ps5, incluye dlcs)": "2026-12-18T19:01:22+00:00",
     "playstation store 100 eur tarjeta regalo": "2026-12-18T18:01:44+00:00",
     "chollazo soporte monitor": "2026-12-18T18:01:44+00:00",
-    "overmax proyector 4k full hd 1080p multipic 5.2 google tv, wi fi y bluetooth correccion automatica keystone de 30° zoom electrico, miracast": "2026-12-18T18:01:44+00:00",
+    "overmax proyector 4k full hd 1080p multipic 5.2 google tv, wi fi y bluetooth correccion automatica keystone de 30° zoom electrico, miracast": "2026-12-18T19:01:22+00:00",
     "cooler master kit de soporte vertical para gpu v3, para cajas pc e-atx/atx/matx y dispositivos pci-e 4.0": "2026-12-18T18:01:44+00:00",
     "new super lucky's tale [ nintendo switch ]": "2026-12-18T18:31:30+00:00",
     "geforce now ultimate 6 meses a 76,99€ (-30%) + truco para otro 30% al renovar | performance a 38,49€": "2026-12-18T18:31:30+00:00",
     "stardew valley (steam)": "2026-12-18T18:31:30+00:00",
-    "amazon fire tv stick 4k max (ultima generacion, sin capar). streaming en 4k, dolby vision/atmos, wi-fi 6e. precio devolviendo el mando": "2026-12-18T18:31:30+00:00",
-    "teclado bluetooth logitech keys-to-go (iphone, ipad, apple tv | qwerty pan nordic) - azul": "2026-12-18T18:31:30+00:00"
+    "amazon fire tv stick 4k max (ultima generacion, sin capar). streaming en 4k, dolby vision/atmos, wi-fi 6e. precio devolviendo el mando": "2026-12-18T19:01:22+00:00",
+    "teclado bluetooth logitech keys-to-go (iphone, ipad, apple tv | qwerty pan nordic) - azul": "2026-12-18T18:31:30+00:00",
+    "hitman woa - the undying pack dlc (steam)": "2026-12-18T19:01:22+00:00",
+    "samsung galaxy z flip5, 512 gb + cargador 45w - telefono movil plegable con ia, smartphone android libre, 8gb de ram, diseno plegable": "2026-12-18T19:01:22+00:00",
+    "google fitbit sense 2 - amoled 40.5mm, gorilla glass 3, ecg, spo2, ceda, gps, nfc, llamadas bt, 5atm, +6 dias, blanco marfil - smartwatch": "2026-12-18T19:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
