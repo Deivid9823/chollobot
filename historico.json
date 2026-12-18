@@ -114,16 +114,6 @@
     "ts": "2026-12-14T09:51:08+00:00",
     "title": "¡Chollazo!"
   },
-  "asin:B0GS6V139D": {
-    "min_price": 13.95,
-    "ts": "2026-12-04T15:21:13+00:00",
-    "title": "Murky Divers: PharmaCorps Edition - PlayStation 5"
-  },
-  "asin:B0FWRM1YK6": {
-    "min_price": 37.99,
-    "ts": "2026-12-04T15:21:13+00:00",
-    "title": "COMPRESOR SERVOMASTER DIGITAL"
-  },
   "asin:B0DZJ3X5KV": {
     "min_price": 70.02,
     "ts": "2026-12-04T18:01:14+00:00",
@@ -4863,5 +4853,10 @@
     "min_price": 9.99,
     "ts": "2026-12-18T14:01:33+00:00",
     "title": "energy Sistem StreetPlay Altavoz Portátil Bluetooth 5.4. 8w"
+  },
+  "asin:B0HSVSX7Z6": {
+    "min_price": 786.0,
+    "ts": "2026-12-18T15:31:40+00:00",
+    "title": "AMAZON | Google Pixel 11 PRO PARA TODOS por 786€ (devolviendo la pulsera)"
   }
 }
