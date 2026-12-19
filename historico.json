@@ -114,11 +114,6 @@
     "ts": "2026-12-14T22:31:10+00:00",
     "title": "The Witcher 3: Wild Hunt (Nintendo Switch · Edición Física + Nintendo Switch 2 gratis)"
   },
-  "asin:B0F38TVMRL": {
-    "min_price": 11.99,
-    "ts": "2026-12-05T17:11:13+00:00",
-    "title": "adidas Men's Pantalón Corto Entrada26"
-  },
   "asin:B0G3278TQ1": {
     "min_price": 4.08,
     "ts": "2026-12-05T18:21:09+00:00",
@@ -5033,5 +5028,25 @@
     "min_price": 19.99,
     "ts": "2026-12-19T17:01:20+00:00",
     "title": "Terracotta Nintendo Switch"
+  },
+  "asin:B0HDTLH95M": {
+    "min_price": 24.8,
+    "ts": "2026-12-19T17:31:21+00:00",
+    "title": "MediaRange Powerbank 20.000mAh 65W USB-C PD, Cable de Carga y Pantalla LCD"
+  },
+  "asin:B0CJV7W2V9": {
+    "min_price": 31.74,
+    "ts": "2026-12-19T17:31:21+00:00",
+    "title": "Huawei 4G Mobile WiFi 3 - Mobile WiFi 4G LTE (CAT7+) Punto de Acceso"
+  },
+  "asin:B09FSN98RC": {
+    "min_price": 8.31,
+    "ts": "2026-12-19T17:31:21+00:00",
+    "title": "USB C Hub, MacBook Adaptador 6 en 1 Tipo C con Puerto USB 3.0, 4K@30Hz HDMI, Lector de Tarjetas SD/T"
+  },
+  "asin:B0FJ1QH15P": {
+    "min_price": 450.31,
+    "ts": "2026-12-19T17:31:21+00:00",
+    "title": "DJI Pack Neo 2 Motion Vuela Más con RC Motion 3 y Goggles N3 | vuelo FPV, 3 baterías | Reaco - Como "
   }
 }
