@@ -1,9 +1,4 @@
 {
-  "ali:1005013386940490": {
-    "min_price": 12.3,
-    "ts": "2026-12-05T10:51:14+00:00",
-    "title": "[CHOLLAZO] Tableta de escritura LCD Xiaomi Mi 13.5 por 12,3€"
-  },
   "ali:3256812773064352": {
     "min_price": 473.84,
     "ts": "2026-12-07T16:41:15+00:00",
@@ -4952,6 +4947,16 @@
   "asin:B0D4C5YY6H": {
     "min_price": 69.9,
     "ts": "2026-12-19T10:31:43+00:00",
+    "title": "Logitech Signature Slim Solar+ K980 Teclado Inalámbrico QWERTY Español con Carga por Luz"
+  },
+  "asin:B0FP51KJYS": {
+    "min_price": 11.18,
+    "ts": "2026-12-19T11:01:22+00:00",
+    "title": "NOVOO Base de conexión USB C 10 en 1, HDMI 4K, Ethernet 1Gbps, PD 100W"
+  },
+  "asin:B0FGY2H16F": {
+    "min_price": 69.9,
+    "ts": "2026-12-19T11:01:22+00:00",
     "title": "Logitech Signature Slim Solar+ K980 Teclado Inalámbrico QWERTY Español con Carga por Luz"
   }
 }

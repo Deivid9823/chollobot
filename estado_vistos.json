@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2103914|14.00": "2026-12-05T10:51:14+00:00",
-    "ali:1005013386940490|21.99": "2026-12-05T10:51:14+00:00",
-    "id:cm:2103893|74.99": "2026-12-05T10:51:14+00:00",
-    "id:cm:2103999|131.00": "2026-12-05T10:51:14+00:00",
-    "id:cm:2104075|2.99": "2026-12-05T11:01:11+00:00",
     "id:cm:2104083|0.99": "2026-12-05T11:11:10+00:00",
     "id:cm:2104085|7.49": "2026-12-05T11:11:10+00:00",
     "id:tg:chollos100x100/1128|39.99": "2026-12-05T11:21:08+00:00",
@@ -2243,7 +2238,10 @@
     "id:cm:2123031|33.12": "2026-12-19T10:31:43+00:00",
     "id:cm:2122699|11.18": "2026-12-19T10:31:43+00:00",
     "id:cm:2120963|na": "2026-12-19T10:31:43+00:00",
-    "asin:B0D4C5YY6H|69.90": "2026-12-19T10:31:43+00:00"
+    "asin:B0D4C5YY6H|69.90": "2026-12-19T10:31:43+00:00",
+    "asin:B0FP51KJYS|11.18": "2026-12-19T11:01:22+00:00",
+    "asin:B0FGY2H16F|69.90": "2026-12-19T11:01:22+00:00",
+    "id:cm:2122993|7.99": "2026-12-19T11:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2252,11 +2250,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "chollazo mi lcd writing tablet 13.5": "2026-12-05T10:51:14+00:00",
-    "elden ring: nightreign (ps5, xbox))": "2026-12-05T10:51:14+00:00",
-    "playstation store gift card 100€": "2026-12-05T10:51:14+00:00",
-    "¡bratislava, la joya escondida del danubio! ¡2 noches! vuelos+hotel 4* a elegir con desayuno+free tour | eslovaquia (marzo)": "2026-12-05T10:51:14+00:00",
-    "planet of lana (nintendo switch) a 2,99€ en la eshop": "2026-12-05T11:01:11+00:00",
     "itorah (nintendo switch) a 0,99€ en la eshop": "2026-12-05T11:11:10+00:00",
     "date everything! (nintendo switch) a 7,49€ en la eshop": "2026-12-05T11:11:10+00:00",
     "chollazo barra gaming": "2026-12-05T11:21:08+00:00",
@@ -4378,9 +4371,10 @@
     "[chollazo] auriculares oppo enco buds3 por 22€": "2026-12-19T10:01:19+00:00",
     "preciazo top auriculares gaming inalambricos forgeon general": "2026-12-19T10:31:43+00:00",
     "forza horizon 5 premium edition (ps5)": "2026-12-19T10:31:43+00:00",
-    "novoo base de conexion usb c 10 en 1, hdmi 4k, ethernet 1gbps, pd 100w": "2026-12-19T10:31:43+00:00",
+    "novoo base de conexion usb c 10 en 1, hdmi 4k, ethernet 1gbps, pd 100w": "2026-12-19T11:01:22+00:00",
     "samsung wearables con un 15% de descuento en todos los dispositivos": "2026-12-19T10:31:43+00:00",
-    "logitech signature slim solar+ k980 teclado inalambrico qwerty espanol con carga por luz": "2026-12-19T10:31:43+00:00"
+    "logitech signature slim solar+ k980 teclado inalambrico qwerty espanol con carga por luz": "2026-12-19T11:01:22+00:00",
+    "estacion meteorologica inalambrica": "2026-12-19T11:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
