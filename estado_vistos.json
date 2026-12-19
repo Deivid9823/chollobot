@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0GZL2QT3V|25.06": "2026-12-05T20:11:09+00:00",
-    "asin:B0DWGGWZYB|15.07": "2026-12-05T20:21:11+00:00",
-    "asin:B0FGH9ZXLT|10.51": "2026-12-05T20:21:11+00:00",
-    "id:tg:chollos100x100/1147|25.99": "2026-12-05T20:21:11+00:00",
-    "asin:B0GVJYCVH8|139.00": "2026-12-05T20:31:08+00:00",
     "id:cm:2104485|2.49": "2026-12-05T20:41:11+00:00",
     "id:cm:2103745|69.00": "2026-12-05T20:41:11+00:00",
     "id:cm:2103897|na": "2026-12-05T21:01:16+00:00",
@@ -2257,7 +2252,10 @@
     "id:tg:tuschollos/106006|229.99": "2026-12-19T20:01:41+00:00",
     "asin:B0DRRJ511M|667.00": "2026-12-19T20:01:41+00:00",
     "id:cm:2123675|349.00": "2026-12-19T20:01:41+00:00",
-    "id:cm:2123705|266.00": "2026-12-19T20:01:41+00:00"
+    "id:cm:2123705|266.00": "2026-12-19T20:01:41+00:00",
+    "asin:B0FL73PHNT|349.00": "2026-12-19T20:31:21+00:00",
+    "id:cm:2123593|9.99": "2026-12-19T20:31:21+00:00",
+    "id:cm:2123724|598.00": "2026-12-19T20:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2266,11 +2264,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "marsupilami 2 - salsa palombia para switch o ps5 (ed. alemana)": "2026-12-05T20:11:09+00:00",
-    "horrible guild, spotlight, juego de mesa cooperativo para familias y ninos a partir de 6 anos, de 1 a 5 jugadores, 15 minutos por partida": "2026-12-05T20:21:11+00:00",
-    "amazon basics funda universal para nintendo switch con 12 ranuras para tarjetas de juego, compatible con switch 2 y switch oled, negra": "2026-12-05T20:21:11+00:00",
-    "oferton soporte metalico": "2026-12-05T20:21:11+00:00",
-    "oppo watch s smartwatch ecg acero 10dias 3000nits, silver gleam pantalla 1,46\" amoled": "2026-12-05T20:31:08+00:00",
     "saga (blasphemous, alan wake collector's edition, control ultimate edition( / steam oficial": "2026-12-05T20:41:11+00:00",
     "fuente de alimentacion cooler master mwe gold 850w v3, 80 plus gold, atx 3.1 y pcie 5.1": "2026-12-05T20:41:11+00:00",
     "15% descuento en tarjetas playstation network store": "2026-12-05T21:01:16+00:00",
@@ -4397,8 +4390,10 @@
     "samyang xeen - objetivo (85 mm, t1.5 ff, cine micro 4/3 mft)": "2026-12-19T19:31:19+00:00",
     "[nintendo eshop] la tierra media: sombras de mordor game of the year edition (switch 2) por 4,99€ (-75%)": "2026-12-19T20:01:41+00:00",
     "chollito teclado gaming corsair vanguard pro 9612:08": "2026-12-19T20:01:41+00:00",
-    "tcl 60 ultra 5g smartphone-negro | 7,2\" fhd+ 120hz | nxtpaper 4.0 | 12 gb + 512 gb": "2026-12-19T20:01:41+00:00",
-    "¡canada (alberta)! vuelos directos de ida y vuelta por solo 266€ (mayo - junio) salidas desde bcn": "2026-12-19T20:01:41+00:00"
+    "tcl 60 ultra 5g smartphone-negro | 7,2\" fhd+ 120hz | nxtpaper 4.0 | 12 gb + 512 gb": "2026-12-19T20:31:21+00:00",
+    "¡canada (alberta)! vuelos directos de ida y vuelta por solo 266€ (mayo - junio) salidas desde bcn": "2026-12-19T20:01:41+00:00",
+    "atomfall al 80% en steam": "2026-12-19T20:31:21+00:00",
+    "¡vuelo japon ida - vuelta! desde barcelona – tokio enero de 2027": "2026-12-19T20:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
