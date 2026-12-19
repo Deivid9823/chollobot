@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0GR1KVWFM|349.99": "2026-12-05T13:01:13+00:00",
-    "id:cm:2104193|16.00": "2026-12-05T13:01:13+00:00",
     "asin:B09JX6B1G8|29.99": "2026-12-05T13:51:10+00:00",
     "id:cm:2103772|78.96": "2026-12-05T13:51:10+00:00",
     "asin:B0HHF1PXPH|39.99": "2026-12-05T14:01:14+00:00",
@@ -2239,7 +2237,9 @@
     "id:cm:2123180|1.24": "2026-12-19T12:01:18+00:00",
     "asin:B09XGP3TY9|14.92": "2026-12-19T12:01:18+00:00",
     "asin:B0DL1PYT2C|147.99": "2026-12-19T12:01:18+00:00",
-    "asin:B0GCH24KHL|152.99": "2026-12-19T12:01:18+00:00"
+    "asin:B0GCH24KHL|152.99": "2026-12-19T12:01:18+00:00",
+    "asin:B08QMD3YN8|12.99": "2026-12-19T13:01:18+00:00",
+    "id:cm:2123045|19.95": "2026-12-19T13:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2248,8 +2248,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "chollazo jbl xtreme 5 camuflaje": "2026-12-05T13:01:13+00:00",
-    "cracovia vuelos directos desde 16€ trayecto! ida y vuelta desde barcelona en marzo": "2026-12-05T13:01:13+00:00",
     "the witcher 3: wild hunt": "2026-12-05T13:51:10+00:00",
     "torre corsair frame 4000x rs negra argb vidrio templado modular atx con 4 ventiladores rs120 pwm": "2026-12-05T13:51:10+00:00",
     "chollito gxtrust rayne ii cascos inalambricos": "2026-12-05T14:01:14+00:00",
@@ -4369,7 +4367,9 @@
     "chorus - juego base para pc (windows, guardado en la nube) | epic games store (-95%)": "2026-12-19T12:01:18+00:00",
     "mini dispositivo de etiquetado bluetooth autoadhesivo": "2026-12-19T12:01:18+00:00",
     "amazon echo studio con camara 13mp (grafito) (promo actualizacion clientes seleccionados)": "2026-12-19T12:01:18+00:00",
-    "ssd externo 1tb": "2026-12-19T12:01:18+00:00"
+    "ssd externo 1tb": "2026-12-19T12:01:18+00:00",
+    "konix fff mando con cable para nintendo switch, switch 2 y pc, funcion de vibracion, cable de 3 m": "2026-12-19T13:01:18+00:00",
+    "smalland survive the wilds kc switch 2 (sp)": "2026-12-19T13:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

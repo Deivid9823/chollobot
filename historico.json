@@ -109,11 +109,6 @@
     "ts": "2026-12-05T22:41:12+00:00",
     "title": "Belkin BoostCharge Cargador de Pared Compacto USB-C de 20W, Carga Rápida USB-C Power Delivery"
   },
-  "asin:B0GR1KVWFM": {
-    "min_price": 349.99,
-    "ts": "2026-12-05T13:01:13+00:00",
-    "title": "CHOLLAZO JBL XTREME 5 CAMUFLAJE"
-  },
   "asin:B09JX6B1G8": {
     "min_price": 24.71,
     "ts": "2026-12-14T22:31:10+00:00",
@@ -4993,5 +4988,10 @@
     "min_price": 152.99,
     "ts": "2026-12-19T12:01:18+00:00",
     "title": "SSD EXTERNO 1TB"
+  },
+  "asin:B08QMD3YN8": {
+    "min_price": 12.99,
+    "ts": "2026-12-19T13:01:18+00:00",
+    "title": "Konix FFF Mando con cable para Nintendo Switch, Switch 2 y PC, Función de vibración, Cable de 3 m"
   }
 }
