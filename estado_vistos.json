@@ -1,13 +1,5 @@
 {
   "keys": {
-    "asin:B08Q15MTSV|54.88": "2026-12-05T21:11:09+00:00",
-    "id:cm:2104358|34.99": "2026-12-05T21:21:08+00:00",
-    "id:cm:2104523|266.20": "2026-12-05T21:21:08+00:00",
-    "asin:B0FG7Q7L4N|10.39": "2026-12-05T21:21:08+00:00",
-    "asin:B0HDVPRSDY|37.04": "2026-12-05T21:31:10+00:00",
-    "asin:B0DJQWWZHS|6.95": "2026-12-05T21:31:10+00:00",
-    "id:cm:2104515|39.99": "2026-12-05T21:31:10+00:00",
-    "asin:B00XA8REHG|17.95": "2026-12-05T21:31:10+00:00",
     "asin:B09FFLXF2T|15.98": "2026-12-05T22:01:11+00:00",
     "asin:B0HDTB1K38|269.99": "2026-12-05T22:01:11+00:00",
     "asin:B0F3P65X6Q|249.00": "2026-12-05T22:01:11+00:00",
@@ -2253,7 +2245,9 @@
     "id:cm:2123593|9.99": "2026-12-19T20:31:21+00:00",
     "id:cm:2123724|598.00": "2026-12-19T20:31:21+00:00",
     "id:cm:2123384|56.69": "2026-12-19T21:01:24+00:00",
-    "asin:B0CJJV5H7R|19.99": "2026-12-19T21:01:24+00:00"
+    "asin:B0CJJV5H7R|19.99": "2026-12-19T21:01:24+00:00",
+    "id:cm:2123633|1.24": "2026-12-19T21:31:18+00:00",
+    "id:cm:2123781|214.99": "2026-12-19T21:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2262,14 +2256,7 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "kinderkraft enock trona bebe de madera (46,64 con lista de nacimiento)": "2026-12-05T21:11:09+00:00",
-    "lote de red dead redemption(ps4 & ps5) y red dead redemption 2 (ps4)": "2026-12-05T21:21:08+00:00",
-    "monitor gigabyte m27up ice 27 ultrahd 4k 160hz ss-ips hdr400 freesync premium ajuste altura": "2026-12-05T21:21:08+00:00",
-    "orejeras, auriculares con cancelacion de ruido para ninos y ninas, protectores auditivos infantiles para dormir y viajar": "2026-12-05T21:21:08+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "&d cable ethernet cat 7, cable diseno plano trenzado de nylon de alta velocidad, cable de red 10gbps 600mhz compatible con pc gaming": "2026-12-05T21:31:10+00:00",
-    "tarjeta playstation store 50 euros": "2026-12-05T21:31:10+00:00",
-    "aceite de oliva virgen extra hojiblanca (5l) [amazon fresh barcelona]": "2026-12-05T21:31:10+00:00",
     "konix naruto shippuden - mando con cable para nintendo switch, switch 2 y pc": "2026-12-05T22:01:11+00:00",
     "oukitel g1 potente": "2026-12-05T22:01:11+00:00",
     "jbl live buds 4, auriculares wireless con cancelacion de ruido (varios colores)": "2026-12-05T22:01:11+00:00",
@@ -4389,7 +4376,9 @@
     "atomfall al 80% en steam": "2026-12-19T20:31:21+00:00",
     "¡vuelo japon ida - vuelta! desde barcelona – tokio enero de 2027": "2026-12-19T20:31:21+00:00",
     "cargador portatil coche electrico teschev tipo 2 (3,5 kw / 16a) con enchufe schuko por 56,69 € — envio gratis desde espana": "2026-12-19T21:01:24+00:00",
-    "ak-xolotl (preventa)": "2026-12-19T21:01:24+00:00"
+    "ak-xolotl (preventa)": "2026-12-19T21:01:24+00:00",
+    "tom clancy's splinter cell chaos theory": "2026-12-19T21:31:18+00:00",
+    "msi b850 gaming plus wifi pz - placa base atx de socket am5": "2026-12-19T21:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
