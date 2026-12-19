@@ -114,11 +114,6 @@
     "ts": "2026-12-14T22:31:10+00:00",
     "title": "The Witcher 3: Wild Hunt (Nintendo Switch · Edición Física + Nintendo Switch 2 gratis)"
   },
-  "asin:B0HHF1PXPH": {
-    "min_price": 39.99,
-    "ts": "2026-12-05T14:01:14+00:00",
-    "title": "CHOLLITO GXTRUST RAYNE II CASCOS INALÁMBRICOS"
-  },
   "asin:B0CC98Z9DJ": {
     "min_price": 29.99,
     "ts": "2026-12-05T14:41:15+00:00",
@@ -4998,5 +4993,35 @@
     "min_price": 74.99,
     "ts": "2026-12-19T13:31:21+00:00",
     "title": "Energy Sistem Home Audio 7 Micro Hi-Fi Microcadena con Bluetooth, 30 W, FM Radio, USB MP3, Audio-in"
+  },
+  "asin:B0F7RTNZGP": {
+    "min_price": 24.99,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Nikoderiko: The Magical World Directors Cut - Edición de Coleccionistas - PS5"
+  },
+  "asin:B0FRV3NJNY": {
+    "min_price": 12.99,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Konix FFF Mando con cable para Nintendo Switch, Switch 2 y PC, Función de vibración, Cable de 3 m"
+  },
+  "asin:B0CJ8YPCHV": {
+    "min_price": 14.92,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Mini dispositivo de etiquetado Bluetooth autoadhesivo"
+  },
+  "asin:B0HDYXB2ZL": {
+    "min_price": 74.99,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Energy Sistem Home Audio 7 Micro Hi-Fi Microcadena con Bluetooth, 30 W, FM Radio, USB MP3, Audio-in"
+  },
+  "asin:B0886ZPWC8": {
+    "min_price": 68.39,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Akai Professional MPK Mini MK3 Teclado Controlador MIDI USB"
+  },
+  "asin:B0H4DGHRW8": {
+    "min_price": 39.95,
+    "ts": "2026-12-19T14:01:40+00:00",
+    "title": "Halo: Campaign Evolved - Standard Edition – PlayStation5 | Disco físico + descarga de contenido requ"
   }
 }
