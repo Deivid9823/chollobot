@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2103832|24.90": "2026-12-05T07:47:15+00:00",
-    "asin:B0DZCSGLX5|6.95": "2026-12-05T08:01:09+00:00",
     "asin:B0FJLYF6X7|5.69": "2026-12-05T08:31:23+00:00",
     "id:cm:2103609|11.24": "2026-12-05T08:51:10+00:00",
     "asin:B0HM3YY99C|59.90": "2026-12-05T09:01:12+00:00",
@@ -2235,7 +2233,9 @@
     "asin:B0H33XKW8S|79.98": "2026-12-19T03:01:16+00:00",
     "asin:B0FJHS8TH5|17.49": "2026-12-19T03:31:15+00:00",
     "asin:B0HJ7W81R7|4.85": "2026-12-19T05:31:19+00:00",
-    "id:cm:2122680|150.68": "2026-12-19T07:01:20+00:00"
+    "id:cm:2122680|150.68": "2026-12-19T07:01:20+00:00",
+    "asin:B0FN3W8JQS|12.26": "2026-12-19T08:01:36+00:00",
+    "asin:B0FC2795DT|299.00": "2026-12-19T08:01:36+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2244,8 +2244,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "resident evil 3 para switch 2 - precompra (gkc)": "2026-12-05T07:47:15+00:00",
-    "belkin boostcharge cargador de pared compacto usb-c de 20w, carga rapida usb-c power delivery": "2026-12-05T08:01:09+00:00",
     "mando para samsung smart tv – mando universal para original samsung tv": "2026-12-05T08:31:23+00:00",
     "videojuego ps5 elsie - magitek edition (version espana)": "2026-12-05T08:51:10+00:00",
     "forza horizon 6 - playstation 5": "2026-12-05T09:01:12+00:00",
@@ -4363,7 +4361,9 @@
     "payday 2 (steam)": "2026-12-19T02:01:18+00:00",
     "amazon echo spot (ultima generacion), despertador inteligente con sonido de calidad, azul, con acceso anticipado a alexa+ (paquete de 2)": "2026-12-19T03:01:16+00:00",
     "warrior botella mezcladora de proteinas negra de 600 ml, el hogar de la creatina, vaso mezclador de gimnasio a prueba de fugas para batidos": "2026-12-19T05:31:19+00:00",
-    "placa base gigabyte b860 a elite wf7 ice 1.0": "2026-12-19T07:01:20+00:00"
+    "placa base gigabyte b860 a elite wf7 ice 1.0": "2026-12-19T07:01:20+00:00",
+    "estuche portacartuchos para nintendo switch 2/oled/lite (nw5) llavero": "2026-12-19T08:01:36+00:00",
+    "chollazo auriculares inalambricos con cancelacion de ruido": "2026-12-19T08:01:36+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
