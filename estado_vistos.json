@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CC98Z9DJ|29.99": "2026-12-05T14:41:15+00:00",
-    "id:cm:2097115|24.90": "2026-12-05T14:51:09+00:00",
     "id:cm:2104171|39.16": "2026-12-05T15:01:12+00:00",
     "asin:B0GYFLD8PZ|79.99": "2026-12-05T15:41:09+00:00",
     "id:cm:2104241|51.99": "2026-12-05T16:01:10+00:00",
@@ -2243,7 +2241,10 @@
     "asin:B0886ZPWC8|68.39": "2026-12-19T14:01:40+00:00",
     "asin:B0H4DGHRW8|39.95": "2026-12-19T14:01:40+00:00",
     "asin:B0H4GT8TXL|39.95": "2026-12-19T14:31:16+00:00",
-    "asin:B08WLYP3PT|102.99": "2026-12-19T14:31:16+00:00"
+    "asin:B08WLYP3PT|102.99": "2026-12-19T14:31:16+00:00",
+    "id:cm:2123271|na": "2026-12-19T15:00:17+00:00",
+    "asin:B08HC8SW3X|89.90": "2026-12-19T15:00:17+00:00",
+    "id:cm:2123228|150.00": "2026-12-19T15:00:17+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2252,8 +2253,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "secador botas pro": "2026-12-05T14:41:15+00:00",
-    "mando inalambrico pdp rematch glow super icon para nintendo switch y switch 2 en rojo - diseno que brilla en la oscuridad": "2026-12-05T14:51:09+00:00",
     "hp 635 multi device raton inalambrico negro": "2026-12-05T15:01:12+00:00",
     "smartwatch multiusos ip68": "2026-12-05T15:41:09+00:00",
     "kingdom hearts collection [i-iii] ps5": "2026-12-05T16:01:10+00:00",
@@ -4372,7 +4371,10 @@
     "hitman collection, the walking dead (steam)": "2026-12-19T14:01:40+00:00",
     "akai professional mpk mini mk3 teclado controlador midi usb": "2026-12-19T14:01:40+00:00",
     "halo: campaign evolved - standard edition – playstation5 | disco fisico + descarga de contenido requerida": "2026-12-19T14:31:16+00:00",
-    "bresser wlan comfort - estacion meteorologica con sensor profesional 7 en 1": "2026-12-19T14:31:16+00:00"
+    "bresser wlan comfort - estacion meteorologica con sensor profesional 7 en 1": "2026-12-19T14:31:16+00:00",
+    "spiderman miles morales ps4 en carrefour centro comercial los fresnos": "2026-12-19T15:00:17+00:00",
+    "asus proart pa401 wood edition - caja para pc atx con panel metalico": "2026-12-19T15:00:17+00:00",
+    "cupon de 15€ de descuento en la tienda xiaomi. en pedidos de 150€": "2026-12-19T15:00:17+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

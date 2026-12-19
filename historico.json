@@ -114,11 +114,6 @@
     "ts": "2026-12-14T22:31:10+00:00",
     "title": "The Witcher 3: Wild Hunt (Nintendo Switch · Edición Física + Nintendo Switch 2 gratis)"
   },
-  "asin:B0CC98Z9DJ": {
-    "min_price": 29.99,
-    "ts": "2026-12-05T14:41:15+00:00",
-    "title": "SECADOR BOTAS PRO"
-  },
   "asin:B0GYFLD8PZ": {
     "min_price": 79.99,
     "ts": "2026-12-05T15:41:09+00:00",
@@ -5033,5 +5028,10 @@
     "min_price": 102.99,
     "ts": "2026-12-19T14:31:16+00:00",
     "title": "Bresser WLAN Comfort - Estación meteorológica con sensor profesional 7 en 1"
+  },
+  "asin:B08HC8SW3X": {
+    "min_price": 89.9,
+    "ts": "2026-12-19T15:00:17+00:00",
+    "title": "ASUS ProArt PA401 Wood Edition - Caja para PC ATX con Panel metálico"
   }
 }
