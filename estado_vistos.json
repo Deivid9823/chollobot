@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0F8P28QTY|14.99": "2026-12-05T19:31:08+00:00",
     "asin:B0GZL2QT3V|25.06": "2026-12-05T20:11:09+00:00",
     "asin:B0DWGGWZYB|15.07": "2026-12-05T20:21:11+00:00",
     "asin:B0FGH9ZXLT|10.51": "2026-12-05T20:21:11+00:00",
@@ -2250,7 +2249,9 @@
     "id:cm:2122396|32.36": "2026-12-19T18:31:20+00:00",
     "asin:B0C5371TQL|35.07": "2026-12-19T19:01:28+00:00",
     "asin:B0G71Q3PYW|25.11": "2026-12-19T19:07:31+00:00",
-    "asin:B0FMS9XQF7|667.00": "2026-12-19T19:07:31+00:00"
+    "asin:B0FMS9XQF7|667.00": "2026-12-19T19:07:31+00:00",
+    "id:tg:chollos100x100/1643|29.99": "2026-12-19T19:31:19+00:00",
+    "asin:B014QWI9BE|388.99": "2026-12-19T19:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2259,7 +2260,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "belkin cargador usb-c de carga rapida con cable usb c de 1m (60 w), enchufe tipo usb-c de 25w": "2026-12-05T19:31:08+00:00",
     "marsupilami 2 - salsa palombia para switch o ps5 (ed. alemana)": "2026-12-05T20:11:09+00:00",
     "horrible guild, spotlight, juego de mesa cooperativo para familias y ninos a partir de 6 anos, de 1 a 5 jugadores, 15 minutos por partida": "2026-12-05T20:21:11+00:00",
     "amazon basics funda universal para nintendo switch con 12 ranuras para tarjetas de juego, compatible con switch 2 y switch oled, negra": "2026-12-05T20:21:11+00:00",
@@ -4386,7 +4386,9 @@
     "power bank 65w 20000 mah - leotec": "2026-12-19T18:31:20+00:00",
     "sonoff zbminil2 interruptor inteligente zigbee, sin neutro, 2 vias, compatible con alexa y google home, 4 uds": "2026-12-19T19:01:28+00:00",
     "dreadout remastered collection - playstation 5": "2026-12-19T19:07:31+00:00",
-    "asus prime radeon rx 9070 evo oc edition": "2026-12-19T19:07:31+00:00"
+    "asus prime radeon rx 9070 evo oc edition": "2026-12-19T19:07:31+00:00",
+    "chollazo mando konix": "2026-12-19T19:31:19+00:00",
+    "samyang xeen - objetivo (85 mm, t1.5 ff, cine micro 4/3 mft)": "2026-12-19T19:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

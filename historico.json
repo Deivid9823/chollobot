@@ -114,11 +114,6 @@
     "ts": "2026-12-07T21:01:12+00:00",
     "title": "Smart TV QLED 4K UHD Xiaomi TV F Pro de 50 Pulgadas"
   },
-  "asin:B0F8P28QTY": {
-    "min_price": 14.99,
-    "ts": "2026-12-05T19:31:08+00:00",
-    "title": "Belkin Cargador USB-C de Carga Rápida con Cable USB C de 1m (60 W), Enchufe Tipo USB-C de 25W"
-  },
   "asin:B0GZL2QT3V": {
     "min_price": 25.06,
     "ts": "2026-12-05T20:11:09+00:00",
@@ -5048,5 +5043,10 @@
     "min_price": 667.0,
     "ts": "2026-12-19T19:07:31+00:00",
     "title": "ASUS Prime Radeon RX 9070 EVO OC Edition"
+  },
+  "asin:B014QWI9BE": {
+    "min_price": 388.99,
+    "ts": "2026-12-19T19:31:19+00:00",
+    "title": "Samyang XEEN - Objetivo (85 mm, T1.5 FF, Cine Micro 4/3 MFT)"
   }
 }
