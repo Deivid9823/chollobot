@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0DZCSGLX5|17.99": "2026-12-05T22:41:12+00:00",
-    "id:cm:2104402|25.50": "2026-12-05T22:51:13+00:00",
     "asin:B0GXWLWNNR|24.90": "2026-12-05T23:21:10+00:00",
     "asin:B0H3W9RBTY|46.99": "2026-12-06T00:01:12+00:00",
     "asin:B0FLDKCZHC|30.20": "2026-12-06T00:51:11+00:00",
@@ -2245,7 +2243,9 @@
     "id:cm:2123790|135.37": "2026-12-19T22:01:23+00:00",
     "id:cm:2123743|40.26": "2026-12-19T22:31:19+00:00",
     "id:tg:chollos100x100/1647|199.95": "2026-12-19T22:31:19+00:00",
-    "id:tg:chollos100x100/1648|149.00": "2026-12-19T22:31:19+00:00"
+    "id:tg:chollos100x100/1648|149.00": "2026-12-19T22:31:19+00:00",
+    "id:cm:2123757|19.00": "2026-12-19T23:01:25+00:00",
+    "id:cm:2123673|9.00": "2026-12-19T23:01:25+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2255,8 +2255,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "chollazo belkin boostcharge cargador usb-c 20w": "2026-12-05T22:41:12+00:00",
-    "aladro inalambrico portatil de alta velocidad | 25 niveles de par ajustable, interruptor de avance/retroceso + kit multifuncional": "2026-12-05T22:51:13+00:00",
     "cthulhu: the cosmic abyss (playstation 5)": "2026-12-05T23:21:10+00:00",
     "mando inalambrico de animal crossing para nintendo switch 2": "2026-12-06T00:01:12+00:00",
     "lumo2 edicion coleccionista (ps5)": "2026-12-06T00:51:11+00:00",
@@ -4375,7 +4373,9 @@
     "gigabyte b860 aorus elite wifi7 ice - placa base atx de socket intel 1851": "2026-12-19T22:01:23+00:00",
     "tarjeta regalo play station 60€": "2026-12-19T22:31:19+00:00",
     "oferton auriculares bose": "2026-12-19T22:31:19+00:00",
-    "chollazo auriculares marshall": "2026-12-19T22:31:19+00:00"
+    "chollazo auriculares marshall": "2026-12-19T22:31:19+00:00",
+    "soria. hotel 4* villa de vinuesa + desayuno solo 19€ pp. enero, febrero, marzo": "2026-12-19T23:01:25+00:00",
+    "tamagotchi plaza nintendo switch - carrefour nassica": "2026-12-19T23:01:25+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
