@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2104097|2.99": "2026-12-05T11:41:10+00:00",
-    "id:cm:2104095|2.49": "2026-12-05T11:41:10+00:00",
-    "id:cm:2104086|25.00": "2026-12-05T11:41:10+00:00",
-    "id:tg:tuschollos/105335|173.99": "2026-12-05T11:41:10+00:00",
-    "id:cm:2103927|11.70": "2026-12-05T11:41:10+00:00",
-    "id:cm:2103987|6.95": "2026-12-05T11:41:10+00:00",
     "id:cm:2104126|127.20": "2026-12-05T12:11:11+00:00",
     "id:cm:2104146|27.99": "2026-12-05T12:11:11+00:00",
     "id:cm:2104155|9.99": "2026-12-05T12:31:16+00:00",
@@ -2243,7 +2237,13 @@
     "id:cm:2122999|43.00": "2026-12-19T11:31:18+00:00",
     "id:cm:2122455|3.49": "2026-12-19T11:31:18+00:00",
     "asin:B0H62T8RPM|749.00": "2026-12-19T11:31:18+00:00",
-    "ali:3256812991600084|22.00": "2026-12-19T11:31:18+00:00"
+    "ali:3256812991600084|22.00": "2026-12-19T11:31:18+00:00",
+    "asin:B0F7RRJ3ST|24.99": "2026-12-19T12:01:18+00:00",
+    "id:cm:2123013|29.95": "2026-12-19T12:01:18+00:00",
+    "id:cm:2123180|1.24": "2026-12-19T12:01:18+00:00",
+    "asin:B09XGP3TY9|14.92": "2026-12-19T12:01:18+00:00",
+    "asin:B0DL1PYT2C|147.99": "2026-12-19T12:01:18+00:00",
+    "asin:B0GCH24KHL|152.99": "2026-12-19T12:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2252,12 +2252,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "pumpkin jack (nintendo switch) a 2,99€ en la eshop": "2026-12-05T11:41:10+00:00",
-    "moving out (nintendo switch) a 2,49€ en la eshop": "2026-12-05T11:41:10+00:00",
-    "superrebajas en juegos de mesa entre -40% y -50 % (galactic renaissance, marrakesh, maple valley, cangaceiros, federacion y mas)": "2026-12-05T11:41:10+00:00",
-    "preciazo alurin corevision 100ipslite monitor 27\" fhd 100hz": "2026-12-05T11:41:10+00:00",
-    "cyberpunk 2077, cyberpunk 2077 phantom liberty (steam, recopilacion tiendas)": "2026-12-05T11:41:10+00:00",
-    "belkin cargador belkin compacto usb-c de 20 w": "2026-12-05T11:41:10+00:00",
     "sonos era 100 sl por 127,20 € y mas ofertas sonos: era 100, beam gen 2, sub mini, five y arc ultra.": "2026-12-05T12:11:11+00:00",
     "levi's relaxed jeans light jacket grey.": "2026-12-05T12:11:11+00:00",
     "puma chaqueta de entrenamiento para ninos.": "2026-12-05T12:31:16+00:00",
@@ -4377,7 +4371,13 @@
     "chollito pantalon entrenamiento rangers castore": "2026-12-19T11:31:18+00:00",
     "santurce, alojamiento en palacio + desayuno + entradas museo santurtzi. desde 43€ pp. fechas hasta marzo": "2026-12-19T11:31:18+00:00",
     "20 pilas alcalinas (a 0,1745€ cada una)": "2026-12-19T11:31:18+00:00",
-    "google pixel 11 pro – smartphone android libre - obsidiana, 256gb ( prime student+ cupon": "2026-12-19T11:31:18+00:00"
+    "google pixel 11 pro – smartphone android libre - obsidiana, 256gb ( prime student+ cupon": "2026-12-19T11:31:18+00:00",
+    "nikoderiko: the magical world directors cut - edicion de coleccionistas - ps5": "2026-12-19T12:01:18+00:00",
+    "endless legend ii limited edition ps5 (sp)": "2026-12-19T12:01:18+00:00",
+    "chorus - juego base para pc (windows, guardado en la nube) | epic games store (-95%)": "2026-12-19T12:01:18+00:00",
+    "mini dispositivo de etiquetado bluetooth autoadhesivo": "2026-12-19T12:01:18+00:00",
+    "amazon echo studio con camara 13mp (grafito) (promo actualizacion clientes seleccionados)": "2026-12-19T12:01:18+00:00",
+    "ssd externo 1tb": "2026-12-19T12:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
