@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0GYFLD8PZ|79.99": "2026-12-05T15:41:09+00:00",
-    "id:cm:2104241|51.99": "2026-12-05T16:01:10+00:00",
     "asin:B09CD57PMJ|469.00": "2026-12-05T16:11:13+00:00",
     "id:cm:2104237|639.00": "2026-12-05T16:11:13+00:00",
     "id:cm:2104385|60.21": "2026-12-05T16:21:11+00:00",
@@ -2246,7 +2244,8 @@
     "id:cm:2123228|150.00": "2026-12-19T15:00:17+00:00",
     "id:cm:2123382|na": "2026-12-19T15:31:21+00:00",
     "id:cm:2088087|73.99": "2026-12-19T15:31:21+00:00",
-    "asin:B0HBXJLSFQ|799.00": "2026-12-19T15:31:21+00:00"
+    "asin:B0HBXJLSFQ|799.00": "2026-12-19T15:31:21+00:00",
+    "id:cm:2123143|19.99": "2026-12-19T16:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2255,8 +2254,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "smartwatch multiusos ip68": "2026-12-05T15:41:09+00:00",
-    "kingdom hearts collection [i-iii] ps5": "2026-12-05T16:01:10+00:00",
     "asus rog strix oled xg27aqwmg - monitor gaming de 27, 1440p trueblack glossy tandem, 280 hz": "2026-12-05T16:11:13+00:00",
     "google pixel 11. 256gb, 12gb ram, 6.3\" oled, google tensor g6 , 4985 mah": "2026-12-05T16:11:13+00:00",
     "grand theft auto vi digital para xbox series x|s (60,21 €) y ps5 (62,98 €) en eneba (cupon under · validos en espana)": "2026-12-05T16:21:11+00:00",
@@ -4378,7 +4375,8 @@
     "cupon de 15€ de descuento en la tienda xiaomi. en pedidos de 150€": "2026-12-19T15:00:17+00:00",
     "epic games regala 1000xresist [hoy 17:00, 24h]": "2026-12-19T15:31:21+00:00",
     "behumax - bicicleta estatica ciclo indoor fit 1000 con volante de inercia 8 kg y monitor lcd para cardio en casa": "2026-12-19T15:31:21+00:00",
-    "google pixel 11 - hibiscus, 256gb + pixel buds 2a - verde musgo": "2026-12-19T15:31:21+00:00"
+    "google pixel 11 - hibiscus, 256gb + pixel buds 2a - verde musgo": "2026-12-19T15:31:21+00:00",
+    "clear river games toaplan arcade collection vol. 1 nintendo switch (al).": "2026-12-19T16:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
