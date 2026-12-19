@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0G3278TQ1|4.08": "2026-12-05T18:21:09+00:00",
-    "id:cm:2102642|336.00": "2026-12-05T18:21:09+00:00",
-    "asin:B09B9PMN4X|17.19": "2026-12-05T18:31:11+00:00",
-    "asin:B0DB899XLS|27.99": "2026-12-05T18:31:11+00:00",
-    "asin:B0F45835F8|316.01": "2026-12-05T18:31:11+00:00",
     "id:cm:2104553|9.99": "2026-12-05T19:01:09+00:00",
     "id:cm:2104550|7.49": "2026-12-05T19:01:09+00:00",
     "id:cm:2104549|9.99": "2026-12-05T19:01:09+00:00",
@@ -2254,7 +2249,10 @@
     "asin:B09FSN98RC|8.31": "2026-12-19T17:31:21+00:00",
     "asin:B0FJ1QH15P|450.31": "2026-12-19T17:31:21+00:00",
     "id:cm:2123246|309.51": "2026-12-19T17:31:21+00:00",
-    "id:cm:2121502|399.20": "2026-12-19T18:01:21+00:00"
+    "id:cm:2121502|399.20": "2026-12-19T18:01:21+00:00",
+    "id:cm:2123594|5.79": "2026-12-19T18:31:20+00:00",
+    "id:cm:2123515|94.95": "2026-12-19T18:31:20+00:00",
+    "id:cm:2122396|32.36": "2026-12-19T18:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2263,11 +2261,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "funda para samsung galaxy s26 ultra": "2026-12-05T18:21:09+00:00",
-    "hotel ink 48 4* usa | nueva york 4 dias / 3 noches. 2 adulto .viaja de diciembre 2026 a diciembre 2027": "2026-12-05T18:21:09+00:00",
-    "yonk soporte de almacenamiento para caja de tarjetas de juego. tp5-0519. para ps5-ps4, puede almacenar 36 discos de juego.": "2026-12-05T18:31:11+00:00",
-    "chollazo raton vertical inalambrico ergonomico": "2026-12-05T18:31:11+00:00",
-    "xiaomi tv f pro 50 pulgadas (127 cm), 4k uhd qled smart fire tv, l50mb-fpeu": "2026-12-05T18:31:11+00:00",
     "tales of symphonia remastered (nintendo switch) a 9,99€ en la eshop": "2026-12-05T19:01:09+00:00",
     "little nightmares complete edition (nintendo switch) a 7,49€ en la eshop": "2026-12-05T19:01:09+00:00",
     "overcooked! all you can eat (nintendo switch) a 9,99€ en la eshop": "2026-12-05T19:01:09+00:00",
@@ -4394,7 +4387,10 @@
     "usb c hub, macbook adaptador 6 en 1 tipo c con puerto usb 3.0, 4k@30hz hdmi, lector de tarjetas sd/tf, puerto de carga pd": "2026-12-19T17:31:21+00:00",
     "dji pack neo 2 motion vuela mas con rc motion 3 y goggles n3 | vuelo fpv, 3 baterias | reaco - como nuevo": "2026-12-19T17:31:21+00:00",
     "samyang vdslr 85mm t1.5 mk2 sony fe": "2026-12-19T17:31:21+00:00",
-    "smart tv 55\" miniled 4k haier h55m80fux (google tv y sonido kef 2.1)": "2026-12-19T18:01:21+00:00"
+    "smart tv 55\" miniled 4k haier h55m80fux (google tv y sonido kef 2.1)": "2026-12-19T18:01:21+00:00",
+    "67 juegos de switch con mejora gratis para nintendo switch 2 (hades ii, silksong, red dead redemption...) y 29 de ellos rebajados": "2026-12-19T18:31:20+00:00",
+    "toboli horno de pizza a gas con piedra para pizzas de 330x330mm portatil para el jardin y exteriores horno de gas": "2026-12-19T18:31:20+00:00",
+    "power bank 65w 20000 mah - leotec": "2026-12-19T18:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
