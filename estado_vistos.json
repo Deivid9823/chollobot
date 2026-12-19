@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0D45MSN6S|25.95": "2026-12-05T10:01:20+00:00",
-    "asin:B0G43VVHBP|14.99": "2026-12-05T10:01:20+00:00",
-    "asin:B0FPM6HHQ9|169.00": "2026-12-05T10:11:09+00:00",
-    "asin:B0BGL6B6ZT|14.99": "2026-12-05T10:11:09+00:00",
-    "asin:B09ZVP95BH|14.99": "2026-12-05T10:21:11+00:00",
-    "ali:3256813200625738|21.99": "2026-12-05T10:31:17+00:00",
     "id:cm:2103914|14.00": "2026-12-05T10:51:14+00:00",
     "ali:1005013386940490|21.99": "2026-12-05T10:51:14+00:00",
     "id:cm:2103893|74.99": "2026-12-05T10:51:14+00:00",
@@ -2244,7 +2238,12 @@
     "id:tg:chollos100x100/1621|44.99": "2026-12-19T10:01:19+00:00",
     "id:cm:2121865|222.00": "2026-12-19T10:01:19+00:00",
     "asin:B0H41HFWW5|49.99": "2026-12-19T10:01:19+00:00",
-    "ali:1005013177914836|22.00": "2026-12-19T10:01:19+00:00"
+    "ali:1005013177914836|22.00": "2026-12-19T10:01:19+00:00",
+    "id:tg:tuschollos/105982|123.99": "2026-12-19T10:31:43+00:00",
+    "id:cm:2123031|33.12": "2026-12-19T10:31:43+00:00",
+    "id:cm:2122699|11.18": "2026-12-19T10:31:43+00:00",
+    "id:cm:2120963|na": "2026-12-19T10:31:43+00:00",
+    "asin:B0D4C5YY6H|69.90": "2026-12-19T10:31:43+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2253,9 +2252,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "aferiy af-p040 estacion de energia portatil de 400 w, bateria lifepo4 de 256 wh, carga rapida en 1,2 h, numerosas conexiones, sai": "2026-12-05T10:11:09+00:00",
-    "grupo erik dragon ball z alfombrilla raton xxl - alfombrilla escritorio": "2026-12-05T10:11:09+00:00",
-    "grupo erik naruto shippuden alfombrilla raton xxl - alfombrilla escritorio": "2026-12-05T10:21:11+00:00",
     "chollazo mi lcd writing tablet 13.5": "2026-12-05T10:51:14+00:00",
     "elden ring: nightreign (ps5, xbox))": "2026-12-05T10:51:14+00:00",
     "playstation store gift card 100€": "2026-12-05T10:51:14+00:00",
@@ -4379,7 +4375,12 @@
     "nioh 3 ps5 (sp) ps5": "2026-12-19T10:01:19+00:00",
     "teclado digital yamaha piaggero np-35 blanco (76 teclas) + 90 dias de clases en pianote": "2026-12-19T10:01:19+00:00",
     "corsair harpoon v2 wireless raton para juegos – negro 26k dpi, forma ergonomica asimetrica, 6 botones programables": "2026-12-19T10:01:19+00:00",
-    "[chollazo] auriculares oppo enco buds3 por 22€": "2026-12-19T10:01:19+00:00"
+    "[chollazo] auriculares oppo enco buds3 por 22€": "2026-12-19T10:01:19+00:00",
+    "preciazo top auriculares gaming inalambricos forgeon general": "2026-12-19T10:31:43+00:00",
+    "forza horizon 5 premium edition (ps5)": "2026-12-19T10:31:43+00:00",
+    "novoo base de conexion usb c 10 en 1, hdmi 4k, ethernet 1gbps, pd 100w": "2026-12-19T10:31:43+00:00",
+    "samsung wearables con un 15% de descuento en todos los dispositivos": "2026-12-19T10:31:43+00:00",
+    "logitech signature slim solar+ k980 teclado inalambrico qwerty espanol con carga por luz": "2026-12-19T10:31:43+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

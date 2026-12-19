@@ -1,9 +1,4 @@
 {
-  "ali:3256813200625738": {
-    "min_price": 12.3,
-    "ts": "2026-12-05T10:31:17+00:00",
-    "title": "[CHOLLAZO] Tableta de escritura LCD Xiaomi Mi 13.5 por 12,3€"
-  },
   "ali:1005013386940490": {
     "min_price": 12.3,
     "ts": "2026-12-05T10:51:14+00:00",
@@ -118,31 +113,6 @@
     "min_price": 6.95,
     "ts": "2026-12-05T22:41:12+00:00",
     "title": "Belkin BoostCharge Cargador de Pared Compacto USB-C de 20W, Carga Rápida USB-C Power Delivery"
-  },
-  "asin:B0D45MSN6S": {
-    "min_price": 25.95,
-    "ts": "2026-12-05T10:01:20+00:00",
-    "title": "OVRDARK Ps5"
-  },
-  "asin:B0G43VVHBP": {
-    "min_price": 14.99,
-    "ts": "2026-12-05T10:01:20+00:00",
-    "title": "CHOLLITO"
-  },
-  "asin:B0FPM6HHQ9": {
-    "min_price": 169.0,
-    "ts": "2026-12-05T10:11:09+00:00",
-    "title": "AFERIY AF-P040 Estación De EnergíA Portátil De 400 W, Batería LiFePO4 De 256 WH, Carga RáPida En 1,2"
-  },
-  "asin:B0BGL6B6ZT": {
-    "min_price": 14.99,
-    "ts": "2026-12-05T10:11:09+00:00",
-    "title": "Grupo Erik Dragon Ball Z Alfombrilla Ratón XXL - Alfombrilla Escritorio"
-  },
-  "asin:B09ZVP95BH": {
-    "min_price": 14.99,
-    "ts": "2026-12-05T10:21:11+00:00",
-    "title": "Grupo Erik Naruto Shippuden Alfombrilla Ratón XXL - Alfombrilla Escritorio"
   },
   "asin:B0GR1KVWFM": {
     "min_price": 349.99,
@@ -4978,5 +4948,10 @@
     "min_price": 22.0,
     "ts": "2026-12-19T10:01:19+00:00",
     "title": "[CHOLLAZO] Auriculares OPPO Enco Buds3 por 22€"
+  },
+  "asin:B0D4C5YY6H": {
+    "min_price": 69.9,
+    "ts": "2026-12-19T10:31:43+00:00",
+    "title": "Logitech Signature Slim Solar+ K980 Teclado Inalámbrico QWERTY Español con Carga por Luz"
   }
 }
