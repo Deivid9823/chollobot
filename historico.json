@@ -119,16 +119,6 @@
     "ts": "2026-12-05T22:41:12+00:00",
     "title": "Belkin BoostCharge Cargador de Pared Compacto USB-C de 20W, Carga Rápida USB-C Power Delivery"
   },
-  "asin:B0FJLYF6X7": {
-    "min_price": 5.69,
-    "ts": "2026-12-05T08:31:23+00:00",
-    "title": "Mando para Samsung Smart TV – Mando Universal para Original Samsung TV"
-  },
-  "asin:B0HM3YY99C": {
-    "min_price": 59.9,
-    "ts": "2026-12-05T09:01:12+00:00",
-    "title": "Forza Horizon 6 - PlayStation 5"
-  },
   "asin:B0FLPZW48F": {
     "min_price": 59.99,
     "ts": "2026-12-05T09:51:12+00:00",
@@ -4978,5 +4968,10 @@
     "min_price": 25.3,
     "ts": "2026-12-19T08:31:18+00:00",
     "title": "HP 203X Tóner Magenta"
+  },
+  "asin:B0F2FTGW45": {
+    "min_price": 14.47,
+    "ts": "2026-12-19T09:01:20+00:00",
+    "title": "Death end re;Quest: Code Z - Day One Edition (PS4)"
   }
 }
