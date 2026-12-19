@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2092266|99.00": "2026-12-05T14:11:10+00:00",
-    "id:tg:chollos100x100/1133|17.99": "2026-12-05T14:31:12+00:00",
-    "id:cm:2104282|19.99": "2026-12-05T14:31:12+00:00",
-    "id:tg:chollos100x100/1134|99.99": "2026-12-05T14:31:12+00:00",
     "asin:B0CC98Z9DJ|29.99": "2026-12-05T14:41:15+00:00",
     "id:cm:2097115|24.90": "2026-12-05T14:51:09+00:00",
     "id:cm:2104171|39.16": "2026-12-05T15:01:12+00:00",
@@ -2245,7 +2241,9 @@
     "asin:B0HDYXB2ZL|74.99": "2026-12-19T14:01:40+00:00",
     "id:cm:2122859|3.59": "2026-12-19T14:01:40+00:00",
     "asin:B0886ZPWC8|68.39": "2026-12-19T14:01:40+00:00",
-    "asin:B0H4DGHRW8|39.95": "2026-12-19T14:01:40+00:00"
+    "asin:B0H4DGHRW8|39.95": "2026-12-19T14:01:40+00:00",
+    "asin:B0H4GT8TXL|39.95": "2026-12-19T14:31:16+00:00",
+    "asin:B08WLYP3PT|102.99": "2026-12-19T14:31:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2254,10 +2252,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "auriculares de diadema inalambricos nothing headphone (a) - blanco / amarillo": "2026-12-05T14:11:10+00:00",
-    "oferton cargador belkin": "2026-12-05T14:31:12+00:00",
-    "chandal puma ninos negro blanco poliester": "2026-12-05T14:31:12+00:00",
-    "chollazo alurin monitor": "2026-12-05T14:31:12+00:00",
     "secador botas pro": "2026-12-05T14:41:15+00:00",
     "mando inalambrico pdp rematch glow super icon para nintendo switch y switch 2 en rojo - diseno que brilla en la oscuridad": "2026-12-05T14:51:09+00:00",
     "hp 635 multi device raton inalambrico negro": "2026-12-05T15:01:12+00:00",
@@ -4377,7 +4371,8 @@
     "pilas alcalinas energizer y activ energy desde 5.99€ (pack de 20 o 50)": "2026-12-19T13:31:21+00:00",
     "hitman collection, the walking dead (steam)": "2026-12-19T14:01:40+00:00",
     "akai professional mpk mini mk3 teclado controlador midi usb": "2026-12-19T14:01:40+00:00",
-    "halo: campaign evolved - standard edition – playstation5 | disco fisico + descarga de contenido requerida": "2026-12-19T14:01:40+00:00"
+    "halo: campaign evolved - standard edition – playstation5 | disco fisico + descarga de contenido requerida": "2026-12-19T14:31:16+00:00",
+    "bresser wlan comfort - estacion meteorologica con sensor profesional 7 en 1": "2026-12-19T14:31:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
