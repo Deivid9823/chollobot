@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B09CD57PMJ|469.00": "2026-12-05T16:11:13+00:00",
-    "id:cm:2104237|639.00": "2026-12-05T16:11:13+00:00",
-    "id:cm:2104385|60.21": "2026-12-05T16:21:11+00:00",
-    "asin:B0GLMC1X79|85.56": "2026-12-05T16:31:13+00:00",
-    "asin:B0DDBJ6LPW|19.99": "2026-12-05T16:31:13+00:00",
     "id:cm:2091714|719.00": "2026-12-05T17:11:13+00:00",
     "asin:B0F38TVMRL|11.99": "2026-12-05T17:11:13+00:00",
     "asin:B0G3278TQ1|4.08": "2026-12-05T18:21:09+00:00",
@@ -2245,7 +2240,11 @@
     "id:cm:2123382|na": "2026-12-19T15:31:21+00:00",
     "id:cm:2088087|73.99": "2026-12-19T15:31:21+00:00",
     "asin:B0HBXJLSFQ|799.00": "2026-12-19T15:31:21+00:00",
-    "id:cm:2123143|19.99": "2026-12-19T16:01:20+00:00"
+    "id:cm:2123143|19.99": "2026-12-19T16:01:20+00:00",
+    "id:cm:2123464|7.99": "2026-12-19T16:31:18+00:00",
+    "asin:B0H6PVW3PK|129.99": "2026-12-19T16:31:18+00:00",
+    "id:cm:2122921|39.95": "2026-12-19T16:31:18+00:00",
+    "id:cm:2123462|299.00": "2026-12-19T16:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2254,11 +2253,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "asus rog strix oled xg27aqwmg - monitor gaming de 27, 1440p trueblack glossy tandem, 280 hz": "2026-12-05T16:11:13+00:00",
-    "google pixel 11. 256gb, 12gb ram, 6.3\" oled, google tensor g6 , 4985 mah": "2026-12-05T16:11:13+00:00",
-    "grand theft auto vi digital para xbox series x|s (60,21 €) y ps5 (62,98 €) en eneba (cupon under · validos en espana)": "2026-12-05T16:21:11+00:00",
-    "refrigeracion liquida steel legend dark 360 lcd": "2026-12-05T16:31:13+00:00",
-    "exibook, sonic, altavoz bluetooth, bt018sn inalambrico, estereo tws, usb-c, tarjeta sd/tf, bateria recargable, microfono integrado, azul": "2026-12-05T16:31:13+00:00",
     "haier televisor oled 55 pulgadas con google tv [719€ con 10% newsletter + envio gratis]": "2026-12-05T17:11:13+00:00",
     "adidas men's pantalon corto entrada26": "2026-12-05T17:11:13+00:00",
     "funda para samsung galaxy s26 ultra": "2026-12-05T18:21:09+00:00",
@@ -4376,7 +4370,11 @@
     "epic games regala 1000xresist [hoy 17:00, 24h]": "2026-12-19T15:31:21+00:00",
     "behumax - bicicleta estatica ciclo indoor fit 1000 con volante de inercia 8 kg y monitor lcd para cardio en casa": "2026-12-19T15:31:21+00:00",
     "google pixel 11 - hibiscus, 256gb + pixel buds 2a - verde musgo": "2026-12-19T15:31:21+00:00",
-    "clear river games toaplan arcade collection vol. 1 nintendo switch (al).": "2026-12-19T16:01:20+00:00"
+    "clear river games toaplan arcade collection vol. 1 nintendo switch (al).": "2026-12-19T16:01:20+00:00",
+    "xcom 2 collection para nintendo switch con war of the chosen y 4 dlc - nintendo eshop": "2026-12-19T16:31:18+00:00",
+    "smartwatch ikt multideporte": "2026-12-19T16:31:18+00:00",
+    "halo: campaign evolved + dlc foundry armory pack": "2026-12-19T16:31:18+00:00",
+    "5 noches en cerdena (hotel 4* + media pension + spa + ferry desde barcelona + coche gratis) desde 299 € (marzo y mayo de 2027).": "2026-12-19T16:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

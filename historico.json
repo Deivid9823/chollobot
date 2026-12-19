@@ -114,21 +114,6 @@
     "ts": "2026-12-14T22:31:10+00:00",
     "title": "The Witcher 3: Wild Hunt (Nintendo Switch · Edición Física + Nintendo Switch 2 gratis)"
   },
-  "asin:B09CD57PMJ": {
-    "min_price": 469.0,
-    "ts": "2026-12-05T16:11:13+00:00",
-    "title": "ASUS ROG Strix OLED XG27AQWMG - Monitor Gaming de 27, 1440p TrueBlack Glossy Tandem, 280 Hz"
-  },
-  "asin:B0GLMC1X79": {
-    "min_price": 85.56,
-    "ts": "2026-12-05T16:31:13+00:00",
-    "title": "Refrigeración Líquida Steel Legend Dark 360 LCD"
-  },
-  "asin:B0DDBJ6LPW": {
-    "min_price": 19.99,
-    "ts": "2026-12-05T16:31:13+00:00",
-    "title": "EXIBOOK, Sonic, Altavoz Bluetooth, BT018SN Inalámbrico, estéreo TWS, USB-C, tarjeta SD/TF, batería r"
-  },
   "asin:B0F38TVMRL": {
     "min_price": 11.99,
     "ts": "2026-12-05T17:11:13+00:00",
@@ -5033,5 +5018,10 @@
     "min_price": 799.0,
     "ts": "2026-12-19T15:31:21+00:00",
     "title": "Google Pixel 11 - Hibiscus, 256GB + Pixel Buds 2a - Verde Musgo"
+  },
+  "asin:B0H6PVW3PK": {
+    "min_price": 129.99,
+    "ts": "2026-12-19T16:31:18+00:00",
+    "title": "SMARTWATCH IKT MULTIDEPORTE"
   }
 }
