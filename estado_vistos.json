@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2104485|2.49": "2026-12-05T20:41:11+00:00",
-    "id:cm:2103745|69.00": "2026-12-05T20:41:11+00:00",
-    "id:cm:2103897|na": "2026-12-05T21:01:16+00:00",
-    "id:cm:2104277|12.85": "2026-12-05T21:01:16+00:00",
     "asin:B08Q15MTSV|54.88": "2026-12-05T21:11:09+00:00",
     "id:cm:2104358|34.99": "2026-12-05T21:21:08+00:00",
     "id:cm:2104523|266.20": "2026-12-05T21:21:08+00:00",
@@ -2255,7 +2251,9 @@
     "id:cm:2123705|266.00": "2026-12-19T20:01:41+00:00",
     "asin:B0FL73PHNT|349.00": "2026-12-19T20:31:21+00:00",
     "id:cm:2123593|9.99": "2026-12-19T20:31:21+00:00",
-    "id:cm:2123724|598.00": "2026-12-19T20:31:21+00:00"
+    "id:cm:2123724|598.00": "2026-12-19T20:31:21+00:00",
+    "id:cm:2123384|56.69": "2026-12-19T21:01:24+00:00",
+    "asin:B0CJJV5H7R|19.99": "2026-12-19T21:01:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2264,10 +2262,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "saga (blasphemous, alan wake collector's edition, control ultimate edition( / steam oficial": "2026-12-05T20:41:11+00:00",
-    "fuente de alimentacion cooler master mwe gold 850w v3, 80 plus gold, atx 3.1 y pcie 5.1": "2026-12-05T20:41:11+00:00",
-    "15% descuento en tarjetas playstation network store": "2026-12-05T21:01:16+00:00",
-    "endless dungeon day one edition sony playstation 5 pal espana": "2026-12-05T21:01:16+00:00",
     "kinderkraft enock trona bebe de madera (46,64 con lista de nacimiento)": "2026-12-05T21:11:09+00:00",
     "lote de red dead redemption(ps4 & ps5) y red dead redemption 2 (ps4)": "2026-12-05T21:21:08+00:00",
     "monitor gigabyte m27up ice 27 ultrahd 4k 160hz ss-ips hdr400 freesync premium ajuste altura": "2026-12-05T21:21:08+00:00",
@@ -4393,7 +4387,9 @@
     "tcl 60 ultra 5g smartphone-negro | 7,2\" fhd+ 120hz | nxtpaper 4.0 | 12 gb + 512 gb": "2026-12-19T20:31:21+00:00",
     "¡canada (alberta)! vuelos directos de ida y vuelta por solo 266€ (mayo - junio) salidas desde bcn": "2026-12-19T20:01:41+00:00",
     "atomfall al 80% en steam": "2026-12-19T20:31:21+00:00",
-    "¡vuelo japon ida - vuelta! desde barcelona – tokio enero de 2027": "2026-12-19T20:31:21+00:00"
+    "¡vuelo japon ida - vuelta! desde barcelona – tokio enero de 2027": "2026-12-19T20:31:21+00:00",
+    "cargador portatil coche electrico teschev tipo 2 (3,5 kw / 16a) con enchufe schuko por 56,69 € — envio gratis desde espana": "2026-12-19T21:01:24+00:00",
+    "ak-xolotl (preventa)": "2026-12-19T21:01:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
