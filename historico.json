@@ -119,11 +119,6 @@
     "ts": "2026-12-05T22:41:12+00:00",
     "title": "Belkin BoostCharge Cargador de Pared Compacto USB-C de 20W, Carga Rápida USB-C Power Delivery"
   },
-  "asin:B0FLPZW48F": {
-    "min_price": 59.99,
-    "ts": "2026-12-05T09:51:12+00:00",
-    "title": "PLAFÓN LED HOREVO SMART"
-  },
   "asin:B0D45MSN6S": {
     "min_price": 25.95,
     "ts": "2026-12-05T10:01:20+00:00",
@@ -4973,5 +4968,15 @@
     "min_price": 14.47,
     "ts": "2026-12-19T09:01:20+00:00",
     "title": "Death end re;Quest: Code Z - Day One Edition (PS4)"
+  },
+  "asin:B0H41HFWW5": {
+    "min_price": 49.99,
+    "ts": "2026-12-19T10:01:19+00:00",
+    "title": "Corsair Harpoon v2 Wireless Ratón para Juegos – Negro 26K DPI, Forma Ergonómica Asimétrica, 6 Botone"
+  },
+  "ali:1005013177914836": {
+    "min_price": 22.0,
+    "ts": "2026-12-19T10:01:19+00:00",
+    "title": "[CHOLLAZO] Auriculares OPPO Enco Buds3 por 22€"
   }
 }

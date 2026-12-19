@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0FLPZW48F|59.99": "2026-12-05T09:51:12+00:00",
     "asin:B0D45MSN6S|25.95": "2026-12-05T10:01:20+00:00",
     "asin:B0G43VVHBP|14.99": "2026-12-05T10:01:20+00:00",
     "asin:B0FPM6HHQ9|169.00": "2026-12-05T10:11:09+00:00",
@@ -2240,7 +2239,12 @@
     "asin:B0F2FTGW45|14.47": "2026-12-19T09:01:20+00:00",
     "id:cm:2121895|1.95": "2026-12-19T09:14:05+00:00",
     "id:cm:2122014|60.95": "2026-12-19T09:14:05+00:00",
-    "id:cm:2122925|na": "2026-12-19T09:14:05+00:00"
+    "id:cm:2122925|na": "2026-12-19T09:14:05+00:00",
+    "id:cm:2122937|19.95": "2026-12-19T10:01:19+00:00",
+    "id:tg:chollos100x100/1621|44.99": "2026-12-19T10:01:19+00:00",
+    "id:cm:2121865|222.00": "2026-12-19T10:01:19+00:00",
+    "asin:B0H41HFWW5|49.99": "2026-12-19T10:01:19+00:00",
+    "ali:1005013177914836|22.00": "2026-12-19T10:01:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2249,7 +2253,6 @@
     "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
-    "plafon led horevo smart": "2026-12-05T09:51:12+00:00",
     "aferiy af-p040 estacion de energia portatil de 400 w, bateria lifepo4 de 256 wh, carga rapida en 1,2 h, numerosas conexiones, sai": "2026-12-05T10:11:09+00:00",
     "grupo erik dragon ball z alfombrilla raton xxl - alfombrilla escritorio": "2026-12-05T10:11:09+00:00",
     "grupo erik naruto shippuden alfombrilla raton xxl - alfombrilla escritorio": "2026-12-05T10:21:11+00:00",
@@ -4372,7 +4375,11 @@
     "death end re;quest: code z - day one edition (ps4)": "2026-12-19T09:01:20+00:00",
     "outlast 2 (steam)": "2026-12-19T09:14:05+00:00",
     "royal kludge rks98 iso-es - teclado mecanico 96% wireless, hot-swappable, pantalla visualizacion, switch beige, bateria 200h, light cloud": "2026-12-19T09:14:05+00:00",
-    "¡gratis! loro tropical (tropical parrot) en lego store passeig de gracia (barcelona) el el 09/01/2027.": "2026-12-19T09:14:05+00:00"
+    "¡gratis! loro tropical (tropical parrot) en lego store passeig de gracia (barcelona) el el 09/01/2027.": "2026-12-19T09:14:05+00:00",
+    "nioh 3 ps5 (sp) ps5": "2026-12-19T10:01:19+00:00",
+    "teclado digital yamaha piaggero np-35 blanco (76 teclas) + 90 dias de clases en pianote": "2026-12-19T10:01:19+00:00",
+    "corsair harpoon v2 wireless raton para juegos – negro 26k dpi, forma ergonomica asimetrica, 6 botones programables": "2026-12-19T10:01:19+00:00",
+    "[chollazo] auriculares oppo enco buds3 por 22€": "2026-12-19T10:01:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
