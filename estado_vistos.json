@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0H9YVLWTW|59.99": "2026-12-06T20:11:13+00:00",
-    "id:cm:2105606|7.90": "2026-12-06T20:11:13+00:00",
-    "id:cm:2105468|449.00": "2026-12-06T20:31:11+00:00",
     "asin:B0CKW5TGJK|19.99": "2026-12-06T20:41:12+00:00",
     "asin:B0857VQL2Q|28.62": "2026-12-06T21:01:10+00:00",
     "asin:B0H4V9TN2Q|19.98": "2026-12-06T21:01:10+00:00",
@@ -2239,7 +2236,10 @@
     "asin:B086BZZHRZ|437.27": "2026-12-20T20:01:19+00:00",
     "id:cm:2124587|21.98": "2026-12-20T20:01:19+00:00",
     "id:cm:2123969|1.99": "2026-12-20T20:01:19+00:00",
-    "asin:B0FH36923B|27.95": "2026-12-20T20:01:19+00:00"
+    "asin:B0FH36923B|27.95": "2026-12-20T20:01:19+00:00",
+    "asin:B07KY92LB6|25.78": "2026-12-20T20:31:19+00:00",
+    "asin:B0FSZHYBQG|5.35": "2026-12-20T20:31:19+00:00",
+    "id:cm:2124744|249.00": "2026-12-20T20:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2249,9 +2249,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "silla gaming ergonomica raptor, diseno racing, altura regulable": "2026-12-06T20:11:13+00:00",
-    "nike camiseta de futbol fc barcelona - negro, (tallas de la xs a la xl)": "2026-12-06T20:11:13+00:00",
-    "portatil acer aspire go 15 ag15-72p-59yf 15,6\" intel core 5 120u 8gb 512gb ssd intel graphics windows 11 home": "2026-12-06T20:31:11+00:00",
     "soporte tv pared onkron m4-b (32-65\", 35 kg, vesa 100-400 mm, brazo extensible 180o) | negro | envio y devolucion gratis con amazon prime": "2026-12-06T20:41:12+00:00",
     "tacens anima acm500, caja pc micro atx+ fuente de alimentacion pc 500w, minitorre compacta, usb 3.0, aluminio, negro": "2026-12-06T21:01:10+00:00",
     "winnes mini gps tracker gps/agps/lbs, localizador magnetico impermeable": "2026-12-06T21:01:10+00:00",
@@ -4370,7 +4367,10 @@
     "pack dji osmo pocket 4p (4k)": "2026-12-20T20:01:19+00:00",
     "auricular dinamico cca polaris pro 4 switches para tuning": "2026-12-20T20:01:19+00:00",
     "shogun: total war collection (pc, sin drm) por 1,99 € en gog": "2026-12-20T20:01:19+00:00",
-    "jack & jones male pantalones chinos corte regular - varios colores": "2026-12-20T20:01:19+00:00"
+    "jack & jones male pantalones chinos corte regular - varios colores": "2026-12-20T20:01:19+00:00",
+    "eastpak delegate + bolso bandolera": "2026-12-20T20:31:19+00:00",
+    "pack 2 cable usb c (+ en descripcion)": "2026-12-20T20:31:19+00:00",
+    "crucero 6 dias costa toscana en navidad/reyes desde 249€/p con tasas y pension completa (barcelona, mallorca, palermo, roma, savona)": "2026-12-20T20:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

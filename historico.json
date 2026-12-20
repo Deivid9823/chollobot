@@ -114,11 +114,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0H9YVLWTW": {
-    "min_price": 59.99,
-    "ts": "2026-12-06T20:11:13+00:00",
-    "title": "Silla Gaming Ergonómica Raptor, Diseño Racing, Altura Regulable"
-  },
   "asin:B0CKW5TGJK": {
     "min_price": 19.99,
     "ts": "2026-12-06T20:41:12+00:00",
@@ -4918,5 +4913,15 @@
     "min_price": 27.95,
     "ts": "2026-12-20T20:01:19+00:00",
     "title": "JACK & JONES Male Pantalones Chinos Corte Regular - varios colores"
+  },
+  "asin:B07KY92LB6": {
+    "min_price": 25.78,
+    "ts": "2026-12-20T20:31:19+00:00",
+    "title": "EASTPAK Delegate + Bolso Bandolera"
+  },
+  "asin:B0FSZHYBQG": {
+    "min_price": 5.35,
+    "ts": "2026-12-20T20:31:19+00:00",
+    "title": "Pack 2 Cable USB C (+ en descripcion)"
   }
 }
