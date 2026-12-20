@@ -1,12 +1,5 @@
 {
   "keys": {
-    "id:cm:2104843|37.90": "2026-12-06T12:21:10+00:00",
-    "id:tg:chollos100x100/1155|29.63": "2026-12-06T12:21:10+00:00",
-    "id:tg:chollos100x100/1157|179.99": "2026-12-06T12:21:10+00:00",
-    "asin:B0FR7PNYYM|47.48": "2026-12-06T12:21:10+00:00",
-    "asin:B079G339J9|15.39": "2026-12-06T12:21:10+00:00",
-    "id:cm:2105216|498.00": "2026-12-06T12:21:10+00:00",
-    "asin:B079BQS5WQ|139.46": "2026-12-06T12:31:12+00:00",
     "id:cm:2105198|49.99": "2026-12-06T12:41:12+00:00",
     "asin:B0H62JRN6V|799.00": "2026-12-06T12:41:12+00:00",
     "asin:B0H62RSWBK|979.00": "2026-12-06T12:41:12+00:00",
@@ -2253,7 +2246,8 @@
     "id:cm:2124306|13.64": "2026-12-20T12:01:22+00:00",
     "id:tg:chollos100x100/1659|47.99": "2026-12-20T12:01:22+00:00",
     "id:cm:2124279|2.49": "2026-12-20T12:01:22+00:00",
-    "id:tg:chollos100x100/1658|56.69": "2026-12-20T12:01:22+00:00"
+    "id:tg:chollos100x100/1658|56.69": "2026-12-20T12:01:22+00:00",
+    "id:cm:2124271|699.00": "2026-12-20T12:31:32+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2263,13 +2257,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "nike dunk high retro de piel - tallas- 36, 36.5, 37.5": "2026-12-06T12:21:10+00:00",
-    "chollazo plancha portatil": "2026-12-06T12:21:10+00:00",
-    "chollazo proyector inteligente": "2026-12-06T12:21:10+00:00",
-    "baseus mc1 pro open ear auriculares clips para orejas": "2026-12-06T12:21:10+00:00",
-    "trust gaming gxt 590 bosi mando inalambrico bluetooth para movil y pc con bateria recargable": "2026-12-06T12:21:10+00:00",
-    "¡china (shangai)! vuelos directos de ida y vuelta + equipaje facturado gratis por solo 498€ (mayo - junio) - salidas desde barcelona": "2026-12-06T12:21:10+00:00",
-    "wd blue 2tb para portatil, disco duro interno 2,5” - 5400 rpm, sata 6 gb/s, 128 mb cache": "2026-12-06T12:31:12+00:00",
     "[reacondicionados] rl corsair nautilus 360 rs argb por 49,99 € y mas: icue link titan 240/360, h170i lcd 420mm, noctua nh-d15s...": "2026-12-06T12:41:12+00:00",
     "google pixel 11 pro 256gb (prime student)": "2026-12-06T13:41:20+00:00",
     "google pixel 11 pro xl – smartphone android libre - obsidiana, 256gb( prime student)": "2026-12-06T13:41:20+00:00",
@@ -4395,7 +4382,8 @@
     "maletin lenovo t210 casual azul portatil 15,6\" -61% 13,64€ (antes 34,99€) +3,95€ envio pccomponentes - minimo historico": "2026-12-20T12:01:22+00:00",
     "oferton vaporizador portatil": "2026-12-20T12:01:22+00:00",
     "hello neighbor hide and seek + skin fortnite": "2026-12-20T12:01:22+00:00",
-    "chollazo cargador ev": "2026-12-20T12:01:22+00:00"
+    "chollazo cargador ev": "2026-12-20T12:01:22+00:00",
+    "impresora 3d snapmaker u1 multicabezal (4 cabezales) por 699 € en snapmaker europa, envio gratis": "2026-12-20T12:31:32+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
