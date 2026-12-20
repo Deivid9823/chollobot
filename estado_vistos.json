@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2105424|16.90": "2026-12-06T16:41:09+00:00",
-    "id:cm:2105419|24.90": "2026-12-06T16:41:09+00:00",
-    "id:cm:2105416|24.90": "2026-12-06T16:41:09+00:00",
-    "id:cm:2105366|na": "2026-12-06T16:51:11+00:00",
-    "asin:B08DPLGMQB|3.98": "2026-12-06T16:51:11+00:00",
-    "id:tg:chollos100x100/1168|21.99": "2026-12-06T17:01:13+00:00",
     "asin:B0BW1X86JV|15.81": "2026-12-06T17:11:20+00:00",
     "asin:B0FLK6M16H|71.71": "2026-12-06T17:11:20+00:00",
     "asin:B003JYY3A2|3.69": "2026-12-06T17:11:20+00:00",
@@ -2247,7 +2241,10 @@
     "id:cm:2124394|25.00": "2026-12-20T16:01:21+00:00",
     "id:cm:2124489|2.99": "2026-12-20T16:31:20+00:00",
     "asin:B0FQFPM2JV|29.99": "2026-12-20T16:31:20+00:00",
-    "id:cm:2124505|16.00": "2026-12-20T16:31:20+00:00"
+    "id:cm:2124505|16.00": "2026-12-20T16:31:20+00:00",
+    "id:cm:2124519|9.99": "2026-12-20T17:01:20+00:00",
+    "id:cm:2120090|13.99": "2026-12-20T17:01:20+00:00",
+    "asin:B09CD1SZ4P|50.38": "2026-12-20T17:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2257,12 +2254,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "sudadera entrenamiento fc barcelona": "2026-12-06T16:41:09+00:00",
-    "camiseta fc barcelona 25/26": "2026-12-06T16:41:09+00:00",
-    "camiseta futbol fc barcelona 25/26 cuarta": "2026-12-06T16:41:09+00:00",
-    "abandoned world. modular subway tunnels": "2026-12-06T16:51:11+00:00",
-    "insecticida para entorno de perros (750 ml, aroma citrico, no mancha) | envio y devolucion gratis con amazon prime": "2026-12-06T16:51:11+00:00",
-    "chollazo manta lumbar": "2026-12-06T17:01:13+00:00",
     "suicide squad: kill the justice league deluxe edition (playstation 5)": "2026-12-06T17:11:20+00:00",
     "victrola montauk - tocadiscos bluetooth con altavoces - nogal rustico": "2026-12-06T17:11:20+00:00",
     "pack 6 lapices staedtler noris 120 (dureza hb, forma hexagonal, madera reciclada) | envio y devolucion gratis con amazon prime": "2026-12-06T17:11:20+00:00",
@@ -4386,7 +4377,10 @@
     "soria, olvega. hotel 3* + desayuno a los pies del moncayo. 1er nino gratis. diciembre - enero": "2026-12-20T16:01:21+00:00",
     "metro redux, alien: isolation, hotline miami collection, prince of persia, ninja gaiden, immortals fenyx, marvel's guardians of the galaxy": "2026-12-20T16:31:20+00:00",
     "funda de silicona apple con magsafe para iphone 17 pro max (medianoche)": "2026-12-20T16:31:20+00:00",
-    "¡eslovaquia! vuelos directos de ida y vuelta por solo 16€ (enero) salidas desde barcelona": "2026-12-20T16:31:20+00:00"
+    "¡eslovaquia! vuelos directos de ida y vuelta por solo 16€ (enero) salidas desde barcelona": "2026-12-20T16:31:20+00:00",
+    "lego horizon adventures (pc/steam) por 9,99 €, minimo historico en steam (-75%)": "2026-12-20T17:01:20+00:00",
+    "mini maquina recreativa retro con 240 juegos": "2026-12-20T17:01:20+00:00",
+    "caja para pc atx asus prime ap303 mesh": "2026-12-20T17:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

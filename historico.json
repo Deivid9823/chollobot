@@ -119,11 +119,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B08DPLGMQB": {
-    "min_price": 3.98,
-    "ts": "2026-12-06T16:51:11+00:00",
-    "title": "Insecticida para Entorno de Perros (750 ml, Aroma Cítrico, No Mancha) | Envío y Devolución Gratis co"
-  },
   "asin:B0BW1X86JV": {
     "min_price": 15.81,
     "ts": "2026-12-06T17:11:20+00:00",
@@ -4968,5 +4963,10 @@
     "min_price": 29.99,
     "ts": "2026-12-20T16:31:20+00:00",
     "title": "Funda de silicona Apple con MagSafe para iPhone 17 Pro Max (Medianoche)"
+  },
+  "asin:B09CD1SZ4P": {
+    "min_price": 50.38,
+    "ts": "2026-12-20T17:01:20+00:00",
+    "title": "Caja para PC ATX ASUS Prime AP303 Mesh"
   }
 }
