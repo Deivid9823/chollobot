@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2105198|49.99": "2026-12-06T12:41:12+00:00",
-    "asin:B0H62JRN6V|799.00": "2026-12-06T12:41:12+00:00",
-    "asin:B0H62RSWBK|979.00": "2026-12-06T12:41:12+00:00",
-    "asin:B083VBBVGK|18.09": "2026-12-06T12:51:06+00:00",
     "asin:B0BXM22X99|179.00": "2026-12-06T13:31:11+00:00",
     "id:cm:2089940|89.99": "2026-12-06T13:31:11+00:00",
     "id:cm:2105259|1.99": "2026-12-06T13:31:11+00:00",
@@ -2247,7 +2243,10 @@
     "id:tg:chollos100x100/1659|47.99": "2026-12-20T12:01:22+00:00",
     "id:cm:2124279|2.49": "2026-12-20T12:01:22+00:00",
     "id:tg:chollos100x100/1658|56.69": "2026-12-20T12:01:22+00:00",
-    "id:cm:2124271|699.00": "2026-12-20T12:31:32+00:00"
+    "id:cm:2124271|699.00": "2026-12-20T12:31:32+00:00",
+    "id:cm:2124369|10.00": "2026-12-20T13:01:37+00:00",
+    "asin:B0FC2NJP8P|55.93": "2026-12-20T13:01:37+00:00",
+    "asin:B0D7QD1GK2|14.79": "2026-12-20T13:01:37+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2257,7 +2256,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "[reacondicionados] rl corsair nautilus 360 rs argb por 49,99 € y mas: icue link titan 240/360, h170i lcd 420mm, noctua nh-d15s...": "2026-12-06T12:41:12+00:00",
     "google pixel 11 pro 256gb (prime student)": "2026-12-06T13:41:20+00:00",
     "google pixel 11 pro xl – smartphone android libre - obsidiana, 256gb( prime student)": "2026-12-06T13:41:20+00:00",
     "snowrunner - ps4": "2026-12-06T13:41:20+00:00",
@@ -4383,7 +4381,10 @@
     "oferton vaporizador portatil": "2026-12-20T12:01:22+00:00",
     "hello neighbor hide and seek + skin fortnite": "2026-12-20T12:01:22+00:00",
     "chollazo cargador ev": "2026-12-20T12:01:22+00:00",
-    "impresora 3d snapmaker u1 multicabezal (4 cabezales) por 699 € en snapmaker europa, envio gratis": "2026-12-20T12:31:32+00:00"
+    "impresora 3d snapmaker u1 multicabezal (4 cabezales) por 699 € en snapmaker europa, envio gratis": "2026-12-20T12:31:32+00:00",
+    "recopilacion adidas (16 productos, hasta 55% dto.): climacool 1, megaride, copa pure 3, squadra 25, real madrid... envio gratis adiclub.": "2026-12-20T13:01:37+00:00",
+    "8bitdo ultimate 2 wireless controller for windows & android, gaming controller with tmr joysticks- wuchang: fallen feathers": "2026-12-20T13:01:37+00:00",
+    "irrigador bucal portatil, ultra care": "2026-12-20T13:01:37+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -114,20 +114,10 @@
     "ts": "2026-12-08T03:21:15+00:00",
     "title": "Stupid Never Dies - PS5"
   },
-  "asin:B0H62JRN6V": {
-    "min_price": 799.0,
-    "ts": "2026-12-06T12:41:12+00:00",
-    "title": "Google Pixel 11 Pro 256GB (Prime Student)"
-  },
   "asin:B0H62RSWBK": {
     "min_price": 890.0,
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
-  },
-  "asin:B083VBBVGK": {
-    "min_price": 18.09,
-    "ts": "2026-12-06T12:51:06+00:00",
-    "title": "SnowRunner - PS4"
   },
   "asin:B0BXM22X99": {
     "min_price": 179.0,
@@ -4973,5 +4963,15 @@
     "min_price": 29.99,
     "ts": "2026-12-20T12:01:22+00:00",
     "title": "Ankora : Lost Days & Deiland: Pocket Planet - Collector's Edition - Nintendo Switch"
+  },
+  "asin:B0FC2NJP8P": {
+    "min_price": 55.93,
+    "ts": "2026-12-20T13:01:37+00:00",
+    "title": "8BitDo Ultimate 2 Wireless Controller for Windows & Android, Gaming Controller with TMR Joysticks- W"
+  },
+  "asin:B0D7QD1GK2": {
+    "min_price": 14.79,
+    "ts": "2026-12-20T13:01:37+00:00",
+    "title": "Irrigador Bucal Portátil, ULTRA CARE"
   }
 }
