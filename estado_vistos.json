@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2105328|399.00": "2026-12-06T15:11:12+00:00",
-    "id:cm:2105130|0.89": "2026-12-06T15:31:11+00:00",
     "id:cm:2105250|109.43": "2026-12-06T15:51:11+00:00",
     "id:cm:2105316|9.95": "2026-12-06T16:21:12+00:00",
     "id:cm:2105407|24.90": "2026-12-06T16:21:12+00:00",
@@ -2245,7 +2243,9 @@
     "asin:B0DQ5L3FF7|19.99": "2026-12-20T14:01:17+00:00",
     "id:cm:2124429|9.99": "2026-12-20T14:39:47+00:00",
     "id:cm:2123936|17.49": "2026-12-20T14:39:47+00:00",
-    "id:cm:2124201|48.22": "2026-12-20T15:10:49+00:00"
+    "id:cm:2124201|48.22": "2026-12-20T15:10:49+00:00",
+    "id:cm:2112336|14.99": "2026-12-20T15:31:33+00:00",
+    "id:cm:2123810|63.98": "2026-12-20T15:31:33+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2255,8 +2255,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "portatil gaming gigabyte aero x16 16\" amd ryzen ai 7 350 16gb 1tb ssd rtx 5070 windows 11": "2026-12-06T15:11:12+00:00",
-    "8 pilas de boton a-force cr2032 | pilas duracell aa | pilas duracell aaa | en tiendas el 09 de diciembre": "2026-12-06T15:31:11+00:00",
     "monitor philips 27m2n3500nf/00 27\" quad hd 144hz ips hdr10 smart mbr 0,5ms": "2026-12-06T15:51:11+00:00",
     "mandos con cable powera para switch": "2026-12-06T16:21:12+00:00",
     "camiseta futbol 3a fc barcelona 2025/2026": "2026-12-06T16:21:12+00:00",
@@ -4382,7 +4380,9 @@
     "kemono heroes (nintendo switch)": "2026-12-20T14:01:17+00:00",
     "sea of thieves: 2026 edition": "2026-12-20T14:39:47+00:00",
     "middle-earth: shadow bundle, middle-earth: shadow of war: definitive edition, zombie army, sniper elite, strange brigade": "2026-12-20T14:39:47+00:00",
-    "recopilacion desde 29€ comederos automaticos para mascotas (oneisall, rojeco y petlibro 2 l, 3 l y 5 l, wi-fi, doble plato y camara · −32 %)": "2026-12-20T15:10:49+00:00"
+    "recopilacion desde 29€ comederos automaticos para mascotas (oneisall, rojeco y petlibro 2 l, 3 l y 5 l, wi-fi, doble plato y camara · −32 %)": "2026-12-20T15:10:49+00:00",
+    "extintor universal 1kg de polvo / cinta adhesiva dereparacion / cable / adaptado / monitor tactil para coche": "2026-12-20T15:31:33+00:00",
+    "torre pc cooler master masterbox 600 blanca (e-atx, 4 ventiladores argb, rl 420mm, usb-c, back-connect)": "2026-12-20T15:31:33+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
