@@ -114,21 +114,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0CKW5TGJK": {
-    "min_price": 19.99,
-    "ts": "2026-12-06T20:41:12+00:00",
-    "title": "Soporte TV Pared ONKRON M4-B (32-65\", 35 kg, VESA 100-400 mm, brazo extensible 180º) | Negro | Envío"
-  },
-  "asin:B0857VQL2Q": {
-    "min_price": 28.62,
-    "ts": "2026-12-06T21:01:10+00:00",
-    "title": "TACENS Anima ACM500, Caja PC Micro ATX+ Fuente de Alimentación PC 500W, Minitorre Compacta, USB 3.0,"
-  },
-  "asin:B0H4V9TN2Q": {
-    "min_price": 19.98,
-    "ts": "2026-12-06T21:01:10+00:00",
-    "title": "Winnes Mini GPS Tracker GPS/AGPS/LBS, Localizador Magnético Impermeable"
-  },
   "ali:3256812988101624": {
     "min_price": 50.69,
     "ts": "2026-12-06T21:41:10+00:00",
@@ -4923,5 +4908,10 @@
     "min_price": 5.35,
     "ts": "2026-12-20T20:31:19+00:00",
     "title": "Pack 2 Cable USB C (+ en descripcion)"
+  },
+  "asin:B08JM5CRZM": {
+    "min_price": 36.0,
+    "ts": "2026-12-20T21:01:18+00:00",
+    "title": "Soporte de pared para TV Goobay Pro FullMotion XL, 43\"-100\", hasta 60 kg"
   }
 }

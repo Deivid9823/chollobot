@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0CKW5TGJK|19.99": "2026-12-06T20:41:12+00:00",
-    "asin:B0857VQL2Q|28.62": "2026-12-06T21:01:10+00:00",
-    "asin:B0H4V9TN2Q|19.98": "2026-12-06T21:01:10+00:00",
     "id:cm:2105460|176.00": "2026-12-06T21:31:10+00:00",
     "ali:3256812988101624|50.69": "2026-12-06T21:41:10+00:00",
     "asin:B0H1R6LPL2|17.99": "2026-12-06T22:01:13+00:00",
@@ -2239,7 +2236,9 @@
     "asin:B0FH36923B|27.95": "2026-12-20T20:01:19+00:00",
     "asin:B07KY92LB6|25.78": "2026-12-20T20:31:19+00:00",
     "asin:B0FSZHYBQG|5.35": "2026-12-20T20:31:19+00:00",
-    "id:cm:2124744|249.00": "2026-12-20T20:31:19+00:00"
+    "id:cm:2124744|249.00": "2026-12-20T20:31:19+00:00",
+    "asin:B08JM5CRZM|36.00": "2026-12-20T21:01:18+00:00",
+    "id:cm:2124326|11.99": "2026-12-20T21:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2249,9 +2248,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "soporte tv pared onkron m4-b (32-65\", 35 kg, vesa 100-400 mm, brazo extensible 180o) | negro | envio y devolucion gratis con amazon prime": "2026-12-06T20:41:12+00:00",
-    "tacens anima acm500, caja pc micro atx+ fuente de alimentacion pc 500w, minitorre compacta, usb 3.0, aluminio, negro": "2026-12-06T21:01:10+00:00",
-    "winnes mini gps tracker gps/agps/lbs, localizador magnetico impermeable": "2026-12-06T21:01:10+00:00",
     "escapada a venecia: vuelos i/v desde alicante + 3 noches en hotel rialto 4* (enero) | 176€ por persona": "2026-12-06T21:31:10+00:00",
     "lector cd/dvd externo,grabadora dvd externa usb 3.0 y type-c,disquetera externa usb,reproductor cd dvd +/- rw": "2026-12-06T22:01:13+00:00",
     "super precio pantalon entrenamiento puma manchester city": "2026-12-06T22:41:12+00:00",
@@ -4370,7 +4366,9 @@
     "jack & jones male pantalones chinos corte regular - varios colores": "2026-12-20T20:01:19+00:00",
     "eastpak delegate + bolso bandolera": "2026-12-20T20:31:19+00:00",
     "pack 2 cable usb c (+ en descripcion)": "2026-12-20T20:31:19+00:00",
-    "crucero 6 dias costa toscana en navidad/reyes desde 249€/p con tasas y pension completa (barcelona, mallorca, palermo, roma, savona)": "2026-12-20T20:31:19+00:00"
+    "crucero 6 dias costa toscana en navidad/reyes desde 249€/p con tasas y pension completa (barcelona, mallorca, palermo, roma, savona)": "2026-12-20T20:31:19+00:00",
+    "soporte de pared para tv goobay pro fullmotion xl, 43\"-100\", hasta 60 kg": "2026-12-20T21:01:18+00:00",
+    "nintendo switch operation wolf returns first mission": "2026-12-20T21:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
