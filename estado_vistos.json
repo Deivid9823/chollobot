@@ -1,15 +1,5 @@
 {
   "keys": {
-    "ali:3256812407880015|530.58": "2026-12-06T23:11:11+00:00",
-    "id:cm:2105695|6.39": "2026-12-06T23:11:11+00:00",
-    "ali:3256813165614460|439.29": "2026-12-06T23:11:11+00:00",
-    "id:cm:2101800|na": "2026-12-06T23:11:11+00:00",
-    "id:cm:2099248|203.10": "2026-12-06T23:11:11+00:00",
-    "id:cm:2105709|329.32": "2026-12-06T23:21:10+00:00",
-    "ali:3256812354610057|298.30": "2026-12-06T23:21:10+00:00",
-    "ali:1005012594194767|530.58": "2026-12-06T23:31:12+00:00",
-    "ali:1005012540924809|298.30": "2026-12-06T23:31:12+00:00",
-    "ali:1005013351929212|439.29": "2026-12-06T23:31:12+00:00",
     "asin:B0FVYD1KJ1|178.13": "2026-12-06T23:41:13+00:00",
     "asin:B0H9QJ8DPN|559.00": "2026-12-06T23:51:10+00:00",
     "asin:B0BR3L78XN|6.11": "2026-12-07T00:41:10+00:00",
@@ -2235,7 +2225,11 @@
     "id:cm:2124833|5.95": "2026-12-20T22:01:20+00:00",
     "id:cm:2124830|16.99": "2026-12-20T22:01:20+00:00",
     "asin:B0H4YRDJ1G|57.51": "2026-12-20T22:31:18+00:00",
-    "asin:B0G2KBTGQ3|47.99": "2026-12-20T22:31:18+00:00"
+    "asin:B0G2KBTGQ3|47.99": "2026-12-20T22:31:18+00:00",
+    "asin:B0FJXWB78M|14.99": "2026-12-20T23:31:21+00:00",
+    "asin:B01N56N8PE|80.39": "2026-12-20T23:31:21+00:00",
+    "asin:B0H6XTP84C|34.70": "2026-12-20T23:31:21+00:00",
+    "id:cm:2124909|7.82": "2026-12-20T23:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2245,13 +2239,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "chollazo nintendo switch 2 basico": "2026-12-06T23:31:12+00:00",
-    "final fantasy vii ps4/ps5 digital": "2026-12-06T23:11:11+00:00",
-    "chollazo procesador amd ryzen 7 9800x3d": "2026-12-06T23:31:12+00:00",
-    "nuevos cupones aliexpress (desde el 7 de diciembre)": "2026-12-06T23:11:11+00:00",
-    "mini pc bmax b6 turbo i5 8257u 16 gb 512 gb windows 11": "2026-12-06T23:11:11+00:00",
-    "nintendo switch 2 basico consola (version europea) | garantia local) (desde espana)": "2026-12-06T23:21:10+00:00",
-    "chollazo xiaomi redmi pad 2 pro": "2026-12-06T23:31:12+00:00",
     "torre pc corsair frame 4000d lcd rs argb (pantalla tactil lcd xeneon edge, infinirail, 4 ventiladores rs120 argb pwm, atx, negro)": "2026-12-06T23:41:13+00:00",
     "flashforge creator 5 - impresora 3d corexy, 4 cabezales, boquilla intercambiable rapida": "2026-12-06T23:51:10+00:00",
     "iniu 240w cable usb c carga rapida, [2m+2m] pd3.0 cable usb c a tipo c": "2026-12-07T00:41:10+00:00",
@@ -3564,7 +3551,7 @@
     "ubisoft assassin's creed valhalla, playstation 4": "2026-12-15T03:11:23+00:00",
     "cockpit playseat challenge actifit negro (dia sin iva)": "2026-12-15T03:31:14+00:00",
     "ea sports fc 27 - edicion estandar nintendo switch 2 llave de juego": "2026-12-15T05:11:15+00:00",
-    "battlefield 6 standard edition ps5": "2026-12-15T05:31:09+00:00",
+    "battlefield 6 standard edition ps5": "2026-12-20T23:31:21+00:00",
     "nintendo switch grand theft auto: the trilogy – the definitive edition": "2026-12-15T06:01:13+00:00",
     "tosy picture cube enchanted holiday: puzzle magnetico 6 en 1 (80 bloques, 8+ anos) | envio y devolucion gratis con amazon prime": "2026-12-15T06:31:12+00:00",
     "el caballero de los siete reinos (4k uhd) edicion metalica steelbook | envio y devolucion gratis con amazon prime": "2026-12-15T06:31:12+00:00",
@@ -4363,7 +4350,10 @@
     "mini barbacoa portatil de carbon bearbq, plegable": "2026-12-20T21:31:16+00:00",
     "grips kontrolfreek xt extra thin para ps5 negro -60% recogida gratis en tienda": "2026-12-20T22:01:20+00:00",
     "pack teclado y raton inalambrico owlotech mk700 combo slim gris oscuro -62% minimo historico": "2026-12-20T22:01:20+00:00",
-    "retro fighters brawler64 pro wireless n64 mando para nintendo 64, switch, switch 2 & pc | 2.4ghz": "2026-12-20T22:31:18+00:00"
+    "retro fighters brawler64 pro wireless n64 mando para nintendo 64, switch, switch 2 & pc | 2.4ghz": "2026-12-20T22:31:18+00:00",
+    "asmodee las mansiones de la locura segunda edicion juego de mesa cooperativo de investigacion y terror": "2026-12-20T23:31:21+00:00",
+    "dragon's dogma 2 dark arisen - ps5": "2026-12-20T23:31:21+00:00",
+    "sons of the forest (pc / steam, cooperativo online, espanol) | minimo historico": "2026-12-20T23:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

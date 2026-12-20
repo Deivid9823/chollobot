@@ -114,36 +114,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "ali:3256812407880015": {
-    "min_price": 530.58,
-    "ts": "2026-12-06T23:11:11+00:00",
-    "title": "CHOLLAZO NINTENDO SWITCH 2 BÁSICO"
-  },
-  "ali:3256813165614460": {
-    "min_price": 439.29,
-    "ts": "2026-12-06T23:11:11+00:00",
-    "title": "CHOLLAZO PROCESADOR AMD RYZEN 7 9800X3D"
-  },
-  "ali:3256812354610057": {
-    "min_price": 298.3,
-    "ts": "2026-12-06T23:21:10+00:00",
-    "title": "CHOLLAZO XIAOMI REDMI PAD 2 PRO"
-  },
-  "ali:1005012594194767": {
-    "min_price": 530.58,
-    "ts": "2026-12-06T23:31:12+00:00",
-    "title": "CHOLLAZO NINTENDO SWITCH 2 BÁSICO"
-  },
-  "ali:1005012540924809": {
-    "min_price": 298.3,
-    "ts": "2026-12-06T23:31:12+00:00",
-    "title": "CHOLLAZO XIAOMI REDMI PAD 2 PRO"
-  },
-  "ali:1005013351929212": {
-    "min_price": 439.29,
-    "ts": "2026-12-06T23:31:12+00:00",
-    "title": "CHOLLAZO PROCESADOR AMD RYZEN 7 9800X3D"
-  },
   "asin:B0FVYD1KJ1": {
     "min_price": 178.13,
     "ts": "2026-12-06T23:41:13+00:00",
@@ -3115,9 +3085,9 @@
     "title": "Xeno Crisis - PS4"
   },
   "asin:B0H6XTP84C": {
-    "min_price": 37.11,
-    "ts": "2026-12-14T22:51:10+00:00",
-    "title": "Dragon's Dogma 2: Dark Arisen (Edición Física PS5, Capcom) | Envío y Devolución Gratis con Amazon Pr"
+    "min_price": 34.7,
+    "ts": "2026-12-20T23:31:21+00:00",
+    "title": "Dragon's Dogma 2 Dark Arisen - PS5"
   },
   "asin:B0HCL76WMV": {
     "min_price": 37.99,
@@ -3190,8 +3160,8 @@
     "title": "Videojuego EA SPORTS FC 27 - Edición Estándar Nintendo Switch 2 (Game-Key Card, The Grounds, Español"
   },
   "asin:B0FJXWB78M": {
-    "min_price": 18.99,
-    "ts": "2026-12-15T05:31:09+00:00",
+    "min_price": 14.99,
+    "ts": "2026-12-20T23:31:21+00:00",
     "title": "Battlefield 6 Standard Edition PS5"
   },
   "asin:B0H2WFY6WM": {
@@ -4908,5 +4878,10 @@
     "min_price": 47.99,
     "ts": "2026-12-20T22:31:18+00:00",
     "title": "¡Súper oferta!"
+  },
+  "asin:B01N56N8PE": {
+    "min_price": 80.39,
+    "ts": "2026-12-20T23:31:21+00:00",
+    "title": "Asmodee Las Mansiones de la Locura Segunda Edición Juego de Mesa Cooperativo de Investigación y Terr"
   }
 }
