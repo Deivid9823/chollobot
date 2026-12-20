@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2104950|32.99": "2026-12-06T09:01:10+00:00",
     "id:cm:2104976|44.95": "2026-12-06T09:11:12+00:00",
     "id:tg:chollos100x100/1153|55.00": "2026-12-06T09:21:12+00:00",
     "id:cm:2104857|1.60": "2026-12-06T09:51:09+00:00",
@@ -2254,7 +2253,10 @@
     "id:cm:2123984|10.41": "2026-12-20T08:01:20+00:00",
     "id:cm:2124003|71.39": "2026-12-20T08:31:17+00:00",
     "asin:B0GYDBQN6Z|25.99": "2026-12-20T08:31:17+00:00",
-    "asin:B0DSP21FJC|999.00": "2026-12-20T08:31:17+00:00"
+    "asin:B0DSP21FJC|999.00": "2026-12-20T08:31:17+00:00",
+    "id:cm:2124044|7.99": "2026-12-20T09:01:18+00:00",
+    "id:tg:chollos100x100/1653|44.99": "2026-12-20T09:01:18+00:00",
+    "id:cm:2124024|1.78": "2026-12-20T09:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2264,7 +2266,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "adidas - chandal aeroready essentials 3-stripes - hombre": "2026-12-06T09:01:10+00:00",
     "elden ring: edicion tarnished": "2026-12-06T09:11:12+00:00",
     "preciazo bolso bandolera": "2026-12-06T09:21:12+00:00",
     "shinobi: art of vengeance (steam)": "2026-12-06T09:51:09+00:00",
@@ -4394,7 +4395,10 @@
     "funda cool honor pad x9 11,5\" polipiel negra -68% (10,41€, pvpr 32,98€) + envio 3,95€ en pccomponentes": "2026-12-20T08:01:20+00:00",
     "dock usb-c razer mercury 11 puertos 85w aluminio -61% (71,39€, pvpr 182,99€) envio gratis en pccomponentes": "2026-12-20T08:31:17+00:00",
     "ecoflow rapid powerbank 20000mah 45w con cable integrado de 25 cm de largo": "2026-12-20T08:31:17+00:00",
-    "valerion streammaster plus2 - proyector laser triple, 2 veces mas rapido, 4 ms de baja latencia, 4k uhd con ia, hdr10, imax": "2026-12-20T08:31:17+00:00"
+    "valerion streammaster plus2 - proyector laser triple, 2 veces mas rapido, 4 ms de baja latencia, 4k uhd con ia, hdr10, imax": "2026-12-20T08:31:17+00:00",
+    "15 juegos switch 2 por menos de 10 € en espana: ffvii remake 9,99 €, wild hearts s 7,99 € (+rebirth 11,99 €)": "2026-12-20T09:01:18+00:00",
+    "preciazo coleccion disney": "2026-12-20T09:01:18+00:00",
+    "70 juegos switch, mejora gratis a switch 2 y pais mas barato: silksong ≈7,32 €, hollow knight ≈4,19 €, lynked ≈1,78 € en sudafrica": "2026-12-20T09:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
