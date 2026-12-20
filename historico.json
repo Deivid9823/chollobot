@@ -114,26 +114,6 @@
     "ts": "2026-12-08T03:21:15+00:00",
     "title": "Stupid Never Dies - PS5"
   },
-  "asin:B0D4QNH5RL": {
-    "min_price": 17.74,
-    "ts": "2026-12-06T11:11:09+00:00",
-    "title": "Tomb Raider 1-3 Remastered Starring Lara Croft para PS5"
-  },
-  "asin:B0DGHH9WMX": {
-    "min_price": 14.9,
-    "ts": "2026-12-06T11:11:09+00:00",
-    "title": "Apple Funda Transparente con MagSafe para el iPhone 16"
-  },
-  "asin:B0H94FSDNM": {
-    "min_price": 129.99,
-    "ts": "2026-12-06T11:21:09+00:00",
-    "title": "DRON TD12P HD"
-  },
-  "asin:B0FQTPSN8K": {
-    "min_price": 39.99,
-    "ts": "2026-12-06T11:31:08+00:00",
-    "title": "Inslogic Pre-dried PLA Pro Filamento 1,75mm, Multicolor, Pack de 4"
-  },
   "asin:B0D4QRC14Q": {
     "min_price": 17.74,
     "ts": "2026-12-06T11:51:11+00:00",
@@ -5008,5 +4988,10 @@
     "min_price": 899.17,
     "ts": "2026-12-20T11:01:20+00:00",
     "title": "Google Pixel 11 Pro – Smartphone Android Libre - Oliva, 512GB( PRIME STUDENT)"
+  },
+  "asin:B0CZ9SX779": {
+    "min_price": 15.0,
+    "ts": "2026-12-20T11:31:17+00:00",
+    "title": "adidas Pantalones cortos de baloncesto Legends de 3 rayas para hombre tallas M y L"
   }
 }
