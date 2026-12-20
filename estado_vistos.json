@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0FLDKCZHC|30.20": "2026-12-06T00:51:11+00:00",
     "id:cm:2104431|20.00": "2026-12-06T01:01:23+00:00",
     "asin:B0DQP5N8TQ|29.99": "2026-12-06T01:31:13+00:00",
     "id:cm:2104755|10.49": "2026-12-06T01:31:13+00:00",
@@ -2251,7 +2250,9 @@
     "id:cm:2123821|24.99": "2026-12-20T00:31:19+00:00",
     "asin:B0GTN8782S|29.99": "2026-12-20T00:31:19+00:00",
     "id:cm:2102705|49.99": "2026-12-20T00:31:19+00:00",
-    "ali:3256811622635505|14.30": "2026-12-20T00:31:19+00:00"
+    "ali:3256811622635505|14.30": "2026-12-20T00:31:19+00:00",
+    "id:cm:2112502|365.42": "2026-12-20T01:01:21+00:00",
+    "ali:1005011808950257|14.30": "2026-12-20T01:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2261,7 +2262,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "lumo2 edicion coleccionista (ps5)": "2026-12-06T00:51:11+00:00",
     "marvel dagger 20€": "2026-12-06T01:01:23+00:00",
     "baseus mc1 blanc open earbuds, bluetooth earbuds with clip": "2026-12-06T06:51:19+00:00",
     "powera mando de nintendo switch zelda toon link": "2026-12-06T01:31:13+00:00",
@@ -4387,7 +4387,8 @@
     "mortal kombat legacy kollection nintendo switch 2": "2026-12-20T00:31:19+00:00",
     "super meat boy 3d special edition - playstation 5": "2026-12-20T00:31:19+00:00",
     "auriculares de boton sennheiser cx true wireless bluetooth negros": "2026-12-20T00:31:19+00:00",
-    "[chollazo] bateria portatil xiaomi power bank 10000mah por 14,3€": "2026-12-20T00:31:19+00:00"
+    "[chollazo] bateria portatil xiaomi power bank 10000mah por 14,3€": "2026-12-20T01:01:21+00:00",
+    "motorola edge 70 fusion power 12gb/256gb + auriculares por 365,42 €": "2026-12-20T01:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
