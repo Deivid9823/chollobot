@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0G6ZJHHSS|37.95": "2026-12-06T19:11:11+00:00",
-    "asin:B015CH1PJU|18.13": "2026-12-06T19:11:11+00:00",
-    "asin:B0FRXRLGDS|11.24": "2026-12-06T19:21:08+00:00",
-    "asin:B0DJQWNHKW|15.25": "2026-12-06T19:21:08+00:00",
-    "asin:B0FMF8WPF8|8.01": "2026-12-06T19:31:12+00:00",
     "asin:B0H9YVLWTW|59.99": "2026-12-06T20:11:13+00:00",
     "id:cm:2105606|7.90": "2026-12-06T20:11:13+00:00",
     "id:cm:2105468|449.00": "2026-12-06T20:31:11+00:00",
@@ -2235,7 +2230,11 @@
     "id:cm:2124621|80.99": "2026-12-20T18:31:24+00:00",
     "id:cm:2124591|15.99": "2026-12-20T19:01:17+00:00",
     "id:cm:2124421|71.00": "2026-12-20T19:01:17+00:00",
-    "id:cm:2124281|38.00": "2026-12-20T19:01:17+00:00"
+    "id:cm:2124281|38.00": "2026-12-20T19:01:17+00:00",
+    "id:cm:2124684|1.09": "2026-12-20T19:31:21+00:00",
+    "ali:1005009384229443|75.00": "2026-12-20T19:31:21+00:00",
+    "asin:B0DJLLLGCP|35.99": "2026-12-20T19:31:21+00:00",
+    "id:cm:2124378|11.99": "2026-12-20T19:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2245,11 +2244,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "mag forge m120r airflow - mini tower pc case": "2026-12-06T19:11:11+00:00",
-    "sandisk ultra flair memoria usb-a, 128 gb, lectura hasta 150 mb/s": "2026-12-06T19:11:11+00:00",
-    "repetidor wifi, ac1200 amplificador senal wifi, repetidor de doble banda 5 ghz y 2.4 ghz con 4 antenas externas": "2026-12-06T19:21:08+00:00",
-    "j&d cable ethernet cat 7. 30 metros. cable diseno plano trenzado de nylon de alta velocidad, cable de red 10gbps 600mhz.": "2026-12-06T19:21:08+00:00",
-    "exfoliante capilar ameliorate soothing purifying scalp scrub (125 ml, acido lactico aha) | envio y devolucion gratis con amazon prime": "2026-12-06T19:31:12+00:00",
     "silla gaming ergonomica raptor, diseno racing, altura regulable": "2026-12-06T20:11:13+00:00",
     "nike camiseta de futbol fc barcelona - negro, (tallas de la xs a la xl)": "2026-12-06T20:11:13+00:00",
     "portatil acer aspire go 15 ag15-72p-59yf 15,6\" intel core 5 120u 8gb 512gb ssd intel graphics windows 11 home": "2026-12-06T20:31:11+00:00",
@@ -4363,7 +4357,11 @@
     "vuelos ida y vuelta barcelona a budapest del 8 de enero al 19 de enero 2027": "2026-12-20T18:31:24+00:00",
     "kena: bridge of spirits": "2026-12-20T19:01:17+00:00",
     "2 noches en hotel taull 2*, boi taull resort (pirineo de lerida) regimen de media pension (2 desayunos+2 cenas x persona)71€,88€,95€dic/ene": "2026-12-20T19:01:17+00:00",
-    "nintendo switch marvel cosmic invasion (deluxe edition)": "2026-12-20T19:01:17+00:00"
+    "nintendo switch marvel cosmic invasion (deluxe edition)": "2026-12-20T19:01:17+00:00",
+    "recopilatorio steam | juegos de acceso anticipado en oferta desde 1,09 € | sandustry, capy of gods, supernatural market, nuclear nightmare..": "2026-12-20T19:31:21+00:00",
+    "precio top batidora multifuncion biolomix 500w 600ml": "2026-12-20T19:31:21+00:00",
+    "torno unas 45000 rpm": "2026-12-20T19:31:21+00:00",
+    "nintendo switch the karate kid street rumble": "2026-12-20T19:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -114,31 +114,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0G6ZJHHSS": {
-    "min_price": 37.95,
-    "ts": "2026-12-06T19:11:11+00:00",
-    "title": "mag Forge M120R Airflow - Mini Tower PC Case"
-  },
-  "asin:B015CH1PJU": {
-    "min_price": 18.13,
-    "ts": "2026-12-06T19:11:11+00:00",
-    "title": "SANDISK Ultra Flair Memoria USB-A, 128 GB, lectura hasta 150 MB/s"
-  },
-  "asin:B0FRXRLGDS": {
-    "min_price": 11.24,
-    "ts": "2026-12-06T19:21:08+00:00",
-    "title": "Repetidor WiFi, AC1200 Amplificador Señal WiFi, Repetidor de Doble Banda 5 GHz y 2.4 GHz con 4 Anten"
-  },
-  "asin:B0DJQWNHKW": {
-    "min_price": 15.25,
-    "ts": "2026-12-06T19:21:08+00:00",
-    "title": "J&D Cable Ethernet Cat 7. 30 metros. Cable Diseño Plano Trenzado de Nylon de Alta Velocidad, Cable d"
-  },
-  "asin:B0FMF8WPF8": {
-    "min_price": 8.01,
-    "ts": "2026-12-06T19:31:12+00:00",
-    "title": "Exfoliante Capilar AMELIORATE Soothing Purifying Scalp Scrub (125 ml, Ácido Láctico AHA) | Envío y D"
-  },
   "asin:B0H9YVLWTW": {
     "min_price": 59.99,
     "ts": "2026-12-06T20:11:13+00:00",
@@ -4918,5 +4893,15 @@
     "min_price": 41.31,
     "ts": "2026-12-20T18:01:16+00:00",
     "title": "SPC STELLA 3 - Teléfono móvil para mayores, 4G, teclas grandes, Rojo"
+  },
+  "ali:1005009384229443": {
+    "min_price": 75.0,
+    "ts": "2026-12-20T19:31:21+00:00",
+    "title": "PRECIO TOP  BATIDORA MULTIFUNCIÓN BIOLOMIX 500W 600ML"
+  },
+  "asin:B0DJLLLGCP": {
+    "min_price": 35.99,
+    "ts": "2026-12-20T19:31:21+00:00",
+    "title": "TORNO UÑAS 45000 RPM"
   }
 }
