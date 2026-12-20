@@ -114,21 +114,6 @@
     "ts": "2026-12-08T03:21:15+00:00",
     "title": "Stupid Never Dies - PS5"
   },
-  "asin:B0FDBQ2HKC": {
-    "min_price": 58.3,
-    "ts": "2026-12-06T10:01:11+00:00",
-    "title": "Silla Gaming Premium con Reposapies Soporte Lumbar Riftracer (Reaco Como Nuevo)"
-  },
-  "asin:B0G8T69TFT": {
-    "min_price": 19.9,
-    "ts": "2026-12-06T10:01:11+00:00",
-    "title": "Plancha vertical a vapor, 1300w. Plancha ligera portátil, ideal para casa y viajes por su tamaño"
-  },
-  "asin:B09652R5Q6": {
-    "min_price": 17.23,
-    "ts": "2026-12-06T10:01:11+00:00",
-    "title": "PUMA Chaqueta de chándal teamLIGA Hombre, Red-Black, S"
-  },
   "asin:B0HF82BJND": {
     "min_price": 33.38,
     "ts": "2026-12-06T11:01:11+00:00",
@@ -5003,5 +4988,10 @@
     "min_price": 13.8,
     "ts": "2026-12-20T09:31:19+00:00",
     "title": "X 3 tazas de Mario que cambian de color palodone"
+  },
+  "asin:B01CPCZYB0": {
+    "min_price": 9.51,
+    "ts": "2026-12-20T10:01:19+00:00",
+    "title": "HABA 301838 Preescolar Juego de Mesa de Aprendizaje - Juego de Tablero (Juego de Mesa de Aprendizaje"
   }
 }
