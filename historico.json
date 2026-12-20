@@ -114,16 +114,6 @@
     "ts": "2026-12-08T03:21:15+00:00",
     "title": "Stupid Never Dies - PS5"
   },
-  "asin:B0DD4M2FNF": {
-    "min_price": 69.0,
-    "ts": "2026-12-06T08:21:25+00:00",
-    "title": "Shokz Open-Ear OpenFit Air Bluetooth Headphones with Micro, IP54, Black"
-  },
-  "asin:B08N64CBKG": {
-    "min_price": 149.99,
-    "ts": "2026-12-06T08:31:08+00:00",
-    "title": "Xiaomi Watch S5 46 mm, smartwatch hombre y mujer, GPS, 21 días"
-  },
   "asin:B0FDBQ2HKC": {
     "min_price": 58.3,
     "ts": "2026-12-06T10:01:11+00:00",
@@ -4998,5 +4988,15 @@
     "min_price": 35.13,
     "ts": "2026-12-20T07:31:18+00:00",
     "title": "NZXT C750 Bronze (V2, 2023) - Fuente de alimentación PC"
+  },
+  "asin:B0GYDBQN6Z": {
+    "min_price": 25.99,
+    "ts": "2026-12-20T08:31:17+00:00",
+    "title": "EcoFlow Rapid Powerbank 20000mAh 45W con cable integrado de 25 cm de largo"
+  },
+  "asin:B0DSP21FJC": {
+    "min_price": 999.0,
+    "ts": "2026-12-20T08:31:17+00:00",
+    "title": "Valerion StreamMaster Plus2 - Proyector láser Triple, 2 Veces más rápido, 4 ms de Baja latencia, 4K "
   }
 }
