@@ -114,11 +114,6 @@
     "ts": "2026-12-08T03:21:15+00:00",
     "title": "Stupid Never Dies - PS5"
   },
-  "asin:B0HF82BJND": {
-    "min_price": 33.38,
-    "ts": "2026-12-06T11:01:11+00:00",
-    "title": "¡Súper oferta!"
-  },
   "asin:B0D4QNH5RL": {
     "min_price": 17.74,
     "ts": "2026-12-06T11:11:09+00:00",
@@ -5008,5 +5003,10 @@
     "min_price": 6.64,
     "ts": "2026-12-20T10:31:18+00:00",
     "title": "Meister Extensión de contacto - Cable de 5 m - Blanco - Cable de plástico"
+  },
+  "asin:B0H634CFSV": {
+    "min_price": 899.17,
+    "ts": "2026-12-20T11:01:20+00:00",
+    "title": "Google Pixel 11 Pro – Smartphone Android Libre - Oliva, 512GB( PRIME STUDENT)"
   }
 }
