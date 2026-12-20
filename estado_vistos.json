@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0BXM22X99|179.00": "2026-12-06T13:31:11+00:00",
-    "id:cm:2089940|89.99": "2026-12-06T13:31:11+00:00",
-    "id:cm:2105259|1.99": "2026-12-06T13:31:11+00:00",
     "asin:B09S6VJ3JS|18.09": "2026-12-06T13:41:20+00:00",
     "asin:B0H833MZKY|799.00": "2026-12-06T13:41:20+00:00",
     "asin:B0H832JH4Z|979.00": "2026-12-06T13:41:20+00:00",
@@ -2246,7 +2243,9 @@
     "id:cm:2124271|699.00": "2026-12-20T12:31:32+00:00",
     "id:cm:2124369|10.00": "2026-12-20T13:01:37+00:00",
     "asin:B0FC2NJP8P|55.93": "2026-12-20T13:01:37+00:00",
-    "asin:B0D7QD1GK2|14.79": "2026-12-20T13:01:37+00:00"
+    "asin:B0D7QD1GK2|14.79": "2026-12-20T13:01:37+00:00",
+    "asin:B0H634CFSV|899.00": "2026-12-20T13:31:34+00:00",
+    "asin:B0D3LGQ841|99.99": "2026-12-20T13:31:34+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2259,9 +2258,6 @@
     "google pixel 11 pro 256gb (prime student)": "2026-12-06T13:41:20+00:00",
     "google pixel 11 pro xl – smartphone android libre - obsidiana, 256gb( prime student)": "2026-12-06T13:41:20+00:00",
     "snowrunner - ps4": "2026-12-06T13:41:20+00:00",
-    "sony wh-1000xm5 auriculares premium inalambricos con cancelacion de ruido": "2026-12-06T13:31:11+00:00",
-    "teclado optico inalambrico gaming razer deathstalker v2 pro en fnac": "2026-12-06T13:31:11+00:00",
-    "lego los increibles (pc - steam)": "2026-12-06T13:31:11+00:00",
     "plafon led horevo 24w": "2026-12-06T14:01:09+00:00",
     "refrigeracion liquida einarex vertex 360 argb blanca con efecto espejo infinito": "2026-12-06T14:31:08+00:00",
     "playstation ps5 chronicles of the wolf": "2026-12-06T15:01:09+00:00",
@@ -4384,7 +4380,9 @@
     "impresora 3d snapmaker u1 multicabezal (4 cabezales) por 699 € en snapmaker europa, envio gratis": "2026-12-20T12:31:32+00:00",
     "recopilacion adidas (16 productos, hasta 55% dto.): climacool 1, megaride, copa pure 3, squadra 25, real madrid... envio gratis adiclub.": "2026-12-20T13:01:37+00:00",
     "8bitdo ultimate 2 wireless controller for windows & android, gaming controller with tmr joysticks- wuchang: fallen feathers": "2026-12-20T13:01:37+00:00",
-    "irrigador bucal portatil, ultra care": "2026-12-20T13:01:37+00:00"
+    "irrigador bucal portatil, ultra care": "2026-12-20T13:01:37+00:00",
+    "google pixel 11 pro verde oliva, 512gb": "2026-12-20T13:31:34+00:00",
+    "sennheiser accentum edicion especial - accentum auriculares bluetooth btd 600": "2026-12-20T13:31:34+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

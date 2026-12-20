@@ -119,11 +119,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0BXM22X99": {
-    "min_price": 179.0,
-    "ts": "2026-12-06T13:31:11+00:00",
-    "title": "Sony WH-1000XM5 Auriculares Premium inalambricos con cancelación de Ruido"
-  },
   "asin:B09S6VJ3JS": {
     "min_price": 18.09,
     "ts": "2026-12-06T13:41:20+00:00",
@@ -4950,9 +4945,9 @@
     "title": "Meister Extensión de contacto - Cable de 5 m - Blanco - Cable de plástico"
   },
   "asin:B0H634CFSV": {
-    "min_price": 899.17,
-    "ts": "2026-12-20T11:01:20+00:00",
-    "title": "Google Pixel 11 Pro – Smartphone Android Libre - Oliva, 512GB( PRIME STUDENT)"
+    "min_price": 899.0,
+    "ts": "2026-12-20T13:31:34+00:00",
+    "title": "Google Pixel 11 Pro Verde Oliva, 512GB"
   },
   "asin:B0CZ9SX779": {
     "min_price": 15.0,
@@ -4973,5 +4968,10 @@
     "min_price": 14.79,
     "ts": "2026-12-20T13:01:37+00:00",
     "title": "Irrigador Bucal Portátil, ULTRA CARE"
+  },
+  "asin:B0D3LGQ841": {
+    "min_price": 99.99,
+    "ts": "2026-12-20T13:31:34+00:00",
+    "title": "Sennheiser ACCENTUM Edición Especial - ACCENTUM Auriculares Bluetooth BTD 600"
   }
 }
