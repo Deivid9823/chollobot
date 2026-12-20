@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2105269|26.49": "2026-12-06T18:01:18+00:00",
-    "asin:B0DGLV7NG3|4.00": "2026-12-06T18:01:18+00:00",
-    "asin:B0CVGZBYBQ|39.99": "2026-12-06T18:11:11+00:00",
-    "asin:B0B8K1FGJ3|29.90": "2026-12-06T18:21:09+00:00",
     "asin:B0G6ZJHHSS|37.95": "2026-12-06T19:11:11+00:00",
     "asin:B015CH1PJU|18.13": "2026-12-06T19:11:11+00:00",
     "asin:B0FRXRLGDS|11.24": "2026-12-06T19:21:08+00:00",
@@ -2234,7 +2230,9 @@
     "asin:B09CD1SZ4P|50.38": "2026-12-20T17:01:20+00:00",
     "id:tg:chollos100x100/1667|44.99": "2026-12-20T17:24:59+00:00",
     "id:tg:tuschollos/106046|36.99": "2026-12-20T18:01:16+00:00",
-    "asin:B0GD6TS8PG|41.31": "2026-12-20T18:01:16+00:00"
+    "asin:B0GD6TS8PG|41.31": "2026-12-20T18:01:16+00:00",
+    "id:cm:2122599|22.26": "2026-12-20T18:31:24+00:00",
+    "id:cm:2124621|80.99": "2026-12-20T18:31:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2244,10 +2242,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "caja fuerte superficie standers, digital + llave de emergencia 9l": "2026-12-06T18:01:18+00:00",
-    "by amazon crema de cafe expreso molido, tostado ligero, 500 g (3'77€ con mas suscripciones activas)": "2026-12-06T18:01:18+00:00",
-    "chollito gxtrust rhox barra sonido rgb 12w": "2026-12-06T18:11:11+00:00",
-    "asus tuf gaming a1 - carcasa ssd, usb-c 3.2, 10 gbps, ip68": "2026-12-06T18:21:09+00:00",
     "mag forge m120r airflow - mini tower pc case": "2026-12-06T19:11:11+00:00",
     "sandisk ultra flair memoria usb-a, 128 gb, lectura hasta 150 mb/s": "2026-12-06T19:11:11+00:00",
     "repetidor wifi, ac1200 amplificador senal wifi, repetidor de doble banda 5 ghz y 2.4 ghz con 4 antenas externas": "2026-12-06T19:21:08+00:00",
@@ -4361,7 +4355,9 @@
     "caja para pc atx asus prime ap303 mesh": "2026-12-20T17:01:20+00:00",
     "oferton mando inalambrico": "2026-12-20T17:24:59+00:00",
     "chollazo: batidora 4 en 1, 1000w": "2026-12-20T18:01:16+00:00",
-    "spc stella 3 - telefono movil para mayores, 4g, teclas grandes, rojo": "2026-12-20T18:01:16+00:00"
+    "spc stella 3 - telefono movil para mayores, 4g, teclas grandes, rojo": "2026-12-20T18:01:16+00:00",
+    "soundcore r60i nc – anc true wireless 50 h, ip55": "2026-12-20T18:31:24+00:00",
+    "vuelos ida y vuelta barcelona a budapest del 8 de enero al 19 de enero 2027": "2026-12-20T18:31:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
