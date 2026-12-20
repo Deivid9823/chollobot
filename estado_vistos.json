@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0D4QRC14Q|17.74": "2026-12-06T11:51:11+00:00",
-    "id:cm:2105143|45.99": "2026-12-06T12:01:13+00:00",
-    "asin:B0DHTWVGGY|14.90": "2026-12-06T12:01:13+00:00",
     "id:cm:2105062|74.83": "2026-12-06T12:11:12+00:00",
     "id:cm:2104843|37.90": "2026-12-06T12:21:10+00:00",
     "id:tg:chollos100x100/1155|29.63": "2026-12-06T12:21:10+00:00",
@@ -2251,7 +2248,13 @@
     "asin:B0H634CFSV|899.17": "2026-12-20T11:01:20+00:00",
     "id:cm:2124225|10.97": "2026-12-20T11:01:20+00:00",
     "id:cm:2124270|1.89": "2026-12-20T11:31:17+00:00",
-    "asin:B0CZ9SX779|15.00": "2026-12-20T11:31:17+00:00"
+    "asin:B0CZ9SX779|15.00": "2026-12-20T11:31:17+00:00",
+    "asin:B08QMD3YN8|29.99": "2026-12-20T12:01:22+00:00",
+    "asin:B0BK9YC3YK|29.99": "2026-12-20T12:01:22+00:00",
+    "id:cm:2124306|13.64": "2026-12-20T12:01:22+00:00",
+    "id:tg:chollos100x100/1659|47.99": "2026-12-20T12:01:22+00:00",
+    "id:cm:2124279|2.49": "2026-12-20T12:01:22+00:00",
+    "id:tg:chollos100x100/1658|56.69": "2026-12-20T12:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2261,9 +2264,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "tomb raider 1-3 remastered starring lara croft para ps5": "2026-12-06T11:51:11+00:00",
-    "apple funda transparente con magsafe para el iphone 16": "2026-12-06T12:01:13+00:00",
-    "telescopio terrestre bresser travel 20-60x60 con tripode": "2026-12-06T12:01:13+00:00",
     "logitech g pro x wireless lightspeed auriculares, blue vo!ce, pro-g 50 mm, negro": "2026-12-06T12:11:12+00:00",
     "nike dunk high retro de piel - tallas- 36, 36.5, 37.5": "2026-12-06T12:21:10+00:00",
     "chollazo plancha portatil": "2026-12-06T12:21:10+00:00",
@@ -4391,7 +4391,13 @@
     "google pixel 11 pro – smartphone android libre - oliva, 512gb( prime student)": "2026-12-20T11:01:20+00:00",
     "recopilacion under armour en zalando": "2026-12-20T11:01:20+00:00",
     "toem: a photo adventure en steam por 1,89 € (antes 18,99 €)": "2026-12-20T11:31:17+00:00",
-    "adidas pantalones cortos de baloncesto legends de 3 rayas para hombre tallas m y l": "2026-12-20T11:31:17+00:00"
+    "adidas pantalones cortos de baloncesto legends de 3 rayas para hombre tallas m y l": "2026-12-20T11:31:17+00:00",
+    "ganga: mando konix para switch azul": "2026-12-20T12:01:22+00:00",
+    "ankora : lost days & deiland: pocket planet - collector's edition - nintendo switch": "2026-12-20T12:01:22+00:00",
+    "maletin lenovo t210 casual azul portatil 15,6\" -61% 13,64€ (antes 34,99€) +3,95€ envio pccomponentes - minimo historico": "2026-12-20T12:01:22+00:00",
+    "oferton vaporizador portatil": "2026-12-20T12:01:22+00:00",
+    "hello neighbor hide and seek + skin fortnite": "2026-12-20T12:01:22+00:00",
+    "chollazo cargador ev": "2026-12-20T12:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
