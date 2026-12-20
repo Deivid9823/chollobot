@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2104976|44.95": "2026-12-06T09:11:12+00:00",
-    "id:tg:chollos100x100/1153|55.00": "2026-12-06T09:21:12+00:00",
     "id:cm:2104857|1.60": "2026-12-06T09:51:09+00:00",
     "asin:B0FDBQ2HKC|58.30": "2026-12-06T10:01:11+00:00",
     "asin:B0G8T69TFT|19.90": "2026-12-06T10:01:11+00:00",
@@ -2256,7 +2254,11 @@
     "asin:B0DSP21FJC|999.00": "2026-12-20T08:31:17+00:00",
     "id:cm:2124044|7.99": "2026-12-20T09:01:18+00:00",
     "id:tg:chollos100x100/1653|44.99": "2026-12-20T09:01:18+00:00",
-    "id:cm:2124024|1.78": "2026-12-20T09:01:18+00:00"
+    "id:cm:2124024|1.78": "2026-12-20T09:01:18+00:00",
+    "asin:B08YZ91ZVJ|13.80": "2026-12-20T09:31:19+00:00",
+    "id:tg:chollos100x100/1655|24.99": "2026-12-20T09:31:19+00:00",
+    "asin:B0FJ1QH15P|451.62": "2026-12-20T09:31:19+00:00",
+    "id:cm:2119911|190.00": "2026-12-20T09:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2266,8 +2268,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "elden ring: edicion tarnished": "2026-12-06T09:11:12+00:00",
-    "preciazo bolso bandolera": "2026-12-06T09:21:12+00:00",
     "shinobi: art of vengeance (steam)": "2026-12-06T09:51:09+00:00",
     "silla gaming premium con reposapies soporte lumbar riftracer (reaco como nuevo)": "2026-12-06T10:01:11+00:00",
     "plancha vertical a vapor, 1300w. plancha ligera portatil, ideal para casa y viajes por su tamano": "2026-12-06T10:01:11+00:00",
@@ -4398,7 +4398,11 @@
     "valerion streammaster plus2 - proyector laser triple, 2 veces mas rapido, 4 ms de baja latencia, 4k uhd con ia, hdr10, imax": "2026-12-20T08:31:17+00:00",
     "15 juegos switch 2 por menos de 10 € en espana: ffvii remake 9,99 €, wild hearts s 7,99 € (+rebirth 11,99 €)": "2026-12-20T09:01:18+00:00",
     "preciazo coleccion disney": "2026-12-20T09:01:18+00:00",
-    "70 juegos switch, mejora gratis a switch 2 y pais mas barato: silksong ≈7,32 €, hollow knight ≈4,19 €, lynked ≈1,78 € en sudafrica": "2026-12-20T09:01:18+00:00"
+    "70 juegos switch, mejora gratis a switch 2 y pais mas barato: silksong ≈7,32 €, hollow knight ≈4,19 €, lynked ≈1,78 € en sudafrica": "2026-12-20T09:01:18+00:00",
+    "x 3 tazas de mario que cambian de color palodone": "2026-12-20T09:31:19+00:00",
+    "preciazo walkie talkies": "2026-12-20T09:31:19+00:00",
+    "dji pack neo 2 motion vuela mas con rc motion 3 y goggles n3 | 3 baterias y carga | helices de repuesto y protectores |": "2026-12-20T09:31:19+00:00",
+    "londres en navidad. vuelos + 3 noches de hotel": "2026-12-20T09:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

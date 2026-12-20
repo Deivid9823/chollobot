@@ -4911,7 +4911,7 @@
   },
   "asin:B0FJ1QH15P": {
     "min_price": 450.31,
-    "ts": "2026-12-19T17:31:21+00:00",
+    "ts": "2026-12-20T09:31:19+00:00",
     "title": "DJI Pack Neo 2 Motion Vuela Más con RC Motion 3 y Goggles N3 | vuelo FPV, 3 baterías | Reaco - Como "
   },
   "asin:B0C5371TQL": {
@@ -4998,5 +4998,10 @@
     "min_price": 999.0,
     "ts": "2026-12-20T08:31:17+00:00",
     "title": "Valerion StreamMaster Plus2 - Proyector láser Triple, 2 Veces más rápido, 4 ms de Baja latencia, 4K "
+  },
+  "asin:B08YZ91ZVJ": {
+    "min_price": 13.8,
+    "ts": "2026-12-20T09:31:19+00:00",
+    "title": "X 3 tazas de Mario que cambian de color palodone"
   }
 }
