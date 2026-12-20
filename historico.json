@@ -119,11 +119,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0CT3SLVZW": {
-    "min_price": 8.87,
-    "ts": "2026-12-06T17:51:10+00:00",
-    "title": "Cargador Rápido 45W"
-  },
   "asin:B0DGLV7NG3": {
     "min_price": 4.0,
     "ts": "2026-12-06T18:01:18+00:00",
@@ -4933,5 +4928,10 @@
     "min_price": 50.38,
     "ts": "2026-12-20T17:01:20+00:00",
     "title": "Caja para PC ATX ASUS Prime AP303 Mesh"
+  },
+  "asin:B0GD6TS8PG": {
+    "min_price": 41.31,
+    "ts": "2026-12-20T18:01:16+00:00",
+    "title": "SPC STELLA 3 - Teléfono móvil para mayores, 4G, teclas grandes, Rojo"
   }
 }
