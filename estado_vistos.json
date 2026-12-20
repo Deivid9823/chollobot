@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2105316|9.95": "2026-12-06T16:21:12+00:00",
-    "id:cm:2105407|24.90": "2026-12-06T16:21:12+00:00",
     "id:cm:2105424|16.90": "2026-12-06T16:41:09+00:00",
     "id:cm:2105419|24.90": "2026-12-06T16:41:09+00:00",
     "id:cm:2105416|24.90": "2026-12-06T16:41:09+00:00",
@@ -2246,7 +2244,10 @@
     "id:cm:2112336|14.99": "2026-12-20T15:31:33+00:00",
     "id:cm:2123810|63.98": "2026-12-20T15:31:33+00:00",
     "id:cm:2124458|na": "2026-12-20T16:01:21+00:00",
-    "id:cm:2124394|25.00": "2026-12-20T16:01:21+00:00"
+    "id:cm:2124394|25.00": "2026-12-20T16:01:21+00:00",
+    "id:cm:2124489|2.99": "2026-12-20T16:31:20+00:00",
+    "asin:B0FQFPM2JV|29.99": "2026-12-20T16:31:20+00:00",
+    "id:cm:2124505|16.00": "2026-12-20T16:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2256,8 +2257,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "mandos con cable powera para switch": "2026-12-06T16:21:12+00:00",
-    "camiseta futbol 3a fc barcelona 2025/2026": "2026-12-06T16:21:12+00:00",
     "sudadera entrenamiento fc barcelona": "2026-12-06T16:41:09+00:00",
     "camiseta fc barcelona 25/26": "2026-12-06T16:41:09+00:00",
     "camiseta futbol fc barcelona 25/26 cuarta": "2026-12-06T16:41:09+00:00",
@@ -4384,7 +4383,10 @@
     "extintor universal 1kg de polvo / cinta adhesiva dereparacion / cable / adaptado / monitor tactil para coche": "2026-12-20T15:31:33+00:00",
     "torre pc cooler master masterbox 600 blanca (e-atx, 4 ventiladores argb, rl 420mm, usb-c, back-connect)": "2026-12-20T15:31:33+00:00",
     "epic games regala graveyard keeper [hoy 17:00, 24h] / inspirado en stardew valley": "2026-12-20T16:01:21+00:00",
-    "soria, olvega. hotel 3* + desayuno a los pies del moncayo. 1er nino gratis. diciembre - enero": "2026-12-20T16:01:21+00:00"
+    "soria, olvega. hotel 3* + desayuno a los pies del moncayo. 1er nino gratis. diciembre - enero": "2026-12-20T16:01:21+00:00",
+    "metro redux, alien: isolation, hotline miami collection, prince of persia, ninja gaiden, immortals fenyx, marvel's guardians of the galaxy": "2026-12-20T16:31:20+00:00",
+    "funda de silicona apple con magsafe para iphone 17 pro max (medianoche)": "2026-12-20T16:31:20+00:00",
+    "¡eslovaquia! vuelos directos de ida y vuelta por solo 16€ (enero) salidas desde barcelona": "2026-12-20T16:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
