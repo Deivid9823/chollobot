@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0BW1X86JV|15.81": "2026-12-06T17:11:20+00:00",
-    "asin:B0FLK6M16H|71.71": "2026-12-06T17:11:20+00:00",
-    "asin:B003JYY3A2|3.69": "2026-12-06T17:11:20+00:00",
-    "ali:1005013369646468|28.95": "2026-12-06T17:21:10+00:00",
-    "id:cm:2093910|154.99": "2026-12-06T17:21:10+00:00",
-    "id:cm:2105462|65.34": "2026-12-06T17:21:10+00:00",
     "ali:3256813183331716|28.95": "2026-12-06T17:31:10+00:00",
     "asin:B0F291X3KD|43.90": "2026-12-06T17:31:10+00:00",
     "asin:B0798NZYGP|11.99": "2026-12-06T17:31:10+00:00",
@@ -2244,7 +2238,8 @@
     "id:cm:2124505|16.00": "2026-12-20T16:31:20+00:00",
     "id:cm:2124519|9.99": "2026-12-20T17:01:20+00:00",
     "id:cm:2120090|13.99": "2026-12-20T17:01:20+00:00",
-    "asin:B09CD1SZ4P|50.38": "2026-12-20T17:01:20+00:00"
+    "asin:B09CD1SZ4P|50.38": "2026-12-20T17:01:20+00:00",
+    "id:tg:chollos100x100/1667|44.99": "2026-12-20T17:24:59+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-17T13:31:16+00:00",
@@ -2254,12 +2249,7 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "suicide squad: kill the justice league deluxe edition (playstation 5)": "2026-12-06T17:11:20+00:00",
-    "victrola montauk - tocadiscos bluetooth con altavoces - nogal rustico": "2026-12-06T17:11:20+00:00",
-    "pack 6 lapices staedtler noris 120 (dureza hb, forma hexagonal, madera reciclada) | envio y devolucion gratis con amazon prime": "2026-12-06T17:11:20+00:00",
     "chollazo brutal amoladora angular 12v": "2026-12-06T17:31:10+00:00",
-    "lexar nq790 ssd 1tb m.2 nvme pcie 4.0": "2026-12-06T17:21:10+00:00",
-    "soporte para volante y pedales next level racing wheel stand lite (nlr-s007, plegable) | envio y devolucion gratis": "2026-12-06T17:21:10+00:00",
     "30 metros cable 8k hdmi 2.1 48gbps ultra high speed": "2026-12-06T17:31:10+00:00",
     "plancha de pelo remington my stylist s1a100 (ceramica, placas 110 mm, 200°c, 30s) | envio y devolucion gratis con amazon prime": "2026-12-06T17:31:10+00:00",
     "¡gratis! entrada doble de adulto e infantil al zoo de barcelona (22 y 23 de diciembre) - familiares o amigos que acompanen a un nino": "2026-12-06T17:31:10+00:00",
@@ -4380,7 +4370,8 @@
     "¡eslovaquia! vuelos directos de ida y vuelta por solo 16€ (enero) salidas desde barcelona": "2026-12-20T16:31:20+00:00",
     "lego horizon adventures (pc/steam) por 9,99 €, minimo historico en steam (-75%)": "2026-12-20T17:01:20+00:00",
     "mini maquina recreativa retro con 240 juegos": "2026-12-20T17:01:20+00:00",
-    "caja para pc atx asus prime ap303 mesh": "2026-12-20T17:01:20+00:00"
+    "caja para pc atx asus prime ap303 mesh": "2026-12-20T17:01:20+00:00",
+    "oferton mando inalambrico": "2026-12-20T17:24:59+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
