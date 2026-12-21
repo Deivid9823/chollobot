@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0BR3L78XN|6.11": "2026-12-07T00:41:10+00:00",
-    "asin:B0DCJT1TPG|18.35": "2026-12-07T00:41:10+00:00",
-    "asin:B087S36FF2|18.10": "2026-12-07T00:41:10+00:00",
-    "id:cm:2105786|195.57": "2026-12-07T00:51:10+00:00",
-    "asin:B016OHME1A|52.90": "2026-12-07T01:01:12+00:00",
     "asin:B0H44H5QPH|449.00": "2026-12-07T01:41:15+00:00",
     "asin:B0C7CPYJS6|69.00": "2026-12-07T02:01:11+00:00",
     "asin:B0FBRTYZGR|17.84": "2026-12-07T02:01:11+00:00",
@@ -2233,7 +2228,8 @@
     "id:cm:2124935|15.00": "2026-12-21T00:01:20+00:00",
     "id:cm:2124953|19.90": "2026-12-21T00:01:20+00:00",
     "asin:B0HJB4FMT9|800.12": "2026-12-21T00:01:20+00:00",
-    "asin:B0FD73WXTL|100.41": "2026-12-21T00:01:20+00:00"
+    "asin:B0FD73WXTL|100.41": "2026-12-21T00:01:20+00:00",
+    "id:cm:2123007|12.88": "2026-12-21T01:01:45+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2243,11 +2239,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "iniu 240w cable usb c carga rapida, [2m+2m] pd3.0 cable usb c a tipo c": "2026-12-07T00:41:10+00:00",
-    "bateria externa 10000mah iniu 45w carga rapida (cable usb-c integrado, ultracompacta 160g, apta avion)": "2026-12-07T00:41:10+00:00",
-    "30-in-1 game collection volumen 1 nintendo switch": "2026-12-07T00:41:10+00:00",
-    "redmi note 17 pro 5g 6gb+256gb (envio desde espana)": "2026-12-07T00:51:10+00:00",
-    "netatmo nwa01-ww anemometro para estacion meteorologica": "2026-12-07T01:01:12+00:00",
     "smart tv 65\" xiaomi tv f 65 2026 4k uhd (fire os 8, alexa, game boost 120hz, 2gb+32gb, apple airplay)": "2026-12-07T01:41:15+00:00",
     "auriculares technics eah-az40m2 – cancelacion de ruido, ldac hi-res, multipunto 3 dispositivos, bluetooth 5.3, ipx4, alexa": "2026-12-07T02:01:11+00:00",
     "canal toys - photo creator - camara de fotos y video digital mini camara - instant - con llavero y tarjeta sd de 1 gb incluida - clk 060": "2026-12-07T02:01:11+00:00",
@@ -4361,7 +4352,8 @@
     "pack 10 juegos mega man battle network legacy collection en joybuggy, clave steam | incluye vol. 1 y vol. 2 (1,50€/juego)": "2026-12-21T00:01:20+00:00",
     "raton gaming qpad dx-120 12.000 dpi negro -71% en el corte ingles": "2026-12-21T00:01:20+00:00",
     "apple watch ultra 4 gps + cellular [49 mm]": "2026-12-21T00:01:20+00:00",
-    "tr-trofeo vision 360 argb negro, cooler cpu aio, refrigeracion por agua cpu, pantalla ips 6,86 pulgadas 1280 x 480, am4/am5, lga1851/1700": "2026-12-21T00:01:20+00:00"
+    "tr-trofeo vision 360 argb negro, cooler cpu aio, refrigeracion por agua cpu, pantalla ips 6,86 pulgadas 1280 x 480, am4/am5, lga1851/1700": "2026-12-21T00:01:20+00:00",
+    "auriculares soundcore a25i inalambricos bluetooth con microfono, ipx5 y estuche negro": "2026-12-21T01:01:45+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
