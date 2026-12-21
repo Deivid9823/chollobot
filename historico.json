@@ -119,11 +119,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0GBX56D2D": {
-    "min_price": 72.28,
-    "ts": "2026-12-07T15:41:10+00:00",
-    "title": "Amazon Echo Show 8 (última generación, devolviendo ring)"
-  },
   "ali:3256812972281421": {
     "min_price": 22.52,
     "ts": "2026-12-07T17:21:11+00:00",
@@ -4808,5 +4803,15 @@
     "min_price": 24.99,
     "ts": "2026-12-21T15:31:21+00:00",
     "title": "Pack de 2 cámaras de seguridad Ring Indoor Camera (2.ª gen.) 1080p con cubierta de privacidad"
+  },
+  "asin:B0F6YY3SXM": {
+    "min_price": 43.12,
+    "ts": "2026-12-21T16:01:20+00:00",
+    "title": "Ghost of Yotei (PS5)"
+  },
+  "asin:B0C85GVCMP": {
+    "min_price": 39.0,
+    "ts": "2026-12-21T16:01:20+00:00",
+    "title": "Philips Duo D2702B - Teléfonos Fijos Inalámbricos, Pantalla Retroiliminada 4,6', Llamadas Manos Libr"
   }
 }

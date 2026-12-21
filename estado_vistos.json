@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2106708|19.99": "2026-12-07T15:41:10+00:00",
-    "asin:B0GBX56D2D|72.28": "2026-12-07T15:41:10+00:00",
-    "asin:B0C2S2J7JP|39.99": "2026-12-07T15:51:10+00:00",
-    "id:cm:2106505|319.79": "2026-12-07T15:51:10+00:00",
-    "id:cm:2106624|25.00": "2026-12-07T15:51:10+00:00",
     "id:cm:2105427|30.00": "2026-12-07T16:11:15+00:00",
     "id:cm:2106760|na": "2026-12-07T16:21:10+00:00",
     "id:cm:2106129|32.95": "2026-12-07T16:31:11+00:00",
@@ -2221,7 +2216,14 @@
     "id:cm:2125800|1.00": "2026-12-21T15:22:56+00:00",
     "asin:B0C4Y67ZXC|10.56": "2026-12-21T15:22:56+00:00",
     "id:cm:2099213|0.29": "2026-12-21T15:22:56+00:00",
-    "asin:B0B6GKHS2S|24.99": "2026-12-21T15:31:21+00:00"
+    "asin:B0B6GKHS2S|24.99": "2026-12-21T15:31:21+00:00",
+    "asin:B0F6YY3SXM|43.12": "2026-12-21T16:01:20+00:00",
+    "id:cm:2125683|114.99": "2026-12-21T16:01:20+00:00",
+    "id:tg:tuschollos/106090|75.00": "2026-12-21T16:01:20+00:00",
+    "asin:B0C85GVCMP|39.00": "2026-12-21T16:01:20+00:00",
+    "id:cm:2125756|152.10": "2026-12-21T16:01:20+00:00",
+    "id:cm:2125816|11.50": "2026-12-21T16:01:20+00:00",
+    "id:cm:2125893|39.99": "2026-12-21T16:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2232,11 +2234,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "ps5 hell is us": "2026-12-07T15:41:10+00:00",
-    "amazon echo show 8 (ultima generacion, devolviendo ring)": "2026-12-07T15:41:10+00:00",
-    "amazon echo spot (usuarios seleccionados, propietarios dispositivos 1-2 gen)": "2026-12-07T15:51:10+00:00",
-    "macbook pro 14′′ m5 pro, 24 gb y ssd de 1 tb, negro espacial": "2026-12-07T15:51:10+00:00",
-    "cantabria hotel balneario de alceda + desayuno + piscinas termales + bano efecto peeling + opcion cabarceno. diciembre": "2026-12-07T15:51:10+00:00",
     "hotel spa 4 estrellas en aranda de duero (ribera del duero) | fines de semana y festivos desde 60€/noche (30€/persona)": "2026-12-07T16:11:15+00:00",
     "epic games regala zi": "2026-12-07T16:21:10+00:00",
     "teclado royal kludge rk68 he magnetico iso-es rgb hot-swappable switch mint wired phantom": "2026-12-07T16:31:11+00:00",
@@ -4326,7 +4323,14 @@
     "limbo, inside, minabo, the last campfire, owlboy, portal: coleccion, toem, soma": "2026-12-21T15:22:56+00:00",
     "kabeldirekt – cable hdmi 2.1b 8k – 3m 8k@60hz, ultra high speed/48g para 10k, 8k o ultra rapido 144hz a 4k, color gris de 3 metros": "2026-12-21T15:22:56+00:00",
     "recarga ultrarrapida a 0,29 sin suscripciones en las rozas (a-6)": "2026-12-21T15:22:56+00:00",
-    "pack de 2 camaras de seguridad ring indoor camera (2.a gen.) 1080p con cubierta de privacidad": "2026-12-21T15:31:21+00:00"
+    "pack de 2 camaras de seguridad ring indoor camera (2.a gen.) 1080p con cubierta de privacidad": "2026-12-21T15:31:21+00:00",
+    "ghost of yotei (ps5)": "2026-12-21T16:01:20+00:00",
+    "the blood of dawnwalker edicion coleccionista ps5": "2026-12-21T16:01:20+00:00",
+    "chollazo: pantalon de chandal puma hombre": "2026-12-21T16:01:20+00:00",
+    "philips duo d2702b - telefonos fijos inalambricos, pantalla retroiliminada 4,6', llamadas manos libres, hasta 14 horas": "2026-12-21T16:01:20+00:00",
+    "barra de sonido lg s60t 3.1 340w (subwoofer inalambrico 220w, ai sound pro, dolby digital, dts, bt 5.3)": "2026-12-21T16:01:20+00:00",
+    "aisens asch-15w3wc044-w cargador inalambrico usb-c 3 en 1 de 15w blanco": "2026-12-21T16:01:20+00:00",
+    "suscripcion anual atresplayer planes premium al 50% de descuento (ej. plan familiar por 39,99 €/ano en vez de 79,99 €)": "2026-12-21T16:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
