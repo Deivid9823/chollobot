@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0GFYDJ6R7|83.99": "2026-12-07T22:41:12+00:00",
-    "asin:B0H824YXJH|299.00": "2026-12-07T22:41:12+00:00",
-    "id:cm:2107175|54.00": "2026-12-07T22:41:12+00:00",
-    "asin:B0DTQWYZFF|109.99": "2026-12-07T22:51:12+00:00",
-    "id:cm:2105574|24.19": "2026-12-07T23:01:11+00:00",
     "id:cm:2107238|39.19": "2026-12-08T00:31:15+00:00",
     "asin:B0CD2KG7ZL|48.80": "2026-12-08T00:41:14+00:00",
     "asin:B0HDVPRSDY|35.01": "2026-12-08T03:21:15+00:00",
@@ -2204,7 +2199,12 @@
     "id:cm:2126295|67.69": "2026-12-21T22:01:23+00:00",
     "asin:B0HKFWLYKT|19.30": "2026-12-21T22:31:42+00:00",
     "id:cm:2126231|16.66": "2026-12-21T22:31:42+00:00",
-    "id:cm:2126318|22.00": "2026-12-21T22:31:42+00:00"
+    "id:cm:2126318|22.00": "2026-12-21T22:31:42+00:00",
+    "id:cm:2126339|9.99": "2026-12-21T23:01:38+00:00",
+    "id:cm:2126287|18.24": "2026-12-21T23:01:38+00:00",
+    "id:cm:2126285|18.60": "2026-12-21T23:01:38+00:00",
+    "asin:B0BZK2Z2TC|89.00": "2026-12-21T23:01:38+00:00",
+    "id:tg:chollos100x100/1724|329.00": "2026-12-21T23:01:38+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2215,11 +2215,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "recopilacion amazon echo con alexa+ desde 43,99€ [clientes seleccionados con dispositivo echo antiguo]": "2026-12-07T22:41:12+00:00",
-    "gafas xr/ar viture pro 2 – micro-oled, 120 hz, 1600 nits, 146 pulgadas": "2026-12-07T22:41:12+00:00",
-    "estancia,azz penafiel las claras hotel & spa,1 acceso al circuito termal 60 minutos dic /enero/feb/marzo pxp 2p min": "2026-12-07T22:41:12+00:00",
-    "amazon echo show 8 (ultima generacion): pantalla hd de 8,7\" con audio espacial (blanco), con acceso anticipado a alexa+": "2026-12-07T22:51:12+00:00",
-    "commandos origins pc": "2026-12-07T23:01:11+00:00",
     "juego pragmata para playstation 5 ps5 pal eu - nuevo original precintado": "2026-12-08T00:31:15+00:00",
     "thermaltake smart bm3 750w power supply": "2026-12-08T00:41:14+00:00",
     "samsung galaxy watch8 40mm bluetooth (gris oscuro, galaxy ai, gps dual, 5atm) | cupon | envio gratis desde espana": "2026-12-08T05:51:08+00:00",
@@ -4294,7 +4289,12 @@
     "greenpan sarten barcelona pro de 28 cm": "2026-12-21T22:01:23+00:00",
     "subsonic - mando ps4 inalambrico para ps4, slim, pro y pc - azul": "2026-12-21T22:31:42+00:00",
     "caja fuerte de seguridad con cerradura de llave, portatil, de hierro y acero": "2026-12-21T22:31:42+00:00",
-    "¡londres! vuelos de ida y vuelta por solo 22€ (ene - feb) salidas desde barcelona y madrid": "2026-12-21T22:31:42+00:00"
+    "¡londres! vuelos de ida y vuelta por solo 22€ (ene - feb) salidas desde barcelona y madrid": "2026-12-21T22:31:42+00:00",
+    "spyro reignited trilogy nintendo-switch": "2026-12-21T23:01:38+00:00",
+    "harvest moon one world nintendo switch": "2026-12-21T23:01:38+00:00",
+    "raton gaming inalambrico lenovo legion m220 rgb surge green (tri-modo bt/2.4ghz/usb-c, 5000 dpi, 95g)": "2026-12-21T23:01:38+00:00",
+    "auriculares beats studio buds+ transparente (anc, 36h bateria, fast fuel, ipx4, dolby atmos, ios/android)": "2026-12-21T23:01:38+00:00",
+    "chollazo reloj samsung": "2026-12-21T23:01:38+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

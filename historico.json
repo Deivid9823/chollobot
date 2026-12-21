@@ -104,21 +104,6 @@
     "ts": "2026-12-18T15:01:35+00:00",
     "title": "Ring Intercom Audio + Amazon Echo Spot ( Devolviendo el Amazon Echo Spot)"
   },
-  "asin:B0GFYDJ6R7": {
-    "min_price": 83.99,
-    "ts": "2026-12-07T22:41:12+00:00",
-    "title": "Recopilación Amazon Echo con Alexa+ desde 43,99€ [Clientes seleccionados con dispositivo Echo antigu"
-  },
-  "asin:B0H824YXJH": {
-    "min_price": 299.0,
-    "ts": "2026-12-07T22:41:12+00:00",
-    "title": "Gafas XR/AR VITURE Pro 2 – Micro-OLED, 120 Hz, 1600 nits, 146 pulgadas"
-  },
-  "asin:B0DTQWYZFF": {
-    "min_price": 109.99,
-    "ts": "2026-12-07T22:51:12+00:00",
-    "title": "Amazon Echo Show 8 (última generación): pantalla HD de 8,7\" con audio espacial (blanco), con Acceso "
-  },
   "asin:B0CD2KG7ZL": {
     "min_price": 48.8,
     "ts": "2026-12-08T00:41:14+00:00",
@@ -4718,5 +4703,10 @@
     "min_price": 19.3,
     "ts": "2026-12-21T22:31:42+00:00",
     "title": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul"
+  },
+  "asin:B0BZK2Z2TC": {
+    "min_price": 89.0,
+    "ts": "2026-12-21T23:01:38+00:00",
+    "title": "Auriculares Beats Studio Buds+ Transparente (ANC, 36h batería, Fast Fuel, IPX4, Dolby Atmos, iOS/And"
   }
 }
