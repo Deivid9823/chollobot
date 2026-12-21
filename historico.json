@@ -114,16 +114,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0FVYD1KJ1": {
-    "min_price": 178.13,
-    "ts": "2026-12-06T23:41:13+00:00",
-    "title": "Torre PC Corsair Frame 4000D LCD RS ARGB (pantalla tactil LCD Xeneon Edge, InfiniRail, 4 ventiladore"
-  },
-  "asin:B0H9QJ8DPN": {
-    "min_price": 559.0,
-    "ts": "2026-12-06T23:51:10+00:00",
-    "title": "Flashforge Creator 5 - Impresora 3D CoreXY, 4 cabezales, boquilla intercambiable rápida"
-  },
   "asin:B0BR3L78XN": {
     "min_price": 6.11,
     "ts": "2026-12-07T00:41:10+00:00",
@@ -4883,5 +4873,15 @@
     "min_price": 80.39,
     "ts": "2026-12-20T23:31:21+00:00",
     "title": "Asmodee Las Mansiones de la Locura Segunda Edición Juego de Mesa Cooperativo de Investigación y Terr"
+  },
+  "asin:B0HJB4FMT9": {
+    "min_price": 800.12,
+    "ts": "2026-12-21T00:01:20+00:00",
+    "title": "Apple Watch Ultra 4 GPS + Cellular [49 mm]"
+  },
+  "asin:B0FD73WXTL": {
+    "min_price": 100.41,
+    "ts": "2026-12-21T00:01:20+00:00",
+    "title": "TR-Trofeo Vision 360 ARGB Negro, Cooler CPU Aio, Refrigeración por agua CPU, Pantalla IPS 6,86 pulga"
   }
 }

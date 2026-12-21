@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0FVYD1KJ1|178.13": "2026-12-06T23:41:13+00:00",
-    "asin:B0H9QJ8DPN|559.00": "2026-12-06T23:51:10+00:00",
     "asin:B0BR3L78XN|6.11": "2026-12-07T00:41:10+00:00",
     "asin:B0DCJT1TPG|18.35": "2026-12-07T00:41:10+00:00",
     "asin:B087S36FF2|18.10": "2026-12-07T00:41:10+00:00",
@@ -2229,7 +2227,13 @@
     "asin:B0FJXWB78M|14.99": "2026-12-20T23:31:21+00:00",
     "asin:B01N56N8PE|80.39": "2026-12-20T23:31:21+00:00",
     "asin:B0H6XTP84C|34.70": "2026-12-20T23:31:21+00:00",
-    "id:cm:2124909|7.82": "2026-12-20T23:31:21+00:00"
+    "id:cm:2124909|7.82": "2026-12-20T23:31:21+00:00",
+    "id:cm:2124112|19.95": "2026-12-21T00:01:20+00:00",
+    "id:cm:2124949|2.60": "2026-12-21T00:01:20+00:00",
+    "id:cm:2124935|15.00": "2026-12-21T00:01:20+00:00",
+    "id:cm:2124953|19.90": "2026-12-21T00:01:20+00:00",
+    "asin:B0HJB4FMT9|800.12": "2026-12-21T00:01:20+00:00",
+    "asin:B0FD73WXTL|100.41": "2026-12-21T00:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2239,8 +2243,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "torre pc corsair frame 4000d lcd rs argb (pantalla tactil lcd xeneon edge, infinirail, 4 ventiladores rs120 argb pwm, atx, negro)": "2026-12-06T23:41:13+00:00",
-    "flashforge creator 5 - impresora 3d corexy, 4 cabezales, boquilla intercambiable rapida": "2026-12-06T23:51:10+00:00",
     "iniu 240w cable usb c carga rapida, [2m+2m] pd3.0 cable usb c a tipo c": "2026-12-07T00:41:10+00:00",
     "bateria externa 10000mah iniu 45w carga rapida (cable usb-c integrado, ultracompacta 160g, apta avion)": "2026-12-07T00:41:10+00:00",
     "30-in-1 game collection volumen 1 nintendo switch": "2026-12-07T00:41:10+00:00",
@@ -4353,7 +4355,13 @@
     "retro fighters brawler64 pro wireless n64 mando para nintendo 64, switch, switch 2 & pc | 2.4ghz": "2026-12-20T22:31:18+00:00",
     "asmodee las mansiones de la locura segunda edicion juego de mesa cooperativo de investigacion y terror": "2026-12-20T23:31:21+00:00",
     "dragon's dogma 2 dark arisen - ps5": "2026-12-20T23:31:21+00:00",
-    "sons of the forest (pc / steam, cooperativo online, espanol) | minimo historico": "2026-12-20T23:31:21+00:00"
+    "sons of the forest (pc / steam, cooperativo online, espanol) | minimo historico": "2026-12-20T23:31:21+00:00",
+    "weird west - edicion definitive ps5": "2026-12-21T00:01:20+00:00",
+    "edicion completa farmer's dynasty con dlc en gamesplanet fr, clave steam": "2026-12-21T00:01:20+00:00",
+    "pack 10 juegos mega man battle network legacy collection en joybuggy, clave steam | incluye vol. 1 y vol. 2 (1,50€/juego)": "2026-12-21T00:01:20+00:00",
+    "raton gaming qpad dx-120 12.000 dpi negro -71% en el corte ingles": "2026-12-21T00:01:20+00:00",
+    "apple watch ultra 4 gps + cellular [49 mm]": "2026-12-21T00:01:20+00:00",
+    "tr-trofeo vision 360 argb negro, cooler cpu aio, refrigeracion por agua cpu, pantalla ips 6,86 pulgadas 1280 x 480, am4/am5, lga1851/1700": "2026-12-21T00:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
