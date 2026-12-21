@@ -119,31 +119,6 @@
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
   },
-  "ali:3256813177543553": {
-    "min_price": 429.93,
-    "ts": "2026-12-07T10:41:18+00:00",
-    "title": "CHOLLAZO REDMI NOTE 17 PRO 5G"
-  },
-  "asin:B07Z3RC8JR": {
-    "min_price": 6.99,
-    "ts": "2026-12-07T10:41:18+00:00",
-    "title": "Alfombrilla Gaming SUBBLIM World XL 90x40 cm"
-  },
-  "asin:B014I8SX4Y": {
-    "min_price": 5.75,
-    "ts": "2026-12-07T10:41:18+00:00",
-    "title": "2 x Amazon Basics Cable HDMI 4K de 1.8 m, alta velocidad de 18 Gbps con Ethernet, 4K@60 Hz, 2160p, N"
-  },
-  "asin:B0DSGB3B8V": {
-    "min_price": 24.87,
-    "ts": "2026-12-07T11:01:11+00:00",
-    "title": "CARMEN SANDIEGO EDICIÓN 40ª ANIVERSARIO - NINTENDO SWITCH"
-  },
-  "asin:B0DDXVMV2N": {
-    "min_price": 13.2,
-    "ts": "2026-12-07T11:01:11+00:00",
-    "title": "Interruptor Zigbee SONOFF ZBMINIR2"
-  },
   "ali:1005013363858305": {
     "min_price": 429.93,
     "ts": "2026-12-07T11:11:17+00:00",
@@ -4843,5 +4818,20 @@
     "min_price": 24.97,
     "ts": "2026-12-21T10:31:38+00:00",
     "title": "Pantalón Deportivo Hombre Under Armour"
+  },
+  "ali:3256813438531466": {
+    "min_price": 79.0,
+    "ts": "2026-12-21T11:01:20+00:00",
+    "title": "CHOLLAZO GTA VI EDICIÓN ESTÁNDAR PS5"
+  },
+  "asin:B08755G1W6": {
+    "min_price": 20.8,
+    "ts": "2026-12-21T11:01:20+00:00",
+    "title": "Vaqueros Jack & Jones Jjiglenn Jjoriginal Am 812 Noos (Corte Slim, Tallas 30W-34W) | Blue Denim"
+  },
+  "asin:B0D3JFVGFV": {
+    "min_price": 49.0,
+    "ts": "2026-12-21T11:01:20+00:00",
+    "title": "¡Súper oferta!"
   }
 }
