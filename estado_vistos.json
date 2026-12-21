@@ -1,12 +1,5 @@
 {
   "keys": {
-    "id:cm:2106699|40.29": "2026-12-07T20:11:14+00:00",
-    "asin:B0C6PXZ1XZ|17.24": "2026-12-07T20:11:14+00:00",
-    "asin:B0FSRGK2F1|71.99": "2026-12-07T20:11:14+00:00",
-    "asin:B083ZW86H1|28.93": "2026-12-07T20:21:11+00:00",
-    "id:cm:2107089|38.90": "2026-12-07T20:31:13+00:00",
-    "id:cm:2106899|55.90": "2026-12-07T20:31:13+00:00",
-    "id:cm:2107010|237.11": "2026-12-07T20:31:13+00:00",
     "asin:B0H5CZHBPG|11.25": "2026-12-07T20:41:13+00:00",
     "id:cm:2107105|236.00": "2026-12-07T20:41:13+00:00",
     "asin:B0DGPSZVW3|9.40": "2026-12-07T20:41:13+00:00",
@@ -2214,7 +2207,10 @@
     "id:cm:2126043|93.00": "2026-12-21T19:31:20+00:00",
     "asin:B0HRV89SWF|13.65": "2026-12-21T19:31:20+00:00",
     "id:cm:2122945|56.43": "2026-12-21T19:31:20+00:00",
-    "asin:B0DJGCX6Q2|64.99": "2026-12-21T20:01:24+00:00"
+    "asin:B0DJGCX6Q2|64.99": "2026-12-21T20:01:24+00:00",
+    "id:cm:2126190|7.82": "2026-12-21T20:31:21+00:00",
+    "id:cm:2126134|66.11": "2026-12-21T20:31:21+00:00",
+    "id:tg:chollos100x100/1717|154.00": "2026-12-21T20:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2225,13 +2221,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "auriculares headset gaming asus tuf h1 usb-c": "2026-12-07T20:11:14+00:00",
-    "multiport docking station 12 en 1, hub usb c a doble hdmi, usb x 4, pd 100w": "2026-12-07T20:11:14+00:00",
-    "teclado aula f75 mecanico en color verde con bluetooth": "2026-12-07T20:11:14+00:00",
-    "icy box dock y clonacion 2x sata 2,5\"/3,5\" hdd/ssd": "2026-12-07T20:21:11+00:00",
-    "auriculares true wireless sony wf-c510 (bluetooth multipunto, 22 h, ipx4)": "2026-12-07T20:31:13+00:00",
-    "teclados mecanicos ducky ok-m 75% y 98% wireless iso-est, hot-swap y switches tactiles + steelseries rival 3 gen 2 wireless de regalo": "2026-12-07T20:31:13+00:00",
-    "sony wh-1000xm6": "2026-12-07T20:31:13+00:00",
     "tira led inteligente tapo l900a-5 (5m rgb wi-fi) + echo dot (devolviendo echo dot)": "2026-12-07T20:41:13+00:00",
     "viaje combinado de 5 dias por praga y viena con vuelos + hoteles desde 236 euros por persona (del 21 al 25 de febrero)": "2026-12-07T20:41:13+00:00",
     "recopilacion cosmetica coreana medicube en amazon desde 9,90€ (descuento extra con suscripcion y 10% extra con varios productos)": "2026-12-07T20:41:13+00:00",
@@ -4314,7 +4303,10 @@
     "2 noches en lanzarote, hotel 4* todo incluido. costa teguise. enero": "2026-12-21T19:31:20+00:00",
     "cargador rapido rekna 60w con 4 cables usb-c": "2026-12-21T19:31:20+00:00",
     "auriculares nothing ear": "2026-12-21T19:31:20+00:00",
-    "amazon fire tv stick hd": "2026-12-21T20:01:24+00:00"
+    "amazon fire tv stick hd": "2026-12-21T20:01:24+00:00",
+    "sons of the forest": "2026-12-21T20:31:21+00:00",
+    "oneplus watch lite smart watch 1.46\" amoled display dual band gps up to 10 days battery": "2026-12-21T20:31:21+00:00",
+    "chollazo camara dji": "2026-12-21T20:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
