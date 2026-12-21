@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0C7CPYJS6|125.75": "2026-12-07T17:21:11+00:00",
-    "ali:3256812972281421|22.52": "2026-12-07T17:21:11+00:00",
-    "ali:1005012959379104|474.91": "2026-12-07T17:31:13+00:00",
-    "ali:1005013158596173|22.52": "2026-12-07T17:31:13+00:00",
-    "asin:B0GVSKN7K6|332.10": "2026-12-07T17:31:13+00:00",
     "asin:B0GJDT9TWS|39.42": "2026-12-07T17:51:11+00:00",
     "id:cm:2106757|11.90": "2026-12-07T17:51:11+00:00",
     "asin:B0DZ68PCHY|17.04": "2026-12-07T18:01:12+00:00",
@@ -2225,7 +2220,16 @@
     "asin:B0FLDM1RXS|147.60": "2026-12-21T16:31:29+00:00",
     "asin:B0FXLV1Z5F|16.99": "2026-12-21T17:01:19+00:00",
     "asin:B0GPXHSCPH|219.00": "2026-12-21T17:01:19+00:00",
-    "id:cm:2125996|26.00": "2026-12-21T17:01:19+00:00"
+    "id:cm:2125996|26.00": "2026-12-21T17:01:19+00:00",
+    "asin:B0F2NFV4HK|19.99": "2026-12-21T17:31:20+00:00",
+    "asin:B0H7K5SHSB|24.99": "2026-12-21T17:31:20+00:00",
+    "asin:B0GGNB14L6|22.77": "2026-12-21T17:31:20+00:00",
+    "id:cm:2125106|19.99": "2026-12-21T17:31:20+00:00",
+    "asin:B0CN3S1WRH|33.60": "2026-12-21T17:31:20+00:00",
+    "asin:B0CNGWVDZ4|6.90": "2026-12-21T17:31:20+00:00",
+    "id:cm:2125745|26.99": "2026-12-21T17:31:20+00:00",
+    "id:cm:2126004|26.00": "2026-12-21T17:31:20+00:00",
+    "id:tg:chollos100x100/1707|169.00": "2026-12-21T17:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2236,10 +2240,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "chollito consola retro oled portatil tactil": "2026-12-07T17:31:13+00:00",
-    "technics eahaz40m2es inalambricos": "2026-12-07T17:21:11+00:00",
-    "oferta compresor de aire portatil eafc": "2026-12-07T17:31:13+00:00",
-    "ringconn gen 3, primer anillo inteligente del mundo con tendencias vasculares, sin suscripcion. todas las tallas.varios colores": "2026-12-07T17:31:13+00:00",
     "long gone days collector's edition para ps5 – edicion coleccionista con libro de arte, banda sonora en cd y extras": "2026-12-07T17:51:11+00:00",
     "ps4 yakuza kiwami 2 ps hits": "2026-12-07T17:51:11+00:00",
     "tripode amazon basics 152 cm con mando inalambrico, soporte y bolsa (camara y movil) | negro | envio y devolucion gratis con prime": "2026-12-07T18:01:12+00:00",
@@ -4335,7 +4335,16 @@
     "amazon kindle colorsoft (modelo de 2024), 16 gb, negro [devolviendo funda y enchufe]": "2026-12-21T16:31:29+00:00",
     "dazztime portatil instantaneo": "2026-12-21T17:01:19+00:00",
     "moto g86 5g 24gb (8gb+16gb ram boost)/256gb chrysanthemum, pantalla ultrabrillante super hd (1220p) de 6,67” + dolby atmos": "2026-12-21T17:01:19+00:00",
-    "¡edimburgo! vuelos de ida y vuelta por solo 26€ (feb) salidas desde barcelona": "2026-12-21T17:01:19+00:00"
+    "¡edimburgo! vuelos de ida y vuelta por solo 26€ (feb) salidas desde barcelona": "2026-12-21T17:01:19+00:00",
+    "raidou remastered : the mystery of the soulless army ps5": "2026-12-21T17:31:20+00:00",
+    "the crew motorfest para nintendo switch 2 - formato tarjeta de acceso (game-key card)": "2026-12-21T17:31:20+00:00",
+    "videojuego system shock 2: 25th anniversary remaster ps5 (terror/rpg, cooperativo 4 jug., textos espanol)": "2026-12-21T17:31:20+00:00",
+    "cyberpunk 2077, titanfall 2, unravel, paquete familiar de ea, need for speed": "2026-12-21T17:31:20+00:00",
+    "my next life as a villainess: all routes lead to doom! -pirates of the disturbance- standard edition (nintendo switch)": "2026-12-21T17:31:20+00:00",
+    "samsung funda para galaxy s24+, diseno delgado, color marron | original": "2026-12-21T17:31:20+00:00",
+    "videojuego ea sports fc 27 nintendo switch (futbol, ultimate team, modo carrera, clubes, pegi 3)": "2026-12-21T17:31:20+00:00",
+    "vuelos ida y vuelta barcelona-palermo en febrero, directos y con 5 noches": "2026-12-21T17:31:20+00:00",
+    "chollazo tablet azul": "2026-12-21T17:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

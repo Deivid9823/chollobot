@@ -1,9 +1,4 @@
 {
-  "ali:1005012959379104": {
-    "min_price": 473.84,
-    "ts": "2026-12-07T17:31:13+00:00",
-    "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
-  },
   "asin:B0GM769PCG": {
     "min_price": 37.93,
     "ts": "2026-12-13T22:11:10+00:00",
@@ -89,11 +84,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0C7CPYJS6": {
-    "min_price": 69.0,
-    "ts": "2026-12-07T17:21:11+00:00",
-    "title": "Auriculares Technics EAH-AZ40M2 – Cancelación de ruido, LDAC Hi-Res, multipunto 3 dispositivos, Blue"
-  },
   "asin:B0HBRFPTFB": {
     "min_price": 89.0,
     "ts": "2026-12-12T17:21:11+00:00",
@@ -113,21 +103,6 @@
     "min_price": 204.71,
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
-  },
-  "ali:3256812972281421": {
-    "min_price": 22.52,
-    "ts": "2026-12-07T17:21:11+00:00",
-    "title": "OFERTA COMPRESOR DE AIRE PORTÁTIL EAFC"
-  },
-  "ali:1005013158596173": {
-    "min_price": 22.52,
-    "ts": "2026-12-07T17:31:13+00:00",
-    "title": "OFERTA COMPRESOR DE AIRE PORTÁTIL EAFC"
-  },
-  "asin:B0GVSKN7K6": {
-    "min_price": 332.1,
-    "ts": "2026-12-07T17:31:13+00:00",
-    "title": "RingConn Gen 3, Primer Anillo Inteligente del Mundo con Tendencias Vasculares, Sin Suscripción. Toda"
   },
   "asin:B0GJDT9TWS": {
     "min_price": 39.42,
@@ -4600,9 +4575,9 @@
     "title": "CHOLLAZO AIRPODS 4 INALÁMBRICOS"
   },
   "asin:B0H7K5SHSB": {
-    "min_price": 27.99,
-    "ts": "2026-12-21T07:31:38+00:00",
-    "title": "Videojuego The Crew Motorfest Nintendo Switch 2 (Ubisoft, Mundo abierto Hawái, Coches/Motos, PEGI 12"
+    "min_price": 24.99,
+    "ts": "2026-12-21T17:31:20+00:00",
+    "title": "The Crew Motorfest para Nintendo Switch 2 - Formato Tarjeta de acceso (Game-Key Card)"
   },
   "asin:B0HHJKCCH2": {
     "min_price": 34.9,
@@ -4828,5 +4803,25 @@
     "min_price": 219.0,
     "ts": "2026-12-21T17:01:19+00:00",
     "title": "Moto g86 5G 24GB (8GB+16GB RAM Boost)/256GB Chrysanthemum, Pantalla ultrabrillante Super HD (1220p) "
+  },
+  "asin:B0F2NFV4HK": {
+    "min_price": 19.99,
+    "ts": "2026-12-21T17:31:20+00:00",
+    "title": "Raidou Remastered : The Mystery of the Soulless Army PS5"
+  },
+  "asin:B0GGNB14L6": {
+    "min_price": 22.77,
+    "ts": "2026-12-21T17:31:20+00:00",
+    "title": "Videojuego System Shock 2: 25th Anniversary Remaster PS5 (Terror/RPG, Cooperativo 4 jug., Textos Esp"
+  },
+  "asin:B0CN3S1WRH": {
+    "min_price": 33.6,
+    "ts": "2026-12-21T17:31:20+00:00",
+    "title": "My Next Life as a Villainess: All Routes Lead to Doom! -Pirates of the Disturbance- Standard Edition"
+  },
+  "asin:B0CNGWVDZ4": {
+    "min_price": 6.9,
+    "ts": "2026-12-21T17:31:20+00:00",
+    "title": "Samsung Funda para Galaxy S24+, diseño Delgado, Color marrón | Original"
   }
 }
