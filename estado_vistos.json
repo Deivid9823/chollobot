@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2107122|26.90": "2026-12-07T22:11:10+00:00",
-    "asin:B09T97B5F8|129.99": "2026-12-07T22:21:10+00:00",
-    "id:cm:2106960|1.14": "2026-12-07T22:21:10+00:00",
     "asin:B0GFYDJ6R7|83.99": "2026-12-07T22:41:12+00:00",
     "asin:B0H824YXJH|299.00": "2026-12-07T22:41:12+00:00",
     "id:cm:2107175|54.00": "2026-12-07T22:41:12+00:00",
@@ -2204,7 +2201,10 @@
     "id:cm:2126266|19.99": "2026-12-21T22:01:23+00:00",
     "id:cm:2125750|79.00": "2026-12-21T22:01:23+00:00",
     "asin:B0CM28PJYL|11.13": "2026-12-21T22:01:23+00:00",
-    "id:cm:2126295|67.69": "2026-12-21T22:01:23+00:00"
+    "id:cm:2126295|67.69": "2026-12-21T22:01:23+00:00",
+    "asin:B0HKFWLYKT|19.30": "2026-12-21T22:31:42+00:00",
+    "id:cm:2126231|16.66": "2026-12-21T22:31:42+00:00",
+    "id:cm:2126318|22.00": "2026-12-21T22:31:42+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2215,9 +2215,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "octopath traveler 0 (game key card) switch 2": "2026-12-07T22:11:10+00:00",
-    "asus zenwifi bd4 2-pack - router mesh wifi 7 de doble banda": "2026-12-07T22:21:10+00:00",
-    "limbo, inside, saga the walking dead, hitman (steam)": "2026-12-07T22:21:10+00:00",
     "recopilacion amazon echo con alexa+ desde 43,99€ [clientes seleccionados con dispositivo echo antiguo]": "2026-12-07T22:41:12+00:00",
     "gafas xr/ar viture pro 2 – micro-oled, 120 hz, 1600 nits, 146 pulgadas": "2026-12-07T22:41:12+00:00",
     "estancia,azz penafiel las claras hotel & spa,1 acceso al circuito termal 60 minutos dic /enero/feb/marzo pxp 2p min": "2026-12-07T22:41:12+00:00",
@@ -4294,7 +4291,10 @@
     "warhammer 40.000 space marine ii ps5": "2026-12-21T22:01:23+00:00",
     "mini pc acemagic f2a intel core ultra x7 358h": "2026-12-21T22:01:23+00:00",
     "shelly plus 0-10v dimmer - modulo regulador de luz w-fi & bluetooth, atenuador inalambrico para regulable led": "2026-12-21T22:01:23+00:00",
-    "greenpan sarten barcelona pro de 28 cm": "2026-12-21T22:01:23+00:00"
+    "greenpan sarten barcelona pro de 28 cm": "2026-12-21T22:01:23+00:00",
+    "subsonic - mando ps4 inalambrico para ps4, slim, pro y pc - azul": "2026-12-21T22:31:42+00:00",
+    "caja fuerte de seguridad con cerradura de llave, portatil, de hierro y acero": "2026-12-21T22:31:42+00:00",
+    "¡londres! vuelos de ida y vuelta por solo 22€ (ene - feb) salidas desde barcelona y madrid": "2026-12-21T22:31:42+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

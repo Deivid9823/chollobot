@@ -104,11 +104,6 @@
     "ts": "2026-12-18T15:01:35+00:00",
     "title": "Ring Intercom Audio + Amazon Echo Spot ( Devolviendo el Amazon Echo Spot)"
   },
-  "asin:B09T97B5F8": {
-    "min_price": 129.99,
-    "ts": "2026-12-07T22:21:10+00:00",
-    "title": "ASUS ZenWiFi BD4 2-Pack - Router Mesh WiFi 7 de Doble Banda"
-  },
   "asin:B0GFYDJ6R7": {
     "min_price": 83.99,
     "ts": "2026-12-07T22:41:12+00:00",
@@ -4718,5 +4713,10 @@
     "min_price": 11.13,
     "ts": "2026-12-21T22:01:23+00:00",
     "title": "Shelly Plus 0-10V Dimmer - Módulo Regulador de Luz W-Fi & Bluetooth, Atenuador Inalámbrico para regu"
+  },
+  "asin:B0HKFWLYKT": {
+    "min_price": 19.3,
+    "ts": "2026-12-21T22:31:42+00:00",
+    "title": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul"
   }
 }
