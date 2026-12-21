@@ -1,9 +1,4 @@
 {
-  "ali:3256812773064352": {
-    "min_price": 473.84,
-    "ts": "2026-12-07T16:41:15+00:00",
-    "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
-  },
   "ali:1005012959379104": {
     "min_price": 473.84,
     "ts": "2026-12-07T17:31:13+00:00",
@@ -4823,5 +4818,15 @@
     "min_price": 147.6,
     "ts": "2026-12-21T16:31:29+00:00",
     "title": "Amazon Kindle Colorsoft (modelo de 2024), 16 GB, Negro [Devolviendo funda y enchufe]"
+  },
+  "asin:B0FXLV1Z5F": {
+    "min_price": 16.99,
+    "ts": "2026-12-21T17:01:19+00:00",
+    "title": "DAZZTIME PORTÁTIL INSTANTÁNEO"
+  },
+  "asin:B0GPXHSCPH": {
+    "min_price": 219.0,
+    "ts": "2026-12-21T17:01:19+00:00",
+    "title": "Moto g86 5G 24GB (8GB+16GB RAM Boost)/256GB Chrysanthemum, Pantalla ultrabrillante Super HD (1220p) "
   }
 }
