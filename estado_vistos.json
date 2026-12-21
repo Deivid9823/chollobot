@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0G2L34Q4F|9.49": "2026-12-07T14:41:13+00:00",
-    "id:cm:2106593|197.10": "2026-12-07T14:41:13+00:00",
-    "id:cm:2106341|19.99": "2026-12-07T14:51:08+00:00",
-    "asin:B0DVGSK2DF|47.99": "2026-12-07T14:51:08+00:00",
-    "asin:B0DNNBSWSP|32.58": "2026-12-07T14:51:08+00:00",
-    "asin:B0H6GGY7DF|20.73": "2026-12-07T15:01:09+00:00",
     "asin:B0B46PQNVS|37.89": "2026-12-07T15:11:10+00:00",
     "id:cm:2106095|271.87": "2026-12-07T15:11:10+00:00",
     "asin:B0GH23Y5G9|21.59": "2026-12-07T15:21:13+00:00",
@@ -2224,7 +2218,11 @@
     "id:cm:2125787|19.90": "2026-12-21T14:01:22+00:00",
     "asin:B0H78C37LG|30.99": "2026-12-21T14:31:40+00:00",
     "id:cm:2125653|24.99": "2026-12-21T14:31:40+00:00",
-    "ali:1005009759879521|51.15": "2026-12-21T14:31:40+00:00"
+    "ali:1005009759879521|51.15": "2026-12-21T14:31:40+00:00",
+    "id:cm:2125157|24.90": "2026-12-21T15:01:20+00:00",
+    "ali:3256809573564769|51.15": "2026-12-21T15:01:20+00:00",
+    "id:cm:2125836|299.99": "2026-12-21T15:01:20+00:00",
+    "asin:B08L6YRFDC|49.00": "2026-12-21T15:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2235,12 +2233,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "iniu – pack de 2 cables usb-c a tipo c de 240w pd, carga rapida, 2 m": "2026-12-07T14:41:13+00:00",
-    "samsung q600h barra de sonido 3.1.2ch dolby atmos (sin cashback)": "2026-12-07T14:41:13+00:00",
-    "polloliebre y el tesoro de barbapico ps5": "2026-12-07T14:51:08+00:00",
-    "asus rt-be50 - router extensible inteligente aimesh wifi 7 de doble banda": "2026-12-07T14:51:08+00:00",
-    "spc heron 2 pro - auriculares bluetooth con 75h de bateria y anc 60% plastico reciclado": "2026-12-07T14:51:08+00:00",
-    "devil may cry 5 devil hunter edition (switch 2) ed. espanola": "2026-12-07T15:01:09+00:00",
     "corsair k65 rgb mini 60% teclado mecanico con cable para juegos interruptores cherry mx rojo teclados pbt double-shot": "2026-12-07T15:11:10+00:00",
     "poco x8s, version global, 8gb+256gb (desde espana)": "2026-12-07T15:11:10+00:00",
     "amazon echo spot (devolviendo ring)": "2026-12-07T15:21:13+00:00",
@@ -4333,7 +4325,10 @@
     "teclado royal kludge rkr75 iso-es hot-swappable switch brown skycyan": "2026-12-21T14:01:22+00:00",
     "auriculares gaming patriot viper pv3607umlk 7.1 negro": "2026-12-21T14:01:22+00:00",
     "videojuego the crew motorfest nintendo switch 2 (mundo abierto hawai, +30 playlists, 800+ vehiculos, gkc)": "2026-12-21T14:31:40+00:00",
-    "chollazo cafetera portatil 3 en 1": "2026-12-21T14:31:40+00:00"
+    "chollazo cafetera portatil 3 en 1": "2026-12-21T15:01:20+00:00",
+    "videojuego yakuza 0 director's cut nintendo switch 2 (game-key card, sega, espanol, online, pegi 18)": "2026-12-21T15:01:20+00:00",
+    "volante simulador moza ks pro 300 mm fibra carbono pantalla 2,99\" rgb": "2026-12-21T15:01:20+00:00",
+    "(−28 % bajo lo habitual)": "2026-12-21T15:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -119,26 +119,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0G2L34Q4F": {
-    "min_price": 9.49,
-    "ts": "2026-12-07T14:41:13+00:00",
-    "title": "INIU – Pack de 2 cables USB-C a Tipo C de 240W PD, Carga Rapida, 2 m"
-  },
-  "asin:B0DVGSK2DF": {
-    "min_price": 47.99,
-    "ts": "2026-12-07T14:51:08+00:00",
-    "title": "ASUS RT-BE50 - Router extensible inteligente AiMesh WiFi 7 de doble banda"
-  },
-  "asin:B0DNNBSWSP": {
-    "min_price": 32.58,
-    "ts": "2026-12-07T14:51:08+00:00",
-    "title": "SPC Heron 2 Pro - Auriculares Bluetooth con 75h de batería y ANC 60% plastico reciclado"
-  },
-  "asin:B0H6GGY7DF": {
-    "min_price": 20.73,
-    "ts": "2026-12-07T15:01:09+00:00",
-    "title": "Devil May Cry 5 Devil Hunter Edition (Switch 2) Ed. Española"
-  },
   "asin:B0B46PQNVS": {
     "min_price": 37.89,
     "ts": "2026-12-07T15:11:10+00:00",
@@ -4818,5 +4798,15 @@
     "min_price": 51.15,
     "ts": "2026-12-21T14:31:40+00:00",
     "title": "CHOLLAZO CAFETERA PORTÁTIL 3 EN 1"
+  },
+  "ali:3256809573564769": {
+    "min_price": 51.15,
+    "ts": "2026-12-21T15:01:20+00:00",
+    "title": "CHOLLAZO CAFETERA PORTÁTIL 3 EN 1"
+  },
+  "asin:B08L6YRFDC": {
+    "min_price": 49.0,
+    "ts": "2026-12-21T15:01:20+00:00",
+    "title": "(−28 % bajo lo habitual)"
   }
 }
