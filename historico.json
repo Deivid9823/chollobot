@@ -119,16 +119,6 @@
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
   },
-  "asin:B0FNWXZ115": {
-    "min_price": 98.99,
-    "ts": "2026-12-07T10:11:17+00:00",
-    "title": "Router WiFi 7 Tribanda ASUS TUF Gaming BE9400 (9400 Mbps, 4x puertos 2.5G, cobertura 232m2, AiMesh, "
-  },
-  "asin:B0D2P63N58": {
-    "min_price": 9.8,
-    "ts": "2026-12-07T10:21:15+00:00",
-    "title": "Pictionary para Adultos Mattel Games (+18 años, 2 equipos, JCM29) | Envío y Devolución Gratis con Am"
-  },
   "ali:3256813177543553": {
     "min_price": 429.93,
     "ts": "2026-12-07T10:41:18+00:00",
@@ -4838,5 +4828,20 @@
     "min_price": 19.85,
     "ts": "2026-12-21T10:01:24+00:00",
     "title": "The G-Lab Keyz Caesium EX 3C USB Gaming Keyboard 98% Rainbow QWERTY with Ñ"
+  },
+  "asin:B0FSDMFTMV": {
+    "min_price": 24.99,
+    "ts": "2026-12-21T10:31:38+00:00",
+    "title": "Videojuego Yakuza Kiwami 3 & Dark Ties PS5 (Remake + Spin-off Yoshitaka Mine, Textos Español, PEGI 1"
+  },
+  "asin:B0GHYZMVW1": {
+    "min_price": 19.85,
+    "ts": "2026-12-21T10:31:38+00:00",
+    "title": "The G-Lab Keyz Caesium EX 3C USB Gaming Keyboard 98% Rainbow QWERTY with Ñ"
+  },
+  "asin:B0CJG1CT3X": {
+    "min_price": 24.97,
+    "ts": "2026-12-21T10:31:38+00:00",
+    "title": "Pantalón Deportivo Hombre Under Armour"
   }
 }

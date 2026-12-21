@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0FNWXZ115|98.99": "2026-12-07T10:11:17+00:00",
-    "id:cm:2105945|53.99": "2026-12-07T10:11:17+00:00",
-    "asin:B0D2P63N58|9.80": "2026-12-07T10:21:15+00:00",
-    "id:tg:chollos100x100/1191|288.37": "2026-12-07T10:31:16+00:00",
     "id:cm:2106327|54.99": "2026-12-07T10:41:18+00:00",
     "ali:3256813177543553|429.93": "2026-12-07T10:41:18+00:00",
     "asin:B07Z3RC8JR|6.99": "2026-12-07T10:41:18+00:00",
@@ -2229,7 +2225,14 @@
     "id:cm:2125354|699.00": "2026-12-21T10:01:24+00:00",
     "id:cm:2125301|69.00": "2026-12-21T10:01:24+00:00",
     "id:cm:2125334|59.99": "2026-12-21T10:01:24+00:00",
-    "id:cm:2125127|9.99": "2026-12-21T10:01:24+00:00"
+    "id:cm:2125127|9.99": "2026-12-21T10:01:24+00:00",
+    "id:cm:2125092|19.90": "2026-12-21T10:31:38+00:00",
+    "id:cm:2125337|25.95": "2026-12-21T10:31:38+00:00",
+    "asin:B0FSDMFTMV|24.99": "2026-12-21T10:31:38+00:00",
+    "id:cm:2125125|20.99": "2026-12-21T10:31:38+00:00",
+    "id:cm:2125341|29.95": "2026-12-21T10:31:38+00:00",
+    "asin:B0GHYZMVW1|19.85": "2026-12-21T10:31:38+00:00",
+    "asin:B0CJG1CT3X|24.97": "2026-12-21T10:31:38+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2240,10 +2243,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "router wifi 7 tribanda asus tuf gaming be9400 (9400 mbps, 4x puertos 2.5g, cobertura 232m2, aimesh, vpn)": "2026-12-07T10:11:17+00:00",
-    "coleccion kingdom hearts [i-iii] nsw2": "2026-12-07T10:11:17+00:00",
-    "pictionary para adultos mattel games (+18 anos, 2 equipos, jcm29) | envio y devolucion gratis con amazon prime": "2026-12-07T10:21:15+00:00",
-    "chollazo redmi xiaomi": "2026-12-07T10:31:16+00:00",
     "dispositivos amazon en oferta en mediamarkt: echo, tablets alexa y kids desde 54,99 € (hasta -57%)": "2026-12-07T10:41:18+00:00",
     "chollazo redmi note 17 pro 5g": "2026-12-07T11:11:17+00:00",
     "alfombrilla gaming subblim world xl 90x40 cm": "2026-12-07T10:41:18+00:00",
@@ -4341,14 +4340,19 @@
     "puma 77 nuevos articulos desde 7'99€, hasta el 80% de descuento": "2026-12-21T09:31:41+00:00",
     "battlefield 6 phantom edition ps5": "2026-12-21T10:01:24+00:00",
     "dune: awakening day 1 edition playstation 5": "2026-12-21T10:01:24+00:00",
-    "videojuego yakuza kiwami 3 & dark ties ps5 (remake + spin-off yoshitaka mine, textos espanol, pegi 18)": "2026-12-21T10:01:24+00:00",
+    "videojuego yakuza kiwami 3 & dark ties ps5 (remake + spin-off yoshitaka mine, textos espanol, pegi 18)": "2026-12-21T10:31:38+00:00",
     "ea sports fc 26 standard edition - ps5": "2026-12-21T10:01:24+00:00",
     "2 jerseis adultos por 11,98€ (2a ud. -50% sudaderas, pantalones, pijamas, chaquetas desde 5,99€) - carrefour": "2026-12-21T10:01:24+00:00",
-    "the g-lab keyz caesium ex 3c usb gaming keyboard 98% rainbow qwerty with n": "2026-12-21T10:01:24+00:00",
+    "the g-lab keyz caesium ex 3c usb gaming keyboard 98% rainbow qwerty with n": "2026-12-21T10:31:38+00:00",
     "lumix s9 fotograma completo mirrorless solo cuerpo - smokey blanco plata": "2026-12-21T10:01:24+00:00",
     "monitor acer sa273p1bi 27\" ips full hd (144 hz, 4 ms / 1 ms vrb, freesync, 99% srgb, hdmi + vga, negro)": "2026-12-21T10:01:24+00:00",
     "vtech - leapmove, consola de aprendizaje en movimiento": "2026-12-21T10:01:24+00:00",
-    "final fantasy vii remake, rebirth, saga final fantasy, firewatch , ni no kuni": "2026-12-21T10:01:24+00:00"
+    "final fantasy vii remake, rebirth, saga final fantasy, firewatch , ni no kuni": "2026-12-21T10:01:24+00:00",
+    "elden ring playstation 5": "2026-12-21T10:31:38+00:00",
+    "final fantasy vii remake intergrade kc switch 2 (sp)": "2026-12-21T10:31:38+00:00",
+    "assassin's creed valhalla: complete edition, saga assassin's creed valhalla, saga star wars": "2026-12-21T10:31:38+00:00",
+    "dune awakening day one edition ps5 (sp)": "2026-12-21T10:31:38+00:00",
+    "pantalon deportivo hombre under armour": "2026-12-21T10:31:38+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
