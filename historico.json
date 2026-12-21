@@ -104,11 +104,6 @@
     "ts": "2026-12-18T15:01:35+00:00",
     "title": "Ring Intercom Audio + Amazon Echo Spot ( Devolviendo el Amazon Echo Spot)"
   },
-  "asin:B07Q619ZKS": {
-    "min_price": 22.0,
-    "ts": "2026-12-07T21:41:13+00:00",
-    "title": "Co-Driver 1 Alertas de Peligro en Tiempo Real | Sin suscripción | Batería de Litio 3V de Larga durac"
-  },
   "asin:B09T97B5F8": {
     "min_price": 129.99,
     "ts": "2026-12-07T22:21:10+00:00",
@@ -4718,5 +4713,10 @@
     "min_price": 64.99,
     "ts": "2026-12-21T20:01:24+00:00",
     "title": "AMAZON FIRE TV STICK HD"
+  },
+  "asin:B0CM28PJYL": {
+    "min_price": 11.13,
+    "ts": "2026-12-21T22:01:23+00:00",
+    "title": "Shelly Plus 0-10V Dimmer - Módulo Regulador de Luz W-Fi & Bluetooth, Atenuador Inalámbrico para regu"
   }
 }
