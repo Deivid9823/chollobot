@@ -129,11 +129,6 @@
     "ts": "2026-12-14T19:01:07+00:00",
     "title": "Auriculares Bluetooth Sony WH-CH530 en TODOS los colores (55h batería, carga rápida, 150g, AI Clear "
   },
-  "asin:B0HF8BPJXC": {
-    "min_price": 12.85,
-    "ts": "2026-12-07T07:01:10+00:00",
-    "title": "Calentador de Manos Magnético 2 en 1 - 4 Niveles Calor - En Color Negro o Naranja"
-  },
   "ali:3256812408017637": {
     "min_price": 581.34,
     "ts": "2026-12-07T07:21:09+00:00",
@@ -4873,5 +4868,20 @@
     "min_price": 84.5,
     "ts": "2026-12-21T06:01:22+00:00",
     "title": "9 R.I.P. & 9 R.I.P. sequel - Dual Pack (Nintendo Switch)"
+  },
+  "asin:B0DVD7QVNS": {
+    "min_price": 527.6,
+    "ts": "2026-12-21T07:01:22+00:00",
+    "title": "Samsung Galaxy S26 FE, 128 GB, Color Grafito Teléfono Móvil con Galaxy AI, Cámara 50MP, Batería 4900"
+  },
+  "asin:B0BMX82Y3J": {
+    "min_price": 10.99,
+    "ts": "2026-12-21T07:01:22+00:00",
+    "title": "TP-Link Archer T2UB Nano-Adaptador WiFi USB, AC600, 200 Mbps, Bluetooth 4.2"
+  },
+  "asin:B0GS6BTKRV": {
+    "min_price": 299.0,
+    "ts": "2026-12-21T07:01:22+00:00",
+    "title": "Xiaomi 18 Pro MAX 12+512 GB Azul con Pantalla Trasera Batería 7050 mAh,Snapdragon 8 Elite Extreme Ge"
   }
 }
