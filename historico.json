@@ -109,11 +109,6 @@
     "ts": "2026-12-07T17:21:11+00:00",
     "title": "Auriculares Technics EAH-AZ40M2 – Cancelación de ruido, LDAC Hi-Res, multipunto 3 dispositivos, Blue"
   },
-  "asin:B0HDD2GT9N": {
-    "min_price": 27.99,
-    "ts": "2026-12-07T09:01:15+00:00",
-    "title": "Mando inalámbrico GXTrust Muta Switch 2 / PC / Android Negro (Joysticks Hall Effect, 2,4GHz/BT, bate"
-  },
   "asin:B0HBRFPTFB": {
     "min_price": 89.0,
     "ts": "2026-12-12T17:21:11+00:00",
@@ -124,45 +119,10 @@
     "ts": "2026-12-14T19:01:07+00:00",
     "title": "Auriculares Bluetooth Sony WH-CH530 en TODOS los colores (55h batería, carga rápida, 150g, AI Clear "
   },
-  "ali:3256812867340438": {
-    "min_price": 323.97,
-    "ts": "2026-12-07T08:41:10+00:00",
-    "title": "OFERTAZA PROCESADOR AMD RYZEN 7 7800X3D"
-  },
-  "asin:B0C2RSJHS6": {
-    "min_price": 44.99,
-    "ts": "2026-12-07T08:41:10+00:00",
-    "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Azul con Acceso Anticipado a Alexa"
-  },
   "asin:B0C2S2J7JP": {
     "min_price": 39.99,
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
-  },
-  "asin:B0GS2SJXNQ": {
-    "min_price": 149.03,
-    "ts": "2026-12-07T08:41:10+00:00",
-    "title": "Patinete Eléctrico Infantil isinwheel K6 (6-12 Años, 16 km/h, Doble Suspensión) | Envío y Devolución"
-  },
-  "asin:B0D84FBQZR": {
-    "min_price": 76.99,
-    "ts": "2026-12-07T08:51:11+00:00",
-    "title": "ASUS RT-BE58U - Router Extensible WiFi 7 Doble Banda (3600 Mbps, WAN/LAN 2,5G, AiMesh) | Envío y Dev"
-  },
-  "asin:B0B31R6NYQ": {
-    "min_price": 11.9,
-    "ts": "2026-12-07T08:51:11+00:00",
-    "title": "Cámara de Vigilancia WiFi de Interior NIVIAN 2K"
-  },
-  "asin:B0DBPTKJP5": {
-    "min_price": 13.54,
-    "ts": "2026-12-07T08:51:11+00:00",
-    "title": "Amazon Basics - Cargador de Pared USB-C Nano GaN de Carga Rápida, 65W y 1 Puerto PD 3.1 para Ordenad"
-  },
-  "asin:B096V783LN": {
-    "min_price": 8.49,
-    "ts": "2026-12-07T09:01:15+00:00",
-    "title": "Peluche Famosa Blue's Clues Magenta (19 cm, BLU00110) | Tejido Suave para Todas las Edades | Envío y"
   },
   "asin:B0DK6VCGBC": {
     "min_price": 27.0,
@@ -3565,9 +3525,9 @@
     "title": "Auriculares con Micrófono Hyperx Cloud Earbuds II"
   },
   "asin:B0FCG57NNL": {
-    "min_price": 220.66,
-    "ts": "2026-12-16T09:11:14+00:00",
-    "title": "Smartwatch Samsung Galaxy Watch8 44mm Bluetooth Gris Oscuro (Exynos 3nm, Galaxy AI, GPS Dual, 32GB, "
+    "min_price": 209.8,
+    "ts": "2026-12-21T09:01:22+00:00",
+    "title": "Samsung Galaxy Watch8 44 mm Bluetooth Gris Oscuro – Exynos 3 nm, AMOLED 3000 nits, Galaxy AI, Salud "
   },
   "asin:B07PC3V9F2": {
     "min_price": 17.9,
@@ -4903,5 +4863,10 @@
     "min_price": 8.79,
     "ts": "2026-12-21T08:31:22+00:00",
     "title": "Mando Universal para Samsung Smart TV - Mando Infrarrojo para Samsung con Botones de Acceso Directo "
+  },
+  "asin:B0HHBN1JB8": {
+    "min_price": 131.0,
+    "ts": "2026-12-21T09:01:22+00:00",
+    "title": "Fitbit Edge de Google por solo 131 € con cupón"
   }
 }
