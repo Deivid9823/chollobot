@@ -129,11 +129,6 @@
     "ts": "2026-12-14T19:01:07+00:00",
     "title": "Auriculares Bluetooth Sony WH-CH530 en TODOS los colores (55h batería, carga rápida, 150g, AI Clear "
   },
-  "ali:3256812408017637": {
-    "min_price": 581.34,
-    "ts": "2026-12-07T07:21:09+00:00",
-    "title": "CHOLLAZO POCO X8 PRO MAX 5G"
-  },
   "asin:B0FPDYL4W8": {
     "min_price": 12.91,
     "ts": "2026-12-07T07:51:14+00:00",
@@ -3655,9 +3650,9 @@
     "title": "OM SYSTEM M.Zuiko Digital ED 60mm F2.8 Macro - Lente Micro Four Thirds"
   },
   "asin:B0H87Q3TQ8": {
-    "min_price": 555.14,
-    "ts": "2026-12-16T11:21:11+00:00",
-    "title": "Samsung Galaxy S26 FE, 128 GB, Color Grafito"
+    "min_price": 527.6,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "Samsung Galaxy S26 FE, 128 GB, Color Grafito Teléfono Móvil con Galaxy AI, Cámara 50MP, Batería 4900"
   },
   "asin:B0FJFVDXSG": {
     "min_price": 499.0,
@@ -4883,5 +4878,35 @@
     "min_price": 299.0,
     "ts": "2026-12-21T07:01:22+00:00",
     "title": "Xiaomi 18 Pro MAX 12+512 GB Azul con Pantalla Trasera Batería 7050 mAh,Snapdragon 8 Elite Extreme Ge"
+  },
+  "ali:1005010742588234": {
+    "min_price": 139.99,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "CHOLLAZO AIRPODS 4 INALÁMBRICOS"
+  },
+  "asin:B0H7K5SHSB": {
+    "min_price": 27.99,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "Videojuego The Crew Motorfest Nintendo Switch 2 (Ubisoft, Mundo abierto Hawái, Coches/Motos, PEGI 12"
+  },
+  "asin:B0HHJKCCH2": {
+    "min_price": 34.9,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "Metaphor ReFantazio Nintendo Switch 2"
+  },
+  "asin:B0G6CZ9MFT": {
+    "min_price": 15.99,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB"
+  },
+  "asin:B0HHMXSFFC": {
+    "min_price": 299.0,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "Xiaomi 18 Pro MAX 12+512 GB Azul con Pantalla Trasera Batería 7050 mAh,Snapdragon 8 Elite Extreme Ge"
+  },
+  "asin:B0CY685WCT": {
+    "min_price": 15.8,
+    "ts": "2026-12-21T07:31:38+00:00",
+    "title": "Date A Live: Rio Reincarnation (PS4)"
   }
 }
