@@ -104,31 +104,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0H7JX2S2Z": {
-    "min_price": 24.3,
-    "ts": "2026-12-07T19:33:57+00:00",
-    "title": "Just Dance: Decades of Hits (Actualización gratuita a Switch 2)"
-  },
-  "asin:B01DJ2QB9O": {
-    "min_price": 5.22,
-    "ts": "2026-12-07T19:33:57+00:00",
-    "title": "Energizer Recharge Power Plus Pila Recargable AAA (Paquette de 4)"
-  },
-  "asin:B0CSFPSWW1": {
-    "min_price": 123.99,
-    "ts": "2026-12-07T19:33:57+00:00",
-    "title": "ASUS ROG Strix GS-BE7200 - Router gaming WiFi 7 de doble banda compatible con 4096-QAM, 7,2 Gbps"
-  },
-  "asin:B0G53X1VHV": {
-    "min_price": 109.43,
-    "ts": "2026-12-07T19:33:57+00:00",
-    "title": "PHILIPS Evnia 27M2N3500NF Gaming Monitor 27 Pulgadas 144Hz 2K Panel IPS, HDR10, G-Sync"
-  },
-  "asin:B00GBN50SC": {
-    "min_price": 75.65,
-    "ts": "2026-12-07T20:01:12+00:00",
-    "title": "Edifier altavoces R1280T"
-  },
   "asin:B0C6PXZ1XZ": {
     "min_price": 17.24,
     "ts": "2026-12-07T20:11:14+00:00",
@@ -4793,5 +4768,10 @@
     "min_price": 13.65,
     "ts": "2026-12-21T19:31:20+00:00",
     "title": "Cargador rápido REKNA 60W con 4 cables USB-C"
+  },
+  "asin:B0DJGCX6Q2": {
+    "min_price": 64.99,
+    "ts": "2026-12-21T20:01:24+00:00",
+    "title": "AMAZON FIRE TV STICK HD"
   }
 }

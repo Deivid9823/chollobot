@@ -1,15 +1,5 @@
 {
   "keys": {
-    "asin:B0H7JX2S2Z|24.30": "2026-12-07T19:33:57+00:00",
-    "asin:B01DJ2QB9O|5.22": "2026-12-07T19:33:57+00:00",
-    "id:cm:2102317|899.00": "2026-12-07T19:33:57+00:00",
-    "asin:B0CSFPSWW1|123.99": "2026-12-07T19:33:57+00:00",
-    "asin:B0G53X1VHV|109.43": "2026-12-07T19:33:57+00:00",
-    "id:cm:2106983|53.98": "2026-12-07T19:41:10+00:00",
-    "id:cm:2106939|7.39": "2026-12-07T19:51:18+00:00",
-    "id:cm:2107036|33.00": "2026-12-07T19:51:18+00:00",
-    "id:cm:2107053|43.94": "2026-12-07T20:01:12+00:00",
-    "asin:B00GBN50SC|75.65": "2026-12-07T20:01:12+00:00",
     "id:cm:2106699|40.29": "2026-12-07T20:11:14+00:00",
     "asin:B0C6PXZ1XZ|17.24": "2026-12-07T20:11:14+00:00",
     "asin:B0FSRGK2F1|71.99": "2026-12-07T20:11:14+00:00",
@@ -2223,7 +2213,8 @@
     "id:cm:2126024|20.00": "2026-12-21T19:31:20+00:00",
     "id:cm:2126043|93.00": "2026-12-21T19:31:20+00:00",
     "asin:B0HRV89SWF|13.65": "2026-12-21T19:31:20+00:00",
-    "id:cm:2122945|56.43": "2026-12-21T19:31:20+00:00"
+    "id:cm:2122945|56.43": "2026-12-21T19:31:20+00:00",
+    "asin:B0DJGCX6Q2|64.99": "2026-12-21T20:01:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2234,16 +2225,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "just dance: decades of hits (actualizacion gratuita a switch 2)": "2026-12-07T19:33:57+00:00",
-    "energizer recharge power plus pila recargable aaa (paquette de 4)": "2026-12-07T19:33:57+00:00",
-    "tv philips oled 55oled801/12 55\" 4k ultrahd 120hz": "2026-12-07T19:33:57+00:00",
-    "asus rog strix gs-be7200 - router gaming wifi 7 de doble banda compatible con 4096-qam, 7,2 gbps": "2026-12-07T19:33:57+00:00",
-    "philips evnia 27m2n3500nf gaming monitor 27 pulgadas 144hz 2k panel ips, hdr10, g-sync": "2026-12-07T19:33:57+00:00",
-    "xiaomi mesh ax3000ne - pack de 2": "2026-12-07T19:41:10+00:00",
-    "hollow knight y silksong (steam, dlc sea of sorrow gratis este viernes), red dead redemption & red dead redemption 2, sea of stars": "2026-12-07T19:51:18+00:00",
-    "¡polonia (cracovia)! vuelos directos por solo 16€ trayecto - 33€ ida y vuelta (marzo) salidas desde barcelona": "2026-12-07T19:51:18+00:00",
-    "8bitdo pro 3 controller (switch / switch 2, pc, apple, steamos y android) [precio para nuevos usuarios]": "2026-12-07T20:01:12+00:00",
-    "edifier altavoces r1280t": "2026-12-07T20:01:12+00:00",
     "auriculares headset gaming asus tuf h1 usb-c": "2026-12-07T20:11:14+00:00",
     "multiport docking station 12 en 1, hub usb c a doble hdmi, usb x 4, pd 100w": "2026-12-07T20:11:14+00:00",
     "teclado aula f75 mecanico en color verde con bluetooth": "2026-12-07T20:11:14+00:00",
@@ -4332,7 +4313,8 @@
     "granada, albolote. hotel bs principe felipe solo 20€ pp. fechas hasta marzo": "2026-12-21T19:31:20+00:00",
     "2 noches en lanzarote, hotel 4* todo incluido. costa teguise. enero": "2026-12-21T19:31:20+00:00",
     "cargador rapido rekna 60w con 4 cables usb-c": "2026-12-21T19:31:20+00:00",
-    "auriculares nothing ear": "2026-12-21T19:31:20+00:00"
+    "auriculares nothing ear": "2026-12-21T19:31:20+00:00",
+    "amazon fire tv stick hd": "2026-12-21T20:01:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
