@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2106359|279.00": "2026-12-07T13:01:07+00:00",
     "id:cm:2106297|59.99": "2026-12-07T13:11:12+00:00",
     "id:cm:2106226|39.95": "2026-12-07T13:21:10+00:00",
     "asin:B0H448LDSH|249.00": "2026-12-07T13:21:10+00:00",
@@ -2228,7 +2227,13 @@
     "id:cm:2125494|21.99": "2026-12-21T12:01:18+00:00",
     "asin:B0BNJKHL4Y|492.30": "2026-12-21T12:01:18+00:00",
     "asin:B0BNJL7833|492.30": "2026-12-21T12:31:20+00:00",
-    "id:cm:2125530|24.99": "2026-12-21T12:31:20+00:00"
+    "id:cm:2125530|24.99": "2026-12-21T12:31:20+00:00",
+    "asin:B0H5R6WFRM|30.99": "2026-12-21T13:01:20+00:00",
+    "asin:B08FDB4CDM|14.58": "2026-12-21T13:01:20+00:00",
+    "asin:B0HDYCLT2Y|59.99": "2026-12-21T13:01:20+00:00",
+    "id:cm:2125404|26.39": "2026-12-21T13:01:20+00:00",
+    "asin:B0CZPMXGSH|109.00": "2026-12-21T13:01:20+00:00",
+    "asin:B0FQFM1DB5|199.00": "2026-12-21T13:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2239,7 +2244,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "donner hush x guitarra electrica ultraligera sin cabeza": "2026-12-07T13:01:07+00:00",
     "adaptador wi-fi usb - asus rog usb-be92, wifi 7, tri-banda, 6500 mbit/s, mu-mimo": "2026-12-07T13:11:12+00:00",
     "pokemon let's go eevee! switch": "2026-12-07T13:21:10+00:00",
     "xiaomi tv 43 pulgadas 2026, 4k uhd smart tv fire os8 hdr10 l43mb-faveu": "2026-12-07T13:21:10+00:00",
@@ -4342,7 +4346,13 @@
     "oferton raton gaming": "2026-12-21T12:01:18+00:00",
     "cartucho juego retro evercade: piko interactive collection 1": "2026-12-21T12:01:18+00:00",
     "sirui saturn 35mm t2.9 1.6x full frame carbono fibra anamorphic lens, ligero cine cinema objetivo lens lenses lente para drones": "2026-12-21T12:31:20+00:00",
-    "pulsera de actividad - xiaomi smart band 11 active, gris, 135 - 215 mm, pantalla tft 1.47\", hasta 21 dias de autonomia": "2026-12-21T12:31:20+00:00"
+    "pulsera de actividad - xiaomi smart band 11 active, gris, 135 - 215 mm, pantalla tft 1.47\", hasta 21 dias de autonomia": "2026-12-21T12:31:20+00:00",
+    "ps5 - hellraiser revival": "2026-12-21T13:01:20+00:00",
+    "oho sunshine bluetooth audio sunglasses, lightweight open ear sport glasses, 10h playtime, uv400 ansi z87.1, voice control, hay + colores": "2026-12-21T13:01:20+00:00",
+    "dron fpv con 2 camaras 4k para adultos, pantalla lcd en el mando a distancia, motores sin escobillas, miniquadcopter plegable.": "2026-12-21T13:01:20+00:00",
+    "god of war ragnarok pc (steam, clave europa)": "2026-12-21T13:01:20+00:00",
+    "beats solo 4 - auriculares wireless bluetooth on-ear, compatibles con apple y android, con hasta 50 horas de bateria - nergo mate": "2026-12-21T13:01:20+00:00",
+    "iphone air de 1tb con un 42% de descuento": "2026-12-21T13:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
