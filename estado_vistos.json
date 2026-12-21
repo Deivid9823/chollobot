@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2105776|232.39": "2026-12-07T05:31:11+00:00",
     "asin:B0G35YKMGD|46.20": "2026-12-07T05:51:09+00:00",
     "asin:B0C7CM5ZCD|69.00": "2026-12-07T05:51:09+00:00",
     "asin:B0HDD2GT9N|27.99": "2026-12-07T06:01:10+00:00",
@@ -2230,7 +2229,8 @@
     "asin:B0FFCN38QR|14.99": "2026-12-21T02:31:17+00:00",
     "asin:B0FS1VS6H9|51.10": "2026-12-21T02:31:17+00:00",
     "id:cm:2124930|24.99": "2026-12-21T04:01:28+00:00",
-    "id:cm:2124938|449.00": "2026-12-21T05:01:22+00:00"
+    "id:cm:2124938|449.00": "2026-12-21T05:01:22+00:00",
+    "id:cm:2124948|48.00": "2026-12-21T05:31:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2240,7 +2240,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "flashforge ad5x impresora 3d de alta velocidad multicolor (envio desde espana)": "2026-12-07T05:31:11+00:00",
     "sword of the necromancer collection special edition (switch)": "2026-12-07T05:51:09+00:00",
     "technics eah-az40m2en auriculares inalambricos con cancelacion de ruido": "2026-12-07T05:51:09+00:00",
     "mando inalambrico gxtrust muta switch 2 / pc / android negro (joysticks hall effect, 2,4ghz/bt, bateria)": "2026-12-07T06:01:10+00:00",
@@ -4352,7 +4351,8 @@
     "painkiller - playstation 5": "2026-12-21T02:31:17+00:00",
     "9 years of shadows collector's edition (ps5)": "2026-12-21T02:31:17+00:00",
     "kingdom come deliverance ii ps5": "2026-12-21T04:01:28+00:00",
-    "portatil - hp 15-fc1002nsx, 15.6\", ryzen 5 7520u, 16 gb, 512 gb": "2026-12-21T05:01:22+00:00"
+    "portatil - hp 15-fc1002nsx, 15.6\", ryzen 5 7520u, 16 gb, 512 gb": "2026-12-21T05:01:22+00:00",
+    "playstation 5 ghost of yotei complete edition": "2026-12-21T05:31:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
