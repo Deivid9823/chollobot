@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2107138|465.00": "2026-12-07T21:11:09+00:00",
-    "asin:B09T7DX1HC|17.99": "2026-12-07T21:21:14+00:00",
-    "asin:B0HLQ7964T|73.33": "2026-12-07T21:31:19+00:00",
-    "asin:B0GH222LLN|21.59": "2026-12-07T21:31:19+00:00",
     "asin:B07Q619ZKS|22.00": "2026-12-07T21:41:13+00:00",
     "id:cm:2107117|na": "2026-12-07T21:51:12+00:00",
     "id:cm:2107148|0.00": "2026-12-07T22:01:18+00:00",
@@ -2205,7 +2201,9 @@
     "id:tg:chollos100x100/1717|154.00": "2026-12-21T20:31:21+00:00",
     "id:cm:2126211|na": "2026-12-21T21:01:21+00:00",
     "id:cm:2126189|189.05": "2026-12-21T21:01:21+00:00",
-    "id:cm:2126049|38.00": "2026-12-21T21:01:21+00:00"
+    "id:cm:2126049|38.00": "2026-12-21T21:01:21+00:00",
+    "id:cm:2126074|7.55": "2026-12-21T21:31:20+00:00",
+    "id:cm:2126060|9.99": "2026-12-21T21:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2216,10 +2214,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "¡indonesia (isla de java)! vuelos de ida y vuelta + equipaje facturado gratis por solo 465€ (abril - junio) - salidas desde barcelona": "2026-12-07T21:11:09+00:00",
-    "elden ring - playstation 5 (edicion fisica)": "2026-12-07T21:21:14+00:00",
-    "amazon echo show 8 (ultima gen.), grafito (devolviendo camara)": "2026-12-07T21:31:19+00:00",
-    "amazon echo spot azul. devolviendo el ring intercom.": "2026-12-07T21:31:19+00:00",
     "co-driver 1 alertas de peligro en tiempo real | sin suscripcion | bateria de litio 3v de larga duracion | apple carplay y androidauto": "2026-12-07T21:41:13+00:00",
     "otuken: rise of the steppe": "2026-12-07T21:51:12+00:00",
     "airport madness 3d (version completa 1.6415) gratis": "2026-12-07T22:01:18+00:00",
@@ -4296,7 +4290,9 @@
     "chollazo camara dji": "2026-12-21T20:31:21+00:00",
     "hasta el doble de uso gratis (hasta el 3/1) + 1 reseteo de limite extra (antes del 24/12).": "2026-12-21T21:01:21+00:00",
     "smartwatch - samsung galaxy watch8 bt 40 mm, 1.31\", exynos w1000, 32 gb, 2 gb ram, 325 mah, android, gris": "2026-12-21T21:01:21+00:00",
-    "la rioja, cenicero. dwo rioja wine hotel 4* + desayuno. cata de vinos y embutidos ibericos opcional. desde 38€ pp. fechas hasta marzo": "2026-12-21T21:01:21+00:00"
+    "la rioja, cenicero. dwo rioja wine hotel 4* + desayuno. cata de vinos y embutidos ibericos opcional. desde 38€ pp. fechas hasta marzo": "2026-12-21T21:01:21+00:00",
+    "sam & max: beyond time and space | save the world 7,64€ | devil's playhouse 12,66€ | complete trilogy 24,75€ | switch @ eshop": "2026-12-21T21:31:20+00:00",
+    "blackview airbuds 9 auriculares inalambricos bluetooth, negro": "2026-12-21T21:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
