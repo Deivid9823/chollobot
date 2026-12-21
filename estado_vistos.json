@@ -1,13 +1,5 @@
 {
   "keys": {
-    "asin:B0H5CZHBPG|11.25": "2026-12-07T20:41:13+00:00",
-    "id:cm:2107105|236.00": "2026-12-07T20:41:13+00:00",
-    "asin:B0DGPSZVW3|9.40": "2026-12-07T20:41:13+00:00",
-    "asin:B0H9SSP2NP|29.90": "2026-12-07T20:51:10+00:00",
-    "asin:1837252165|8.05": "2026-12-07T20:51:10+00:00",
-    "asin:B0GH1X3619|13.18": "2026-12-07T20:51:10+00:00",
-    "id:cm:2106957|26.90": "2026-12-07T21:01:12+00:00",
-    "asin:B0F45835F8|284.41": "2026-12-07T21:01:12+00:00",
     "id:cm:2107138|465.00": "2026-12-07T21:11:09+00:00",
     "asin:B09T7DX1HC|17.99": "2026-12-07T21:21:14+00:00",
     "asin:B0HLQ7964T|73.33": "2026-12-07T21:31:19+00:00",
@@ -2210,7 +2202,10 @@
     "asin:B0DJGCX6Q2|64.99": "2026-12-21T20:01:24+00:00",
     "id:cm:2126190|7.82": "2026-12-21T20:31:21+00:00",
     "id:cm:2126134|66.11": "2026-12-21T20:31:21+00:00",
-    "id:tg:chollos100x100/1717|154.00": "2026-12-21T20:31:21+00:00"
+    "id:tg:chollos100x100/1717|154.00": "2026-12-21T20:31:21+00:00",
+    "id:cm:2126211|na": "2026-12-21T21:01:21+00:00",
+    "id:cm:2126189|189.05": "2026-12-21T21:01:21+00:00",
+    "id:cm:2126049|38.00": "2026-12-21T21:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2221,14 +2216,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "tira led inteligente tapo l900a-5 (5m rgb wi-fi) + echo dot (devolviendo echo dot)": "2026-12-07T20:41:13+00:00",
-    "viaje combinado de 5 dias por praga y viena con vuelos + hoteles desde 236 euros por persona (del 21 al 25 de febrero)": "2026-12-07T20:41:13+00:00",
-    "recopilacion cosmetica coreana medicube en amazon desde 9,90€ (descuento extra con suscripcion y 10% extra con varios productos)": "2026-12-07T20:41:13+00:00",
-    "star trek voyager: across the unknown – edicion deluxe (playstation 5)": "2026-12-07T20:51:10+00:00",
-    "lego star wars: el senor oscuro (con minifigura de darth vader, sable de luz y miniconstruccion exclusiva de un droide raton)": "2026-12-07T20:51:10+00:00",
-    "ring intercom audio + amazon echo spot ( devolviendo el amazon echo spot)": "2026-12-07T20:51:10+00:00",
-    "ps5 anno 117: pax romana": "2026-12-07T21:01:12+00:00",
-    "smart tv qled 4k uhd xiaomi tv f pro de 50 pulgadas": "2026-12-07T21:01:12+00:00",
     "¡indonesia (isla de java)! vuelos de ida y vuelta + equipaje facturado gratis por solo 465€ (abril - junio) - salidas desde barcelona": "2026-12-07T21:11:09+00:00",
     "elden ring - playstation 5 (edicion fisica)": "2026-12-07T21:21:14+00:00",
     "amazon echo show 8 (ultima gen.), grafito (devolviendo camara)": "2026-12-07T21:31:19+00:00",
@@ -4306,7 +4293,10 @@
     "amazon fire tv stick hd": "2026-12-21T20:01:24+00:00",
     "sons of the forest": "2026-12-21T20:31:21+00:00",
     "oneplus watch lite smart watch 1.46\" amoled display dual band gps up to 10 days battery": "2026-12-21T20:31:21+00:00",
-    "chollazo camara dji": "2026-12-21T20:31:21+00:00"
+    "chollazo camara dji": "2026-12-21T20:31:21+00:00",
+    "hasta el doble de uso gratis (hasta el 3/1) + 1 reseteo de limite extra (antes del 24/12).": "2026-12-21T21:01:21+00:00",
+    "smartwatch - samsung galaxy watch8 bt 40 mm, 1.31\", exynos w1000, 32 gb, 2 gb ram, 325 mah, android, gris": "2026-12-21T21:01:21+00:00",
+    "la rioja, cenicero. dwo rioja wine hotel 4* + desayuno. cata de vinos y embutidos ibericos opcional. desde 38€ pp. fechas hasta marzo": "2026-12-21T21:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
