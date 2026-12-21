@@ -119,16 +119,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0B46PQNVS": {
-    "min_price": 37.89,
-    "ts": "2026-12-07T15:11:10+00:00",
-    "title": "Corsair K65 RGB MINI 60% Teclado Mecanico con Cable para Juegos Interruptores CHERRY MX ROJO Teclado"
-  },
-  "asin:B0GH23Y5G9": {
-    "min_price": 21.59,
-    "ts": "2026-12-07T15:21:13+00:00",
-    "title": "Amazon Echo Spot (Devolviendo Ring)"
-  },
   "asin:B0GBX56D2D": {
     "min_price": 72.28,
     "ts": "2026-12-07T15:41:10+00:00",
@@ -4808,5 +4798,10 @@
     "min_price": 49.0,
     "ts": "2026-12-21T15:01:20+00:00",
     "title": "(−28 % bajo lo habitual)"
+  },
+  "asin:B0C4Y67ZXC": {
+    "min_price": 10.56,
+    "ts": "2026-12-21T15:22:56+00:00",
+    "title": "KabelDirekt – Cable HDMI 2.1b 8K – 3m 8K@60Hz, Ultra High Speed/48G para 10K, 8K o ultra rápido 144H"
   }
 }
