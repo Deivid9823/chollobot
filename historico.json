@@ -94,11 +94,6 @@
     "ts": "2026-12-14T07:41:10+00:00",
     "title": "Google Pixel 11 Pro XL - 256 gb (con cuenta estudiantes)"
   },
-  "asin:B0DCJT1TPG": {
-    "min_price": 18.35,
-    "ts": "2026-12-07T12:01:10+00:00",
-    "title": "Batería externa 10000mAh INIU 45W Carga Rápida (Cable USB-C integrado, ultracompacta 160g, apta avió"
-  },
   "asin:B0C7CPYJS6": {
     "min_price": 69.0,
     "ts": "2026-12-07T17:21:11+00:00",
@@ -123,11 +118,6 @@
     "min_price": 204.71,
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
-  },
-  "asin:B0DK49GW7M": {
-    "min_price": 80.0,
-    "ts": "2026-12-07T11:51:09+00:00",
-    "title": "AlphaTheta Pioneer DJ DDJ-FLX2 Controlador DJ Compacto 2 Canales (USB, Smart Fader) | Envío Gratis e"
   },
   "asin:B0D2LNSPXR": {
     "min_price": 27.59,
@@ -4823,5 +4813,20 @@
     "min_price": 39.99,
     "ts": "2026-12-21T11:31:20+00:00",
     "title": "JBL Clip 5, Altavoz Inalámbrico Portátil con Bluetooth, Morado"
+  },
+  "ali:1005013624846218": {
+    "min_price": 79.0,
+    "ts": "2026-12-21T12:01:18+00:00",
+    "title": "CHOLLAZO GTA VI EDICIÓN ESTÁNDAR PS5"
+  },
+  "asin:B0GYX14VVZ": {
+    "min_price": 199.0,
+    "ts": "2026-12-21T12:01:18+00:00",
+    "title": "TABLETA OCTACORE SUAAT"
+  },
+  "asin:B0BNJKHL4Y": {
+    "min_price": 492.3,
+    "ts": "2026-12-21T12:01:18+00:00",
+    "title": "SIRUI Saturn 35mm T2.9 1.6X Full Frame Carbono Fibra Anamorphic Lens, Ligero Cine Cinema Objetivo Le"
   }
 }
