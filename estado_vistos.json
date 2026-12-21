@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/1215|183.27": "2026-12-07T18:11:12+00:00",
-    "asin:B07TKGGJ1T|29.99": "2026-12-07T18:21:11+00:00",
-    "ali:1005009810732482|24.21": "2026-12-07T18:31:09+00:00",
-    "id:cm:2106825|264.54": "2026-12-07T18:31:09+00:00",
     "id:tg:chollos100x100/1217|129.99": "2026-12-07T18:41:12+00:00",
     "id:cm:2106952|17.60": "2026-12-07T18:41:12+00:00",
     "id:cm:2106787|na": "2026-12-07T18:41:12+00:00",
@@ -2224,7 +2220,11 @@
     "asin:B0FCDNJB22|19.99": "2026-12-21T18:01:19+00:00",
     "id:cm:2126054|22.99": "2026-12-21T18:01:19+00:00",
     "asin:B0DPHFYNY4|89.99": "2026-12-21T18:01:19+00:00",
-    "id:tg:chollos100x100/1708|209.00": "2026-12-21T18:01:19+00:00"
+    "id:tg:chollos100x100/1708|209.00": "2026-12-21T18:01:19+00:00",
+    "id:cm:2126013|58.46": "2026-12-21T18:31:21+00:00",
+    "id:cm:2126012|0.00": "2026-12-21T18:31:21+00:00",
+    "id:cm:2119541|543.00": "2026-12-21T18:31:21+00:00",
+    "id:cm:2126093|175.27": "2026-12-21T18:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2235,10 +2235,7 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "chollazo tablet xiaomi": "2026-12-07T18:11:12+00:00",
-    "lexar ns100 2,5\" sata iii 6gb/s ssd 128gb, disco duro ssd interno, unidad de estado solido, hasta 520 mb/s de lectura": "2026-12-07T18:21:11+00:00",
     "chollazo movespeed s10 10000mah power bank": "2026-12-07T19:01:11+00:00",
-    "poco x8 pro original, 8gb ram 256gb rom, 5g, nfc, procesador dimensity 8500-ultra, bateria de 6500 mah, camara de 50 mp": "2026-12-07T18:31:09+00:00",
     "chollazo camara instantanea": "2026-12-07T18:41:12+00:00",
     "ps5 unicorn overlord": "2026-12-07T18:41:12+00:00",
     "[gratis] sintetizador kv331 audio synthmaster 2 (version completa · windows/mac/ios)": "2026-12-07T18:41:12+00:00",
@@ -4333,7 +4330,11 @@
     "chollazo tablet azul": "2026-12-21T17:31:20+00:00",
     "mando gaming nacon gc-400es para pc por solo 22,99 € (-64%)": "2026-12-21T18:01:19+00:00",
     "koorui monitor gaming 27 pulgadas 180hz ips fhd pantalla pc plana g2711v": "2026-12-21T18:01:19+00:00",
-    "chollazo tablet tabwee": "2026-12-21T18:01:19+00:00"
+    "chollazo tablet tabwee": "2026-12-21T18:01:19+00:00",
+    "sony - mando dualsense ps5 original con boton crear, sensor de movimiento y carga usb type-c, varios colores": "2026-12-21T18:31:21+00:00",
+    "avatar legends: the fighting game - tagah character pack dlc (steam)": "2026-12-21T18:31:21+00:00",
+    "tv haier qled 75\" 4k google tv": "2026-12-21T18:31:21+00:00",
+    "router d-link g530 5g nr wi-fi 6 ax3000 con ranura sim en pccomponentes": "2026-12-21T18:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
