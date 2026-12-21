@@ -14,11 +14,6 @@
     "ts": "2026-12-07T06:11:09+00:00",
     "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
   },
-  "ali:1005009051236007": {
-    "min_price": 241.9,
-    "ts": "2026-12-07T06:01:10+00:00",
-    "title": "[CHOLLAZO POTENTE] Mini PC Chuwi Ubox 16GB/512GB Ryzen 5 por 241,9€"
-  },
   "asin:B0C2RSK776": {
     "min_price": 44.99,
     "ts": "2026-12-07T09:11:12+00:00",
@@ -123,16 +118,6 @@
     "min_price": 69.0,
     "ts": "2026-12-07T17:21:11+00:00",
     "title": "Auriculares Technics EAH-AZ40M2 – Cancelación de ruido, LDAC Hi-Res, multipunto 3 dispositivos, Blue"
-  },
-  "asin:B0G35YKMGD": {
-    "min_price": 46.2,
-    "ts": "2026-12-07T05:51:09+00:00",
-    "title": "Sword of the Necromancer Collection Special Edition (Switch)"
-  },
-  "asin:B0C7CM5ZCD": {
-    "min_price": 69.0,
-    "ts": "2026-12-07T05:51:09+00:00",
-    "title": "Technics EAH-AZ40M2EN Auriculares Inalámbricos con Cancelación De Ruido"
   },
   "asin:B0HDD2GT9N": {
     "min_price": 27.99,
@@ -4878,5 +4863,20 @@
     "min_price": 51.1,
     "ts": "2026-12-21T02:31:17+00:00",
     "title": "9 Years of Shadows Collector's Edition (PS5)"
+  },
+  "asin:B0F8P183PT": {
+    "min_price": 37.3,
+    "ts": "2026-12-21T06:01:22+00:00",
+    "title": "Steel Seed - PS5"
+  },
+  "asin:B0D53K7HK9": {
+    "min_price": 14.43,
+    "ts": "2026-12-21T06:01:22+00:00",
+    "title": "UGREEN Carcasa SSD M.2 NVMe USB C 3.2 Gen 2 10Gbps"
+  },
+  "asin:B0D9QZ39YP": {
+    "min_price": 84.5,
+    "ts": "2026-12-21T06:01:22+00:00",
+    "title": "9 R.I.P. & 9 R.I.P. sequel - Dual Pack (Nintendo Switch)"
   }
 }

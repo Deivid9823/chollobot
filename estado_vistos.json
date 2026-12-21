@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0G35YKMGD|46.20": "2026-12-07T05:51:09+00:00",
-    "asin:B0C7CM5ZCD|69.00": "2026-12-07T05:51:09+00:00",
-    "asin:B0HDD2GT9N|27.99": "2026-12-07T06:01:10+00:00",
-    "ali:1005009051236007|472.01": "2026-12-07T06:01:10+00:00",
     "ali:3256808864921255|472.01": "2026-12-07T06:11:09+00:00",
     "asin:B0HBRFPTFB|149.99": "2026-12-07T06:21:14+00:00",
     "asin:B0HBR9SZ58|39.00": "2026-12-07T06:21:14+00:00",
@@ -2230,7 +2226,10 @@
     "asin:B0FS1VS6H9|51.10": "2026-12-21T02:31:17+00:00",
     "id:cm:2124930|24.99": "2026-12-21T04:01:28+00:00",
     "id:cm:2124938|449.00": "2026-12-21T05:01:22+00:00",
-    "id:cm:2124948|48.00": "2026-12-21T05:31:23+00:00"
+    "id:cm:2124948|48.00": "2026-12-21T05:31:23+00:00",
+    "asin:B0F8P183PT|37.30": "2026-12-21T06:01:22+00:00",
+    "asin:B0D53K7HK9|14.43": "2026-12-21T06:01:22+00:00",
+    "asin:B0D9QZ39YP|84.50": "2026-12-21T06:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2240,9 +2239,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "sword of the necromancer collection special edition (switch)": "2026-12-07T05:51:09+00:00",
-    "technics eah-az40m2en auriculares inalambricos con cancelacion de ruido": "2026-12-07T05:51:09+00:00",
-    "mando inalambrico gxtrust muta switch 2 / pc / android negro (joysticks hall effect, 2,4ghz/bt, bateria)": "2026-12-07T06:01:10+00:00",
     "chollito mini pc chuwi ubox": "2026-12-07T06:11:09+00:00",
     "oferta auriculares sony ch730n inalambricos": "2026-12-07T06:21:14+00:00",
     "auriculares bluetooth sony wh-ch530 en todos los colores (55h bateria, carga rapida, 150g, ai clear calls, bt 6.0)": "2026-12-07T06:21:14+00:00",
@@ -4352,7 +4348,10 @@
     "9 years of shadows collector's edition (ps5)": "2026-12-21T02:31:17+00:00",
     "kingdom come deliverance ii ps5": "2026-12-21T04:01:28+00:00",
     "portatil - hp 15-fc1002nsx, 15.6\", ryzen 5 7520u, 16 gb, 512 gb": "2026-12-21T05:01:22+00:00",
-    "playstation 5 ghost of yotei complete edition": "2026-12-21T05:31:23+00:00"
+    "playstation 5 ghost of yotei complete edition": "2026-12-21T05:31:23+00:00",
+    "steel seed - ps5": "2026-12-21T06:01:22+00:00",
+    "ugreen carcasa ssd m.2 nvme usb c 3.2 gen 2 10gbps": "2026-12-21T06:01:22+00:00",
+    "9 r.i.p. & 9 r.i.p. sequel - dual pack (nintendo switch)": "2026-12-21T06:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
