@@ -119,36 +119,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0G48NSKDK": {
-    "min_price": 599.0,
-    "ts": "2026-12-07T13:41:10+00:00",
-    "title": "HUAWEI MATEPAD 11.5"
-  },
-  "ali:1005013642910926": {
-    "min_price": 103.84,
-    "ts": "2026-12-07T13:41:10+00:00",
-    "title": "¡Chollazo!"
-  },
-  "asin:B0GFC2HYH7": {
-    "min_price": 19.99,
-    "ts": "2026-12-07T14:01:15+00:00",
-    "title": "CHOLLAZO TECLADO INALÁMBRICO TRUST VIRA"
-  },
-  "asin:B0H2JT6X9C": {
-    "min_price": 69.99,
-    "ts": "2026-12-07T14:01:15+00:00",
-    "title": "Pack gaming 4 en 1 Corsair (2026) K55 Core RGB QWERTY ES (teclado + auriculares HS35 v3 + ratón Harp"
-  },
-  "asin:B0F9PD8SXK": {
-    "min_price": 157.1,
-    "ts": "2026-12-07T14:01:15+00:00",
-    "title": "Hisense AX3120Q - Barra de Sonido 3.1.2, 440W, Dolby Atmos, Hi-Concerto"
-  },
-  "ali:3256813456596174": {
-    "min_price": 103.84,
-    "ts": "2026-12-07T14:01:15+00:00",
-    "title": "¡Chollazo!"
-  },
   "asin:B0D5YWHLDJ": {
     "min_price": 15.2,
     "ts": "2026-12-07T14:11:11+00:00",
@@ -4833,5 +4803,20 @@
     "min_price": 199.0,
     "ts": "2026-12-21T13:01:20+00:00",
     "title": "iPhone Air de 1TB con un 42% de descuento"
+  },
+  "asin:B0HJZN2PWQ": {
+    "min_price": 59.99,
+    "ts": "2026-12-21T14:01:22+00:00",
+    "title": "Dron FPV con 2 Cámaras 4K para Adultos, Pantalla LCD en el Mando a Distancia, Motores Sin Escobillas"
+  },
+  "asin:B0D4PD799H": {
+    "min_price": 289.0,
+    "ts": "2026-12-21T14:01:22+00:00",
+    "title": "Smart TV TCL 50V6D 50\" 4K UHD Fire TV (HDR10+, Dolby Atmos, DTS:X, Game Master, AirPlay 2, Alexa, Cl"
+  },
+  "asin:B0CGKG9NSY": {
+    "min_price": 109.0,
+    "ts": "2026-12-21T14:01:22+00:00",
+    "title": "Beats Solo 4 - Auriculares Wireless Bluetooth on-Ear, compatibles con Apple y Android, con hasta 50 "
   }
 }
