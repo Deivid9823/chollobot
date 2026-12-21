@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2105427|30.00": "2026-12-07T16:11:15+00:00",
-    "id:cm:2106760|na": "2026-12-07T16:21:10+00:00",
-    "id:cm:2106129|32.95": "2026-12-07T16:31:11+00:00",
     "ali:3256812773064352|474.91": "2026-12-07T16:41:15+00:00",
     "id:cm:2106791|74.99": "2026-12-07T16:51:12+00:00",
     "asin:B0C7CPYJS6|125.75": "2026-12-07T17:21:11+00:00",
@@ -2223,7 +2220,11 @@
     "asin:B0C85GVCMP|39.00": "2026-12-21T16:01:20+00:00",
     "id:cm:2125756|152.10": "2026-12-21T16:01:20+00:00",
     "id:cm:2125816|11.50": "2026-12-21T16:01:20+00:00",
-    "id:cm:2125893|39.99": "2026-12-21T16:01:20+00:00"
+    "id:cm:2125893|39.99": "2026-12-21T16:01:20+00:00",
+    "id:cm:2125913|49.90": "2026-12-21T16:31:29+00:00",
+    "id:cm:2125868|na": "2026-12-21T16:31:29+00:00",
+    "asin:B0H5JR9T4Z|49.99": "2026-12-21T16:31:29+00:00",
+    "asin:B0FLDM1RXS|147.60": "2026-12-21T16:31:29+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2234,9 +2235,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "hotel spa 4 estrellas en aranda de duero (ribera del duero) | fines de semana y festivos desde 60€/noche (30€/persona)": "2026-12-07T16:11:15+00:00",
-    "epic games regala zi": "2026-12-07T16:21:10+00:00",
-    "teclado royal kludge rk68 he magnetico iso-es rgb hot-swappable switch mint wired phantom": "2026-12-07T16:31:11+00:00",
     "chollito consola retro oled portatil tactil": "2026-12-07T17:31:13+00:00",
     "tarjeta recarga psn 100€": "2026-12-07T16:51:12+00:00",
     "technics eahaz40m2es inalambricos": "2026-12-07T17:21:11+00:00",
@@ -4330,7 +4328,11 @@
     "philips duo d2702b - telefonos fijos inalambricos, pantalla retroiliminada 4,6', llamadas manos libres, hasta 14 horas": "2026-12-21T16:01:20+00:00",
     "barra de sonido lg s60t 3.1 340w (subwoofer inalambrico 220w, ai sound pro, dolby digital, dts, bt 5.3)": "2026-12-21T16:01:20+00:00",
     "aisens asch-15w3wc044-w cargador inalambrico usb-c 3 en 1 de 15w blanco": "2026-12-21T16:01:20+00:00",
-    "suscripcion anual atresplayer planes premium al 50% de descuento (ej. plan familiar por 39,99 €/ano en vez de 79,99 €)": "2026-12-21T16:01:20+00:00"
+    "suscripcion anual atresplayer planes premium al 50% de descuento (ej. plan familiar por 39,99 €/ano en vez de 79,99 €)": "2026-12-21T16:01:20+00:00",
+    "auriculares deportivos inalambricos sennheiser cx 200 sport true wireless (-64%)": "2026-12-21T16:31:29+00:00",
+    "epic games regala demonic mahjong [hoy 17:00, 24h]": "2026-12-21T16:31:29+00:00",
+    "corsair skiff 100 plus teclado para juegos con cable quiet rgb – negro": "2026-12-21T16:31:29+00:00",
+    "amazon kindle colorsoft (modelo de 2024), 16 gb, negro [devolviendo funda y enchufe]": "2026-12-21T16:31:29+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
