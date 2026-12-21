@@ -119,26 +119,6 @@
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
   },
-  "asin:B00J28D3DW": {
-    "min_price": 4.99,
-    "ts": "2026-12-07T09:41:11+00:00",
-    "title": "Camiseta Deportiva Joma Combi Manga Corta Hombre (Tallas 5XS a 2XL) | Color Negro | Envío y Devoluci"
-  },
-  "asin:B0HCV7CR3H": {
-    "min_price": 12.32,
-    "ts": "2026-12-07T09:41:11+00:00",
-    "title": "Guirnalda Luces Navidad Exterior/Interior BOOPNEW 20m (200 LED, 8 Modos, Temporizador) | Blanco Cáli"
-  },
-  "asin:B079QF3G89": {
-    "min_price": 11.22,
-    "ts": "2026-12-07T09:41:11+00:00",
-    "title": "Amazon Basics Juego de Funda Nórdica Cama 80/90 (Microfibra, 135x200 cm + Almohada 50x80 cm) | Envío"
-  },
-  "asin:B0DBXW24ZB": {
-    "min_price": 59.99,
-    "ts": "2026-12-07T09:51:10+00:00",
-    "title": "PANASONIC HF630B 72H"
-  },
   "asin:B0FNWXZ115": {
     "min_price": 98.99,
     "ts": "2026-12-07T10:11:17+00:00",
@@ -3185,9 +3165,9 @@
     "title": "¡Súper oferta!"
   },
   "asin:B0FJY2ZWRH": {
-    "min_price": 29.99,
-    "ts": "2026-12-15T09:41:10+00:00",
-    "title": "Battlefield 6 Phantom Edition PS5 | Videojuegos | Castellano"
+    "min_price": 25.99,
+    "ts": "2026-12-21T10:01:24+00:00",
+    "title": "Battlefield 6 Phantom Edition PS5"
   },
   "asin:B0F7HKTH4H": {
     "min_price": 22.23,
@@ -4355,9 +4335,9 @@
     "title": "Logitech Signature Slim Solar+ K980 Teclado Inalámbrico QWERTY Español con Carga por Luz"
   },
   "asin:B0FT3KTYBW": {
-    "min_price": 27.99,
-    "ts": "2026-12-19T11:31:18+00:00",
-    "title": "Yakuza Kiwami 3 & Dark Ties - Edición Física (PS5)"
+    "min_price": 24.99,
+    "ts": "2026-12-21T10:01:24+00:00",
+    "title": "Videojuego Yakuza Kiwami 3 & Dark Ties PS5 (Remake + Spin-off Yoshitaka Mine, Textos Español, PEGI 1"
   },
   "asin:B0H62T8RPM": {
     "min_price": 749.0,
@@ -4848,5 +4828,15 @@
     "min_price": 429.0,
     "ts": "2026-12-21T09:31:41+00:00",
     "title": "CHOLLAZO: CÁMARA DEPORTIVA DJI OSMO ACTION 6"
+  },
+  "asin:B0FGK5M2BS": {
+    "min_price": 18.1,
+    "ts": "2026-12-21T10:01:24+00:00",
+    "title": "EA SPORTS FC 26 Standard Edition - PS5"
+  },
+  "asin:B0HCW1KYRL": {
+    "min_price": 19.85,
+    "ts": "2026-12-21T10:01:24+00:00",
+    "title": "The G-Lab Keyz Caesium EX 3C USB Gaming Keyboard 98% Rainbow QWERTY with Ñ"
   }
 }
