@@ -104,31 +104,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0GJDT9TWS": {
-    "min_price": 39.42,
-    "ts": "2026-12-07T17:51:11+00:00",
-    "title": "Long Gone Days Collector's Edition para PS5 – Edición coleccionista con libro de arte, banda sonora "
-  },
-  "asin:B0DZ68PCHY": {
-    "min_price": 17.04,
-    "ts": "2026-12-07T18:01:12+00:00",
-    "title": "Trípode Amazon Basics 152 cm con Mando Inalámbrico, Soporte y Bolsa (Cámara y Móvil) | Negro | Envío"
-  },
-  "asin:B0DGXVMNWY": {
-    "min_price": 14.99,
-    "ts": "2026-12-07T18:01:12+00:00",
-    "title": "UGREEN 2 unidades. Smart Finder Tracker Soporte iOS Localizador Bluetooth, 2 Años de Batería"
-  },
-  "asin:B0G2KG497M": {
-    "min_price": 68.66,
-    "ts": "2026-12-07T18:01:12+00:00",
-    "title": "Amazon Echo Hub (Devolviendo Ring)"
-  },
-  "asin:B0G6GBSSKZ": {
-    "min_price": 33.14,
-    "ts": "2026-12-07T18:01:12+00:00",
-    "title": "Winx Club: The Magic is Back - Nintendo Switch"
-  },
   "asin:B07TKGGJ1T": {
     "min_price": 29.99,
     "ts": "2026-12-07T18:21:11+00:00",
@@ -1030,8 +1005,8 @@
     "title": "TCL S45HE Barra de Sonido 2.0, 100W, Dolby Atmos, DTS Virtual:X, HDMI eARC, Bluetooth 5.2, Mando Úni"
   },
   "asin:B0FCDNJB22": {
-    "min_price": 22.23,
-    "ts": "2026-12-14T10:21:11+00:00",
+    "min_price": 19.99,
+    "ts": "2026-12-21T18:01:19+00:00",
     "title": "ANNO 117 Pax Romana PS5"
   },
   "asin:B0G92CHTP7": {
@@ -4823,5 +4798,10 @@
     "min_price": 6.9,
     "ts": "2026-12-21T17:31:20+00:00",
     "title": "Samsung Funda para Galaxy S24+, diseño Delgado, Color marrón | Original"
+  },
+  "asin:B0DPHFYNY4": {
+    "min_price": 89.99,
+    "ts": "2026-12-21T18:01:19+00:00",
+    "title": "KOORUI Monitor Gaming 27 Pulgadas 180Hz IPS FHD Pantalla PC Plana G2711V"
   }
 }
