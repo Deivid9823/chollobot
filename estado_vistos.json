@@ -1,11 +1,5 @@
 {
   "keys": {
-    "asin:B0C7CP6H46|11.80": "2026-12-07T07:41:09+00:00",
-    "asin:B0FPDYL4W8|12.91": "2026-12-07T07:51:14+00:00",
-    "id:tg:chollos100x100/1182|240.09": "2026-12-07T07:51:14+00:00",
-    "id:cm:2105719|32.98": "2026-12-07T08:01:15+00:00",
-    "ali:1005012594332389|581.34": "2026-12-07T08:01:15+00:00",
-    "asin:B0C7CPYJS6|124.55": "2026-12-07T08:01:15+00:00",
     "id:cm:2084682|0.00": "2026-12-07T08:11:12+00:00",
     "ali:1005013053655190|323.97": "2026-12-07T08:21:13+00:00",
     "id:cm:2105904|26.51": "2026-12-07T08:21:13+00:00",
@@ -2236,7 +2230,13 @@
     "asin:B0HHMXSFFC|299.00": "2026-12-21T07:31:38+00:00",
     "asin:B0H87Q3TQ8|527.60": "2026-12-21T07:31:38+00:00",
     "asin:B0CY685WCT|15.80": "2026-12-21T07:31:38+00:00",
-    "id:cm:2124903|669.00": "2026-12-21T07:31:38+00:00"
+    "id:cm:2124903|669.00": "2026-12-21T07:31:38+00:00",
+    "ali:3256810556273482|139.99": "2026-12-21T08:01:43+00:00",
+    "id:cm:2125140|19.99": "2026-12-21T08:01:43+00:00",
+    "id:cm:2124894|22.90": "2026-12-21T08:01:43+00:00",
+    "asin:B0CPJRRCPS|24.99": "2026-12-21T08:01:43+00:00",
+    "id:cm:2125261|492.53": "2026-12-21T08:01:43+00:00",
+    "asin:B01L1V41BA|2.40": "2026-12-21T08:01:43+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2246,13 +2246,7 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
-    "chollazo poco x8 pro max 5g": "2026-12-07T08:01:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "juego the crew motorfest limited edition ps5 (exclusiva amazon, fitted jungle pack, +600 vehiculos, 4k)": "2026-12-07T07:41:09+00:00",
-    "base de carga inalambrica magnetica amazon basics 25w qi2.2 negro (magsafe iphone 17/16/15/14/13/12, android, sin cargador)": "2026-12-07T07:51:14+00:00",
-    "chollazo realme 16 pro": "2026-12-07T07:51:14+00:00",
-    "juego resident evil 7 biohazard gold edition grotesque ver. para nintendo switch 2 | importacion asia nuevo": "2026-12-07T08:01:15+00:00",
-    "chollito technics eah-az40m2es auriculares bluetooth plata": "2026-12-07T08:01:15+00:00",
     "[gratis] 11 juegos para nintendo switch | no gravity games": "2026-12-07T08:11:12+00:00",
     "ofertaza procesador amd ryzen 7 7800x3d": "2026-12-07T08:41:10+00:00",
     "mesa plegable resina reforzada nyana home 180x74x74cm | camping, jardin y eventos | acero y pies antideslizantes | 2-8 personas": "2026-12-07T08:21:13+00:00",
@@ -4359,11 +4353,16 @@
     "samsung galaxy s26 fe, 128 gb, color grafito telefono movil con galaxy ai, camara 50mp, bateria 4900mah": "2026-12-21T07:31:38+00:00",
     "tp-link archer t2ub nano-adaptador wifi usb, ac600, 200 mbps, bluetooth 4.2": "2026-12-21T07:01:22+00:00",
     "xiaomi 18 pro max 12+512 gb azul con pantalla trasera bateria 7050 mah,snapdragon 8 elite extreme gen 6,pantalla de 6,9. varios colores": "2026-12-21T07:31:38+00:00",
-    "chollazo airpods 4 inalambricos": "2026-12-21T07:31:38+00:00",
+    "chollazo airpods 4 inalambricos": "2026-12-21T08:01:43+00:00",
     "videojuego the crew motorfest nintendo switch 2 (ubisoft, mundo abierto hawai, coches/motos, pegi 12)": "2026-12-21T07:31:38+00:00",
     "metaphor refantazio nintendo switch 2": "2026-12-21T07:31:38+00:00",
     "date a live: rio reincarnation (ps4)": "2026-12-21T07:31:38+00:00",
-    "¡flashforge creator 5 pro! impresora 3d con 4 cabezales independientes y cupon": "2026-12-21T07:31:38+00:00"
+    "¡flashforge creator 5 pro! impresora 3d con 4 cabezales independientes y cupon": "2026-12-21T07:31:38+00:00",
+    "ps5 - raidou remastered / recogida en tienda gratuita": "2026-12-21T08:01:43+00:00",
+    "bluey s happy snaps edicion libro de actividades nintendo switch 2": "2026-12-21T08:01:43+00:00",
+    "chollazo: pack teclado y raton, 2 unidades": "2026-12-21T08:01:43+00:00",
+    "seagate exos x24 hdd 24tb 7200 rpm 512mb 3.5′ sata": "2026-12-21T08:01:43+00:00",
+    "nilox spray de aire comprimido 400 ml para limpiar pc y teclados": "2026-12-21T08:01:43+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
