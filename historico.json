@@ -104,16 +104,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "ali:3256809624417730": {
-    "min_price": 24.21,
-    "ts": "2026-12-07T19:01:11+00:00",
-    "title": "CHOLLAZO MOVESPEED S10 10000MAH POWER BANK"
-  },
-  "asin:B0GMVH5FD3": {
-    "min_price": 18.22,
-    "ts": "2026-12-07T19:01:11+00:00",
-    "title": "Tetris | 2-4 Jugadores. +8 años, Estrategia."
-  },
   "asin:B0DRVLLB86": {
     "min_price": 117.0,
     "ts": "2026-12-07T19:11:11+00:00",
@@ -4793,5 +4783,15 @@
     "min_price": 89.99,
     "ts": "2026-12-21T18:01:19+00:00",
     "title": "KOORUI Monitor Gaming 27 Pulgadas 180Hz IPS FHD Pantalla PC Plana G2711V"
+  },
+  "asin:B0DDPMQJVH": {
+    "min_price": 14.98,
+    "ts": "2026-12-21T19:01:26+00:00",
+    "title": "Metapen Air8 Lápiz para Apple iPad 2018+,Rechazo Palma,Alta Precisión"
+  },
+  "asin:B0H8ZN6JT3": {
+    "min_price": 19.95,
+    "ts": "2026-12-21T19:01:26+00:00",
+    "title": "Ventilador triple CORSAIR RS360 II 360mm Marco Unificado"
   }
 }
