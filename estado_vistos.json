@@ -1,13 +1,5 @@
 {
   "keys": {
-    "asin:B0C2RSK776|44.99": "2026-12-07T09:11:12+00:00",
-    "id:cm:2106153|na": "2026-12-07T09:11:12+00:00",
-    "asin:B0DK6VCGBC|27.00": "2026-12-07T09:21:10+00:00",
-    "asin:B098BNH2FJ|16.02": "2026-12-07T09:21:10+00:00",
-    "asin:B08B3VCGCH|14.92": "2026-12-07T09:21:10+00:00",
-    "id:tg:chollos100x100/1188|184.51": "2026-12-07T09:21:10+00:00",
-    "asin:B0CKGQ7L5K|19.99": "2026-12-07T09:31:08+00:00",
-    "id:cm:2106168|14.95": "2026-12-07T09:31:08+00:00",
     "asin:B00J28D3DW|4.99": "2026-12-07T09:41:11+00:00",
     "asin:B0HCV7CR3H|12.32": "2026-12-07T09:41:11+00:00",
     "asin:B079QF3G89|11.22": "2026-12-07T09:41:11+00:00",
@@ -2228,7 +2220,13 @@
     "id:cm:2125072|19.99": "2026-12-21T09:01:22+00:00",
     "asin:B0FCG57NNL|209.80": "2026-12-21T09:01:22+00:00",
     "id:cm:2125165|215.00": "2026-12-21T09:01:22+00:00",
-    "asin:B0HHBN1JB8|131.00": "2026-12-21T09:01:22+00:00"
+    "asin:B0HHBN1JB8|131.00": "2026-12-21T09:01:22+00:00",
+    "id:cm:2125344|19.95": "2026-12-21T09:31:41+00:00",
+    "id:cm:2125381|39.95": "2026-12-21T09:31:41+00:00",
+    "id:cm:2125093|34.90": "2026-12-21T09:31:41+00:00",
+    "ali:1005013193741209|429.00": "2026-12-21T09:31:41+00:00",
+    "id:cm:2125285|549.00": "2026-12-21T09:31:41+00:00",
+    "id:cm:2125385|7.99": "2026-12-21T09:31:41+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-20T22:31:18+00:00",
@@ -2239,14 +2237,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "amazon echo spot | despertador inteligente con sonido de calidad| blanco, con acceso anticipado a alexa+": "2026-12-07T09:11:12+00:00",
-    "shovel knight pocket dungeon (cuenta usa/br/ca/mx)": "2026-12-07T09:11:12+00:00",
-    "mando inalambrico 8bitdo 64 bluetooth": "2026-12-07T09:21:10+00:00",
-    "chef & sommelier vasos de agua primary 35 cl juego de 6 (cristal, 2,67€/ud) | envio y devolucion gratis con amazon prime": "2026-12-07T09:21:10+00:00",
-    "veddelholzer condroprotector perros (125 capsulas) por 14,92€ (0,12€/ud) con cupon 15% + s&a | envio gratis con amazon prime": "2026-12-07T09:21:10+00:00",
-    "chollazo reloj garmin": "2026-12-07T09:21:10+00:00",
-    "cable hdmi de ultra alta velocidad para playstation 5 (2 m) - licencia oficial": "2026-12-07T09:31:08+00:00",
-    "f.i.s.t forged in shadow torch edicion limitada switch (sp)": "2026-12-07T09:31:08+00:00",
     "camiseta deportiva joma combi manga corta hombre (tallas 5xs a 2xl) | color negro | envio y devolucion gratis con amazon prime": "2026-12-07T09:41:11+00:00",
     "guirnalda luces navidad exterior/interior boopnew 20m (200 led, 8 modos, temporizador) | blanco calido | envio gratis con amazon prime": "2026-12-07T09:41:11+00:00",
     "amazon basics juego de funda nordica cama 80/90 (microfibra, 135x200 cm + almohada 50x80 cm) | envio y devolucion gratis con amazon prime": "2026-12-07T09:41:11+00:00",
@@ -4339,7 +4329,7 @@
     "nilox spray de aire comprimido 400 ml para limpiar pc y teclados": "2026-12-21T08:01:43+00:00",
     "nintendo switch 2 the crew motorfest": "2026-12-21T08:31:22+00:00",
     "aggelos 2 ps5": "2026-12-21T08:31:22+00:00",
-    "chollazo: camara deportiva dji osmo action 6": "2026-12-21T08:31:22+00:00",
+    "chollazo: camara deportiva dji osmo action 6": "2026-12-21T09:31:41+00:00",
     "mando universal para samsung smart tv - mando infrarrojo para samsung con botones de acceso directo streaming multimedia": "2026-12-21T08:31:22+00:00",
     "mochila acer predator robust para portatil hasta 18\" resistente al agua — 49,99€ envio gratis (minimo historico)": "2026-12-21T08:31:22+00:00",
     "little nightmares enhance para nintendo switch 2": "2026-12-21T09:01:22+00:00",
@@ -4347,7 +4337,12 @@
     "battlefield 6 ps5": "2026-12-21T09:01:22+00:00",
     "samsung galaxy watch8 44 mm bluetooth gris oscuro – exynos 3 nm, amoled 3000 nits, galaxy ai, salud y sueno, 3+1 anos de garantia": "2026-12-21T09:01:22+00:00",
     "recopilacion drones hoverair x1 (combo 215€, pro 367€ y promax 523€ · 2.7k/4k, hasta 120 fps, ia)": "2026-12-21T09:01:22+00:00",
-    "fitbit edge de google por solo 131 € con cupon": "2026-12-21T09:01:22+00:00"
+    "fitbit edge de google por solo 131 € con cupon": "2026-12-21T09:01:22+00:00",
+    "final fantasy xvi ps5": "2026-12-21T09:31:41+00:00",
+    "metal gear solid delta snake eater day one edition ps5 (sp)": "2026-12-21T09:31:41+00:00",
+    "cyberpunk 2077 ultimate edition playstation 5": "2026-12-21T09:31:41+00:00",
+    "asus vivobook 15 (f1504) | intel core 5 320 | 16gb | 512gb + raton de regalo": "2026-12-21T09:31:41+00:00",
+    "puma 77 nuevos articulos desde 7'99€, hasta el 80% de descuento": "2026-12-21T09:31:41+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -9,11 +9,6 @@
     "ts": "2026-12-07T17:31:13+00:00",
     "title": "CHOLLITO AYN THOR CONSOLA RETRO PORTÁTIL"
   },
-  "asin:B0C2RSK776": {
-    "min_price": 44.99,
-    "ts": "2026-12-07T09:11:12+00:00",
-    "title": "Amazon Echo Spot | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Al"
-  },
   "asin:B0GM769PCG": {
     "min_price": 37.93,
     "ts": "2026-12-13T22:11:10+00:00",
@@ -123,26 +118,6 @@
     "min_price": 39.99,
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
-  },
-  "asin:B0DK6VCGBC": {
-    "min_price": 27.0,
-    "ts": "2026-12-07T09:21:10+00:00",
-    "title": "Mando Inalámbrico 8BitDo 64 Bluetooth"
-  },
-  "asin:B098BNH2FJ": {
-    "min_price": 16.02,
-    "ts": "2026-12-07T09:21:10+00:00",
-    "title": "Chef & Sommelier Vasos de Agua Primary 35 cl Juego de 6 (Cristal, 2,67€/ud) | Envío y Devolución Gra"
-  },
-  "asin:B08B3VCGCH": {
-    "min_price": 14.92,
-    "ts": "2026-12-07T09:21:10+00:00",
-    "title": "Veddelholzer Condroprotector Perros (125 cápsulas) por 14,92€ (0,12€/ud) con Cupón 15% + S&A | Envío"
-  },
-  "asin:B0CKGQ7L5K": {
-    "min_price": 19.99,
-    "ts": "2026-12-07T09:31:08+00:00",
-    "title": "Cable HDMI de ultra alta velocidad para PlayStation 5 (2 m) - Licencia oficial"
   },
   "asin:B00J28D3DW": {
     "min_price": 4.99,
@@ -4868,5 +4843,10 @@
     "min_price": 131.0,
     "ts": "2026-12-21T09:01:22+00:00",
     "title": "Fitbit Edge de Google por solo 131 € con cupón"
+  },
+  "ali:1005013193741209": {
+    "min_price": 429.0,
+    "ts": "2026-12-21T09:31:41+00:00",
+    "title": "CHOLLAZO: CÁMARA DEPORTIVA DJI OSMO ACTION 6"
   }
 }
