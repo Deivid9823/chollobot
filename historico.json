@@ -119,16 +119,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0D5YWHLDJ": {
-    "min_price": 15.2,
-    "ts": "2026-12-07T14:11:11+00:00",
-    "title": "Amazon Echo Dot + Ring Intercom (Devolviendo Ring Intercom)"
-  },
-  "asin:B0D7VBRWWC": {
-    "min_price": 15.99,
-    "ts": "2026-12-07T14:11:11+00:00",
-    "title": "QUOLIX Walkie Talkie Niños Recargable, Largo Alcance con Batería Li-Ion 8 Canales y 99 códigos - con"
-  },
   "asin:B0G2L34Q4F": {
     "min_price": 9.49,
     "ts": "2026-12-07T14:41:13+00:00",
@@ -4818,5 +4808,15 @@
     "min_price": 109.0,
     "ts": "2026-12-21T14:01:22+00:00",
     "title": "Beats Solo 4 - Auriculares Wireless Bluetooth on-Ear, compatibles con Apple y Android, con hasta 50 "
+  },
+  "asin:B0H78C37LG": {
+    "min_price": 30.99,
+    "ts": "2026-12-21T14:31:40+00:00",
+    "title": "PS5 - Hellraiser Revival"
+  },
+  "ali:1005009759879521": {
+    "min_price": 51.15,
+    "ts": "2026-12-21T14:31:40+00:00",
+    "title": "CHOLLAZO CAFETERA PORTÁTIL 3 EN 1"
   }
 }

@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2106629|8.50": "2026-12-07T14:11:11+00:00",
-    "asin:B0D5YWHLDJ|15.20": "2026-12-07T14:11:11+00:00",
-    "id:cm:2105915|138.00": "2026-12-07T14:11:11+00:00",
-    "asin:B0D7VBRWWC|15.99": "2026-12-07T14:11:11+00:00",
     "asin:B0G2L34Q4F|9.49": "2026-12-07T14:41:13+00:00",
     "id:cm:2106593|197.10": "2026-12-07T14:41:13+00:00",
     "id:cm:2106341|19.99": "2026-12-07T14:51:08+00:00",
@@ -2225,7 +2221,10 @@
     "asin:B0D4PD799H|289.00": "2026-12-21T14:01:22+00:00",
     "asin:B0CGKG9NSY|109.00": "2026-12-21T14:01:22+00:00",
     "id:cm:2108870|33.95": "2026-12-21T14:01:22+00:00",
-    "id:cm:2125787|19.90": "2026-12-21T14:01:22+00:00"
+    "id:cm:2125787|19.90": "2026-12-21T14:01:22+00:00",
+    "asin:B0H78C37LG|30.99": "2026-12-21T14:31:40+00:00",
+    "id:cm:2125653|24.99": "2026-12-21T14:31:40+00:00",
+    "ali:1005009759879521|51.15": "2026-12-21T14:31:40+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2236,10 +2235,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "recopilacion tommy jeans, timberland y boss en prive by zalando: camisetas, bolsos, zapatillas y chaquetas (hasta -76 %, desde 8,50 €)": "2026-12-07T14:11:11+00:00",
-    "amazon echo dot + ring intercom (devolviendo ring intercom)": "2026-12-07T14:11:11+00:00",
-    "huawei watch gt 6 (46 mm black, gps, pantalla amoled 1,47\") por 138,74€": "2026-12-07T14:11:11+00:00",
-    "quolix walkie talkie ninos recargable, largo alcance con bateria li-ion 8 canales y 99 codigos - con funcion vox lcd paquete de 3": "2026-12-07T14:11:11+00:00",
     "iniu – pack de 2 cables usb-c a tipo c de 240w pd, carga rapida, 2 m": "2026-12-07T14:41:13+00:00",
     "samsung q600h barra de sonido 3.1.2ch dolby atmos (sin cashback)": "2026-12-07T14:41:13+00:00",
     "polloliebre y el tesoro de barbapico ps5": "2026-12-07T14:51:08+00:00",
@@ -4326,7 +4321,7 @@
     "cartucho juego retro evercade: piko interactive collection 1": "2026-12-21T12:01:18+00:00",
     "sirui saturn 35mm t2.9 1.6x full frame carbono fibra anamorphic lens, ligero cine cinema objetivo lens lenses lente para drones": "2026-12-21T12:31:20+00:00",
     "pulsera de actividad - xiaomi smart band 11 active, gris, 135 - 215 mm, pantalla tft 1.47\", hasta 21 dias de autonomia": "2026-12-21T12:31:20+00:00",
-    "ps5 - hellraiser revival": "2026-12-21T13:01:20+00:00",
+    "ps5 - hellraiser revival": "2026-12-21T14:31:40+00:00",
     "oho sunshine bluetooth audio sunglasses, lightweight open ear sport glasses, 10h playtime, uv400 ansi z87.1, voice control, hay + colores": "2026-12-21T13:01:20+00:00",
     "dron fpv con 2 camaras 4k para adultos, pantalla lcd en el mando a distancia, motores sin escobillas, miniquadcopter plegable.": "2026-12-21T14:01:22+00:00",
     "god of war ragnarok pc (steam, clave europa)": "2026-12-21T13:01:20+00:00",
@@ -4336,7 +4331,9 @@
     "videojuego battlefield 6 ps5 (ea, campana + multijugador 64 jug. + portal, crossplay, dualsense, pegi 16)": "2026-12-21T14:01:22+00:00",
     "smart tv tcl 50v6d 50\" 4k uhd fire tv (hdr10+, dolby atmos, dts:x, game master, airplay 2, alexa, cl. f)": "2026-12-21T14:01:22+00:00",
     "teclado royal kludge rkr75 iso-es hot-swappable switch brown skycyan": "2026-12-21T14:01:22+00:00",
-    "auriculares gaming patriot viper pv3607umlk 7.1 negro": "2026-12-21T14:01:22+00:00"
+    "auriculares gaming patriot viper pv3607umlk 7.1 negro": "2026-12-21T14:01:22+00:00",
+    "videojuego the crew motorfest nintendo switch 2 (mundo abierto hawai, +30 playlists, 800+ vehiculos, gkc)": "2026-12-21T14:31:40+00:00",
+    "chollazo cafetera portatil 3 en 1": "2026-12-21T14:31:40+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
