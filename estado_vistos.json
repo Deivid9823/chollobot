@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2106923|5.00": "2026-12-07T19:11:11+00:00",
-    "asin:B0DRVLLB86|117.00": "2026-12-07T19:11:11+00:00",
-    "asin:B0DW8M49FJ|34.49": "2026-12-07T19:11:11+00:00",
     "asin:B0H7JX2S2Z|24.30": "2026-12-07T19:33:57+00:00",
     "asin:B01DJ2QB9O|5.22": "2026-12-07T19:33:57+00:00",
     "id:cm:2102317|899.00": "2026-12-07T19:33:57+00:00",
@@ -2219,7 +2216,14 @@
     "id:cm:2126093|175.27": "2026-12-21T18:31:21+00:00",
     "id:cm:2124787|81.99": "2026-12-21T19:01:26+00:00",
     "asin:B0DDPMQJVH|14.98": "2026-12-21T19:01:26+00:00",
-    "asin:B0H8ZN6JT3|19.95": "2026-12-21T19:01:26+00:00"
+    "asin:B0H8ZN6JT3|19.95": "2026-12-21T19:01:26+00:00",
+    "id:cm:2125850|27.95": "2026-12-21T19:31:20+00:00",
+    "id:cm:2126142|799.00": "2026-12-21T19:31:20+00:00",
+    "asin:B0G19NGBK7|18.85": "2026-12-21T19:31:20+00:00",
+    "id:cm:2126024|20.00": "2026-12-21T19:31:20+00:00",
+    "id:cm:2126043|93.00": "2026-12-21T19:31:20+00:00",
+    "asin:B0HRV89SWF|13.65": "2026-12-21T19:31:20+00:00",
+    "id:cm:2122945|56.43": "2026-12-21T19:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2230,9 +2234,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "topspin 2k25 ps5": "2026-12-07T19:11:11+00:00",
-    "mars gaming mv-27c, monitor gaming curvo 27” fhd 1080p 200hz, hdr10 1ms, low blue light y flicker free, hdmi + displayport + jack 3.5": "2026-12-07T19:11:11+00:00",
-    "cuktech 140w cargador usb c rapido gan pd 3.1, 4 puertos con 240w cable type c 1,5m": "2026-12-07T19:11:11+00:00",
     "just dance: decades of hits (actualizacion gratuita a switch 2)": "2026-12-07T19:33:57+00:00",
     "energizer recharge power plus pila recargable aaa (paquette de 4)": "2026-12-07T19:33:57+00:00",
     "tv philips oled 55oled801/12 55\" 4k ultrahd 120hz": "2026-12-07T19:33:57+00:00",
@@ -4324,7 +4325,14 @@
     "router d-link g530 5g nr wi-fi 6 ax3000 con ranura sim en pccomponentes": "2026-12-21T18:31:21+00:00",
     "smartwatch mibro gs pro 2, gps, 5atm, pantalla amoled 1,43’’": "2026-12-21T19:01:26+00:00",
     "metapen air8 lapiz para apple ipad 2018+,rechazo palma,alta precision": "2026-12-21T19:01:26+00:00",
-    "ventilador triple corsair rs360 ii 360mm marco unificado": "2026-12-21T19:01:26+00:00"
+    "ventilador triple corsair rs360 ii 360mm marco unificado": "2026-12-21T19:01:26+00:00",
+    "final fantasy tactics ivalice chronicles para playstation 5": "2026-12-21T19:31:20+00:00",
+    "google pixel 11 obsidiana 256 gb + asus chromebook cx1505cta-s70456": "2026-12-21T19:31:20+00:00",
+    "iniu 45w carga rapida power bank, 10000mah | cable usb c integrado, apto para avion | verde o rojo": "2026-12-21T19:31:20+00:00",
+    "granada, albolote. hotel bs principe felipe solo 20€ pp. fechas hasta marzo": "2026-12-21T19:31:20+00:00",
+    "2 noches en lanzarote, hotel 4* todo incluido. costa teguise. enero": "2026-12-21T19:31:20+00:00",
+    "cargador rapido rekna 60w con 4 cables usb-c": "2026-12-21T19:31:20+00:00",
+    "auriculares nothing ear": "2026-12-21T19:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

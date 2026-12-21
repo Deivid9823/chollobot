@@ -104,16 +104,6 @@
     "ts": "2026-12-09T20:01:12+00:00",
     "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
   },
-  "asin:B0DRVLLB86": {
-    "min_price": 117.0,
-    "ts": "2026-12-07T19:11:11+00:00",
-    "title": "Mars Gaming MV-27C, Monitor Gaming Curvo 27” FHD 1080p 200Hz, HDR10 1ms, Low Blue Light y Flicker Fr"
-  },
-  "asin:B0DW8M49FJ": {
-    "min_price": 34.49,
-    "ts": "2026-12-07T19:11:11+00:00",
-    "title": "CUKTECH 140W Cargador USB C Rápido GAN PD 3.1, 4 Puertos con 240W Cable Type C 1,5M"
-  },
   "asin:B0H7JX2S2Z": {
     "min_price": 24.3,
     "ts": "2026-12-07T19:33:57+00:00",
@@ -4793,5 +4783,15 @@
     "min_price": 19.95,
     "ts": "2026-12-21T19:01:26+00:00",
     "title": "Ventilador triple CORSAIR RS360 II 360mm Marco Unificado"
+  },
+  "asin:B0G19NGBK7": {
+    "min_price": 18.85,
+    "ts": "2026-12-21T19:31:20+00:00",
+    "title": "INIU 45W Carga Rapida Power Bank, 10000mAh | Cable USB C Integrado, Apto para Avión | Verde o Rojo"
+  },
+  "asin:B0HRV89SWF": {
+    "min_price": 13.65,
+    "ts": "2026-12-21T19:31:20+00:00",
+    "title": "Cargador rápido REKNA 60W con 4 cables USB-C"
   }
 }
