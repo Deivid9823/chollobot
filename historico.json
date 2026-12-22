@@ -104,11 +104,6 @@
     "ts": "2026-12-18T15:01:35+00:00",
     "title": "Ring Intercom Audio + Amazon Echo Spot ( Devolviendo el Amazon Echo Spot)"
   },
-  "asin:B0CD2KG7ZL": {
-    "min_price": 48.8,
-    "ts": "2026-12-08T00:41:14+00:00",
-    "title": "Thermaltake Smart BM3 750W Power Supply"
-  },
   "asin:B0HJWNKM3S": {
     "min_price": 36.49,
     "ts": "2026-12-08T06:11:11+00:00",
@@ -4723,5 +4718,10 @@
     "min_price": 15.0,
     "ts": "2026-12-22T00:31:19+00:00",
     "title": "Brennenstuhl Premium-Line regleta de enchufes 6 Tomas, 5m"
+  },
+  "asin:B0GQLY4D9F": {
+    "min_price": 33.99,
+    "ts": "2026-12-22T01:01:20+00:00",
+    "title": "XIAOMI Redmi Buds 8, auriculares inalámbricos, ANC 50 dB, 44 h"
   }
 }
