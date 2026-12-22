@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0CV5B6CTN|22.74": "2026-12-08T14:11:23+00:00",
-    "asin:B09VCBKCFW|71.99": "2026-12-08T14:21:11+00:00",
-    "asin:B0DKFMSMYK|347.07": "2026-12-08T14:21:11+00:00",
-    "id:tg:chollos100x100/1235|187.00": "2026-12-08T14:21:11+00:00",
-    "asin:B08BZB6YX5|12.96": "2026-12-08T14:31:11+00:00",
     "asin:B07R59GM87|8.99": "2026-12-08T14:41:10+00:00",
     "asin:B0DLWWKDX9|22.99": "2026-12-08T14:51:11+00:00",
     "id:cm:2107232|54.84": "2026-12-08T14:51:11+00:00",
@@ -2211,7 +2206,12 @@
     "id:cm:2126997|93.00": "2026-12-22T13:01:19+00:00",
     "asin:B0BZWNLDRN|29.99": "2026-12-22T14:01:16+00:00",
     "asin:B075VH6DJF|79.99": "2026-12-22T14:01:16+00:00",
-    "id:cm:2127056|299.00": "2026-12-22T14:01:16+00:00"
+    "id:cm:2127056|299.00": "2026-12-22T14:01:16+00:00",
+    "asin:B0HCPTNRZJ|409.99": "2026-12-22T14:31:20+00:00",
+    "ali:3256812040209001|31.19": "2026-12-22T14:31:20+00:00",
+    "id:tg:chollos100x100/1741|39.99": "2026-12-22T14:31:20+00:00",
+    "id:cm:2127091|55.00": "2026-12-22T14:31:20+00:00",
+    "asin:B0FV35GJ27|10.77": "2026-12-22T14:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2222,11 +2222,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "proteina hidrolizada de suero beverly hydro protein 1 kg (chocolate frambuesa) - 28 servicios": "2026-12-08T14:11:23+00:00",
-    "glorious gmmk pro 75% teclado mecanico hot swap de (negro) - de qwertz": "2026-12-08T14:21:11+00:00",
-    "amd ryzen 7 9800x3d": "2026-12-08T14:21:11+00:00",
-    "chollazo camara 360°": "2026-12-08T14:21:11+00:00",
-    "30 metros cable fibra optica": "2026-12-08T14:31:11+00:00",
     "tarjeta micro sd 64 gb +adaptador": "2026-12-08T14:41:10+00:00",
     "resident evil 7 gold edition ps5": "2026-12-08T14:51:11+00:00",
     "auriculares cmf headphone pro: hasta 100 horas de autonomia y cancelacion activa de ruido (anc) que reduce hasta un 99 % el ruido ambiental": "2026-12-08T14:51:11+00:00",
@@ -4306,7 +4301,12 @@
     "colmar (alsacia) : vuelos + 2 noches en aparthotel 4* 93€/pmarzo": "2026-12-22T13:01:19+00:00",
     "chollito: proteina vegana 750 g cappuccino": "2026-12-22T14:01:16+00:00",
     "ojo esta volando este chollazo!! jeans jack & jones slim fit": "2026-12-22T14:01:16+00:00",
-    "todo incluido gran canaria: hotel con vuelos 4 noches desde 299€/persona | mayo - junio": "2026-12-22T14:01:16+00:00"
+    "todo incluido gran canaria: hotel con vuelos 4 noches desde 299€/persona | mayo - junio": "2026-12-22T14:01:16+00:00",
+    "consola nintendo switch 2 v2 bateria extraible (con cupon)": "2026-12-22T14:31:20+00:00",
+    "chollazo: inflador portatil de neumaticos": "2026-12-22T14:31:20+00:00",
+    "preciazo plancha vertical": "2026-12-22T14:31:20+00:00",
+    "marrakech (marruecos) vuelo directo + 2 noches en riad de la medina con desayunos desde malaga por 55 €/persona": "2026-12-22T14:31:20+00:00",
+    "mr. wonderful - diario personal + boli con tinta normal e invisible hello kitty - today is a good day to smile": "2026-12-22T14:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

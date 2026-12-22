@@ -109,26 +109,6 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B0CV5B6CTN": {
-    "min_price": 22.74,
-    "ts": "2026-12-08T14:11:23+00:00",
-    "title": "Proteína Hidrolizada de Suero Beverly HYDRO PROTEIN 1 kg (Chocolate Frambuesa) - 28 servicios"
-  },
-  "asin:B09VCBKCFW": {
-    "min_price": 71.99,
-    "ts": "2026-12-08T14:21:11+00:00",
-    "title": "GLORIOUS GMMK Pro 75% Teclado Mecánico Hot Swap DE (Negro) - DE QWERTZ"
-  },
-  "asin:B0DKFMSMYK": {
-    "min_price": 347.07,
-    "ts": "2026-12-08T14:21:11+00:00",
-    "title": "AMD Ryzen 7 9800x3d"
-  },
-  "asin:B08BZB6YX5": {
-    "min_price": 12.96,
-    "ts": "2026-12-08T14:31:11+00:00",
-    "title": "30 Metros Cable Fibra Óptica"
-  },
   "asin:B07R59GM87": {
     "min_price": 8.99,
     "ts": "2026-12-08T14:41:10+00:00",
@@ -4653,5 +4633,20 @@
     "min_price": 79.99,
     "ts": "2026-12-22T14:01:16+00:00",
     "title": "OJO ESTÁ VOLANDO ESTE CHOLLAZO!! JEANS JACK & JONES SLIM FIT"
+  },
+  "asin:B0HCPTNRZJ": {
+    "min_price": 409.99,
+    "ts": "2026-12-22T14:31:20+00:00",
+    "title": "Consola Nintendo Switch 2 V2 Batería extraíble (con cupon)"
+  },
+  "ali:3256812040209001": {
+    "min_price": 31.19,
+    "ts": "2026-12-22T14:31:20+00:00",
+    "title": "CHOLLAZO: INFLADOR PORTÁTIL DE NEUMÁTICOS"
+  },
+  "asin:B0FV35GJ27": {
+    "min_price": 10.77,
+    "ts": "2026-12-22T14:31:20+00:00",
+    "title": "Mr. Wonderful - Diario personal + boli con tinta normal e invisible Hello Kitty - Today is a good da"
   }
 }
