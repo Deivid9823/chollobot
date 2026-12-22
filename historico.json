@@ -104,25 +104,10 @@
     "ts": "2026-12-13T22:21:21+00:00",
     "title": "Little Nightmares III nintendo switch"
   },
-  "asin:B09B82S4S5": {
-    "min_price": 7.99,
-    "ts": "2026-12-08T12:41:09+00:00",
-    "title": "Nintendo Switch - Rayman Legends Definitive Edition"
-  },
-  "asin:B07CVQ7ZRL": {
-    "min_price": 15.99,
-    "ts": "2026-12-08T12:41:09+00:00",
-    "title": "GLORIOUS Switches Gateron Red 120 Pzs para Teclado Mecánico 3 Pines"
-  },
   "asin:B09B13XFGY": {
     "min_price": 296.66,
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
-  },
-  "asin:B09XMW37N4": {
-    "min_price": 14.99,
-    "ts": "2026-12-08T13:01:14+00:00",
-    "title": "MadIson Possessed Edition PS4/5"
   },
   "asin:B0D7HGK14R": {
     "min_price": 14.99,
@@ -4683,5 +4668,10 @@
     "min_price": 31.29,
     "ts": "2026-12-22T12:31:26+00:00",
     "title": "LEGO Minecraft El Esqueleto 21594"
+  },
+  "asin:B0FHHTWFHF": {
+    "min_price": 92.95,
+    "ts": "2026-12-22T13:01:19+00:00",
+    "title": "Logitech MX Master 4 for Mac, ratón Bluetooth ergonómico"
   }
 }
