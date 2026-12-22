@@ -104,16 +104,6 @@
     "ts": "2026-12-13T22:21:21+00:00",
     "title": "Little Nightmares III nintendo switch"
   },
-  "asin:B0HP1QGYG8": {
-    "min_price": 35.69,
-    "ts": "2026-12-08T11:41:13+00:00",
-    "title": "Altavoz Bluetooth Potente 80W"
-  },
-  "asin:B0CC3BJKGN": {
-    "min_price": 74.11,
-    "ts": "2026-12-08T12:01:15+00:00",
-    "title": "PreSonus Eris 3.5 Gen 2 Monitores de Estudio Escritorio 50W Par Negro"
-  },
   "asin:B0C81KX9K3": {
     "min_price": 19.03,
     "ts": "2026-12-08T12:21:14+00:00",
@@ -4678,5 +4668,20 @@
     "min_price": 439.0,
     "ts": "2026-12-22T11:01:31+00:00",
     "title": "Consola Nintendo Switch 2 V2 (Batería extraíble, 7,9\" FHD 120Hz HDR10, 256GB, 4K 60fps TV, Joy-Con 2"
+  },
+  "asin:B0GZW2VK3B": {
+    "min_price": 99.0,
+    "ts": "2026-12-22T12:01:21+00:00",
+    "title": "CHOLLAZO: AURICULARES NOTHING EAR (3A)"
+  },
+  "asin:B09BFT7NZJ": {
+    "min_price": 8.99,
+    "ts": "2026-12-22T12:01:21+00:00",
+    "title": "Tapo P110 - Enchufe Inteligente WiFi, Medición de Consumo,Control App/Voz"
+  },
+  "asin:B0FC5C7VCJ": {
+    "min_price": 92.95,
+    "ts": "2026-12-22T12:01:21+00:00",
+    "title": "Logitech MX Master 4 for Mac, ratón Bluetooth ergonómico"
   }
 }

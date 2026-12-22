@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0HP1QGYG8|35.69": "2026-12-08T11:41:13+00:00",
-    "asin:B0CC3BJKGN|74.11": "2026-12-08T12:01:15+00:00",
     "asin:B0C81KX9K3|19.03": "2026-12-08T12:21:14+00:00",
     "asin:B09B82S4S5|7.99": "2026-12-08T12:41:09+00:00",
     "asin:B07CVQ7ZRL|15.99": "2026-12-08T12:41:09+00:00",
@@ -2212,7 +2210,12 @@
     "id:cm:2126865|0.59": "2026-12-22T11:31:25+00:00",
     "id:tg:chollos100x100/1735|69.99": "2026-12-22T11:31:25+00:00",
     "id:cm:2126879|319.00": "2026-12-22T11:31:25+00:00",
-    "id:cm:2126861|125.00": "2026-12-22T11:31:25+00:00"
+    "id:cm:2126861|125.00": "2026-12-22T11:31:25+00:00",
+    "asin:B0GZW2VK3B|99.00": "2026-12-22T12:01:21+00:00",
+    "asin:B09BFT7NZJ|8.99": "2026-12-22T12:01:21+00:00",
+    "id:cm:2126520|699.00": "2026-12-22T12:01:21+00:00",
+    "id:cm:2126821|126.00": "2026-12-22T12:01:21+00:00",
+    "asin:B0FC5C7VCJ|92.95": "2026-12-22T12:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2222,8 +2225,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "altavoz bluetooth potente 80w": "2026-12-08T11:41:13+00:00",
-    "presonus eris 3.5 gen 2 monitores de estudio escritorio 50w par negro": "2026-12-08T12:01:15+00:00",
     "nenuco y su trineo muneco bebe famosa (35 cm, mono rosa, +2 anos) | envio y devolucion gratis con amazon prime | regalo navidad": "2026-12-08T12:21:14+00:00",
     "nintendo switch - rayman legends definitive edition": "2026-12-08T12:41:09+00:00",
     "glorious switches gateron red 120 pzs para teclado mecanico 3 pines": "2026-12-08T12:41:09+00:00",
@@ -2481,7 +2482,7 @@
     "hbo max al 50% durante un ano": "2026-12-10T11:01:15+00:00",
     "gratis :: 3 meses de spotify premium |": "2026-12-10T11:01:15+00:00",
     "logitech g102 lightsync raton gaming 8000dpi blanco": "2026-12-10T11:01:15+00:00",
-    "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-10T11:01:15+00:00",
+    "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T12:01:21+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "ubisoft mario + the lapins cretins sparks of hope nintendo switch": "2026-12-10T11:01:15+00:00",
     "consola portatil retro anbernic rg34xx (64 gb · 5.000 juegos)": "2026-12-10T11:21:12+00:00",
@@ -4309,7 +4310,11 @@
     "seleccion de productos de la seccion outlet de ikea. [6] descuentos entre el 25% y el 40%.": "2026-12-22T11:31:25+00:00",
     "chollazo teclado corsair": "2026-12-22T11:31:25+00:00",
     "¡el paraiso canario del sol! fuerteventura ¡5 noches ! con vuelos + todo incluido (desde 319€/pers en mayo)": "2026-12-22T11:31:25+00:00",
-    "¡venecia! vuelos directos desde barcelona + 3 noches hotel 4* con desayuno por 125 €/persona en febrero": "2026-12-22T11:31:25+00:00"
+    "¡venecia! vuelos directos desde barcelona + 3 noches hotel 4* con desayuno por 125 €/persona en febrero": "2026-12-22T11:31:25+00:00",
+    "chollazo: auriculares nothing ear (3a)": "2026-12-22T12:01:21+00:00",
+    "tapo p110 - enchufe inteligente wifi, medicion de consumo,control app/voz": "2026-12-22T12:01:21+00:00",
+    "apple macbook neo 13\" apple a18 pro 8gb 256gb ssd gpu 5 nucleos macos plata": "2026-12-22T12:01:21+00:00",
+    "barra de sonido hisense ax5100q | bluetooth, subwoofer inalambrico, 580 w, hi- concerto, hdmi earc, dolby atmos": "2026-12-22T12:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
