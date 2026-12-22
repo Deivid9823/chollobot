@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2107622|339.00": "2026-12-08T10:41:14+00:00",
-    "id:cm:2107305|5.99": "2026-12-08T10:41:14+00:00",
-    "id:cm:2071871|469.00": "2026-12-08T10:51:15+00:00",
     "id:cm:2107705|1.94": "2026-12-08T11:11:11+00:00",
     "asin:B0C5PBC1D2|19.18": "2026-12-08T11:11:11+00:00",
     "asin:B0DJ9H1K74|721.65": "2026-12-08T11:11:11+00:00",
@@ -2215,7 +2212,10 @@
     "id:cm:2126696|24.95": "2026-12-22T10:01:21+00:00",
     "id:cm:2126682|24.95": "2026-12-22T10:31:21+00:00",
     "id:tg:cholloschina/196073|189.00": "2026-12-22T10:31:21+00:00",
-    "id:cm:2126724|10.99": "2026-12-22T10:31:21+00:00"
+    "id:cm:2126724|10.99": "2026-12-22T10:31:21+00:00",
+    "asin:B0F3GWXLTS|439.00": "2026-12-22T11:01:31+00:00",
+    "id:cm:2126765|na": "2026-12-22T11:01:31+00:00",
+    "id:cm:2126834|720.00": "2026-12-22T11:01:31+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2225,9 +2225,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "nintendo switch 2 (version europea | envio desde espana) por 339,32€ con cupon + scalapay en aliexpress": "2026-12-08T10:41:14+00:00",
-    "build your own mega bento bundle: elige entre 30 juegos de estilo japones para steam (until then, battle chef brigade, nexomon, gal*gun...)": "2026-12-08T10:41:14+00:00",
-    "monitor asus rog strix xg27aqwmg tandem trueblack oled 26.5\" quad hd 280hz 0.03ms gaming": "2026-12-08T10:51:15+00:00",
     "paquete oddboxx con los 4 juegos (steam)": "2026-12-08T11:11:11+00:00",
     "luz axolotl minecraft - lampara oficial con 5 modos de color, decoracion para gamers, funciona a pilas": "2026-12-08T11:11:11+00:00",
     "sonos barra de sonido arc ultra con dolby atmos y control por voz - sonido envolvente 9.1.4 para la tele y la musica - negro": "2026-12-08T11:11:11+00:00",
@@ -4315,7 +4312,10 @@
     "spirit mancer collectors edition para nintendo switch en todoconsolas | calendario de adviento dia 22": "2026-12-22T10:01:21+00:00",
     "sword of the necromancer collection special edition ps5 /switch (sp)": "2026-12-22T10:31:21+00:00",
     "[chollazo] volante logitech g29 con auriculares astro a10 por 189€": "2026-12-22T10:31:21+00:00",
-    "super dragon ball heroes switch nintendo switch": "2026-12-22T10:31:21+00:00"
+    "super dragon ball heroes switch nintendo switch": "2026-12-22T10:31:21+00:00",
+    "consola nintendo switch 2 v2 (bateria extraible, 7,9\" fhd 120hz hdr10, 256gb, 4k 60fps tv, joy-con 2)": "2026-12-22T11:01:31+00:00",
+    "spells pack 2 - shadow spells": "2026-12-22T11:01:31+00:00",
+    "tv lg oled55c66lb 55'' - clientes movistar": "2026-12-22T11:01:31+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
