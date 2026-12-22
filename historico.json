@@ -109,40 +109,10 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B0D54PSLXD": {
-    "min_price": 110.0,
-    "ts": "2026-12-08T17:41:09+00:00",
-    "title": "CHOLLAZO LEVI'S 511 SLIM B&T"
-  },
-  "asin:B0DMWSXRV1": {
-    "min_price": 34.27,
-    "ts": "2026-12-08T17:41:09+00:00",
-    "title": "Xiaomi 165W Power Bank 10000mAh (Integrated Cable) GL, Power Bank con Capacidad de Auto-Recarga de h"
-  },
   "asin:B0FHPXTN4S": {
     "min_price": 37.99,
     "ts": "2026-12-15T12:21:12+00:00",
     "title": "A4 Impresora portátil térmica C80 | Sin Tinta Bluetooth | Compatibles A4 A5 B5 & Carta"
-  },
-  "ali:3256813321629417": {
-    "min_price": 82.39,
-    "ts": "2026-12-08T17:41:09+00:00",
-    "title": "¡Chollazo!"
-  },
-  "asin:B0BK53STXJ": {
-    "min_price": 19.9,
-    "ts": "2026-12-08T17:51:12+00:00",
-    "title": "ASUS PCE-AXE5400, Adaptador WiFi 6E PCI-E con 2 Antenas externas, soporta la Banda de 6GHz, 160MHz, "
-  },
-  "asin:B0F5HPCLGB": {
-    "min_price": 11.72,
-    "ts": "2026-12-08T18:01:15+00:00",
-    "title": "acer Ratón Inalámbrico Ergonómico, 2,4GHz Wireless"
-  },
-  "ali:1005013507944169": {
-    "min_price": 82.39,
-    "ts": "2026-12-08T18:01:15+00:00",
-    "title": "¡Chollazo!"
   },
   "asin:B0DZHZTBK2": {
     "min_price": 19.99,
@@ -4593,5 +4563,20 @@
     "min_price": 34.99,
     "ts": "2026-12-22T17:01:22+00:00",
     "title": "Pack Teclado y Ratón Logitech MK540 Advanced - IGUALADO PCCOMPONENTES"
+  },
+  "asin:B095CLQ1PT": {
+    "min_price": 39.9,
+    "ts": "2026-12-22T18:01:20+00:00",
+    "title": "TAPO C210 GIRO 360º"
+  },
+  "asin:B09XMKQG5Z": {
+    "min_price": 20.15,
+    "ts": "2026-12-22T18:01:20+00:00",
+    "title": "TACENS Anima ACX, Caja de Ordenador Minitorre MicroATX Frontal Aluminio Pulido, Ventilador 120mm, US"
+  },
+  "asin:B0GKBNBVBV": {
+    "min_price": 719.0,
+    "ts": "2026-12-22T18:01:20+00:00",
+    "title": "TV OLED 48\" Samsung S83H 4K (2026, TQ48S83HAEXXC, NQ4 AI Gen2, 120Hz, HDR10+, Dolby Atmos, 4x HDMI)"
   }
 }

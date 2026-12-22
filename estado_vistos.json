@@ -1,15 +1,5 @@
 {
   "keys": {
-    "asin:B0D54PSLXD|110.00": "2026-12-08T17:41:09+00:00",
-    "asin:B0DMWSXRV1|34.27": "2026-12-08T17:41:09+00:00",
-    "asin:B0FHPXTN4S|37.99": "2026-12-08T17:41:09+00:00",
-    "ali:3256813321629417|82.39": "2026-12-08T17:41:09+00:00",
-    "asin:B0BK53STXJ|19.90": "2026-12-08T17:51:12+00:00",
-    "id:cm:2107827|na": "2026-12-08T17:51:12+00:00",
-    "id:tg:chollos100x100/1245|115.19": "2026-12-08T17:51:12+00:00",
-    "asin:B0F5HPCLGB|11.72": "2026-12-08T18:01:15+00:00",
-    "id:cm:2107998|136.77": "2026-12-08T18:01:15+00:00",
-    "ali:1005013507944169|82.39": "2026-12-08T18:01:15+00:00",
     "id:cm:2107722|370.00": "2026-12-08T18:11:08+00:00",
     "id:cm:2108257|15.00": "2026-12-08T18:31:10+00:00",
     "asin:B0DZHZTBK2|19.99": "2026-12-08T18:41:12+00:00",
@@ -2204,7 +2194,10 @@
     "id:cm:2127317|75.19": "2026-12-22T17:01:22+00:00",
     "asin:B07MTXZRKX|34.99": "2026-12-22T17:01:22+00:00",
     "id:cm:2127297|20.15": "2026-12-22T17:31:23+00:00",
-    "id:cm:2127227|358.17": "2026-12-22T17:31:23+00:00"
+    "id:cm:2127227|358.17": "2026-12-22T17:31:23+00:00",
+    "asin:B095CLQ1PT|39.90": "2026-12-22T18:01:20+00:00",
+    "asin:B09XMKQG5Z|20.15": "2026-12-22T18:01:20+00:00",
+    "asin:B0GKBNBVBV|719.00": "2026-12-22T18:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2215,14 +2208,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "chollazo levi's 511 slim b&t": "2026-12-08T17:41:09+00:00",
-    "xiaomi 165w power bank 10000mah (integrated cable) gl, power bank con capacidad de auto-recarga de hasta 90 w": "2026-12-08T17:41:09+00:00",
-    "a4 impresora portatil termica c80 | sin tinta bluetooth | compatibles a4 a5 b5 & carta": "2026-12-08T17:41:09+00:00",
-    "asus pce-axe5400, adaptador wifi 6e pci-e con 2 antenas externas, soporta la banda de 6ghz, 160mhz, bluetooth 5.2": "2026-12-08T17:51:12+00:00",
-    "gratis fc barcelona - real madrid liga u baloncesto": "2026-12-08T17:51:12+00:00",
-    "chollazo refrigerador portatil": "2026-12-08T17:51:12+00:00",
-    "acer raton inalambrico ergonomico, 2,4ghz wireless": "2026-12-08T18:01:15+00:00",
-    "garmin forerunner 165 + pagando con klarna": "2026-12-08T18:01:15+00:00",
     "xiaomi poco x8s - 12/512gb, amoled ltpo 6.35\" qhd 120hz, snapdragon 7 gen 4, triple camara 50mp ois + zoom 2.5x, 6330mah, 100w - smartphone": "2026-12-08T18:11:08+00:00",
     "pantalon corto nike": "2026-12-08T18:31:10+00:00",
     "under defeat ps5": "2026-12-08T18:41:12+00:00",
@@ -4286,12 +4271,13 @@
     "system shock 2 remastered ps5": "2026-12-22T16:31:19+00:00",
     "chollazo conjunto deportivo": "2026-12-22T16:31:19+00:00",
     "forgeon nimbus plus disco ssd 512gb 5000mb/s nvme pcie 4.0 m.2 2280": "2026-12-22T16:31:19+00:00",
-    "tv oled 48\" samsung s83h 4k (2026, tq48s83haexxc, nq4 ai gen2, 120hz, hdr10+, dolby atmos, 4x hdmi)": "2026-12-22T17:01:22+00:00",
+    "tv oled 48\" samsung s83h 4k (2026, tq48s83haexxc, nq4 ai gen2, 120hz, hdr10+, dolby atmos, 4x hdmi)": "2026-12-22T18:01:20+00:00",
     "alurin flow all in one 24\" regulable intel core i5-12400/16gb/500gb ssd/windows 11 home": "2026-12-22T17:01:22+00:00",
     "tp-link tl-sg108-m2 switch 8 puertos": "2026-12-22T17:01:22+00:00",
     "pack teclado y raton logitech mk540 advanced - igualado pccomponentes": "2026-12-22T17:01:22+00:00",
-    "tacens anima acx, caja de ordenador minitorre microatx frontal aluminio pulido, ventilador 120mm, usb 3.0": "2026-12-22T17:31:23+00:00",
-    "macbook air 15 m5 16gb 512gb plata": "2026-12-22T17:31:23+00:00"
+    "tacens anima acx, caja de ordenador minitorre microatx frontal aluminio pulido, ventilador 120mm, usb 3.0": "2026-12-22T18:01:20+00:00",
+    "macbook air 15 m5 16gb 512gb plata": "2026-12-22T17:31:23+00:00",
+    "tapo c210 giro 360o": "2026-12-22T18:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
