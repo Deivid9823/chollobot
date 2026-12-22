@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0DY84YJ3D|24.47": "2026-12-08T16:11:10+00:00",
-    "asin:B07TNQXQ6N|39.99": "2026-12-08T16:11:10+00:00",
-    "asin:B0F443F3NV|194.03": "2026-12-08T16:11:10+00:00",
-    "id:tg:chollos100x100/1241|21.90": "2026-12-08T16:21:11+00:00",
-    "asin:B0DDTD6JDX|10.02": "2026-12-08T16:21:11+00:00",
     "id:cm:2107673|89.40": "2026-12-08T16:41:09+00:00",
     "asin:B0C7DT3N3G|19.99": "2026-12-08T16:51:11+00:00",
     "id:cm:2106800|66.39": "2026-12-08T17:01:10+00:00",
@@ -2211,7 +2206,10 @@
     "asin:B0H6G6TC48|64.25": "2026-12-22T15:31:20+00:00",
     "asin:B0H37GSCV8|29.99": "2026-12-22T16:01:23+00:00",
     "asin:B07F6YLJH7|42.49": "2026-12-22T16:01:23+00:00",
-    "id:cm:2127188|267.00": "2026-12-22T16:01:23+00:00"
+    "id:cm:2127188|267.00": "2026-12-22T16:01:23+00:00",
+    "id:cm:2126743|22.77": "2026-12-22T16:31:19+00:00",
+    "id:tg:chollos100x100/1746|19.99": "2026-12-22T16:31:19+00:00",
+    "id:cm:2127269|89.99": "2026-12-22T16:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2222,11 +2220,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "pepe jeans rubi maletin para portatil 15,6\"": "2026-12-08T16:11:10+00:00",
-    "lexar ns100 ssd interno 2,5\" sata iii 256gb": "2026-12-08T16:11:10+00:00",
-    "wacom intuos pro small tableta grafica con wacom pro pen 3": "2026-12-08T16:11:10+00:00",
-    "oferton pantalones chinos": "2026-12-08T16:21:11+00:00",
-    "sonoff zbminil2 interruptor inteligente zigbee, sin neutro, mini modulo rele para luz, control de 2 vias": "2026-12-08T16:21:11+00:00",
     "samsung galaxy buds3": "2026-12-08T16:41:09+00:00",
     "creature in the well - ps4": "2026-12-08T16:51:11+00:00",
     "10 kg de pla plus - marca deeplee - varios colores": "2026-12-08T17:01:10+00:00",
@@ -4304,7 +4297,10 @@
     "rizador de pelo automatico babyliss curl secret lite 19mm": "2026-12-22T15:31:20+00:00",
     "a preciazo: auriculares supraaurales infantiles belkin": "2026-12-22T16:01:23+00:00",
     "altavoz tronsmart mirtune c3 plus": "2026-12-22T16:01:23+00:00",
-    "¡edimburgo magico con viaducto de glenfinnan! ¡3 noches! vuelos+hotel 4*+desayuno+tour glenfinnan, glencoe y tierras altas | escocia (feb)": "2026-12-22T16:01:23+00:00"
+    "¡edimburgo magico con viaducto de glenfinnan! ¡3 noches! vuelos+hotel 4*+desayuno+tour glenfinnan, glencoe y tierras altas | escocia (feb)": "2026-12-22T16:01:23+00:00",
+    "system shock 2 remastered ps5": "2026-12-22T16:31:19+00:00",
+    "chollazo conjunto deportivo": "2026-12-22T16:31:19+00:00",
+    "forgeon nimbus plus disco ssd 512gb 5000mb/s nvme pcie 4.0 m.2 2280": "2026-12-22T16:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
