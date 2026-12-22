@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B0FCYGT1MX|29.99": "2026-12-08T21:21:12+00:00",
-    "asin:B0G65Q4PKF|6.21": "2026-12-08T21:21:12+00:00",
-    "id:cm:2108440|59.00": "2026-12-08T21:31:10+00:00",
-    "asin:B0CRKVT3JR|6.03": "2026-12-08T21:31:10+00:00",
-    "id:cm:2108402|1.89": "2026-12-08T21:31:10+00:00",
     "id:cm:2108436|20.00": "2026-12-08T21:41:13+00:00",
     "id:cm:2108510|0.00": "2026-12-08T21:51:13+00:00",
     "asin:B0FKN5R36D|179.00": "2026-12-08T21:51:13+00:00",
@@ -2197,7 +2192,10 @@
     "asin:B0F2GSVNW5|9.99": "2026-12-22T21:01:18+00:00",
     "asin:B0GSBT7ZCX|32.99": "2026-12-22T21:01:18+00:00",
     "id:cm:2121682|79.00": "2026-12-22T21:01:18+00:00",
-    "id:cm:2127576|6.00": "2026-12-22T21:01:18+00:00"
+    "id:cm:2127576|6.00": "2026-12-22T21:01:18+00:00",
+    "id:cm:2127538|39.95": "2026-12-22T21:31:19+00:00",
+    "asin:B0D47MF14R|138.29": "2026-12-22T21:31:19+00:00",
+    "asin:B07MDLN91Z|170.28": "2026-12-22T21:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2208,11 +2206,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "ender magnolia nintendo switch": "2026-12-08T21:21:12+00:00",
-    "juego de mesa knives out magicbox (estrategia, 3 a 10 jugadores, +10 anos) | envio y devolucion gratis con amazon prime": "2026-12-08T21:21:12+00:00",
-    "tarjeta regalo de playstation store de 80 eur (espana) - clave digital": "2026-12-08T21:31:10+00:00",
-    "amazon basics interruptor inteligente 2 vias wi-fi (compatible con alexa, sin hub, requiere cable neutro) | blanco | envio gratis con prime": "2026-12-08T21:31:10+00:00",
-    "20 pilas de boton": "2026-12-08T21:31:10+00:00",
     "tarjeta microsdxc sandisk para nintendo switch - 128 gb": "2026-12-08T21:41:13+00:00",
     "¡gratis! mini ferrari f80 en lego store passeig de gracia (barcelona) el 16/01/2027.": "2026-12-08T21:51:13+00:00",
     "(−27 % bajo lo habitual)": "2026-12-08T21:51:13+00:00",
@@ -4275,7 +4268,10 @@
     "cargador inalambrico 15w, base de carga rapida con indicador led circular, cable usb-c de 160cm incluido": "2026-12-22T21:01:18+00:00",
     "terminator 2d: no fate (nintendo switch)": "2026-12-22T21:01:18+00:00",
     "monitor gaming - acer nitro kg273s1bipx, 27\" full-hd, 180 hz, 1 ms, ips, freesync, negro": "2026-12-22T21:01:18+00:00",
-    "adidas condivo 21 shorts - tallas s y m": "2026-12-22T21:01:18+00:00"
+    "adidas condivo 21 shorts - tallas s y m": "2026-12-22T21:01:18+00:00",
+    "recopilatorio action (30/12 – 05/01): altavoz xxl fresh 'n rebel 120w 39,95€, pilas recargables gp desde 2,99€, cacerolas 7 uds. 19,95€...": "2026-12-22T21:31:19+00:00",
+    "samsung galaxy watch7 - reloj inteligente de fitness (44 mm, bluetooth)": "2026-12-22T21:31:19+00:00",
+    "tocadiscos \"lenco lbt-188\" (aplicar cupon de 58.72)": "2026-12-22T21:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
