@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2107673|89.40": "2026-12-08T16:41:09+00:00",
-    "asin:B0C7DT3N3G|19.99": "2026-12-08T16:51:11+00:00",
-    "id:cm:2106800|66.39": "2026-12-08T17:01:10+00:00",
     "asin:B0B683RG7B|12.45": "2026-12-08T17:11:11+00:00",
     "asin:B0HPN89VH2|67.99": "2026-12-08T17:11:11+00:00",
     "id:cm:2108149|399.00": "2026-12-08T17:11:11+00:00",
@@ -2209,7 +2206,11 @@
     "id:cm:2127188|267.00": "2026-12-22T16:01:23+00:00",
     "id:cm:2126743|22.77": "2026-12-22T16:31:19+00:00",
     "id:tg:chollos100x100/1746|19.99": "2026-12-22T16:31:19+00:00",
-    "id:cm:2127269|89.99": "2026-12-22T16:31:19+00:00"
+    "id:cm:2127269|89.99": "2026-12-22T16:31:19+00:00",
+    "asin:B0HMY6BV73|719.00": "2026-12-22T17:01:22+00:00",
+    "id:cm:2127323|599.99": "2026-12-22T17:01:22+00:00",
+    "id:cm:2127317|75.19": "2026-12-22T17:01:22+00:00",
+    "asin:B07MTXZRKX|34.99": "2026-12-22T17:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2220,9 +2221,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "samsung galaxy buds3": "2026-12-08T16:41:09+00:00",
-    "creature in the well - ps4": "2026-12-08T16:51:11+00:00",
-    "10 kg de pla plus - marca deeplee - varios colores": "2026-12-08T17:01:10+00:00",
     "amazon basics - paquete de 10 pilas de litio cr123a de 3 v, vida util de 10 anos": "2026-12-08T17:11:11+00:00",
     "songmics silla gaming negro sin reposapies": "2026-12-08T17:11:11+00:00",
     "¡sudafrica! vuelos de ida y vuelta por solo 399€ (junio) - salidas desde barcelona": "2026-12-08T17:11:11+00:00",
@@ -4300,7 +4298,11 @@
     "¡edimburgo magico con viaducto de glenfinnan! ¡3 noches! vuelos+hotel 4*+desayuno+tour glenfinnan, glencoe y tierras altas | escocia (feb)": "2026-12-22T16:01:23+00:00",
     "system shock 2 remastered ps5": "2026-12-22T16:31:19+00:00",
     "chollazo conjunto deportivo": "2026-12-22T16:31:19+00:00",
-    "forgeon nimbus plus disco ssd 512gb 5000mb/s nvme pcie 4.0 m.2 2280": "2026-12-22T16:31:19+00:00"
+    "forgeon nimbus plus disco ssd 512gb 5000mb/s nvme pcie 4.0 m.2 2280": "2026-12-22T16:31:19+00:00",
+    "tv oled 48\" samsung s83h 4k (2026, tq48s83haexxc, nq4 ai gen2, 120hz, hdr10+, dolby atmos, 4x hdmi)": "2026-12-22T17:01:22+00:00",
+    "alurin flow all in one 24\" regulable intel core i5-12400/16gb/500gb ssd/windows 11 home": "2026-12-22T17:01:22+00:00",
+    "tp-link tl-sg108-m2 switch 8 puertos": "2026-12-22T17:01:22+00:00",
+    "pack teclado y raton logitech mk540 advanced - igualado pccomponentes": "2026-12-22T17:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

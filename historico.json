@@ -109,11 +109,6 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B0C7DT3N3G": {
-    "min_price": 19.99,
-    "ts": "2026-12-08T16:51:11+00:00",
-    "title": "Creature in the Well - PS4"
-  },
   "asin:B0B683RG7B": {
     "min_price": 12.45,
     "ts": "2026-12-08T17:11:11+00:00",
@@ -4613,5 +4608,15 @@
     "min_price": 42.49,
     "ts": "2026-12-22T16:01:23+00:00",
     "title": "Altavoz Tronsmart Mirtune C3 Plus"
+  },
+  "asin:B0HMY6BV73": {
+    "min_price": 719.0,
+    "ts": "2026-12-22T17:01:22+00:00",
+    "title": "TV OLED 48\" Samsung S83H 4K (2026, TQ48S83HAEXXC, NQ4 AI Gen2, 120Hz, HDR10+, Dolby Atmos, 4x HDMI)"
+  },
+  "asin:B07MTXZRKX": {
+    "min_price": 34.99,
+    "ts": "2026-12-22T17:01:22+00:00",
+    "title": "Pack Teclado y Ratón Logitech MK540 Advanced - IGUALADO PCCOMPONENTES"
   }
 }
