@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2107722|370.00": "2026-12-08T18:11:08+00:00",
-    "id:cm:2108257|15.00": "2026-12-08T18:31:10+00:00",
     "asin:B0DZHZTBK2|19.99": "2026-12-08T18:41:12+00:00",
     "ali:3256812354771318|403.97": "2026-12-08T18:41:12+00:00",
     "asin:B0HGS68LBD|39.90": "2026-12-08T18:51:11+00:00",
@@ -2197,7 +2195,9 @@
     "id:cm:2127227|358.17": "2026-12-22T17:31:23+00:00",
     "asin:B095CLQ1PT|39.90": "2026-12-22T18:01:20+00:00",
     "asin:B09XMKQG5Z|20.15": "2026-12-22T18:01:20+00:00",
-    "asin:B0GKBNBVBV|719.00": "2026-12-22T18:01:20+00:00"
+    "asin:B0GKBNBVBV|719.00": "2026-12-22T18:01:20+00:00",
+    "ali:3256813388792586|99.00": "2026-12-22T18:31:22+00:00",
+    "id:cm:2116265|10.60": "2026-12-22T18:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2208,8 +2208,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "xiaomi poco x8s - 12/512gb, amoled ltpo 6.35\" qhd 120hz, snapdragon 7 gen 4, triple camara 50mp ois + zoom 2.5x, 6330mah, 100w - smartphone": "2026-12-08T18:11:08+00:00",
-    "pantalon corto nike": "2026-12-08T18:31:10+00:00",
     "under defeat ps5": "2026-12-08T18:41:12+00:00",
     "chollazo insta360 x4 air camara 360": "2026-12-08T18:51:11+00:00",
     "hell is us (standard edition, switch 2)": "2026-12-08T18:51:11+00:00",
@@ -4277,7 +4275,9 @@
     "pack teclado y raton logitech mk540 advanced - igualado pccomponentes": "2026-12-22T17:01:22+00:00",
     "tacens anima acx, caja de ordenador minitorre microatx frontal aluminio pulido, ventilador 120mm, usb 3.0": "2026-12-22T18:01:20+00:00",
     "macbook air 15 m5 16gb 512gb plata": "2026-12-22T17:31:23+00:00",
-    "tapo c210 giro 360o": "2026-12-22T18:01:20+00:00"
+    "tapo c210 giro 360o": "2026-12-22T18:01:20+00:00",
+    "chollazo zelda ocarina of time, switch 2": "2026-12-22T18:31:22+00:00",
+    "pack gaming 3 en 1 marvo scorpion: teclado retroiluminado anti-ghosting + raton m112 (4000 dpi, 7 botones) + alfombrilla": "2026-12-22T18:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
