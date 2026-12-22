@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2107323|9.95": "2026-12-08T06:41:09+00:00",
-    "asin:B07L31V1K4|11.99": "2026-12-08T07:01:10+00:00",
     "id:cm:2107365|49.00": "2026-12-08T07:31:10+00:00",
     "id:cm:2106496|0.99": "2026-12-08T08:21:09+00:00",
     "asin:B0FX9FDKWF|104.49": "2026-12-08T08:31:13+00:00",
@@ -2208,7 +2206,10 @@
     "asin:B0GQLY4D9F|33.99": "2026-12-22T01:01:20+00:00",
     "id:cm:2126233|7.59": "2026-12-22T01:31:18+00:00",
     "id:cm:2126430|2.09": "2026-12-22T06:01:20+00:00",
-    "asin:B0FRV2D8QG|20.99": "2026-12-22T06:01:20+00:00"
+    "asin:B0FRV2D8QG|20.99": "2026-12-22T06:01:20+00:00",
+    "id:cm:2125818|20.99": "2026-12-22T07:01:19+00:00",
+    "id:cm:2120325|39.99": "2026-12-22T07:01:19+00:00",
+    "asin:B09655FJDB|9.49": "2026-12-22T07:01:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2218,8 +2219,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "guerlain cofre l'heure bleue": "2026-12-08T06:41:09+00:00",
-    "carcasa de teclado modular barebones glorious gmmk tkl 85% en negro (iso)": "2026-12-08T07:01:10+00:00",
     "proyector laser optoma uz38x uhd 4k": "2026-12-08T07:31:10+00:00",
     "castle of heart - nintendo switch (retold version por 2.99€)": "2026-12-08T08:21:09+00:00",
     "camara de vigilancia exterior baseus security x1 pro": "2026-12-08T08:31:13+00:00",
@@ -4301,7 +4300,10 @@
     "xiaomi redmi buds 8, auriculares inalambricos, anc 50 db, 44 h": "2026-12-22T01:01:20+00:00",
     "apple cable usb-a a lightning 2 m blanco": "2026-12-22T01:31:18+00:00",
     "switch 1: 5 juegos a menos de 5 € en espana (captain velvet 2,09 €, melty blood 4,99 €, arcana 1,95 €) -90% en varios": "2026-12-22T06:01:20+00:00",
-    "turtle beach afterglow wave cascos rgb con cable, nintendo switch 2": "2026-12-22T06:01:20+00:00"
+    "turtle beach afterglow wave cascos rgb con cable, nintendo switch 2": "2026-12-22T06:01:20+00:00",
+    "battlefield 6 ps5, pegi 16": "2026-12-22T07:01:19+00:00",
+    "estuche oficial meta quest 3 / 3s para gafas de realidad virtual": "2026-12-22T07:01:19+00:00",
+    "iniu cargador usb c 30w": "2026-12-22T07:01:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
