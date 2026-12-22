@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2108396|169.00": "2026-12-08T20:51:10+00:00",
-    "asin:B002HFL5AU|7.00": "2026-12-08T20:51:10+00:00",
-    "asin:B0D7W99G23|7.99": "2026-12-08T20:51:10+00:00",
-    "id:cm:2108445|2.99": "2026-12-08T21:01:12+00:00",
-    "id:cm:2108415|1.99": "2026-12-08T21:01:12+00:00",
-    "id:cm:2108357|89.95": "2026-12-08T21:01:12+00:00",
     "asin:B0FCYGT1MX|29.99": "2026-12-08T21:21:12+00:00",
     "asin:B0G65Q4PKF|6.21": "2026-12-08T21:21:12+00:00",
     "id:cm:2108440|59.00": "2026-12-08T21:31:10+00:00",
@@ -2198,7 +2192,12 @@
     "ali:1005012518235887|80.39": "2026-12-22T20:31:20+00:00",
     "asin:B0DW1T4VSD|23.92": "2026-12-22T20:31:20+00:00",
     "id:cm:2127542|11.99": "2026-12-22T20:31:20+00:00",
-    "ali:1005013809733168|24.70": "2026-12-22T20:31:20+00:00"
+    "ali:1005013809733168|24.70": "2026-12-22T20:31:20+00:00",
+    "asin:B0DZNYYHB7|17.99": "2026-12-22T21:01:18+00:00",
+    "asin:B0F2GSVNW5|9.99": "2026-12-22T21:01:18+00:00",
+    "asin:B0GSBT7ZCX|32.99": "2026-12-22T21:01:18+00:00",
+    "id:cm:2121682|79.00": "2026-12-22T21:01:18+00:00",
+    "id:cm:2127576|6.00": "2026-12-22T21:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2209,12 +2208,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "tocadiscos sony ps-lx3bt": "2026-12-08T20:51:10+00:00",
-    "pack de 4 pilas recargables ansmann 5035442 (nimh, maxe+, mignon aa, tipo 2500 mah)": "2026-12-08T20:51:10+00:00",
-    "peluche simba alegria disney pixar del reves (25 cm, licencia oficial) | envio y devolucion gratis con amazon prime": "2026-12-08T20:51:10+00:00",
-    "megarecopilatorio de juegos de ps5 en minimo historico: hogwarts legacy, star wars outlaws, red dead, like a dragon y mas (hasta -90 %)": "2026-12-08T21:01:12+00:00",
-    "consola retro portatil brick game (26 juegos en 1) por 1,99 € en tiendas action (desde el 16/12).": "2026-12-08T21:01:12+00:00",
-    "monitor gaming 24\" samsung odyssey g3 s24hg302eu (full hd, panel ips, 200 hz, 1 ms, altura regulable, negro)": "2026-12-08T21:01:12+00:00",
     "ender magnolia nintendo switch": "2026-12-08T21:21:12+00:00",
     "juego de mesa knives out magicbox (estrategia, 3 a 10 jugadores, +10 anos) | envio y devolucion gratis con amazon prime": "2026-12-08T21:21:12+00:00",
     "tarjeta regalo de playstation store de 80 eur (espana) - clave digital": "2026-12-08T21:31:10+00:00",
@@ -4277,7 +4270,12 @@
     "[chollazo] consola retro hdmi game stick por 24,7€": "2026-12-22T20:31:20+00:00",
     "chollazo: limpiador a vapor multiusos": "2026-12-22T20:31:20+00:00",
     "lampara colgante led bauhaus hanging lamp": "2026-12-22T20:31:20+00:00",
-    "youtube premium y premium lite gratis durante dos meses para clientes vodafone": "2026-12-22T20:31:20+00:00"
+    "youtube premium y premium lite gratis durante dos meses para clientes vodafone": "2026-12-22T20:31:20+00:00",
+    "pulsioximetro pediatrico para ninos y bebes - oximetro de pulso infantil con pantalla oled multidireccional, medidor de saturacion de oxigen": "2026-12-22T21:01:18+00:00",
+    "cargador inalambrico 15w, base de carga rapida con indicador led circular, cable usb-c de 160cm incluido": "2026-12-22T21:01:18+00:00",
+    "terminator 2d: no fate (nintendo switch)": "2026-12-22T21:01:18+00:00",
+    "monitor gaming - acer nitro kg273s1bipx, 27\" full-hd, 180 hz, 1 ms, ips, freesync, negro": "2026-12-22T21:01:18+00:00",
+    "adidas condivo 21 shorts - tallas s y m": "2026-12-22T21:01:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

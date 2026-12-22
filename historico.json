@@ -119,16 +119,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B002HFL5AU": {
-    "min_price": 7.0,
-    "ts": "2026-12-08T20:51:10+00:00",
-    "title": "Pack de 4 Pilas Recargables Ansmann 5035442 (NiMH, maxE+, Mignon AA, Tipo 2500 mAh)"
-  },
-  "asin:B0D7W99G23": {
-    "min_price": 7.99,
-    "ts": "2026-12-08T20:51:10+00:00",
-    "title": "Peluche Simba Alegría Disney Pixar Del Revés (25 cm, Licencia Oficial) | Envío y Devolución Gratis c"
-  },
   "asin:B0FCYGT1MX": {
     "min_price": 29.99,
     "ts": "2026-12-08T21:21:12+00:00",
@@ -4573,5 +4563,20 @@
     "min_price": 24.7,
     "ts": "2026-12-22T20:31:20+00:00",
     "title": "[CHOLLAZO] Consola retro HDMI Game Stick por 24,7€"
+  },
+  "asin:B0DZNYYHB7": {
+    "min_price": 17.99,
+    "ts": "2026-12-22T21:01:18+00:00",
+    "title": "Pulsioxímetro Pediátrico para Niños y Bebés - Oxímetro de Pulso Infantil con Pantalla OLED Multidire"
+  },
+  "asin:B0F2GSVNW5": {
+    "min_price": 9.99,
+    "ts": "2026-12-22T21:01:18+00:00",
+    "title": "Cargador Inalámbrico 15W, Base de Carga Rápida con Indicador LED Circular, Cable USB-C de 160cm Incl"
+  },
+  "asin:B0GSBT7ZCX": {
+    "min_price": 32.99,
+    "ts": "2026-12-22T21:01:18+00:00",
+    "title": "Terminator 2D: NO FATE (Nintendo Switch)"
   }
 }
