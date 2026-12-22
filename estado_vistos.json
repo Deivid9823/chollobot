@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2107510|19.95": "2026-12-08T10:21:07+00:00",
-    "id:cm:2107485|240.19": "2026-12-08T10:21:07+00:00",
-    "asin:B0FSK1SPL6|5.60": "2026-12-08T10:31:09+00:00",
     "id:cm:2107622|339.00": "2026-12-08T10:41:14+00:00",
     "id:cm:2107305|5.99": "2026-12-08T10:41:14+00:00",
     "id:cm:2071871|469.00": "2026-12-08T10:51:15+00:00",
@@ -2215,7 +2212,10 @@
     "id:cm:2126486|125.00": "2026-12-22T09:31:38+00:00",
     "id:cm:2126714|529.00": "2026-12-22T09:31:38+00:00",
     "asin:B09BXSR2CR|37.95": "2026-12-22T10:01:21+00:00",
-    "id:cm:2126696|24.95": "2026-12-22T10:01:21+00:00"
+    "id:cm:2126696|24.95": "2026-12-22T10:01:21+00:00",
+    "id:cm:2126682|24.95": "2026-12-22T10:31:21+00:00",
+    "id:tg:cholloschina/196073|189.00": "2026-12-22T10:31:21+00:00",
+    "id:cm:2126724|10.99": "2026-12-22T10:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2225,9 +2225,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "tales of xillia remastered ps5 (sp)": "2026-12-08T10:21:07+00:00",
-    "honor magic 8 lite 8gb+256gb version eu, telefono inteligente 5g, snapdragon 6 gen4, resistente a caidas de 2.5m,": "2026-12-08T10:21:07+00:00",
-    "iniu adaptador usb c a hdmi, certificacion hdmi oficial 4k@60hz": "2026-12-08T10:31:09+00:00",
     "nintendo switch 2 (version europea | envio desde espana) por 339,32€ con cupon + scalapay en aliexpress": "2026-12-08T10:41:14+00:00",
     "build your own mega bento bundle: elige entre 30 juegos de estilo japones para steam (until then, battle chef brigade, nexomon, gal*gun...)": "2026-12-08T10:41:14+00:00",
     "monitor asus rog strix xg27aqwmg tandem trueblack oled 26.5\" quad hd 280hz 0.03ms gaming": "2026-12-08T10:51:15+00:00",
@@ -4315,7 +4312,10 @@
     "libro electronico amazon kindle 2026 (b0g4shxznz, 6\" 300 ppp, 16gb, wi-fi 5, 150g, +30% rapido, grafito)": "2026-12-22T09:31:38+00:00",
     "tv xiaomi tv s 2025 65\" qd mini led 4k uhd google tv": "2026-12-22T09:31:38+00:00",
     "marley rebel earbuds - funciones de audio inalambricas, recargables y control tactil": "2026-12-22T10:01:21+00:00",
-    "spirit mancer collectors edition para nintendo switch en todoconsolas | calendario de adviento dia 22": "2026-12-22T10:01:21+00:00"
+    "spirit mancer collectors edition para nintendo switch en todoconsolas | calendario de adviento dia 22": "2026-12-22T10:01:21+00:00",
+    "sword of the necromancer collection special edition ps5 /switch (sp)": "2026-12-22T10:31:21+00:00",
+    "[chollazo] volante logitech g29 con auriculares astro a10 por 189€": "2026-12-22T10:31:21+00:00",
+    "super dragon ball heroes switch nintendo switch": "2026-12-22T10:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
