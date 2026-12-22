@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B09R9QSZWK|16.01": "2026-12-08T20:21:10+00:00",
     "id:cm:2108396|169.00": "2026-12-08T20:51:10+00:00",
     "asin:B002HFL5AU|7.00": "2026-12-08T20:51:10+00:00",
     "asin:B0D7W99G23|7.99": "2026-12-08T20:51:10+00:00",
@@ -2193,7 +2192,13 @@
     "id:cm:2127482|17.99": "2026-12-22T20:01:20+00:00",
     "asin:B07GGRFHKW|6.22": "2026-12-22T20:01:20+00:00",
     "asin:B0H74YS6MR|135.00": "2026-12-22T20:01:20+00:00",
-    "ali:3256813623418416|24.70": "2026-12-22T20:01:20+00:00"
+    "ali:3256813623418416|24.70": "2026-12-22T20:01:20+00:00",
+    "ali:1005013575107338|99.00": "2026-12-22T20:31:20+00:00",
+    "asin:B0FRV3NJNY|20.99": "2026-12-22T20:31:20+00:00",
+    "ali:1005012518235887|80.39": "2026-12-22T20:31:20+00:00",
+    "asin:B0DW1T4VSD|23.92": "2026-12-22T20:31:20+00:00",
+    "id:cm:2127542|11.99": "2026-12-22T20:31:20+00:00",
+    "ali:1005013809733168|24.70": "2026-12-22T20:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2204,7 +2209,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "cargador rapido 25w + auriculares": "2026-12-08T20:21:10+00:00",
     "tocadiscos sony ps-lx3bt": "2026-12-08T20:51:10+00:00",
     "pack de 4 pilas recargables ansmann 5035442 (nimh, maxe+, mignon aa, tipo 2500 mah)": "2026-12-08T20:51:10+00:00",
     "peluche simba alegria disney pixar del reves (25 cm, licencia oficial) | envio y devolucion gratis con amazon prime": "2026-12-08T20:51:10+00:00",
@@ -4175,7 +4179,7 @@
     "xiaomi redmi buds 8, auriculares inalambricos, anc 50 db, 44 h": "2026-12-22T01:01:20+00:00",
     "apple cable usb-a a lightning 2 m blanco": "2026-12-22T01:31:18+00:00",
     "switch 1: 5 juegos a menos de 5 € en espana (captain velvet 2,09 €, melty blood 4,99 €, arcana 1,95 €) -90% en varios": "2026-12-22T06:01:20+00:00",
-    "turtle beach afterglow wave cascos rgb con cable, nintendo switch 2": "2026-12-22T06:01:20+00:00",
+    "turtle beach afterglow wave cascos rgb con cable, nintendo switch 2": "2026-12-22T20:31:20+00:00",
     "battlefield 6 ps5, pegi 16": "2026-12-22T07:01:19+00:00",
     "estuche oficial meta quest 3 / 3s para gafas de realidad virtual": "2026-12-22T07:01:19+00:00",
     "iniu cargador usb c 30w": "2026-12-22T07:01:19+00:00",
@@ -4254,7 +4258,7 @@
     "tacens anima acx, caja de ordenador minitorre microatx frontal aluminio pulido, ventilador 120mm, usb 3.0": "2026-12-22T18:01:20+00:00",
     "macbook air 15 m5 16gb 512gb plata": "2026-12-22T17:31:23+00:00",
     "tapo c210 giro 360o": "2026-12-22T18:01:20+00:00",
-    "chollazo zelda ocarina of time, switch 2": "2026-12-22T18:31:22+00:00",
+    "chollazo zelda ocarina of time, switch 2": "2026-12-22T20:31:20+00:00",
     "pack gaming 3 en 1 marvo scorpion: teclado retroiluminado anti-ghosting + raton m112 (4000 dpi, 7 botones) + alfombrilla": "2026-12-22T18:31:22+00:00",
     "¡ofertazo! battlefield 6 standard edition para ps5": "2026-12-22T19:01:23+00:00",
     "carrera mario kart(tm) world - yoshi carrera go!!!": "2026-12-22T19:01:23+00:00",
@@ -4270,7 +4274,10 @@
     "razer kraken v3 x auriculares gaming usb 7.1 negros": "2026-12-22T20:01:20+00:00",
     "conector wago 221-613 3 entradas hasta 6mm2 30uds": "2026-12-22T20:01:20+00:00",
     "amazon echo show 11 (ultima gen.), blanco . devolucion de ring": "2026-12-22T20:01:20+00:00",
-    "[chollazo] consola retro hdmi game stick por 24,7€": "2026-12-22T20:01:20+00:00"
+    "[chollazo] consola retro hdmi game stick por 24,7€": "2026-12-22T20:31:20+00:00",
+    "chollazo: limpiador a vapor multiusos": "2026-12-22T20:31:20+00:00",
+    "lampara colgante led bauhaus hanging lamp": "2026-12-22T20:31:20+00:00",
+    "youtube premium y premium lite gratis durante dos meses para clientes vodafone": "2026-12-22T20:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

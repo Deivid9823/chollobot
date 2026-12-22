@@ -119,11 +119,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B09R9QSZWK": {
-    "min_price": 16.01,
-    "ts": "2026-12-08T20:21:10+00:00",
-    "title": "Cargador Rápido 25W + Auriculares"
-  },
   "asin:B002HFL5AU": {
     "min_price": 7.0,
     "ts": "2026-12-08T20:51:10+00:00",
@@ -3681,7 +3676,7 @@
   },
   "asin:B0FRV3NJNY": {
     "min_price": 12.99,
-    "ts": "2026-12-19T14:01:40+00:00",
+    "ts": "2026-12-22T20:31:20+00:00",
     "title": "Konix FFF Mando con cable para Nintendo Switch, Switch 2 y PC, Función de vibración, Cable de 3 m"
   },
   "asin:B0CJ8YPCHV": {
@@ -4557,6 +4552,26 @@
   "ali:3256813623418416": {
     "min_price": 24.7,
     "ts": "2026-12-22T20:01:20+00:00",
+    "title": "[CHOLLAZO] Consola retro HDMI Game Stick por 24,7€"
+  },
+  "ali:1005013575107338": {
+    "min_price": 99.0,
+    "ts": "2026-12-22T20:31:20+00:00",
+    "title": "CHOLLAZO ZELDA OCARINA OF TIME, SWITCH 2"
+  },
+  "ali:1005012518235887": {
+    "min_price": 80.39,
+    "ts": "2026-12-22T20:31:20+00:00",
+    "title": "CHOLLAZO: LIMPIADOR A VAPOR MULTIUSOS"
+  },
+  "asin:B0DW1T4VSD": {
+    "min_price": 23.92,
+    "ts": "2026-12-22T20:31:20+00:00",
+    "title": "Lámpara colgante LED Bauhaus Hanging Lamp"
+  },
+  "ali:1005013809733168": {
+    "min_price": 24.7,
+    "ts": "2026-12-22T20:31:20+00:00",
     "title": "[CHOLLAZO] Consola retro HDMI Game Stick por 24,7€"
   }
 }
