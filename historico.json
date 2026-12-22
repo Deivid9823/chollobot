@@ -109,26 +109,6 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B0GQZK9TMG": {
-    "min_price": 59.99,
-    "ts": "2026-12-08T15:11:10+00:00",
-    "title": "WOLFANG 1080P NIGHTVISION"
-  },
-  "asin:B0FHK4PCHX": {
-    "min_price": 23.74,
-    "ts": "2026-12-08T15:11:10+00:00",
-    "title": "Baseus Eli Sport2 - Auriculares Abiertos para Deportes con Curva de Confort en S, Tiempo de reproduc"
-  },
-  "asin:B0CVS9G4CH": {
-    "min_price": 21.48,
-    "ts": "2026-12-08T15:31:10+00:00",
-    "title": "Proteína Hidrolizada de Suero Beverly HYDRO PROTEIN 1 kg (Tarta de Queso Limón) - 28 servicios"
-  },
-  "asin:B07R59FHVG": {
-    "min_price": 5.99,
-    "ts": "2026-12-08T15:31:10+00:00",
-    "title": "Tarjeta microSD 32Gb + Adaptador: PNY Performance Plus microSDHC Card Class 10"
-  },
   "asin:B076MQBZ2L": {
     "min_price": 6.9,
     "ts": "2026-12-08T15:41:10+00:00",
@@ -4648,5 +4628,20 @@
     "min_price": 31.19,
     "ts": "2026-12-22T15:01:19+00:00",
     "title": "CHOLLAZO: INFLADOR PORTÁTIL DE NEUMÁTICOS"
+  },
+  "asin:B0FRB2GQXR": {
+    "min_price": 9.3,
+    "ts": "2026-12-22T15:31:20+00:00",
+    "title": "Take Time (Libellud) - [BGG 7,7] Juego de mesa cooperativo Edición en alemán (no importa, componente"
+  },
+  "asin:B094YMYM5G": {
+    "min_price": 17.09,
+    "ts": "2026-12-22T15:31:20+00:00",
+    "title": "Paquete de 24 Pilas Alcalinas DURACELL Plus AAA"
+  },
+  "asin:B0H6G6TC48": {
+    "min_price": 64.25,
+    "ts": "2026-12-22T15:31:20+00:00",
+    "title": "Rizador de Pelo Automático BaByliss Curl Secret Lite 19mm"
   }
 }

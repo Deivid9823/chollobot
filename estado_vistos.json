@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2107986|14.96": "2026-12-08T15:11:10+00:00",
-    "asin:B0GQZK9TMG|59.99": "2026-12-08T15:11:10+00:00",
-    "asin:B0FHK4PCHX|23.74": "2026-12-08T15:11:10+00:00",
-    "asin:B0CVS9G4CH|21.48": "2026-12-08T15:31:10+00:00",
-    "asin:B07R59FHVG|5.99": "2026-12-08T15:31:10+00:00",
     "asin:B076MQBZ2L|6.90": "2026-12-08T15:41:10+00:00",
     "asin:B0F4KTZJJN|29.99": "2026-12-08T15:51:13+00:00",
     "id:cm:2107869|19.99": "2026-12-08T15:51:13+00:00",
@@ -2213,7 +2208,12 @@
     "id:tg:tuschollos/106133|75.00": "2026-12-22T15:01:19+00:00",
     "ali:1005012226523753|31.19": "2026-12-22T15:01:19+00:00",
     "id:cm:2127107|45.00": "2026-12-22T15:01:19+00:00",
-    "id:cm:2089266|873.00": "2026-12-22T15:01:19+00:00"
+    "id:cm:2089266|873.00": "2026-12-22T15:01:19+00:00",
+    "asin:B0FRB2GQXR|9.30": "2026-12-22T15:31:20+00:00",
+    "id:cm:2127101|529.99": "2026-12-22T15:31:20+00:00",
+    "id:cm:2127129|na": "2026-12-22T15:31:20+00:00",
+    "asin:B094YMYM5G|17.09": "2026-12-22T15:31:20+00:00",
+    "asin:B0H6G6TC48|64.25": "2026-12-22T15:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2224,11 +2224,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "recopilacion dulces con descuento (el corte ingles)": "2026-12-08T15:11:10+00:00",
-    "wolfang 1080p nightvision": "2026-12-08T15:11:10+00:00",
-    "baseus eli sport2 - auriculares abiertos para deportes con curva de confort en s, tiempo de reproduccion 45h (tb color verde)": "2026-12-08T15:11:10+00:00",
-    "proteina hidrolizada de suero beverly hydro protein 1 kg (tarta de queso limon) - 28 servicios": "2026-12-08T15:31:10+00:00",
-    "tarjeta microsd 32gb + adaptador: pny performance plus microsdhc card class 10": "2026-12-08T15:31:10+00:00",
     "cooler master hyper h412r cpu air cooler '4 heatpipes, compact heatsink, easy installation' rr-h412-20pk-r2": "2026-12-08T15:41:10+00:00",
     "the alters ps5 disco fisico": "2026-12-08T15:51:13+00:00",
     "megarecopilatorio de chollos en outlet pc (descuentos minimos del 60 % con envio incluido)": "2026-12-08T15:51:13+00:00",
@@ -4306,10 +4301,14 @@
     "preciazo plancha vertical": "2026-12-22T14:31:20+00:00",
     "marrakech (marruecos) vuelo directo + 2 noches en riad de la medina con desayunos desde malaga por 55 €/persona": "2026-12-22T14:31:20+00:00",
     "mr. wonderful - diario personal + boli con tinta normal e invisible hello kitty - today is a good day to smile": "2026-12-22T14:31:20+00:00",
-    "take time (libellud) - [bgg 7,7] juego de mesa cooperativo edicion en aleman (no importa, componentes sin texto)": "2026-12-22T15:01:19+00:00",
+    "take time (libellud) - [bgg 7,7] juego de mesa cooperativo edicion en aleman (no importa, componentes sin texto)": "2026-12-22T15:31:20+00:00",
     "chollito: pantalones de entrenamiento puma": "2026-12-22T15:01:19+00:00",
     "movistar fibra 2gb+2 lineas (1 ilimitada) + movistar plus + futbol total+ netflix": "2026-12-22T15:01:19+00:00",
-    "circuito de 12 dias por tailandia con vuelos, hoteles, desayuno.... (desde 873€/p en junio)": "2026-12-22T15:01:19+00:00"
+    "circuito de 12 dias por tailandia con vuelos, hoteles, desayuno.... (desde 873€/p en junio)": "2026-12-22T15:01:19+00:00",
+    "nintendo switch 2 + sports resort + camara switch 2 + microsd express samsung 256gb + 3 meses online (549€ mario kart world) + bolsa regalo": "2026-12-22T15:31:20+00:00",
+    "epic games regala dungeon clawler [hoy 17:00, 24h]": "2026-12-22T15:31:20+00:00",
+    "paquete de 24 pilas alcalinas duracell plus aaa": "2026-12-22T15:31:20+00:00",
+    "rizador de pelo automatico babyliss curl secret lite 19mm": "2026-12-22T15:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
