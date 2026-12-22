@@ -109,16 +109,6 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B07R59GM87": {
-    "min_price": 8.99,
-    "ts": "2026-12-08T14:41:10+00:00",
-    "title": "Tarjeta micro sd 64 GB +adaptador"
-  },
-  "asin:B0DLWWKDX9": {
-    "min_price": 22.99,
-    "ts": "2026-12-08T14:51:11+00:00",
-    "title": "Resident Evil 7 Gold Edition PS5"
-  },
   "asin:B0GQZK9TMG": {
     "min_price": 59.99,
     "ts": "2026-12-08T15:11:10+00:00",
@@ -4648,5 +4638,15 @@
     "min_price": 10.77,
     "ts": "2026-12-22T14:31:20+00:00",
     "title": "Mr. Wonderful - Diario personal + boli con tinta normal e invisible Hello Kitty - Today is a good da"
+  },
+  "asin:B0F1YV2ZMV": {
+    "min_price": 9.3,
+    "ts": "2026-12-22T15:01:19+00:00",
+    "title": "Take Time (Libellud) - [BGG 7,7] Juego de mesa cooperativo Edición en alemán (no importa, componente"
+  },
+  "ali:1005012226523753": {
+    "min_price": 31.19,
+    "ts": "2026-12-22T15:01:19+00:00",
+    "title": "CHOLLAZO: INFLADOR PORTÁTIL DE NEUMÁTICOS"
   }
 }
