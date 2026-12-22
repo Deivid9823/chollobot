@@ -104,21 +104,6 @@
     "ts": "2026-12-13T22:21:21+00:00",
     "title": "Little Nightmares III nintendo switch"
   },
-  "asin:B0FP26HV9Q": {
-    "min_price": 9.5,
-    "ts": "2026-12-08T09:41:12+00:00",
-    "title": "Aspirador de Mano 4 en 1,12000Pa Aspiradora sin Cable Coche,Mini Aspiradora de Mano Portátil Recarga"
-  },
-  "asin:B0F9B66J9B": {
-    "min_price": 249.0,
-    "ts": "2026-12-08T09:41:12+00:00",
-    "title": "Portátil Gaming Alienware 16 - Intel Core 7 240H, RTX 5060 16GB RAM, 1TB SSD, 16\" WQXGA 120Hz, Windo"
-  },
-  "asin:B0DZ745RCW": {
-    "min_price": 15.0,
-    "ts": "2026-12-08T09:51:12+00:00",
-    "title": "Apple Adaptador de Corriente USB-C de 20 W (2025)"
-  },
   "asin:B0FSK1SPL6": {
     "min_price": 5.6,
     "ts": "2026-12-08T10:31:09+00:00",
@@ -4713,5 +4698,10 @@
     "min_price": 59.99,
     "ts": "2026-12-22T09:01:18+00:00",
     "title": "MEGA OFERTA YAKUZA KIWAMI 3 & DARK TIES SWITCH 2"
+  },
+  "asin:B09BXSR2CR": {
+    "min_price": 37.95,
+    "ts": "2026-12-22T10:01:21+00:00",
+    "title": "Marley Rebel Earbuds - Funciones de Audio inalámbricas, Recargables y Control táctil"
   }
 }
