@@ -119,11 +119,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B08J4DZKG2": {
-    "min_price": 21.45,
-    "ts": "2026-12-08T23:21:14+00:00",
-    "title": "Incapto Café en Grano Jungle Blend 1kg | 100% Arábica de Especialidad por 21,45€ con suscripción (PV"
-  },
   "asin:B0G34NJ11Y": {
     "min_price": 87.68,
     "ts": "2026-12-09T00:01:11+00:00",
@@ -4543,5 +4538,10 @@
     "min_price": 80.39,
     "ts": "2026-12-22T22:01:21+00:00",
     "title": "CHOLLAZO: LIMPIADOR A VAPOR MULTIUSOS"
+  },
+  "asin:B0CW5RFFLV": {
+    "min_price": 36.99,
+    "ts": "2026-12-22T23:31:23+00:00",
+    "title": "Soporte TV de pie GRIFEMA GB3002 hasta 85\" y 60 kg, 2 estantes de cristal templado, VESA máx. 400x80"
   }
 }
