@@ -114,40 +114,10 @@
     "ts": "2026-12-15T12:21:12+00:00",
     "title": "A4 Impresora portátil térmica C80 | Sin Tinta Bluetooth | Compatibles A4 A5 B5 & Carta"
   },
-  "asin:B0DZHZTBK2": {
-    "min_price": 19.99,
-    "ts": "2026-12-08T18:41:12+00:00",
-    "title": "Under Defeat PS5"
-  },
-  "ali:3256812354771318": {
-    "min_price": 403.97,
-    "ts": "2026-12-08T18:41:12+00:00",
-    "title": "CHOLLAZO INSTA360 X4 AIR CÁMARA 360"
-  },
-  "asin:B0HGS68LBD": {
-    "min_price": 39.9,
-    "ts": "2026-12-08T18:51:11+00:00",
-    "title": "Hell is us (Standard Edition, Switch 2)"
-  },
-  "ali:1005012541086070": {
-    "min_price": 403.97,
-    "ts": "2026-12-08T18:51:11+00:00",
-    "title": "CHOLLAZO INSTA360 X4 AIR CÁMARA 360"
-  },
-  "asin:B0D37H1T6H": {
-    "min_price": 169.15,
-    "ts": "2026-12-08T18:51:11+00:00",
-    "title": "Sonos Ace - Auriculares inalámbricos Bluetooth con cancelación Activa de Ruido - hasta 30 Horas"
-  },
   "asin:B0CN1LH5DQ": {
     "min_price": 35.61,
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
-  },
-  "asin:B0DCP9RK53": {
-    "min_price": 10.99,
-    "ts": "2026-12-08T19:01:13+00:00",
-    "title": "GLORIOUS Reposamuñecas Acolchado y Grueso 25mm para Jugar Compact Negro"
   },
   "asin:B0CJJJR7HM": {
     "min_price": 16.99,
@@ -2316,7 +2286,7 @@
   },
   "asin:B0FJXWB78M": {
     "min_price": 14.99,
-    "ts": "2026-12-20T23:31:21+00:00",
+    "ts": "2026-12-22T19:01:23+00:00",
     "title": "Battlefield 6 Standard Edition PS5"
   },
   "asin:B0H2WFY6WM": {
@@ -4583,5 +4553,10 @@
     "min_price": 99.0,
     "ts": "2026-12-22T18:31:22+00:00",
     "title": "CHOLLAZO ZELDA OCARINA OF TIME, SWITCH 2"
+  },
+  "asin:B08L5PHQ89": {
+    "min_price": 10.35,
+    "ts": "2026-12-22T19:01:23+00:00",
+    "title": "Carrera Mario Kart(TM) World - Yoshi Carrera GO!!!"
   }
 }
