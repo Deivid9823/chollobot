@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2107238|39.19": "2026-12-08T00:31:15+00:00",
     "asin:B0CD2KG7ZL|48.80": "2026-12-08T00:41:14+00:00",
     "asin:B0HDVPRSDY|35.01": "2026-12-08T03:21:15+00:00",
     "id:cm:2107294|156.40": "2026-12-08T05:51:08+00:00",
@@ -2209,7 +2208,8 @@
     "asin:B0C3838D3H|89.00": "2026-12-21T23:31:23+00:00",
     "id:cm:2126352|1.00": "2026-12-21T23:31:23+00:00",
     "id:cm:2126375|419.00": "2026-12-22T00:01:19+00:00",
-    "id:cm:2125506|368.99": "2026-12-22T00:01:19+00:00"
+    "id:cm:2125506|368.99": "2026-12-22T00:01:19+00:00",
+    "asin:B00HHIEQM6|15.00": "2026-12-22T00:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2220,7 +2220,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "stupid never dies - ps5": "2026-12-08T03:21:15+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "juego pragmata para playstation 5 ps5 pal eu - nuevo original precintado": "2026-12-08T00:31:15+00:00",
     "thermaltake smart bm3 750w power supply": "2026-12-08T00:41:14+00:00",
     "samsung galaxy watch8 40mm bluetooth (gris oscuro, galaxy ai, gps dual, 5atm) | cupon | envio gratis desde espana": "2026-12-08T05:51:08+00:00",
     "huawei freebuds se 5 max, negro, auriculares cancelacion ruido, 80h bateria (tambien disponible en blanco y azul)": "2026-12-08T06:11:11+00:00",
@@ -4303,7 +4302,8 @@
     "apple - funda de silicona magsafe iphone 18 pro (3 colores en oferta)": "2026-12-21T23:31:23+00:00",
     "movistar+ plan libre: cine y series, valorado en 4,99 €/mes, por solo 1€ durante el primer mes.": "2026-12-21T23:31:23+00:00",
     "consola nintendo switch 2 btr 256 gb a 419 / switch 2 btr 256gb + super mario galaxy 1 & 2 + monopoly star wars a 439€ ser socio del club": "2026-12-22T00:01:19+00:00",
-    "tv philips led 65pus7001/12 65\" 4k ultrahd 60hz smart tv titan os hdr10 dolby atmos": "2026-12-22T00:01:19+00:00"
+    "tv philips led 65pus7001/12 65\" 4k ultrahd 60hz smart tv titan os hdr10 dolby atmos": "2026-12-22T00:01:19+00:00",
+    "brennenstuhl premium-line regleta de enchufes 6 tomas, 5m": "2026-12-22T00:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
