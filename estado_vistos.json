@@ -1,10 +1,5 @@
 {
   "keys": {
-    "asin:B076MQBZ2L|6.90": "2026-12-08T15:41:10+00:00",
-    "asin:B0F4KTZJJN|29.99": "2026-12-08T15:51:13+00:00",
-    "id:cm:2107869|19.99": "2026-12-08T15:51:13+00:00",
-    "asin:B0DSLF7PYD|24.99": "2026-12-08T16:01:11+00:00",
-    "asin:B07W6HCFYX|11.95": "2026-12-08T16:01:11+00:00",
     "asin:B0DY84YJ3D|24.47": "2026-12-08T16:11:10+00:00",
     "asin:B07TNQXQ6N|39.99": "2026-12-08T16:11:10+00:00",
     "asin:B0F443F3NV|194.03": "2026-12-08T16:11:10+00:00",
@@ -2213,7 +2208,10 @@
     "id:cm:2127101|529.99": "2026-12-22T15:31:20+00:00",
     "id:cm:2127129|na": "2026-12-22T15:31:20+00:00",
     "asin:B094YMYM5G|17.09": "2026-12-22T15:31:20+00:00",
-    "asin:B0H6G6TC48|64.25": "2026-12-22T15:31:20+00:00"
+    "asin:B0H6G6TC48|64.25": "2026-12-22T15:31:20+00:00",
+    "asin:B0H37GSCV8|29.99": "2026-12-22T16:01:23+00:00",
+    "asin:B07F6YLJH7|42.49": "2026-12-22T16:01:23+00:00",
+    "id:cm:2127188|267.00": "2026-12-22T16:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2224,11 +2222,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "cooler master hyper h412r cpu air cooler '4 heatpipes, compact heatsink, easy installation' rr-h412-20pk-r2": "2026-12-08T15:41:10+00:00",
-    "the alters ps5 disco fisico": "2026-12-08T15:51:13+00:00",
-    "megarecopilatorio de chollos en outlet pc (descuentos minimos del 60 % con envio incluido)": "2026-12-08T15:51:13+00:00",
-    "layers of fear ps5": "2026-12-08T16:01:11+00:00",
-    "logitech m240 silencioso bluetooth raton, inalambrico, compacto": "2026-12-08T16:01:11+00:00",
     "pepe jeans rubi maletin para portatil 15,6\"": "2026-12-08T16:11:10+00:00",
     "lexar ns100 ssd interno 2,5\" sata iii 256gb": "2026-12-08T16:11:10+00:00",
     "wacom intuos pro small tableta grafica con wacom pro pen 3": "2026-12-08T16:11:10+00:00",
@@ -4308,7 +4301,10 @@
     "nintendo switch 2 + sports resort + camara switch 2 + microsd express samsung 256gb + 3 meses online (549€ mario kart world) + bolsa regalo": "2026-12-22T15:31:20+00:00",
     "epic games regala dungeon clawler [hoy 17:00, 24h]": "2026-12-22T15:31:20+00:00",
     "paquete de 24 pilas alcalinas duracell plus aaa": "2026-12-22T15:31:20+00:00",
-    "rizador de pelo automatico babyliss curl secret lite 19mm": "2026-12-22T15:31:20+00:00"
+    "rizador de pelo automatico babyliss curl secret lite 19mm": "2026-12-22T15:31:20+00:00",
+    "a preciazo: auriculares supraaurales infantiles belkin": "2026-12-22T16:01:23+00:00",
+    "altavoz tronsmart mirtune c3 plus": "2026-12-22T16:01:23+00:00",
+    "¡edimburgo magico con viaducto de glenfinnan! ¡3 noches! vuelos+hotel 4*+desayuno+tour glenfinnan, glencoe y tierras altas | escocia (feb)": "2026-12-22T16:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

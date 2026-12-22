@@ -109,26 +109,6 @@
     "ts": "2026-12-09T13:21:12+00:00",
     "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro"
   },
-  "asin:B076MQBZ2L": {
-    "min_price": 6.9,
-    "ts": "2026-12-08T15:41:10+00:00",
-    "title": "Cooler Master Hyper H412R CPU Air Cooler '4 Heatpipes, Compact Heatsink, Easy Installation' RR-H412-"
-  },
-  "asin:B0F4KTZJJN": {
-    "min_price": 29.99,
-    "ts": "2026-12-08T15:51:13+00:00",
-    "title": "The alters ps5 disco fisico"
-  },
-  "asin:B0DSLF7PYD": {
-    "min_price": 24.99,
-    "ts": "2026-12-08T16:01:11+00:00",
-    "title": "Layers of Fear PS5"
-  },
-  "asin:B07W6HCFYX": {
-    "min_price": 11.95,
-    "ts": "2026-12-08T16:01:11+00:00",
-    "title": "Logitech M240 Silencioso Bluetooth Ratón, inalámbrico, Compacto"
-  },
   "asin:B0DY84YJ3D": {
     "min_price": 24.47,
     "ts": "2026-12-08T16:11:10+00:00",
@@ -4643,5 +4623,15 @@
     "min_price": 64.25,
     "ts": "2026-12-22T15:31:20+00:00",
     "title": "Rizador de Pelo Automático BaByliss Curl Secret Lite 19mm"
+  },
+  "asin:B0H37GSCV8": {
+    "min_price": 29.99,
+    "ts": "2026-12-22T16:01:23+00:00",
+    "title": "A PRECIAZO: AURICULARES SUPRAAURALES INFANTILES BELKIN"
+  },
+  "asin:B07F6YLJH7": {
+    "min_price": 42.49,
+    "ts": "2026-12-22T16:01:23+00:00",
+    "title": "Altavoz Tronsmart Mirtune C3 Plus"
   }
 }
