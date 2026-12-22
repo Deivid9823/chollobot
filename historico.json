@@ -119,16 +119,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0F8JJ6B2C": {
-    "min_price": 19.95,
-    "ts": "2026-12-08T19:41:09+00:00",
-    "title": "Sid Meier's Civilization VII Nintendo Switch 2 -"
-  },
-  "asin:B08G6C9ZHD": {
-    "min_price": 12.99,
-    "ts": "2026-12-08T20:01:12+00:00",
-    "title": "GLORIOUS Elements Ice Alfombrilla Revestida en Vidrio Templado Negro"
-  },
   "asin:B09R9QSZWK": {
     "min_price": 16.01,
     "ts": "2026-12-08T20:21:10+00:00",
@@ -4548,5 +4538,25 @@
     "min_price": 10.35,
     "ts": "2026-12-22T19:01:23+00:00",
     "title": "Carrera Mario Kart(TM) World - Yoshi Carrera GO!!!"
+  },
+  "asin:B09YHJLQ4X": {
+    "min_price": 56.23,
+    "ts": "2026-12-22T20:01:20+00:00",
+    "title": "CHOLLITO AURICULARES GAMING CORSAIR HS55 SURROUND"
+  },
+  "asin:B07GGRFHKW": {
+    "min_price": 6.22,
+    "ts": "2026-12-22T20:01:20+00:00",
+    "title": "Conector WAGO 221-613 3 entradas hasta 6mm² 30uds"
+  },
+  "asin:B0H74YS6MR": {
+    "min_price": 135.0,
+    "ts": "2026-12-22T20:01:20+00:00",
+    "title": "Amazon Echo Show 11 (última gen.), Blanco . Devolución de ring"
+  },
+  "ali:3256813623418416": {
+    "min_price": 24.7,
+    "ts": "2026-12-22T20:01:20+00:00",
+    "title": "[CHOLLAZO] Consola retro HDMI Game Stick por 24,7€"
   }
 }
