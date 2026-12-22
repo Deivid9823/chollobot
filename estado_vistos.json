@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2107294|156.40": "2026-12-08T05:51:08+00:00",
     "asin:B0HJWNKM3S|36.49": "2026-12-08T06:11:11+00:00",
     "id:cm:2107350|63.90": "2026-12-08T06:21:13+00:00",
     "id:cm:2107280|179.99": "2026-12-08T06:21:13+00:00",
@@ -2210,7 +2209,9 @@
     "asin:B00HHIEQM6|15.00": "2026-12-22T00:31:19+00:00",
     "id:cm:2125874|273.00": "2026-12-22T00:36:49+00:00",
     "asin:B0GQLY4D9F|33.99": "2026-12-22T01:01:20+00:00",
-    "id:cm:2126233|7.59": "2026-12-22T01:31:18+00:00"
+    "id:cm:2126233|7.59": "2026-12-22T01:31:18+00:00",
+    "id:cm:2126430|2.09": "2026-12-22T06:01:20+00:00",
+    "asin:B0FRV2D8QG|20.99": "2026-12-22T06:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2220,7 +2221,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "samsung galaxy watch8 40mm bluetooth (gris oscuro, galaxy ai, gps dual, 5atm) | cupon | envio gratis desde espana": "2026-12-08T05:51:08+00:00",
     "huawei freebuds se 5 max, negro, auriculares cancelacion ruido, 80h bateria (tambien disponible en blanco y azul)": "2026-12-08T06:11:11+00:00",
     "zapatillas de baloncesto adidas harden volume 10 negras por 63,90€": "2026-12-08T06:21:13+00:00",
     "razer iskur v2 x fabric negro - silla gaming": "2026-12-08T06:21:13+00:00",
@@ -4305,7 +4305,9 @@
     "brennenstuhl premium-line regleta de enchufes 6 tomas, 5m": "2026-12-22T00:31:19+00:00",
     "dji osmo pocket 3 + micro sd de 128gb de regalo": "2026-12-22T00:36:49+00:00",
     "xiaomi redmi buds 8, auriculares inalambricos, anc 50 db, 44 h": "2026-12-22T01:01:20+00:00",
-    "apple cable usb-a a lightning 2 m blanco": "2026-12-22T01:31:18+00:00"
+    "apple cable usb-a a lightning 2 m blanco": "2026-12-22T01:31:18+00:00",
+    "switch 1: 5 juegos a menos de 5 € en espana (captain velvet 2,09 €, melty blood 4,99 €, arcana 1,95 €) -90% en varios": "2026-12-22T06:01:20+00:00",
+    "turtle beach afterglow wave cascos rgb con cable, nintendo switch 2": "2026-12-22T06:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
