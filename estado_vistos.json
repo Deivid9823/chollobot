@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2106496|0.99": "2026-12-08T08:21:09+00:00",
-    "asin:B0FX9FDKWF|104.49": "2026-12-08T08:31:13+00:00",
     "asin:B0CDC5R9R3|140.15": "2026-12-08T08:41:16+00:00",
     "asin:B0DXLFJY9T|16.99": "2026-12-08T08:41:16+00:00",
     "id:cm:2106878|509.49": "2026-12-08T08:51:13+00:00",
@@ -2215,7 +2213,14 @@
     "id:cm:2126601|78.99": "2026-12-22T08:01:48+00:00",
     "id:tg:tuschollos/106116|55.00": "2026-12-22T08:01:48+00:00",
     "asin:B00WU8NQZQ|31.48": "2026-12-22T08:01:48+00:00",
-    "id:cm:2126585|164.70": "2026-12-22T08:01:48+00:00"
+    "id:cm:2126585|164.70": "2026-12-22T08:01:48+00:00",
+    "id:cm:2126315|32.12": "2026-12-22T08:31:20+00:00",
+    "id:cm:2126379|7.49": "2026-12-22T08:31:20+00:00",
+    "asin:B0HHMJ4XX9|39.99": "2026-12-22T08:31:20+00:00",
+    "id:cm:2105464|0.00": "2026-12-22T08:31:20+00:00",
+    "id:cm:2126589|10.00": "2026-12-22T08:31:20+00:00",
+    "asin:B0HLMFTZ5S|47.99": "2026-12-22T08:31:20+00:00",
+    "asin:B07T8ZJHCD|7.34": "2026-12-22T08:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2225,8 +2230,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "castle of heart - nintendo switch (retold version por 2.99€)": "2026-12-08T08:21:09+00:00",
-    "camara de vigilancia exterior baseus security x1 pro": "2026-12-08T08:31:13+00:00",
     "razer huntsman v3 pro mini - 60% analogue optical e-sports optical keyboard": "2026-12-08T08:41:16+00:00",
     "little nightmares iii": "2026-12-08T08:41:16+00:00",
     "barra sonido samsung q990h 11.1.4ch dolby atmos 2026": "2026-12-08T08:51:13+00:00",
@@ -4315,7 +4318,14 @@
     "deepcool ventilador de cpu assassin iv vc vision 140 mm": "2026-12-22T08:01:48+00:00",
     "chollazo: calefactor ceramico portatil delonghi": "2026-12-22T08:01:48+00:00",
     "d-link - sfp + direct attach stacking cable": "2026-12-22T08:01:48+00:00",
-    "router multi-wan tp-link omada fusion": "2026-12-22T08:01:48+00:00"
+    "router multi-wan tp-link omada fusion": "2026-12-22T08:01:48+00:00",
+    "cyberpunk 2077 ultimate edition para ps5 (edicion espanola)": "2026-12-22T08:31:20+00:00",
+    "croc legend of the gobbos platinum edition ps5": "2026-12-22T08:31:20+00:00",
+    "smartwatch ip68 30dias": "2026-12-22T08:31:20+00:00",
+    "¡gratis! entrada doble de adulto e infantil al zoo de barcelona (22 y 23 de diciembre) - familiares o amigos que acompanen a un nino": "2026-12-22T08:31:20+00:00",
+    "soporte de pared o giratorio para starlink mini con envio gratuito": "2026-12-22T08:31:20+00:00",
+    "the legend of zelda: ocarina of time standard. codigo descarga": "2026-12-22T08:31:20+00:00",
+    "innovagoods mini picadora electrica recargable portatil 200 ml 40 w, cuchillas de acero inoxidable": "2026-12-22T08:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
