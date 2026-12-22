@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0CPDD7B7C|56.51": "2026-12-08T09:11:10+00:00",
-    "id:cm:2107532|620.00": "2026-12-08T09:21:12+00:00",
-    "asin:B0GS9LPSZF|28.49": "2026-12-08T09:31:10+00:00",
-    "id:cm:2107528|21.90": "2026-12-08T09:31:10+00:00",
     "asin:B0FP26HV9Q|9.50": "2026-12-08T09:41:12+00:00",
     "id:cm:2107369|55.64": "2026-12-08T09:41:12+00:00",
     "asin:B0F9B66J9B|249.00": "2026-12-08T09:41:12+00:00",
@@ -2218,7 +2214,10 @@
     "asin:B07T8ZJHCD|7.34": "2026-12-22T08:31:20+00:00",
     "asin:B0FT3Q49G3|59.99": "2026-12-22T09:01:18+00:00",
     "id:tg:chollos100x100/1731|13.84": "2026-12-22T09:01:18+00:00",
-    "id:cm:2126607|199.00": "2026-12-22T09:01:18+00:00"
+    "id:cm:2126607|199.00": "2026-12-22T09:01:18+00:00",
+    "id:cm:2100401|66.95": "2026-12-22T09:31:38+00:00",
+    "id:cm:2126486|125.00": "2026-12-22T09:31:38+00:00",
+    "id:cm:2126714|529.00": "2026-12-22T09:31:38+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2228,10 +2227,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "caja pc thermaltake view 270 plus ws argb atx – cristal templado, detalles de madera y 3 ventiladores argb incluidos": "2026-12-08T09:11:10+00:00",
-    "crucero de 8 dias por el mediterraneo en el msc euribia desde barcelona por 620€ pp (pension completa + tasas + propinas) enero": "2026-12-08T09:21:12+00:00",
-    "wolfang camara de seguridad para exteriores de 1080p hd y ptz de 360°": "2026-12-08T09:31:10+00:00",
-    "pantalon chandals nike": "2026-12-08T09:31:10+00:00",
     "aspirador de mano 4 en 1,12000pa aspiradora sin cable coche,mini aspiradora de mano portatil recargable": "2026-12-08T09:41:12+00:00",
     "uriculares inalambricos xiaomi buds 5 pro (anc 55db, triple driver, aptx)": "2026-12-08T09:41:12+00:00",
     "portatil gaming alienware 16 - intel core 7 240h, rtx 5060 16gb ram, 1tb ssd, 16\" wqxga 120hz, windows 11 home, 3 meses de game pass": "2026-12-08T09:41:12+00:00",
@@ -4321,7 +4316,10 @@
     "innovagoods mini picadora electrica recargable portatil 200 ml 40 w, cuchillas de acero inoxidable": "2026-12-22T08:31:20+00:00",
     "mega oferta yakuza kiwami 3 & dark ties switch 2": "2026-12-22T09:01:18+00:00",
     "preciazo picadora portatil": "2026-12-22T09:01:18+00:00",
-    "convertible 2 en 1 - asus cm3206dm4a-tr0074, 12.1 zoll wqxga, mediatek kompanio 540, 8gb, 128gb emmc, mali-g57, google chromeos": "2026-12-22T09:01:18+00:00"
+    "convertible 2 en 1 - asus cm3206dm4a-tr0074, 12.1 zoll wqxga, mediatek kompanio 540, 8gb, 128gb emmc, mali-g57, google chromeos": "2026-12-22T09:01:18+00:00",
+    "teclado royal kludge rks98 iso-es tri mode rgb switch + raton de regalo": "2026-12-22T09:31:38+00:00",
+    "libro electronico amazon kindle 2026 (b0g4shxznz, 6\" 300 ppp, 16gb, wi-fi 5, 150g, +30% rapido, grafito)": "2026-12-22T09:31:38+00:00",
+    "tv xiaomi tv s 2025 65\" qd mini led 4k uhd google tv": "2026-12-22T09:31:38+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
