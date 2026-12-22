@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0C5N9RC9K|12.99": "2026-12-08T19:21:10+00:00",
-    "id:cm:2108333|64.46": "2026-12-08T19:21:10+00:00",
-    "id:cm:2108321|na": "2026-12-08T19:21:10+00:00",
     "id:cm:2108307|0.00": "2026-12-08T19:31:24+00:00",
     "id:cm:2108245|5.99": "2026-12-08T19:31:24+00:00",
     "id:tg:chollos100x100/1252|25.47": "2026-12-08T19:41:09+00:00",
@@ -2194,7 +2191,9 @@
     "id:cm:2125388|21.59": "2026-12-22T19:01:23+00:00",
     "id:cm:2127418|29.90": "2026-12-22T19:20:16+00:00",
     "id:cm:2127457|5.99": "2026-12-22T19:20:16+00:00",
-    "id:cm:2127451|682.00": "2026-12-22T19:20:16+00:00"
+    "id:cm:2127451|682.00": "2026-12-22T19:20:16+00:00",
+    "id:cm:2127473|19.95": "2026-12-22T19:31:19+00:00",
+    "id:cm:2127114|61.50": "2026-12-22T19:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2205,9 +2204,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "mortal kombat 1 standard edition (xbsx)": "2026-12-08T19:21:10+00:00",
-    "sai eaton 5e gen2 900va / 480w, 2 enchufes schuko, usb y avr por 68,59 € | envio gratis. precio minimo.": "2026-12-08T19:21:10+00:00",
-    "recopilatorio de cupones globales de aliexpress diciembre 2026": "2026-12-08T19:21:10+00:00",
     "back then para playstation 5 gratis": "2026-12-08T19:31:24+00:00",
     "warhammer 40,000: rogue trader (pc, clave steam global / valida espana) | entrega digital instantanea en loaded": "2026-12-08T19:31:24+00:00",
     "oferton furia veloz": "2026-12-08T19:41:09+00:00",
@@ -4272,7 +4268,9 @@
     "kingdom come: deliverance ii royal edition pc (steam, clave mundial)": "2026-12-22T19:01:23+00:00",
     "pokemon let s go eevee nuevo": "2026-12-22T19:20:16+00:00",
     "auriculares bluetooth tws mooov 618311 (negro y oro, manos libres, 400 mah)": "2026-12-22T19:20:16+00:00",
-    "proyector 4k uhd acer h6815bd (4000 lumenes ansi, dlp, hdr10, 240hz en 1080p)": "2026-12-22T19:20:16+00:00"
+    "proyector 4k uhd acer h6815bd (4000 lumenes ansi, dlp, hdr10, 240hz en 1080p)": "2026-12-22T19:20:16+00:00",
+    "juego nioh 3 para ps5 (edicion estandar pal espana)": "2026-12-22T19:31:19+00:00",
+    "pack lexip x ubisoft assassin's creed shadows mentor box (auriculares tri-modo + soporte + juego ps5)": "2026-12-22T19:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
