@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0C81KX9K3|19.03": "2026-12-08T12:21:14+00:00",
     "asin:B09B82S4S5|7.99": "2026-12-08T12:41:09+00:00",
     "asin:B07CVQ7ZRL|15.99": "2026-12-08T12:41:09+00:00",
     "asin:B09B13XFGY|296.66": "2026-12-08T12:41:09+00:00",
@@ -2215,7 +2214,11 @@
     "asin:B09BFT7NZJ|8.99": "2026-12-22T12:01:21+00:00",
     "id:cm:2126520|699.00": "2026-12-22T12:01:21+00:00",
     "id:cm:2126821|126.00": "2026-12-22T12:01:21+00:00",
-    "asin:B0FC5C7VCJ|92.95": "2026-12-22T12:01:21+00:00"
+    "asin:B0FC5C7VCJ|92.95": "2026-12-22T12:01:21+00:00",
+    "id:cm:2126923|20.27": "2026-12-22T12:31:26+00:00",
+    "id:cm:2126507|75.99": "2026-12-22T12:31:26+00:00",
+    "asin:B0FPXG724G|31.29": "2026-12-22T12:31:26+00:00",
+    "id:cm:2126945|9.95": "2026-12-22T12:31:26+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2225,7 +2228,6 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "nenuco y su trineo muneco bebe famosa (35 cm, mono rosa, +2 anos) | envio y devolucion gratis con amazon prime | regalo navidad": "2026-12-08T12:21:14+00:00",
     "nintendo switch - rayman legends definitive edition": "2026-12-08T12:41:09+00:00",
     "glorious switches gateron red 120 pzs para teclado mecanico 3 pines": "2026-12-08T12:41:09+00:00",
     "sonos barra de sonido beam (2.a gen.) compacta con dolby atmos y control por voz - negro": "2026-12-08T12:41:09+00:00",
@@ -4314,7 +4316,11 @@
     "chollazo: auriculares nothing ear (3a)": "2026-12-22T12:01:21+00:00",
     "tapo p110 - enchufe inteligente wifi, medicion de consumo,control app/voz": "2026-12-22T12:01:21+00:00",
     "apple macbook neo 13\" apple a18 pro 8gb 256gb ssd gpu 5 nucleos macos plata": "2026-12-22T12:01:21+00:00",
-    "barra de sonido hisense ax5100q | bluetooth, subwoofer inalambrico, 580 w, hi- concerto, hdmi earc, dolby atmos": "2026-12-22T12:01:21+00:00"
+    "barra de sonido hisense ax5100q | bluetooth, subwoofer inalambrico, 580 w, hi- concerto, hdmi earc, dolby atmos": "2026-12-22T12:01:21+00:00",
+    "mochila vention krrb0 impermeable 20l portatil 15,6\" -60% 20,27€ pvpr 50,99€ +3,95€ envio en pccomponentes": "2026-12-22T12:31:26+00:00",
+    "songmics silla gaming ergonomica de cuero pu y reclinable 135° con reposapies": "2026-12-22T12:31:26+00:00",
+    "lego minecraft el esqueleto 21594": "2026-12-22T12:31:26+00:00",
+    "enchufe inteligente muvit io wifi para exteriores + hub bluetooth mesh por solo 9,95 €": "2026-12-22T12:31:26+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
