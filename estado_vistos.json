@@ -1,13 +1,5 @@
 {
   "keys": {
-    "asin:B0BYP2QT3X|689.81": "2026-12-09T21:41:11+00:00",
-    "asin:B07HGN756J|48.00": "2026-12-09T21:51:24+00:00",
-    "asin:B0CVPCLY6X|689.81": "2026-12-09T21:51:24+00:00",
-    "asin:B0DND2YT5W|6.99": "2026-12-09T21:51:24+00:00",
-    "id:cm:2109715|17.71": "2026-12-09T21:51:24+00:00",
-    "asin:B092M5G1G7|26.99": "2026-12-09T21:51:24+00:00",
-    "asin:B07JH148DF|48.00": "2026-12-09T22:01:14+00:00",
-    "id:cm:2109582|214.94": "2026-12-09T22:01:14+00:00",
     "asin:B08NFRH68Z|29.92": "2026-12-09T22:11:12+00:00",
     "id:cm:2109840|77.00": "2026-12-09T22:41:11+00:00",
     "id:cm:2109831|5.99": "2026-12-09T22:41:11+00:00",
@@ -2223,7 +2215,8 @@
     "id:cm:2128473|13.99": "2026-12-23T21:31:43+00:00",
     "id:cm:2128787|15.46": "2026-12-23T21:31:43+00:00",
     "asin:B0DGXHS18R|15.92": "2026-12-23T21:31:43+00:00",
-    "id:tg:cholloschina/196190|23.50": "2026-12-23T21:31:43+00:00"
+    "id:tg:cholloschina/196190|23.50": "2026-12-23T21:31:43+00:00",
+    "asin:B0FLF4QPKD|69.99": "2026-12-23T22:01:44+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2232,13 +2225,8 @@
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
-    "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "hercules djmonitor 32 (altavoces de monitorizacion activos 30 w rms)": "2026-12-09T22:01:14+00:00",
-    "otterbox funda react para samsung galaxy a35 5g stardust": "2026-12-09T21:51:24+00:00",
-    "hikvision ds-qae0120g1r altavoz 1-via blanco 20 w": "2026-12-09T21:51:24+00:00",
-    "oficial | redmi note 15 5g, 8 + 512gb": "2026-12-09T22:01:14+00:00",
     "l'or espresso colombia cafe en grano | 4x500g (2kg) por 29,92€ con cupon y suscripcion (35,91€ sin cupon)": "2026-12-09T22:11:12+00:00",
     "¡4 dias en budapest! vuelos + hotel + desayuno por solo 77€ (ene - mar) salidas desde barcelona": "2026-12-09T22:41:11+00:00",
     "dying light 2 reloaded edition steam pc": "2026-12-09T22:41:11+00:00",
@@ -4317,7 +4305,8 @@
     "playstation ps5 a plague tale: innocence": "2026-12-23T21:31:43+00:00",
     "baldurs gate 3 steam gift o key (mirad descripcion)": "2026-12-23T21:31:43+00:00",
     "interruptor inteligente shelly 2pm gen3 wi-fi 2 canales 16 a para persianas por 15,92€ en amazon": "2026-12-23T21:31:43+00:00",
-    "[chollazo] detector antiespia sunvito 5 en 1 por 23,5€": "2026-12-23T21:31:43+00:00"
+    "[chollazo] detector antiespia sunvito 5 en 1 por 23,5€": "2026-12-23T21:31:43+00:00",
+    "pure classic aura altavoz bluetooth portatil 40w con bateria 10000mah, funcion powerbank, luces ambientales, 30h autonomia, usb-c": "2026-12-23T22:01:44+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
