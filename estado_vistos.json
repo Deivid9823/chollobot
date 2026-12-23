@@ -1,12 +1,5 @@
 {
   "keys": {
-    "id:cm:2109570|36.50": "2026-12-09T19:11:14+00:00",
-    "asin:B0F457MQCQ|359.00": "2026-12-09T19:11:14+00:00",
-    "id:tg:tuschollos/105550|199.99": "2026-12-09T19:21:12+00:00",
-    "asin:B09VNTCZZN|39.99": "2026-12-09T19:21:12+00:00",
-    "id:cm:2109671|99.99": "2026-12-09T19:21:12+00:00",
-    "asin:B01NAME7CC|34.84": "2026-12-09T19:21:12+00:00",
-    "id:cm:2109537|82.76": "2026-12-09T19:31:14+00:00",
     "id:cm:2109584|2.49": "2026-12-09T19:51:11+00:00",
     "asin:B0FC6D7WL4|269.99": "2026-12-09T20:01:12+00:00",
     "id:cm:2109668|4.99": "2026-12-09T20:11:15+00:00",
@@ -2228,7 +2221,10 @@
     "id:cm:2128746|47.21": "2026-12-23T18:31:18+00:00",
     "id:cm:2128705|79.00": "2026-12-23T18:59:50+00:00",
     "asin:B01MTX8L70|16.28": "2026-12-23T18:59:50+00:00",
-    "id:cm:2128800|10.40": "2026-12-23T18:59:50+00:00"
+    "id:cm:2128800|10.40": "2026-12-23T18:59:50+00:00",
+    "id:cm:2128824|12.50": "2026-12-23T19:31:22+00:00",
+    "asin:B0GZ34R2K9|1382.00": "2026-12-23T19:31:22+00:00",
+    "asin:B0CGJDKLB8|380.02": "2026-12-23T19:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2239,13 +2235,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "ps5 starbites (ed. deluxe)": "2026-12-09T19:11:14+00:00",
-    "xiaomi 4k 65 chollazo": "2026-12-09T19:11:14+00:00",
-    "descuentazo logitech g pro x auriculares lightspeed blue vo!ce": "2026-12-09T19:21:12+00:00",
-    "steelseries aerox 5 - raton para juegos holey rgb - diseno ultraligero resistente al agua - sensor optico truemove air de 18 k dpi": "2026-12-09T19:21:12+00:00",
-    "teclado keychron k3 ultra 8k mecanico inalambrico layout es 99,99€ en pccomponentes": "2026-12-09T19:21:12+00:00",
-    "bolso de panales beaba sydney ii (21l, colchon cambiador) | negro | envio y devolucion gratis con amazon prime": "2026-12-09T19:21:12+00:00",
-    "monitor gaming samsung g3 g30h de 27\" full hd a 200 hz": "2026-12-09T19:31:14+00:00",
     "dying light essentials edition, dying light 2: reloaded edition 5.9€ / digital extras, collection, franchise, the beast (steam)": "2026-12-09T19:51:11+00:00",
     "oferta alesis turbo max bateria electronica bluetooth": "2026-12-09T20:01:12+00:00",
     "inscryption, bum simulator (steam)": "2026-12-09T20:11:15+00:00",
@@ -4326,7 +4315,10 @@
     "lector de codigos de barras approx appls10 1d/2d usb": "2026-12-23T18:31:18+00:00",
     "tv oled 55\" - lg oled55g64lw, oled 4k, procesador inteligente α11 ai processor 4k gen3, smart tv | (150€ reembolso incluido)": "2026-12-23T18:59:50+00:00",
     "the last of us part ii - standard edition [playstation 4] (uncut)": "2026-12-23T18:59:50+00:00",
-    "recopilacion moda hombre amazon": "2026-12-23T18:59:50+00:00"
+    "recopilacion moda hombre amazon": "2026-12-23T18:59:50+00:00",
+    "funda para portatil 15\" la gran ola de kanagawa (hokusai) acolchada - fnac": "2026-12-23T19:31:22+00:00",
+    "aferiy p180 pro": "2026-12-23T19:31:22+00:00",
+    "intel core i9-14900k, procesador para equipos de sobremesa, 24 nucleos (8 p-cores + 16 e-cores) hasta 6,0 ghz": "2026-12-23T19:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

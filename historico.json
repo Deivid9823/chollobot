@@ -114,16 +114,6 @@
     "ts": "2026-12-11T08:21:10+00:00",
     "title": "Xiaomi TV F 65 Pulgadas 2025, 4K UHD Smart TV Fire OS8 HDR10 L65MB-FAEU"
   },
-  "asin:B09VNTCZZN": {
-    "min_price": 39.99,
-    "ts": "2026-12-09T19:21:12+00:00",
-    "title": "SteelSeries Aerox 5 - Ratón para Juegos Holey RGB - Diseño Ultraligero Resistente al Agua - Sensor ó"
-  },
-  "asin:B01NAME7CC": {
-    "min_price": 34.84,
-    "ts": "2026-12-09T19:21:12+00:00",
-    "title": "Bolso de Pañales Béaba Sydney II (21L, Colchón Cambiador) | Negro | Envío y Devolución Gratis con Am"
-  },
   "ali:3256813334893871": {
     "min_price": 848.0,
     "ts": "2026-12-09T20:41:11+00:00",
@@ -4613,5 +4603,15 @@
     "min_price": 16.28,
     "ts": "2026-12-23T18:59:50+00:00",
     "title": "The Last of Us Part II - Standard Edition [PlayStation 4] (Uncut)"
+  },
+  "asin:B0GZ34R2K9": {
+    "min_price": 1382.0,
+    "ts": "2026-12-23T19:31:22+00:00",
+    "title": "AFERIY P180 PRO"
+  },
+  "asin:B0CGJDKLB8": {
+    "min_price": 380.02,
+    "ts": "2026-12-23T19:31:22+00:00",
+    "title": "Intel Core i9-14900K, procesador para Equipos de sobremesa, 24 núcleos (8 P-Cores + 16 E-Cores) hast"
   }
 }
