@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0H5R54LGV|29.90": "2026-12-09T21:11:13+00:00",
-    "asin:B0DH58FW9F|626.78": "2026-12-09T21:21:14+00:00",
-    "ali:1005013521208623|848.00": "2026-12-09T21:31:12+00:00",
     "asin:B0BYP2QT3X|689.81": "2026-12-09T21:41:11+00:00",
     "asin:B07HGN756J|48.00": "2026-12-09T21:51:24+00:00",
     "asin:B0CVPCLY6X|689.81": "2026-12-09T21:51:24+00:00",
@@ -2222,7 +2219,11 @@
     "id:cm:2128862|53.40": "2026-12-23T20:31:21+00:00",
     "asin:B0F9YG5ZMV|109.99": "2026-12-23T20:31:21+00:00",
     "asin:B0FBWG7S2Y|24.99": "2026-12-23T20:31:21+00:00",
-    "id:cm:2128745|22.95": "2026-12-23T20:31:21+00:00"
+    "id:cm:2128745|22.95": "2026-12-23T20:31:21+00:00",
+    "id:cm:2128473|13.99": "2026-12-23T21:31:43+00:00",
+    "id:cm:2128787|15.46": "2026-12-23T21:31:43+00:00",
+    "asin:B0DGXHS18R|15.92": "2026-12-23T21:31:43+00:00",
+    "id:tg:cholloschina/196190|23.50": "2026-12-23T21:31:43+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2233,9 +2234,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "chollazo galaxy s26 5g ia": "2026-12-09T21:31:12+00:00",
-    "videojuego tour de france 2026 ps5 y xbox edicion fisica nacon (mas de 100 etapas, 34 equipos, clima dinamico)": "2026-12-09T21:11:13+00:00",
-    "monitor gaming philips evnia 49m2c8900la, 49\" qd-oled, dual qhd (5120 x 1440), 144 hz, 0,03 ms, hdr trueblack 400, ambiglow y sonido dts": "2026-12-09T21:21:14+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
     "hercules djmonitor 32 (altavoces de monitorizacion activos 30 w rms)": "2026-12-09T22:01:14+00:00",
     "otterbox funda react para samsung galaxy a35 5g stardust": "2026-12-09T21:51:24+00:00",
@@ -4315,7 +4313,11 @@
     "jbl essential 2 charge - outlet carrefour mostoles (madrid)": "2026-12-23T20:31:21+00:00",
     "camara 5k zoom 18x": "2026-12-23T20:31:21+00:00",
     "xiaomi smart band 11 active, monitorizacion fitness, negro, blanco o rosa": "2026-12-23T20:31:21+00:00",
-    "[bajada] let's sing 2026 + 2 micros para nintendo switch (fisico)": "2026-12-23T20:31:21+00:00"
+    "[bajada] let's sing 2026 + 2 micros para nintendo switch (fisico)": "2026-12-23T20:31:21+00:00",
+    "playstation ps5 a plague tale: innocence": "2026-12-23T21:31:43+00:00",
+    "baldurs gate 3 steam gift o key (mirad descripcion)": "2026-12-23T21:31:43+00:00",
+    "interruptor inteligente shelly 2pm gen3 wi-fi 2 canales 16 a para persianas por 15,92€ en amazon": "2026-12-23T21:31:43+00:00",
+    "[chollazo] detector antiespia sunvito 5 en 1 por 23,5€": "2026-12-23T21:31:43+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

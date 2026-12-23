@@ -104,21 +104,6 @@
     "ts": "2026-12-11T08:21:10+00:00",
     "title": "Xiaomi TV F 65 Pulgadas 2025, 4K UHD Smart TV Fire OS8 HDR10 L65MB-FAEU"
   },
-  "asin:B0H5R54LGV": {
-    "min_price": 29.9,
-    "ts": "2026-12-09T21:11:13+00:00",
-    "title": "Videojuego Tour de France 2026 PS5 y XBOX Edición Física NACON (Más de 100 etapas, 34 equipos, clima"
-  },
-  "asin:B0DH58FW9F": {
-    "min_price": 626.78,
-    "ts": "2026-12-09T21:21:14+00:00",
-    "title": "Monitor gaming Philips Evnia 49M2C8900LA, 49\" QD-OLED, Dual QHD (5120 x 1440), 144 Hz, 0,03 ms, HDR "
-  },
-  "ali:1005013521208623": {
-    "min_price": 848.0,
-    "ts": "2026-12-09T21:31:12+00:00",
-    "title": "CHOLLAZO GALAXY S26 5G IA"
-  },
   "asin:B0BYP2QT3X": {
     "min_price": 679.2,
     "ts": "2026-12-12T14:31:15+00:00",
@@ -4618,5 +4603,10 @@
     "min_price": 24.99,
     "ts": "2026-12-23T20:31:21+00:00",
     "title": "XIAOMI Smart Band 11 Active, monitorización fitness, Negro, Blanco o Rosa"
+  },
+  "asin:B0DGXHS18R": {
+    "min_price": 15.92,
+    "ts": "2026-12-23T21:31:43+00:00",
+    "title": "Interruptor inteligente Shelly 2PM Gen3 Wi-Fi 2 canales 16 A para persianas por 15,92€ en Amazon"
   }
 }
