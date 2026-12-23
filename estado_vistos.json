@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2108888|84.95": "2026-12-09T08:51:32+00:00",
     "asin:B0B7X8392G|25.71": "2026-12-09T09:11:10+00:00",
     "asin:B07F6HGNQF|10.20": "2026-12-09T09:31:10+00:00",
     "asin:B0B7X8392G|69.99": "2026-12-09T09:31:10+00:00",
@@ -2201,7 +2200,10 @@
     "asin:B0FJS5W91P|36.68": "2026-12-23T08:31:20+00:00",
     "asin:B0GF446459|382.69": "2026-12-23T08:31:20+00:00",
     "asin:B0FWV4CM31|14.99": "2026-12-23T08:31:20+00:00",
-    "id:cm:2127979|67.22": "2026-12-23T08:31:20+00:00"
+    "id:cm:2127979|67.22": "2026-12-23T08:31:20+00:00",
+    "id:cm:2127544|44.99": "2026-12-23T09:01:23+00:00",
+    "id:cm:2127986|3.99": "2026-12-23T09:01:23+00:00",
+    "asin:B0DQ2773J1|124.94": "2026-12-23T09:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2211,7 +2213,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "newskill eros silla gaming con malla ergonomica blanca": "2026-12-09T08:51:32+00:00",
     "steelseries arctis nova 1 - cascos gaming con cable multisistema - controladores hi-fi - audio espacial 360°": "2026-12-09T09:11:10+00:00",
     "barritas de proteina cruda warrior flapjack (12 x 75 g) (baya de miel) (suscribete y ahorra + 10% extra de descuento en primera unidad)": "2026-12-09T09:31:10+00:00",
     "steelseries arctis nova 1": "2026-12-09T09:31:10+00:00",
@@ -4273,7 +4274,10 @@
     "oxide room 208 collector's edition (ps5)": "2026-12-23T08:31:20+00:00",
     "smartwatch gps garmin venu x1 beige (amoled 2\" zafiro, titanio 7,9mm, mapas, linterna led, 8 dias, 32gb)": "2026-12-23T08:31:20+00:00",
     "levi's carrier cargo pantalones cortos hombre": "2026-12-23T08:31:20+00:00",
-    "transceptor sfp+ startech sfp10glrst 10gbase-lr fibra monomodo 10 km - 67,22€": "2026-12-23T08:31:20+00:00"
+    "transceptor sfp+ startech sfp10glrst 10gbase-lr fibra monomodo 10 km - 67,22€": "2026-12-23T08:31:20+00:00",
+    "auriculares pdp afterglow wave inalambricos bluetooth cancelacion de ruido microfono negro": "2026-12-23T09:01:23+00:00",
+    "¡vuelven! pilas varta aa o aaa 18 unidades a 3,99€ | promocion semanal en action | + articulos": "2026-12-23T09:01:23+00:00",
+    "gigabyte b860 aorus elite wifi7 ice placa base cpus intel core ultra, vrm de 14+1+2+1 fases, hasta 9200mhz ddr5": "2026-12-23T09:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
