@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B08NFRH68Z|29.92": "2026-12-09T22:11:12+00:00",
     "id:cm:2109840|77.00": "2026-12-09T22:41:11+00:00",
     "id:cm:2109831|5.99": "2026-12-09T22:41:11+00:00",
     "id:cm:2109574|149.81": "2026-12-09T22:51:17+00:00",
@@ -2216,7 +2215,12 @@
     "id:cm:2128787|15.46": "2026-12-23T21:31:43+00:00",
     "asin:B0DGXHS18R|15.92": "2026-12-23T21:31:43+00:00",
     "id:tg:cholloschina/196190|23.50": "2026-12-23T21:31:43+00:00",
-    "asin:B0FLF4QPKD|69.99": "2026-12-23T22:01:44+00:00"
+    "asin:B0FLF4QPKD|69.99": "2026-12-23T22:01:44+00:00",
+    "asin:B0BN8WH52Y|21.95": "2026-12-23T22:31:20+00:00",
+    "id:cm:2129002|12.60": "2026-12-23T22:31:20+00:00",
+    "id:cm:2128979|699.00": "2026-12-23T22:31:20+00:00",
+    "asin:B0H62MZ69L|629.00": "2026-12-23T22:31:20+00:00",
+    "asin:B0HF7XBF1R|23.50": "2026-12-23T22:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2227,7 +2231,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "l'or espresso colombia cafe en grano | 4x500g (2kg) por 29,92€ con cupon y suscripcion (35,91€ sin cupon)": "2026-12-09T22:11:12+00:00",
     "¡4 dias en budapest! vuelos + hotel + desayuno por solo 77€ (ene - mar) salidas desde barcelona": "2026-12-09T22:41:11+00:00",
     "dying light 2 reloaded edition steam pc": "2026-12-09T22:41:11+00:00",
     "gigabyte b860m aorus elite ice | wifi 6e bluetooth 5.3 | ddr5 | microatx | blanca | placa base intel 1851": "2026-12-09T22:51:17+00:00",
@@ -4305,8 +4308,12 @@
     "playstation ps5 a plague tale: innocence": "2026-12-23T21:31:43+00:00",
     "baldurs gate 3 steam gift o key (mirad descripcion)": "2026-12-23T21:31:43+00:00",
     "interruptor inteligente shelly 2pm gen3 wi-fi 2 canales 16 a para persianas por 15,92€ en amazon": "2026-12-23T21:31:43+00:00",
-    "[chollazo] detector antiespia sunvito 5 en 1 por 23,5€": "2026-12-23T21:31:43+00:00",
-    "pure classic aura altavoz bluetooth portatil 40w con bateria 10000mah, funcion powerbank, luces ambientales, 30h autonomia, usb-c": "2026-12-23T22:01:44+00:00"
+    "[chollazo] detector antiespia sunvito 5 en 1 por 23,5€": "2026-12-23T22:31:20+00:00",
+    "pure classic aura altavoz bluetooth portatil 40w con bateria 10000mah, funcion powerbank, luces ambientales, 30h autonomia, usb-c": "2026-12-23T22:01:44+00:00",
+    "warrior flapjack 12 pack": "2026-12-23T22:31:20+00:00",
+    "interruptor inteligente sonoff m5-2c-86w wifi matter 2 canales 86mm, minimo historico en pccomponentes": "2026-12-23T22:31:20+00:00",
+    "apple watch ultra 3 (2025), gps+cel, 49 mm, caja de titanio negro, correa ocean band negro, calidad del sueno, via satelite, 42h autonomia": "2026-12-23T22:31:20+00:00",
+    "google pixel 11 256gb cualquier color (-100€ prime student · oled 6,3\" 120hz, tensor g6, 12gb, 4985mah, ip68)": "2026-12-23T22:31:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
