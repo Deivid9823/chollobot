@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B09LS42W1Y|23.90": "2026-12-09T16:51:14+00:00",
     "id:cm:2109450|196.00": "2026-12-09T17:11:10+00:00",
     "id:cm:2108331|44.95": "2026-12-09T17:21:10+00:00",
     "id:cm:2109321|0.90": "2026-12-09T17:21:10+00:00",
@@ -2219,7 +2218,10 @@
     "id:cm:2128605|31.90": "2026-12-23T16:31:24+00:00",
     "id:cm:2128601|63.19": "2026-12-23T16:31:24+00:00",
     "id:cm:2128599|349.00": "2026-12-23T16:31:24+00:00",
-    "id:cm:2128594|79.90": "2026-12-23T16:31:24+00:00"
+    "id:cm:2128594|79.90": "2026-12-23T16:31:24+00:00",
+    "id:cm:2128654|49.50": "2026-12-23T17:01:31+00:00",
+    "asin:B0D2LMV6B3|59.00": "2026-12-23T17:01:31+00:00",
+    "id:cm:2128636|26.00": "2026-12-23T17:01:31+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -4307,7 +4309,10 @@
     "auriculares inalambricos sony wf-c510 wireless color negro": "2026-12-23T16:31:24+00:00",
     "arrancador de vehiculos y cargador de dispositivos electronicos best driver": "2026-12-23T16:31:24+00:00",
     "tv nanocell lg 55nu85006la, 139,7 cm (55\") 4k, dolby digital plus, webos, bluetooth 5.2, usb, 3hdmi, color negro, 60hz": "2026-12-23T16:31:24+00:00",
-    "centro de planchado polti vaporella express ve30.20 ve30.20 autonomia ilimitada": "2026-12-23T16:31:24+00:00"
+    "centro de planchado polti vaporella express ve30.20 ve30.20 autonomia ilimitada": "2026-12-23T16:31:24+00:00",
+    "vaqueros levi's 502 taper panda para hombre": "2026-12-23T17:01:31+00:00",
+    "tcl s45he barra de sonido 2.0, 100w, dolby atmos, dts virtual:x, hdmi earc, bluetooth 5.2": "2026-12-23T17:01:31+00:00",
+    "turin: vuelos ida y vuelta desde 26€ (febrero)": "2026-12-23T17:01:31+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
