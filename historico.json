@@ -119,21 +119,6 @@
     "ts": "2026-12-09T11:01:16+00:00",
     "title": "Barritas de proteína cruda Warrior Flapjack (12 x 75 g) (Baya de miel) (Suscríbete y ahorra + 10% ex"
   },
-  "asin:B08LZPL6RD": {
-    "min_price": 10.2,
-    "ts": "2026-12-09T10:21:13+00:00",
-    "title": "Barritas de proteína (20g por barrita) cruda Warrior Flapjack - 12 x 75 g - (Caramelo salado) (Suscr"
-  },
-  "asin:B0CGJ1J5KL": {
-    "min_price": 14.81,
-    "ts": "2026-12-09T10:21:13+00:00",
-    "title": "Disipador de CPU Cooler Master Hyper 212 Black — Acabado Negro, Contacto Directo, SickleFlow 120 Edg"
-  },
-  "asin:B00N2VIALK": {
-    "min_price": 3.63,
-    "ts": "2026-12-09T10:31:12+00:00",
-    "title": "Amazon Basics - Cable de red Ethernet con conectores RJ45 (Cat. 6, 1000 Mbit/s, 3 m), Negro"
-  },
   "asin:B0C74MS1D5": {
     "min_price": 17.63,
     "ts": "2026-12-09T11:21:14+00:00",
@@ -4588,5 +4573,15 @@
     "min_price": 14.99,
     "ts": "2026-12-23T10:00:08+00:00",
     "title": "Levi's Carrier Cargo Pantalones Cortos Hombre"
+  },
+  "asin:B07B46ZFRQ": {
+    "min_price": 36.51,
+    "ts": "2026-12-23T10:31:36+00:00",
+    "title": "Batidora de vaso Moulinex Blendforce LM4205 600W con jarra de 2L y picahielo (Rojo) por 36,51€ en Am"
+  },
+  "asin:B0F1D7Y1YG": {
+    "min_price": 73.0,
+    "ts": "2026-12-23T10:31:36+00:00",
+    "title": "Samsung HW-B400F/ZF Barra de Sonido 2.0ch 40W Bluetooth USB Surround"
   }
 }
