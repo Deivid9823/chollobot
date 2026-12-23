@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0C74MS1D5|17.63": "2026-12-09T11:21:14+00:00",
-    "id:cm:2109022|18.00": "2026-12-09T11:31:16+00:00",
     "id:cm:2108973|36.00": "2026-12-09T11:51:16+00:00",
     "id:cm:2109006|575.00": "2026-12-09T12:11:10+00:00",
     "id:cm:2109192|73.99": "2026-12-09T12:41:15+00:00",
@@ -2201,18 +2199,24 @@
     "id:cm:2128003|59.00": "2026-12-23T11:01:25+00:00",
     "id:cm:2128237|71.70": "2026-12-23T11:01:25+00:00",
     "id:cm:2128229|19.54": "2026-12-23T11:01:25+00:00",
-    "id:cm:2128221|30.90": "2026-12-23T11:01:25+00:00"
+    "id:cm:2128221|30.90": "2026-12-23T11:01:25+00:00",
+    "id:cm:2128250|140.49": "2026-12-23T11:31:22+00:00",
+    "id:cm:2128099|39.90": "2026-12-23T11:31:22+00:00",
+    "id:cm:2128282|25.99": "2026-12-23T11:31:22+00:00",
+    "id:cm:2128269|26.99": "2026-12-23T11:31:22+00:00",
+    "id:cm:2128262|3.99": "2026-12-23T11:31:22+00:00",
+    "asin:B0GMS6DPZD|36.98": "2026-12-23T11:31:22+00:00",
+    "id:cm:2127950|125.90": "2026-12-23T11:31:22+00:00",
+    "asin:B08L6YRFDC|39.99": "2026-12-23T11:31:22+00:00"
   },
   "titles": {
-    "¡super oferta!": "2026-12-21T11:01:20+00:00",
+    "¡super oferta!": "2026-12-23T11:31:22+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "prince of persia: the lost crown (ps5)": "2026-12-09T11:21:14+00:00",
-    "lego: party! para ps5": "2026-12-09T11:31:16+00:00",
     "thalasia costa de murcia ¡un mar de relax! hotel 4* con desayuno+acceso diario a piscinas termales | murcia (ene-mar)": "2026-12-09T11:51:16+00:00",
     "switch 2 + ocarina of time + switch sports resort + rayman legends retold": "2026-12-09T12:11:10+00:00",
     "mario kart world para switch 2": "2026-12-09T12:41:15+00:00",
@@ -4271,7 +4275,14 @@
     "barra de sonido - tcl s45he, 100 w, dolby atmos, 2.0 canales, 5 teclas tactiles, led, titanio oscuro": "2026-12-23T11:01:25+00:00",
     "altavoces lenovo pc alambricos usb-c 3w omnidireccional 0,79m negros": "2026-12-23T11:01:25+00:00",
     "cool office auriculares stereo inalambricos bluetooth negros": "2026-12-23T11:01:25+00:00",
-    "microfono - newskill agni, con rgb, gaming, movilidad 360o, sensibilidad 45 + -3db, negro": "2026-12-23T11:01:25+00:00"
+    "microfono - newskill agni, con rgb, gaming, movilidad 360o, sensibilidad 45 + -3db, negro": "2026-12-23T11:01:25+00:00",
+    "auriculares gaming inalambricos steelseries arctis nova 7 gen 2": "2026-12-23T11:31:22+00:00",
+    "marvel: tokon fighting souls para ps5": "2026-12-23T11:31:22+00:00",
+    "octopath traveler 0 ps5": "2026-12-23T11:31:22+00:00",
+    "nioh collection - ps5": "2026-12-23T11:31:22+00:00",
+    "bigben powerbank 8000mah para nintendo switch": "2026-12-23T11:31:22+00:00",
+    "digimon story: time stranger": "2026-12-23T11:31:22+00:00",
+    "raspberry pi foundation kit raspberry pi 500 mini-pc blanco y rosa neon": "2026-12-23T11:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

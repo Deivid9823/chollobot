@@ -114,11 +114,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0C74MS1D5": {
-    "min_price": 17.63,
-    "ts": "2026-12-09T11:21:14+00:00",
-    "title": "Prince of Persia: The Lost Crown (PS5)"
-  },
   "asin:B07Z5JD3T4": {
     "min_price": 7.99,
     "ts": "2026-12-09T12:41:15+00:00",
@@ -4050,9 +4045,9 @@
     "title": "CHOLLAZO CAFETERA PORTÁTIL 3 EN 1"
   },
   "asin:B08L6YRFDC": {
-    "min_price": 49.0,
-    "ts": "2026-12-21T15:01:20+00:00",
-    "title": "(−28 % bajo lo habitual)"
+    "min_price": 39.99,
+    "ts": "2026-12-23T11:31:22+00:00",
+    "title": "¡Súper oferta!"
   },
   "asin:B0C4Y67ZXC": {
     "min_price": 10.56,
@@ -4593,5 +4588,10 @@
     "min_price": 121.6,
     "ts": "2026-12-23T11:01:25+00:00",
     "title": "Creality SpacePi X4 - Secadora de filamento"
+  },
+  "asin:B0GMS6DPZD": {
+    "min_price": 36.98,
+    "ts": "2026-12-23T11:31:22+00:00",
+    "title": "Digimon Story: Time Stranger"
   }
 }
