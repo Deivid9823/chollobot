@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0F4L4JSYM|156.20": "2026-12-09T15:01:15+00:00",
     "id:tg:tuschollos/105537|159.99": "2026-12-09T15:31:14+00:00",
     "id:tg:chollos100x100/1282|22.40": "2026-12-09T15:41:12+00:00",
     "id:cm:2109316|8.70": "2026-12-09T15:41:12+00:00",
@@ -2208,7 +2207,10 @@
     "asin:B0G192WFDW|29.92": "2026-12-23T14:01:18+00:00",
     "id:cm:2124873|389.00": "2026-12-23T14:31:18+00:00",
     "asin:B000ANSSHY|13.04": "2026-12-23T14:31:18+00:00",
-    "id:cm:2125288|171.90": "2026-12-23T14:31:18+00:00"
+    "id:cm:2125288|171.90": "2026-12-23T14:31:18+00:00",
+    "id:cm:2128438|6.00": "2026-12-23T15:01:23+00:00",
+    "ali:1005012536281664|216.35": "2026-12-23T15:01:23+00:00",
+    "id:cm:2128447|223.20": "2026-12-23T15:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2218,7 +2220,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "sony bravia 5 - mini led 75\"": "2026-12-09T15:01:15+00:00",
     "chollazo monitor acer nitro kg251qz1biip": "2026-12-09T15:31:14+00:00",
     "oferton barritas proteicas": "2026-12-09T15:41:12+00:00",
     "stray, outer wilds, edith finch, neon white, lego voyager, the pathless, cocoon, kentucky route, gone home": "2026-12-09T15:41:12+00:00",
@@ -4286,7 +4287,10 @@
     "iniu power bank, pequeno 20000mah 45w carga rapida travel bateria externa": "2026-12-23T14:01:18+00:00",
     "iphone 18 pro 256 gb (1.389 €) + regalo (valor 59,99 €)": "2026-12-23T14:31:18+00:00",
     "intenso 1801125 cd en blanco cd-r 700 mb 50 pieza, cd-rw virgenes (cd-r, 700 mb, 120 mm, 80 min, 1x)": "2026-12-23T14:31:18+00:00",
-    "auriculares bluetooth jbl tour pro 3 true wireless latte": "2026-12-23T14:31:18+00:00"
+    "auriculares bluetooth jbl tour pro 3 true wireless latte": "2026-12-23T14:31:18+00:00",
+    "hades, hades ii, transistor, brotato, darkwood, croc's world": "2026-12-23T15:01:23+00:00",
+    "oferta portatil windows 11 pro, ssd 512gb": "2026-12-23T15:01:23+00:00",
+    "tv qled 55\" haier h55k705ug 4k uhd, android tv, hdmi 2.1, bluetooth 5.1": "2026-12-23T15:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

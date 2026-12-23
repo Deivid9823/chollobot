@@ -109,11 +109,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0F4L4JSYM": {
-    "min_price": 156.2,
-    "ts": "2026-12-09T15:01:15+00:00",
-    "title": "Sony BRAVIA 5 - Mini LED 75\""
-  },
   "asin:B09LS42W1Y": {
     "min_price": 23.9,
     "ts": "2026-12-09T16:51:14+00:00",
@@ -4573,5 +4568,10 @@
     "min_price": 13.04,
     "ts": "2026-12-23T14:31:18+00:00",
     "title": "Intenso 1801125 CD en Blanco CD-R 700 MB 50 Pieza, CD-RW vírgenes (CD-R, 700 MB, 120 mm, 80 min, 1x)"
+  },
+  "ali:1005012536281664": {
+    "min_price": 216.35,
+    "ts": "2026-12-23T15:01:23+00:00",
+    "title": "OFERTA PORTÁTIL WINDOWS 11 PRO, SSD 512GB"
   }
 }
