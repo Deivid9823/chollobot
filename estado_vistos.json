@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:tg:chollos100x100/1282|22.40": "2026-12-09T15:41:12+00:00",
-    "id:cm:2109316|8.70": "2026-12-09T15:41:12+00:00",
-    "id:tg:chollos100x100/1283|33.00": "2026-12-09T15:51:13+00:00",
-    "id:cm:2109305|149.00": "2026-12-09T15:51:13+00:00",
     "id:cm:2109394|256.67": "2026-12-09T16:21:11+00:00",
     "asin:B09LS42W1Y|23.90": "2026-12-09T16:51:14+00:00",
     "id:cm:2109450|196.00": "2026-12-09T17:11:10+00:00",
@@ -2213,7 +2209,11 @@
     "ali:3256812349966912|216.35": "2026-12-23T15:31:21+00:00",
     "id:cm:2128208|10.90": "2026-12-23T15:31:21+00:00",
     "id:cm:2128495|na": "2026-12-23T15:31:21+00:00",
-    "id:cm:2128507|139.99": "2026-12-23T15:31:21+00:00"
+    "id:cm:2128507|139.99": "2026-12-23T15:31:21+00:00",
+    "id:cm:2128074|19.99": "2026-12-23T16:01:21+00:00",
+    "id:cm:2128399|372.68": "2026-12-23T16:01:21+00:00",
+    "asin:B0DC6NGRYL|9.90": "2026-12-23T16:01:21+00:00",
+    "id:cm:2128428|729.00": "2026-12-23T16:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2223,10 +2223,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "oferton barritas proteicas": "2026-12-09T15:41:12+00:00",
-    "stray, outer wilds, edith finch, neon white, lego voyager, the pathless, cocoon, kentucky route, gone home": "2026-12-09T15:41:12+00:00",
-    "chollazo dji mic": "2026-12-09T15:51:13+00:00",
-    "lexar nq790 1tb disco ssd 7000 mb/s nvme pcie 4.0 m.2 gen4": "2026-12-09T15:51:13+00:00",
     "mini pc chuwi ryzen 5 6600h 16 gb ddr5, ssd 512 gb, w11 pro": "2026-12-09T16:21:11+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "roma: vuelos directos + hotel 4* con desayuno en el centro + visita guiada al coliseo desde 196€/persona [hasta mayo]": "2026-12-09T17:11:10+00:00",
@@ -4295,7 +4291,11 @@
     "tv qled 55\" haier h55k705ug 4k uhd, android tv, hdmi 2.1, bluetooth 5.1": "2026-12-23T15:01:23+00:00",
     "ps4 shadow of the tomb raider": "2026-12-23T15:31:21+00:00",
     "fortune seller gratis en epic games store desde el 23/12": "2026-12-23T15:31:21+00:00",
-    "silla gaming corsair tc80 tela negra reclinable con almohada cervical": "2026-12-23T15:31:21+00:00"
+    "silla gaming corsair tc80 tela negra reclinable con almohada cervical": "2026-12-23T15:31:21+00:00",
+    "bluey's happy snaps ed. deluxe (game key card)": "2026-12-23T16:01:21+00:00",
+    "nas synology beestation bst151-4t | nube privada 4tb | disco incluido | rtd1619b | 2gb ddr4 | usb-c + usb-a | hasta 8 usuarios": "2026-12-23T16:01:21+00:00",
+    "world of goo 2 para nintendo switch": "2026-12-23T16:01:21+00:00",
+    "google pixel 11 -12/256gb + asus chromebook cx1505cta- s70456 - 8/128gb": "2026-12-23T16:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
