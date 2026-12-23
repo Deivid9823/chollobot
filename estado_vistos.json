@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2108803|39.99": "2026-12-09T07:41:12+00:00",
-    "asin:B0DJFLCHYL|29.99": "2026-12-09T07:41:12+00:00",
-    "id:cm:2108437|42.94": "2026-12-09T07:41:12+00:00",
-    "id:cm:2108840|12.99": "2026-12-09T07:41:12+00:00",
-    "asin:B0F5QF2JQQ|23.33": "2026-12-09T07:51:08+00:00",
-    "ali:1005012297325006|40.19": "2026-12-09T08:01:19+00:00",
     "id:cm:2108890|144.00": "2026-12-09T08:21:13+00:00",
     "id:cm:2108680|7.99": "2026-12-09T08:31:11+00:00",
     "id:cm:2108888|84.95": "2026-12-09T08:51:32+00:00",
@@ -2201,7 +2195,11 @@
     "asin:B0FC35VKLF|19.90": "2026-12-23T07:31:18+00:00",
     "asin:B0GZPLGDP7|27.95": "2026-12-23T07:31:18+00:00",
     "asin:B0GGJ5Q5V8|39.99": "2026-12-23T07:31:18+00:00",
-    "asin:B0H4ZV6M7S|509.00": "2026-12-23T07:31:18+00:00"
+    "asin:B0H4ZV6M7S|509.00": "2026-12-23T07:31:18+00:00",
+    "id:tg:tuschollos/106160|499.00": "2026-12-23T08:01:24+00:00",
+    "asin:B0DLCM9YHJ|12.95": "2026-12-23T08:01:24+00:00",
+    "asin:B0HDT6WXRB|399.00": "2026-12-23T08:01:24+00:00",
+    "asin:B0D3NKLDQP|159.99": "2026-12-23T08:01:24+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2211,12 +2209,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "a preciazo auriculares realme buds t500 pro": "2026-12-09T08:01:19+00:00",
-    "trails in the sky 2nd chapter ps5/switch/switch 2": "2026-12-09T07:41:12+00:00",
-    "atelier yumia : la alquimista de los recuerdos y la tierra imaginada - ps4": "2026-12-09T07:41:12+00:00",
-    "raton gaming - steelseries aerox 5 wireless, inalambrica, 2,4 ghz y bluetooth 5.0, optico rgb, 18000 dpi, 180h autonomia, 9 botones": "2026-12-09T07:41:12+00:00",
-    "botas de agua fc barcelona / fc real madrid para ninos/as": "2026-12-09T07:41:12+00:00",
-    "raton gaming inalambrico steelseries rival 3 wireless gen 2": "2026-12-09T07:51:08+00:00",
     "volante logitech g29 driving force con pedales (ps5, ps4, pc y mac) | cupones en cesta | envio gratis desde espana": "2026-12-09T08:21:13+00:00",
     "juego digital - dying light 2 stay human: digital extras edition ps4/ps5/pro": "2026-12-09T08:31:11+00:00",
     "newskill eros silla gaming con malla ergonomica blanca": "2026-12-09T08:51:32+00:00",
@@ -3520,7 +3512,7 @@
     "movistar plus gratis para todos sus clientes a partir de hoy durante estas navidades": "2026-12-17T10:31:15+00:00",
     "menorca ¡3 noches! hotel cerca de la playa. opcion a ferry desde barcelona. mayo": "2026-12-17T10:31:15+00:00",
     "logitech pack: volante g29 driving force + auriculares gaming pro x + cable y microfono con blue vo!ce": "2026-12-17T10:31:15+00:00",
-    "hp chromebook plus x360 - ordenador portatil google 14\" fhd + suscripcion google ai pro con gemini pro y 5tb de almacenamiento durante 1 ano": "2026-12-17T10:31:15+00:00",
+    "hp chromebook plus x360 - ordenador portatil google 14\" fhd + suscripcion google ai pro con gemini pro y 5tb de almacenamiento durante 1 ano": "2026-12-23T08:01:24+00:00",
     "death stranding: director's cut, it takes two, a way out, prince of persia, titanfall, mass effect": "2026-12-17T11:01:14+00:00",
     "fantasy flight games | arkham horror 3a edicion | juego de mesa cooperativo": "2026-12-17T11:01:14+00:00",
     "xiaomi tv f 32 2026": "2026-12-17T11:01:14+00:00",
@@ -4274,7 +4266,10 @@
     "disgaea 7 complete, deluxe edition - nintendo switch 2": "2026-12-23T07:31:18+00:00",
     "sonic racing crossworlds para nintendo switch 2": "2026-12-23T07:31:18+00:00",
     "memoria ram goodram irdm ddr5 16gb 1x16gb 8000 cl36": "2026-12-23T07:01:35+00:00",
-    "smart tv 4k de haier y lg": "2026-12-23T07:31:18+00:00"
+    "smart tv 4k de haier y lg": "2026-12-23T07:31:18+00:00",
+    "ganga: acer aspire lite 15 ryzen 3": "2026-12-23T08:01:24+00:00",
+    "adidas balon de futbol real madrid": "2026-12-23T08:01:24+00:00",
+    "logitech combo touch para ipad air de 13 pulgadas": "2026-12-23T08:01:24+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
