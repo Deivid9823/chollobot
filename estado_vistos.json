@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2109006|575.00": "2026-12-09T12:11:10+00:00",
     "id:cm:2109192|73.99": "2026-12-09T12:41:15+00:00",
     "asin:B07Z5JD3T4|7.99": "2026-12-09T12:41:15+00:00",
     "asin:B09Y8ZR76W|39.99": "2026-12-09T12:51:10+00:00",
@@ -2211,7 +2210,10 @@
     "asin:B07F7TK17X|9.99": "2026-12-23T12:01:16+00:00",
     "asin:B0CQX3JH76|355.91": "2026-12-23T12:01:16+00:00",
     "asin:B0CH1LT68Z|189.99": "2026-12-23T12:01:16+00:00",
-    "id:cm:2128291|34.90": "2026-12-23T12:01:16+00:00"
+    "id:cm:2128291|34.90": "2026-12-23T12:01:16+00:00",
+    "id:cm:2128340|10.99": "2026-12-23T12:31:19+00:00",
+    "id:cm:2128323|96.00": "2026-12-23T12:31:19+00:00",
+    "id:tg:cholloschina/196155|11.90": "2026-12-23T12:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2221,7 +2223,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "switch 2 + ocarina of time + switch sports resort + rayman legends retold": "2026-12-09T12:11:10+00:00",
     "mario kart world para switch 2": "2026-12-09T12:41:15+00:00",
     "tapo p100 - enchufe inteligente wifi, programa horarios, control app/voz.": "2026-12-09T13:51:10+00:00",
     "jack & jones jpstmarco": "2026-12-09T12:51:10+00:00",
@@ -4290,7 +4291,10 @@
     "gigaset a170 – telefono fijo inalambrico dect con pantalla retroiluminada | version espanola": "2026-12-23T12:01:16+00:00",
     "thermaltake gr300, kart simulator cockpit, snow": "2026-12-23T12:01:16+00:00",
     "bowers & wilkins px7 s2e - auriculares inalambricos con cancelacion de ruido con qualcomm aptx adaptable y carga rapida, 30 horas": "2026-12-23T12:01:16+00:00",
-    "adidas. chandal essentials 3 stripes (envio gratis)": "2026-12-23T12:01:16+00:00"
+    "adidas. chandal essentials 3 stripes (envio gratis)": "2026-12-23T12:01:16+00:00",
+    "¡144 preservativos unilatex por solo 10,99 €! a 0,08 € la unidad (-68%)": "2026-12-23T12:31:19+00:00",
+    "escapada a praga: vuelos directos de ida y vuelta + 2 noches en hotel 4★ desde 96€/persona [febrero-marzo]": "2026-12-23T12:31:19+00:00",
+    "[chollazo] trituradora de alimentos electrica almalux 4 en 1 por 11,9€": "2026-12-23T12:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
