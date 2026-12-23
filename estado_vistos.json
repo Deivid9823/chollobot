@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2109575|na": "2026-12-09T18:11:15+00:00",
-    "id:cm:2109573|786.00": "2026-12-09T18:11:15+00:00",
-    "asin:B0CQ53W84J|10.99": "2026-12-09T18:31:10+00:00",
     "id:cm:2109427|424.92": "2026-12-09T18:41:16+00:00",
     "id:cm:2109570|36.50": "2026-12-09T19:11:14+00:00",
     "asin:B0F457MQCQ|359.00": "2026-12-09T19:11:14+00:00",
@@ -2225,7 +2222,11 @@
     "asin:B0CW4HD359|114.99": "2026-12-23T18:01:24+00:00",
     "asin:B09QCZQDTC|149.81": "2026-12-23T18:01:24+00:00",
     "asin:B0DQLB9H8X|24.99": "2026-12-23T18:01:24+00:00",
-    "asin:B07FMM2W12|26.99": "2026-12-23T18:01:24+00:00"
+    "asin:B07FMM2W12|26.99": "2026-12-23T18:01:24+00:00",
+    "id:cm:2128691|905.00": "2026-12-23T18:31:18+00:00",
+    "id:cm:2128720|278.95": "2026-12-23T18:31:18+00:00",
+    "asin:B0GYPT56B8|905.00": "2026-12-23T18:31:18+00:00",
+    "id:cm:2128746|47.21": "2026-12-23T18:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2236,9 +2237,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "gratis :: call of juarez gunslinger | steam": "2026-12-09T18:11:15+00:00",
-    "vuelos ida y vuelta a sidney por 786€": "2026-12-09T18:11:15+00:00",
-    "hp 200 alfombrilla de mesa desinfectable (base anti deslizante, costuras antidesgaste, resistente a salpicaduras, deslizamiento silencioso": "2026-12-09T18:31:10+00:00",
     "motorola edge 70 max": "2026-12-09T18:41:16+00:00",
     "ps5 starbites (ed. deluxe)": "2026-12-09T19:11:14+00:00",
     "xiaomi 4k 65 chollazo": "2026-12-09T19:11:14+00:00",
@@ -4320,7 +4318,11 @@
     "fire tv 4k max": "2026-12-23T18:01:24+00:00",
     "asus tuf gaming b660m-plus wifi - placa base intel b660 (lga 1700) matx": "2026-12-23T18:01:24+00:00",
     "screamer xsrx": "2026-12-23T18:01:24+00:00",
-    "philips avent scd503/26 vigilabebes audio dect, 330 m, 24 h de bateria y luz nocturna | amazon": "2026-12-23T18:01:24+00:00"
+    "philips avent scd503/26 vigilabebes audio dect, 330 m, 24 h de bateria y luz nocturna | amazon": "2026-12-23T18:01:24+00:00",
+    "tv oled 55\" - lg oled55c65la, oled evo 4k, procesador inteligente α11 ai processor 4k gen3, smart tv, dvb-t2 (h.265), negro": "2026-12-23T18:31:18+00:00",
+    "apple watch series 11 gps 42mm aluminio negro azabache con correa deportiva s/m": "2026-12-23T18:31:18+00:00",
+    "lg oled55c64la - smart tv oled evo ai 55\" 4k sin reflejos 98.9%, 2026": "2026-12-23T18:31:18+00:00",
+    "lector de codigos de barras approx appls10 1d/2d usb": "2026-12-23T18:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

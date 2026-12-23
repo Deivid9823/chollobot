@@ -109,11 +109,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0CQ53W84J": {
-    "min_price": 10.99,
-    "ts": "2026-12-09T18:31:10+00:00",
-    "title": "HP 200 Alfombrilla de Mesa Desinfectable (Base Anti Deslizante, Costuras Antidesgaste, Resistente a "
-  },
   "asin:B0F457MQCQ": {
     "min_price": 327.77,
     "ts": "2026-12-11T08:21:10+00:00",
@@ -4608,5 +4603,10 @@
     "min_price": 26.99,
     "ts": "2026-12-23T18:01:24+00:00",
     "title": "Philips Avent SCD503/26 vigilabebés audio DECT, 330 m, 24 h de batería y luz nocturna | Amazon"
+  },
+  "asin:B0GYPT56B8": {
+    "min_price": 905.0,
+    "ts": "2026-12-23T18:31:18+00:00",
+    "title": "LG OLED55C64LA - Smart TV OLED EVO AI 55\" 4K Sin Reflejos 98.9%, 2026"
   }
 }
