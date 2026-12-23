@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2109584|2.49": "2026-12-09T19:51:11+00:00",
-    "asin:B0FC6D7WL4|269.99": "2026-12-09T20:01:12+00:00",
     "id:cm:2109668|4.99": "2026-12-09T20:11:15+00:00",
     "id:cm:2109565|29.19": "2026-12-09T20:11:15+00:00",
     "id:tg:chollos100x100/1299|74.99": "2026-12-09T20:21:10+00:00",
@@ -2224,7 +2222,9 @@
     "id:cm:2128800|10.40": "2026-12-23T18:59:50+00:00",
     "id:cm:2128824|12.50": "2026-12-23T19:31:22+00:00",
     "asin:B0GZ34R2K9|1382.00": "2026-12-23T19:31:22+00:00",
-    "asin:B0CGJDKLB8|380.02": "2026-12-23T19:31:22+00:00"
+    "asin:B0CGJDKLB8|380.02": "2026-12-23T19:31:22+00:00",
+    "asin:B0H75W18HX|37.99": "2026-12-23T20:01:20+00:00",
+    "asin:B0FVS4W72Q|15.99": "2026-12-23T20:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2235,8 +2235,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "dying light essentials edition, dying light 2: reloaded edition 5.9€ / digital extras, collection, franchise, the beast (steam)": "2026-12-09T19:51:11+00:00",
-    "oferta alesis turbo max bateria electronica bluetooth": "2026-12-09T20:01:12+00:00",
     "inscryption, bum simulator (steam)": "2026-12-09T20:11:15+00:00",
     "oficial | xiaomi 165w power bank 10000mah (integrated cable), dos puertos con una salida combinada de hasta 165 w": "2026-12-09T20:11:15+00:00",
     "chollazo logitech auriculares": "2026-12-09T20:21:10+00:00",
@@ -4318,7 +4316,9 @@
     "recopilacion moda hombre amazon": "2026-12-23T18:59:50+00:00",
     "funda para portatil 15\" la gran ola de kanagawa (hokusai) acolchada - fnac": "2026-12-23T19:31:22+00:00",
     "aferiy p180 pro": "2026-12-23T19:31:22+00:00",
-    "intel core i9-14900k, procesador para equipos de sobremesa, 24 nucleos (8 p-cores + 16 e-cores) hasta 6,0 ghz": "2026-12-23T19:31:22+00:00"
+    "intel core i9-14900k, procesador para equipos de sobremesa, 24 nucleos (8 p-cores + 16 e-cores) hasta 6,0 ghz": "2026-12-23T19:31:22+00:00",
+    "smartwatch multifuncional 20dia": "2026-12-23T20:01:20+00:00",
+    "mochila para ordenador portatil 32l": "2026-12-23T20:01:20+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

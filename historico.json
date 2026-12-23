@@ -84,11 +84,6 @@
     "ts": "2026-12-19T00:30:49+00:00",
     "title": "Amazon Echo Spot (Usuarios seleccionados, propietarios dispositivos 1-2 gen)"
   },
-  "asin:B0FC6D7WL4": {
-    "min_price": 204.71,
-    "ts": "2026-12-09T20:01:12+00:00",
-    "title": "Alesis Turbo Max Batería Electrónica para Principiantes con Bluetooth, Lecciones, Banqueta, Auricula"
-  },
   "asin:B0GH1X3619": {
     "min_price": 13.18,
     "ts": "2026-12-18T15:01:35+00:00",
@@ -4613,5 +4608,15 @@
     "min_price": 380.02,
     "ts": "2026-12-23T19:31:22+00:00",
     "title": "Intel Core i9-14900K, procesador para Equipos de sobremesa, 24 núcleos (8 P-Cores + 16 E-Cores) hast"
+  },
+  "asin:B0H75W18HX": {
+    "min_price": 37.99,
+    "ts": "2026-12-23T20:01:20+00:00",
+    "title": "SMARTWATCH MULTIFUNCIONAL 20DÍA"
+  },
+  "asin:B0FVS4W72Q": {
+    "min_price": 15.99,
+    "ts": "2026-12-23T20:01:20+00:00",
+    "title": "Mochila Para Ordenador Portátil 32L"
   }
 }
