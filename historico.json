@@ -114,21 +114,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0CN9GBPJ3": {
-    "min_price": 21.46,
-    "ts": "2026-12-09T07:11:09+00:00",
-    "title": "Flintlock: The Siege of Dawn - Deluxe Edition - PS5"
-  },
-  "ali:3256812111010254": {
-    "min_price": 40.19,
-    "ts": "2026-12-09T07:21:11+00:00",
-    "title": "A PRECIAZO AURICULARES REALME BUDS T500 PRO"
-  },
-  "asin:B0DGQGJ17C": {
-    "min_price": 19.99,
-    "ts": "2026-12-09T07:21:11+00:00",
-    "title": "Berserk Boy Nintendo Switch"
-  },
   "asin:B0DJFLCHYL": {
     "min_price": 29.99,
     "ts": "2026-12-09T07:41:12+00:00",
@@ -4596,7 +4581,22 @@
   },
   "asin:B0H4ZV6M7S": {
     "min_price": 269.0,
-    "ts": "2026-12-23T07:01:35+00:00",
+    "ts": "2026-12-23T07:31:18+00:00",
     "title": "SMART TV 4K DE HAIER Y LG"
+  },
+  "asin:B0FC35VKLF": {
+    "min_price": 19.9,
+    "ts": "2026-12-23T07:31:18+00:00",
+    "title": "Disgaea 7 Complete, Deluxe Edition - Nintendo Switch 2"
+  },
+  "asin:B0GZPLGDP7": {
+    "min_price": 27.95,
+    "ts": "2026-12-23T07:31:18+00:00",
+    "title": "Little Kitty: Big City - PS5"
+  },
+  "asin:B0GGJ5Q5V8": {
+    "min_price": 39.99,
+    "ts": "2026-12-23T07:31:18+00:00",
+    "title": "Sonic Racing CrossWorlds para Nintendo Switch 2"
   }
 }
