@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2108493|49.90": "2026-12-08T23:51:10+00:00",
-    "asin:B0G34NJ11Y|87.68": "2026-12-09T00:01:11+00:00",
     "asin:B0C4Y9HC6V|8.40": "2026-12-09T00:41:21+00:00",
     "asin:B089Z7BGS8|8.95": "2026-12-09T00:51:12+00:00",
     "id:cm:2099962|160.80": "2026-12-09T01:21:11+00:00",
@@ -2182,7 +2180,10 @@
     "id:cm:2102691|4.89": "2026-12-22T22:01:21+00:00",
     "id:cm:2127629|129.99": "2026-12-22T22:01:21+00:00",
     "id:cm:2127433|29.00": "2026-12-22T23:01:37+00:00",
-    "asin:B0CW5RFFLV|36.99": "2026-12-22T23:31:23+00:00"
+    "asin:B0CW5RFFLV|36.99": "2026-12-22T23:31:23+00:00",
+    "id:cm:2127724|14.90": "2026-12-23T00:01:40+00:00",
+    "asin:B089X44HC8|35.47": "2026-12-23T00:01:40+00:00",
+    "asin:B0CMWYPVG4|36.99": "2026-12-23T00:01:40+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2193,8 +2194,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "nintendo switch sports resort para switch 2": "2026-12-08T23:51:10+00:00",
-    "ugreen switch kvm hdmi+dp 2.0 2 entradas 3 salidas 8k 60 hz para 2 pc": "2026-12-09T00:01:11+00:00",
     "kabeldirekt – cable hdmi 2.1b - 8k@60hz, ultra high speed/48g para 10k, 8k o ultra rapido 144hz a 4k, optimo para ps5/xbox y pc, 2metros": "2026-12-09T00:41:21+00:00",
     "pantalones chandal puma s-xl": "2026-12-09T00:51:12+00:00",
     "samsung galaxy tab a11+ (6gb+128gb)": "2026-12-09T01:21:11+00:00",
@@ -4245,7 +4244,9 @@
     "control ultimate edition (europe) (pc) - steam gift": "2026-12-22T22:01:21+00:00",
     "barra de sonido hisense ax5100q": "2026-12-22T22:01:21+00:00",
     "segovia en hotel 3*+desayuno (hasta marzo)": "2026-12-22T23:01:37+00:00",
-    "soporte tv de pie grifema gb3002 hasta 85\" y 60 kg, 2 estantes de cristal templado, vesa max. 400x800 mm por 36,99€": "2026-12-22T23:31:23+00:00"
+    "soporte tv de pie grifema gb3002 hasta 85\" y 60 kg, 2 estantes de cristal templado, vesa max. 400x800 mm por 36,99€": "2026-12-23T00:01:40+00:00",
+    "lost soul aside playstation 5": "2026-12-23T00:01:40+00:00",
+    "demon's souls [playstation 5]": "2026-12-23T00:01:40+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
