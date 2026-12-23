@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2109668|4.99": "2026-12-09T20:11:15+00:00",
-    "id:cm:2109565|29.19": "2026-12-09T20:11:15+00:00",
-    "id:tg:chollos100x100/1299|74.99": "2026-12-09T20:21:10+00:00",
-    "id:cm:2109703|125.88": "2026-12-09T20:31:10+00:00",
     "id:cm:2109520|23.77": "2026-12-09T20:41:11+00:00",
     "ali:3256813334893871|848.00": "2026-12-09T20:41:11+00:00",
     "asin:B0CFYJSQ62|69.90": "2026-12-09T21:01:10+00:00",
@@ -2224,7 +2220,12 @@
     "asin:B0GZ34R2K9|1382.00": "2026-12-23T19:31:22+00:00",
     "asin:B0CGJDKLB8|380.02": "2026-12-23T19:31:22+00:00",
     "asin:B0H75W18HX|37.99": "2026-12-23T20:01:20+00:00",
-    "asin:B0FVS4W72Q|15.99": "2026-12-23T20:01:20+00:00"
+    "asin:B0FVS4W72Q|15.99": "2026-12-23T20:01:20+00:00",
+    "id:cm:2128785|39.95": "2026-12-23T20:31:21+00:00",
+    "id:cm:2128862|53.40": "2026-12-23T20:31:21+00:00",
+    "asin:B0F9YG5ZMV|109.99": "2026-12-23T20:31:21+00:00",
+    "asin:B0FBWG7S2Y|24.99": "2026-12-23T20:31:21+00:00",
+    "id:cm:2128745|22.95": "2026-12-23T20:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2235,10 +2236,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "inscryption, bum simulator (steam)": "2026-12-09T20:11:15+00:00",
-    "oficial | xiaomi 165w power bank 10000mah (integrated cable), dos puertos con una salida combinada de hasta 165 w": "2026-12-09T20:11:15+00:00",
-    "chollazo logitech auriculares": "2026-12-09T20:21:10+00:00",
-    "garmin forerunner 165 - 43mm, amoled 1.2\" 390x390, gps/glonass/galileo, spo2, vo2 max, garmin pay, 5atm, 11 dias, 4gb - smartwatch deportivo": "2026-12-09T20:31:10+00:00",
     "nioh 3 - juego ps5 - version europea": "2026-12-09T20:41:11+00:00",
     "chollazo galaxy s26 5g ia": "2026-12-09T21:31:12+00:00",
     "chollito tp-link archer ax18 router": "2026-12-09T21:01:10+00:00",
@@ -4318,7 +4315,12 @@
     "aferiy p180 pro": "2026-12-23T19:31:22+00:00",
     "intel core i9-14900k, procesador para equipos de sobremesa, 24 nucleos (8 p-cores + 16 e-cores) hasta 6,0 ghz": "2026-12-23T19:31:22+00:00",
     "smartwatch multifuncional 20dia": "2026-12-23T20:01:20+00:00",
-    "mochila para ordenador portatil 32l": "2026-12-23T20:01:20+00:00"
+    "mochila para ordenador portatil 32l": "2026-12-23T20:01:20+00:00",
+    "cyberpunk 2077: ultimate edition - switch 2": "2026-12-23T20:31:21+00:00",
+    "jbl essential 2 charge - outlet carrefour mostoles (madrid)": "2026-12-23T20:31:21+00:00",
+    "camara 5k zoom 18x": "2026-12-23T20:31:21+00:00",
+    "xiaomi smart band 11 active, monitorizacion fitness, negro, blanco o rosa": "2026-12-23T20:31:21+00:00",
+    "[bajada] let's sing 2026 + 2 micros para nintendo switch (fisico)": "2026-12-23T20:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
