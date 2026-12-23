@@ -1705,9 +1705,9 @@
     "title": "Ring Intercom Audio y Video + Fire TV Stick 4K Plus"
   },
   "asin:B0FX3CJ51Q": {
-    "min_price": 29.99,
-    "ts": "2026-12-14T10:31:11+00:00",
-    "title": "Ring Intercom de Amazon + Ring Cámara interior Plus"
+    "min_price": 10.95,
+    "ts": "2026-12-23T02:31:17+00:00",
+    "title": "Ring Intercom Audio (Devolviendo Productos)"
   },
   "asin:B0DH56DYJH": {
     "min_price": 24.99,
@@ -4558,5 +4558,10 @@
     "min_price": 9.99,
     "ts": "2026-12-23T01:24:53+00:00",
     "title": "Playstation Bloodborne Hits - Versión 13"
+  },
+  "asin:B0B5LV4KC9": {
+    "min_price": 8.99,
+    "ts": "2026-12-23T02:31:17+00:00",
+    "title": "Auriculares Stereo Supraaurales Bluetooth - Batería 14 Horas - Standby 120 Horas - Recarga 2 Horas"
   }
 }
