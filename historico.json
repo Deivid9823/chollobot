@@ -1471,7 +1471,7 @@
   },
   "asin:B07JH99TG6": {
     "min_price": 8.26,
-    "ts": "2026-12-13T23:01:09+00:00",
+    "ts": "2026-12-23T03:31:20+00:00",
     "title": "Uncharted Collection Hits ps4"
   },
   "asin:B0H3P88ZNY": {
@@ -4563,5 +4563,10 @@
     "min_price": 8.99,
     "ts": "2026-12-23T02:31:17+00:00",
     "title": "Auriculares Stereo Supraaurales Bluetooth - Batería 14 Horas - Standby 120 Horas - Recarga 2 Horas"
+  },
+  "asin:B0CW618KWC": {
+    "min_price": 34.99,
+    "ts": "2026-12-23T03:31:20+00:00",
+    "title": "Soporte TV con Ruedas para 26-65 Pulgadas Altura Ajustable e inclinable, con Estante, hasta 40kg, VE"
   }
 }
