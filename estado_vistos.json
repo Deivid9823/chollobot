@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2109192|73.99": "2026-12-09T12:41:15+00:00",
-    "asin:B07Z5JD3T4|7.99": "2026-12-09T12:41:15+00:00",
-    "asin:B09Y8ZR76W|39.99": "2026-12-09T12:51:10+00:00",
-    "asin:B09GG7VD4N|33.48": "2026-12-09T13:01:10+00:00",
     "asin:B097TQZJ5V|13.28": "2026-12-09T13:11:12+00:00",
     "asin:B0DKMYYZPG|52.99": "2026-12-09T13:11:12+00:00",
     "asin:B09B13XFGY|346.28": "2026-12-09T13:21:12+00:00",
@@ -2213,7 +2209,11 @@
     "id:cm:2128291|34.90": "2026-12-23T12:01:16+00:00",
     "id:cm:2128340|10.99": "2026-12-23T12:31:19+00:00",
     "id:cm:2128323|96.00": "2026-12-23T12:31:19+00:00",
-    "id:tg:cholloschina/196155|11.90": "2026-12-23T12:31:19+00:00"
+    "id:tg:cholloschina/196155|11.90": "2026-12-23T12:31:19+00:00",
+    "asin:B07W5JKPK4|79.99": "2026-12-23T13:01:19+00:00",
+    "id:cm:2128197|21.99": "2026-12-23T13:01:19+00:00",
+    "asin:B07G6PNH6W|122.91": "2026-12-23T13:01:19+00:00",
+    "id:tg:chollos100x100/1773|29.99": "2026-12-23T13:01:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2223,10 +2223,7 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "mario kart world para switch 2": "2026-12-09T12:41:15+00:00",
     "tapo p100 - enchufe inteligente wifi, programa horarios, control app/voz.": "2026-12-09T13:51:10+00:00",
-    "jack & jones jpstmarco": "2026-12-09T12:51:10+00:00",
-    "mopa a vapor di4 steamclean multi 10 max (10 en 1, 1500w, 380 ml) | envio y devolucion gratis con amazon prime": "2026-12-09T13:01:10+00:00",
     "barritas ricas en proteinas warrior crunch 20 g pack de 12 x 64 g (masa de galletas con pepitas de chocolate)": "2026-12-09T13:11:12+00:00",
     "masajeador 4d shiatsu": "2026-12-09T13:11:12+00:00",
     "barra de sonido compacta sonos beam 2.a gen (dolby atmos, control por voz - negro/blanco)": "2026-12-09T13:51:10+00:00",
@@ -4294,7 +4291,11 @@
     "adidas. chandal essentials 3 stripes (envio gratis)": "2026-12-23T12:01:16+00:00",
     "¡144 preservativos unilatex por solo 10,99 €! a 0,08 € la unidad (-68%)": "2026-12-23T12:31:19+00:00",
     "escapada a praga: vuelos directos de ida y vuelta + 2 noches en hotel 4★ desde 96€/persona [febrero-marzo]": "2026-12-23T12:31:19+00:00",
-    "[chollazo] trituradora de alimentos electrica almalux 4 en 1 por 11,9€": "2026-12-23T12:31:19+00:00"
+    "[chollazo] trituradora de alimentos electrica almalux 4 en 1 por 11,9€": "2026-12-23T12:31:19+00:00",
+    "precio top logitech g g413 se teclado mecanico gaming full-size": "2026-12-23T13:01:19+00:00",
+    "mando gamesir pocket taco bluetooth para movil blanco": "2026-12-23T13:01:19+00:00",
+    "huawei mediapad m5 lite 10 - tablet de 10.1\" full hd": "2026-12-23T13:01:19+00:00",
+    "chollazo pantalon trekking": "2026-12-23T13:01:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
