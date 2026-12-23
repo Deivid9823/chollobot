@@ -119,16 +119,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0C4Y9HC6V": {
-    "min_price": 8.4,
-    "ts": "2026-12-09T00:41:21+00:00",
-    "title": "KabelDirekt – Cable HDMI 2.1b - 8K@60Hz, Ultra High Speed/48G para 10K, 8K o ultra rápido 144Hz a 4K"
-  },
-  "asin:B089Z7BGS8": {
-    "min_price": 8.95,
-    "ts": "2026-12-09T00:51:12+00:00",
-    "title": "Pantalones chándal Puma S-XL"
-  },
   "asin:B0FJ8ZJLJR": {
     "min_price": 6.29,
     "ts": "2026-12-09T05:11:11+00:00",
@@ -4553,5 +4543,15 @@
     "min_price": 35.47,
     "ts": "2026-12-23T00:31:18+00:00",
     "title": "Demon's Souls [PlayStation 5]"
+  },
+  "asin:B0DJ9L6CXY": {
+    "min_price": 8.99,
+    "ts": "2026-12-23T01:01:16+00:00",
+    "title": "Auriculares Stereo Supraaurales Bluetooth - Batería 14 Horas - Standby 120 Horas - Recarga 2 Horas"
+  },
+  "asin:B0FVFDTWJN": {
+    "min_price": 938.0,
+    "ts": "2026-12-23T01:01:16+00:00",
+    "title": "Cámara EVIL Fujifilm X-T30 III Charcoal Silver + Objetivo XC 13-33mm f/3.5-6.3 OIS"
   }
 }

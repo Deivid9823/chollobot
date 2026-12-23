@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0C4Y9HC6V|8.40": "2026-12-09T00:41:21+00:00",
-    "asin:B089Z7BGS8|8.95": "2026-12-09T00:51:12+00:00",
     "id:cm:2099962|160.80": "2026-12-09T01:21:11+00:00",
     "asin:B0FJ8ZJLJR|6.29": "2026-12-09T05:11:11+00:00",
     "id:cm:2108627|29.99": "2026-12-09T05:11:11+00:00",
@@ -2185,7 +2183,10 @@
     "asin:B089X44HC8|35.47": "2026-12-23T00:01:40+00:00",
     "asin:B0CMWYPVG4|36.99": "2026-12-23T00:01:40+00:00",
     "asin:B089ZMS3BF|35.47": "2026-12-23T00:31:18+00:00",
-    "id:cm:2127731|1.99": "2026-12-23T00:31:18+00:00"
+    "id:cm:2127731|1.99": "2026-12-23T00:31:18+00:00",
+    "asin:B0DJ9L6CXY|8.99": "2026-12-23T01:01:16+00:00",
+    "asin:B0FVFDTWJN|938.00": "2026-12-23T01:01:16+00:00",
+    "id:cm:2127598|6.99": "2026-12-23T01:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
@@ -2196,8 +2197,6 @@
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "kabeldirekt – cable hdmi 2.1b - 8k@60hz, ultra high speed/48g para 10k, 8k o ultra rapido 144hz a 4k, optimo para ps5/xbox y pc, 2metros": "2026-12-09T00:41:21+00:00",
-    "pantalones chandal puma s-xl": "2026-12-09T00:51:12+00:00",
     "samsung galaxy tab a11+ (6gb+128gb)": "2026-12-09T01:21:11+00:00",
     "ubisoft tom clancy's rainbow six siege x - elite edition (ps5)": "2026-12-09T05:11:11+00:00",
     "firetv stick amazon 4k 2026 release negro": "2026-12-09T05:11:11+00:00",
@@ -4249,7 +4248,10 @@
     "soporte tv de pie grifema gb3002 hasta 85\" y 60 kg, 2 estantes de cristal templado, vesa max. 400x800 mm por 36,99€": "2026-12-23T00:01:40+00:00",
     "lost soul aside playstation 5": "2026-12-23T00:01:40+00:00",
     "demon's souls [playstation 5]": "2026-12-23T00:31:18+00:00",
-    "tomb raider: definitive edition ( ps4 y ps5)": "2026-12-23T00:31:18+00:00"
+    "tomb raider: definitive edition ( ps4 y ps5)": "2026-12-23T00:31:18+00:00",
+    "auriculares stereo supraaurales bluetooth - bateria 14 horas - standby 120 horas - recarga 2 horas": "2026-12-23T01:01:16+00:00",
+    "camara evil fujifilm x-t30 iii charcoal silver + objetivo xc 13-33mm f/3.5-6.3 ois": "2026-12-23T01:01:16+00:00",
+    "bundle a elegir de ediciones especiales para steam en fanatical": "2026-12-23T01:01:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
