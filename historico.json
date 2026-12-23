@@ -109,16 +109,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B0836HL66P": {
-    "min_price": 7.99,
-    "ts": "2026-12-09T13:51:10+00:00",
-    "title": "Tapo P100 - Enchufe Inteligente WiFi, Programa Horarios, Control App/Voz."
-  },
-  "asin:B09GPYL7BJ": {
-    "min_price": 346.28,
-    "ts": "2026-12-09T13:51:10+00:00",
-    "title": "Barra de sonido compacta Sonos Beam 2.ª Gen (Dolby Atmos, control por voz - negro/blanco)"
-  },
   "asin:B0F4L4JSYM": {
     "min_price": 156.2,
     "ts": "2026-12-09T15:01:15+00:00",
@@ -4573,5 +4563,10 @@
     "min_price": 189.99,
     "ts": "2026-12-23T12:01:16+00:00",
     "title": "Bowers & Wilkins PX7 S2e - Auriculares inalámbricos con cancelación de Ruido con Qualcomm aptX Adapt"
+  },
+  "asin:B0G192WFDW": {
+    "min_price": 29.92,
+    "ts": "2026-12-23T14:01:18+00:00",
+    "title": "INIU Power Bank, Pequeño 20000mAh 45W Carga Rapida Travel Batería Externa"
   }
 }
