@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2109840|77.00": "2026-12-09T22:41:11+00:00",
-    "id:cm:2109831|5.99": "2026-12-09T22:41:11+00:00",
-    "id:cm:2109574|149.81": "2026-12-09T22:51:17+00:00",
     "asin:B0FF5897RY|13.49": "2026-12-09T23:51:11+00:00",
     "id:cm:2109389|39.00": "2026-12-10T00:21:16+00:00",
     "asin:B0CCP9RDLV|36.72": "2026-12-10T00:21:16+00:00",
@@ -2220,7 +2217,11 @@
     "id:cm:2129002|12.60": "2026-12-23T22:31:20+00:00",
     "id:cm:2128979|699.00": "2026-12-23T22:31:20+00:00",
     "asin:B0H62MZ69L|629.00": "2026-12-23T22:31:20+00:00",
-    "asin:B0HF7XBF1R|23.50": "2026-12-23T22:31:20+00:00"
+    "asin:B0HF7XBF1R|23.50": "2026-12-23T22:31:20+00:00",
+    "asin:B0C4G26NKF|17.22": "2026-12-23T23:01:22+00:00",
+    "id:cm:2128994|73.90": "2026-12-23T23:01:22+00:00",
+    "id:cm:2128993|609.00": "2026-12-23T23:01:22+00:00",
+    "id:cm:2127795|9.99": "2026-12-23T23:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2231,9 +2232,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "¡4 dias en budapest! vuelos + hotel + desayuno por solo 77€ (ene - mar) salidas desde barcelona": "2026-12-09T22:41:11+00:00",
-    "dying light 2 reloaded edition steam pc": "2026-12-09T22:41:11+00:00",
-    "gigabyte b860m aorus elite ice | wifi 6e bluetooth 5.3 | ddr5 | microatx | blanca | placa base intel 1851": "2026-12-09T22:51:17+00:00",
     "reebok brooklyn colors mochila para portatil": "2026-12-09T23:51:11+00:00",
     "baseus bowie mc1 pro open-ear": "2026-12-10T00:21:16+00:00",
     "thermalright aqua elite 240 v3 refrigerador de cpu liquido, 240 filas de enfriamiento, 2 x 120mm ventiladores pwm": "2026-12-10T00:21:16+00:00",
@@ -4313,7 +4311,11 @@
     "warrior flapjack 12 pack": "2026-12-23T22:31:20+00:00",
     "interruptor inteligente sonoff m5-2c-86w wifi matter 2 canales 86mm, minimo historico en pccomponentes": "2026-12-23T22:31:20+00:00",
     "apple watch ultra 3 (2025), gps+cel, 49 mm, caja de titanio negro, correa ocean band negro, calidad del sueno, via satelite, 42h autonomia": "2026-12-23T22:31:20+00:00",
-    "google pixel 11 256gb cualquier color (-100€ prime student · oled 6,3\" 120hz, tensor g6, 12gb, 4985mah, ip68)": "2026-12-23T22:31:20+00:00"
+    "google pixel 11 256gb cualquier color (-100€ prime student · oled 6,3\" 120hz, tensor g6, 12gb, 4985mah, ip68)": "2026-12-23T22:31:20+00:00",
+    "cableguys fall guys soporte mando ps5/xbox y movil": "2026-12-23T23:01:22+00:00",
+    "edifier r1280ts altavoces con salida subwoofer": "2026-12-23T23:01:22+00:00",
+    "apple watch ultra 3 gps + cellular 49mm negro correa loop alpine nfc 72h titanio 10atm": "2026-12-23T23:01:22+00:00",
+    "god of war para ps4": "2026-12-23T23:01:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
