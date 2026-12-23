@@ -114,11 +114,6 @@
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
   },
-  "asin:B07F6HGNQF": {
-    "min_price": 10.2,
-    "ts": "2026-12-09T11:01:16+00:00",
-    "title": "Barritas de proteína cruda Warrior Flapjack (12 x 75 g) (Baya de miel) (Suscríbete y ahorra + 10% ex"
-  },
   "asin:B0C74MS1D5": {
     "min_price": 17.63,
     "ts": "2026-12-09T11:21:14+00:00",
@@ -4583,5 +4578,20 @@
     "min_price": 73.0,
     "ts": "2026-12-23T10:31:36+00:00",
     "title": "Samsung HW-B400F/ZF Barra de Sonido 2.0ch 40W Bluetooth USB Surround"
+  },
+  "asin:B0DNFQ9YZL": {
+    "min_price": 28.89,
+    "ts": "2026-12-23T11:01:25+00:00",
+    "title": "100 IN 1 GAME COLLECTION - NINTENDO SWITCH"
+  },
+  "asin:B07P7TSCRS": {
+    "min_price": 8.98,
+    "ts": "2026-12-23T11:01:25+00:00",
+    "title": "PediaSure Chocolate 400 g, Complemento Alimenticio para Niños Proteína, Vitaminas, Inmunidad, Calcio"
+  },
+  "asin:B0F9FP4C6G": {
+    "min_price": 121.6,
+    "ts": "2026-12-23T11:01:25+00:00",
+    "title": "Creality SpacePi X4 - Secadora de filamento"
   }
 }
