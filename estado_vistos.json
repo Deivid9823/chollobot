@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2109450|196.00": "2026-12-09T17:11:10+00:00",
-    "id:cm:2108331|44.95": "2026-12-09T17:21:10+00:00",
-    "id:cm:2109321|0.90": "2026-12-09T17:21:10+00:00",
-    "id:tg:tuschollos/105542|129.99": "2026-12-09T17:31:12+00:00",
     "id:cm:2109575|na": "2026-12-09T18:11:15+00:00",
     "id:cm:2109573|786.00": "2026-12-09T18:11:15+00:00",
     "asin:B0CQ53W84J|10.99": "2026-12-09T18:31:10+00:00",
@@ -2221,7 +2217,10 @@
     "id:cm:2128594|79.90": "2026-12-23T16:31:24+00:00",
     "id:cm:2128654|49.50": "2026-12-23T17:01:31+00:00",
     "asin:B0D2LMV6B3|59.00": "2026-12-23T17:01:31+00:00",
-    "id:cm:2128636|26.00": "2026-12-23T17:01:31+00:00"
+    "id:cm:2128636|26.00": "2026-12-23T17:01:31+00:00",
+    "asin:B0HHMFV561|39.99": "2026-12-23T17:31:21+00:00",
+    "id:cm:2128671|15.00": "2026-12-23T17:31:21+00:00",
+    "asin:B0D63CH5WH|47.01": "2026-12-23T17:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2232,10 +2231,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
-    "roma: vuelos directos + hotel 4* con desayuno en el centro + visita guiada al coliseo desde 196€/persona [hasta mayo]": "2026-12-09T17:11:10+00:00",
-    "cyberpunk 2077: ultimate edition switch 2": "2026-12-09T17:21:10+00:00",
-    "florence, mixtape, donut county, gang beasts, telling lies, suicide guy, if found, ashen, sayonara, open roads, i am dead": "2026-12-09T17:21:10+00:00",
-    "chollazo jbl tune 780nc auriculares": "2026-12-09T17:31:12+00:00",
     "gratis :: call of juarez gunslinger | steam": "2026-12-09T18:11:15+00:00",
     "vuelos ida y vuelta a sidney por 786€": "2026-12-09T18:11:15+00:00",
     "hp 200 alfombrilla de mesa desinfectable (base anti deslizante, costuras antidesgaste, resistente a salpicaduras, deslizamiento silencioso": "2026-12-09T18:31:10+00:00",
@@ -4312,7 +4307,10 @@
     "centro de planchado polti vaporella express ve30.20 ve30.20 autonomia ilimitada": "2026-12-23T16:31:24+00:00",
     "vaqueros levi's 502 taper panda para hombre": "2026-12-23T17:01:31+00:00",
     "tcl s45he barra de sonido 2.0, 100w, dolby atmos, dts virtual:x, hdmi earc, bluetooth 5.2": "2026-12-23T17:01:31+00:00",
-    "turin: vuelos ida y vuelta desde 26€ (febrero)": "2026-12-23T17:01:31+00:00"
+    "turin: vuelos ida y vuelta desde 26€ (febrero)": "2026-12-23T17:01:31+00:00",
+    "reloj smart 20 dias": "2026-12-23T17:31:21+00:00",
+    "ofertas en ryanair para volar en enero. muchos destinos por menos de 15 € por trayecto.": "2026-12-23T17:31:21+00:00",
+    "canon i-sensys mf842cdw - impresora multifuncion - color": "2026-12-23T17:31:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
