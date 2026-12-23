@@ -19,11 +19,6 @@
     "ts": "2026-12-12T22:11:13+00:00",
     "title": "Xiaomi TV A Pro 55, 55 Pulgadas, 4K UHD QLED, Smart TV, Google TV, Control por Voz, HDR10+, Modo Gam"
   },
-  "asin:B082YRCL4T": {
-    "min_price": 37.49,
-    "ts": "2026-12-09T05:41:11+00:00",
-    "title": "SteelSeries Apex 3 - Teclado Gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Repos"
-  },
   "asin:B0GKHD3X6Z": {
     "min_price": 23.06,
     "ts": "2026-12-13T23:41:10+00:00",
@@ -118,11 +113,6 @@
     "min_price": 35.61,
     "ts": "2026-12-11T05:41:12+00:00",
     "title": "MSI mag PANO M100L PZ – Torre Gaming Micro-ATX con Panel Panorámico de Cristal, Ventilación Optimiza"
-  },
-  "asin:B08LK6CM2R": {
-    "min_price": 14.99,
-    "ts": "2026-12-09T06:01:10+00:00",
-    "title": "CHOLLITO CABLE USB-C A HDMI 4K"
   },
   "asin:B0CN9GBPJ3": {
     "min_price": 21.46,
@@ -4578,5 +4568,15 @@
     "min_price": 9.99,
     "ts": "2026-12-23T04:31:23+00:00",
     "title": "The Last Of Us HIts Ps4"
+  },
+  "asin:B0GZL9HJJP": {
+    "min_price": 27.95,
+    "ts": "2026-12-23T06:01:23+00:00",
+    "title": "Little Kitty: Big City - PS5"
+  },
+  "asin:B0H133BTM2": {
+    "min_price": 488.79,
+    "ts": "2026-12-23T06:01:23+00:00",
+    "title": "Arcade1Up - NFL Blitz Arcade Machine"
   }
 }

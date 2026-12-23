@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B082YRCL4T|37.49": "2026-12-09T05:41:11+00:00",
-    "asin:B08LK6CM2R|14.99": "2026-12-09T06:01:10+00:00",
     "asin:B0CN9GBPJ3|21.46": "2026-12-09T07:11:09+00:00",
     "ali:3256812111010254|40.19": "2026-12-09T07:21:11+00:00",
     "asin:B0DGQGJ17C|19.99": "2026-12-09T07:21:11+00:00",
@@ -2192,18 +2190,21 @@
     "id:cm:2127638|263.00": "2026-12-23T03:31:20+00:00",
     "asin:B07HRXHH2N|9.99": "2026-12-23T04:31:23+00:00",
     "asin:B0D23B14XS|10.95": "2026-12-23T04:31:23+00:00",
-    "asin:B07FF8XJWT|9.99": "2026-12-23T04:31:23+00:00"
+    "asin:B07FF8XJWT|9.99": "2026-12-23T04:31:23+00:00",
+    "id:cm:2127812|1.36": "2026-12-23T06:01:23+00:00",
+    "asin:B0GZL9HJJP|27.95": "2026-12-23T06:01:23+00:00",
+    "asin:B0H133BTM2|488.79": "2026-12-23T06:01:23+00:00",
+    "id:cm:2127761|246.99": "2026-12-23T06:01:23+00:00",
+    "id:cm:2127793|25.00": "2026-12-23T06:01:23+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-21T11:01:20+00:00",
     "the adventures of elliot: the millennium tales ps5": "2026-12-13T22:11:10+00:00",
     "metal gear solid: master collection volume 2 – day one edition - ps5": "2026-12-13T19:51:11+00:00",
-    "steelseries apex 3 - teclado gaming - iluminacion rgb de 10 zonas - resistencia al agua ip32 - reposamunecas magnetico superior": "2026-12-09T05:41:11+00:00",
     "tomb raider iv-vi remastered starring lara croft - ps5": "2026-12-15T06:41:14+00:00",
     "smart tv qned miniled 85\" lg 85qned72b6a 2026 4k uhd (sin reflejos 94%, α7 ai gen9, webos 26, hdr10)": "2026-12-14T19:51:10+00:00",
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "nordvpn basico, 10 dispositivos, 1 ano, software vpn premium, codigo digital": "2026-12-09T21:51:24+00:00",
-    "chollito cable usb-c a hdmi 4k": "2026-12-09T06:01:10+00:00",
     "flintlock: the siege of dawn - deluxe edition - ps5": "2026-12-09T07:11:09+00:00",
     "a preciazo auriculares realme buds t500 pro": "2026-12-09T08:01:19+00:00",
     "berserk boy nintendo switch": "2026-12-09T07:21:11+00:00",
@@ -4260,7 +4261,12 @@
     "playstation uncharted collection hits - version 17": "2026-12-23T04:31:23+00:00",
     "soporte tv con ruedas para 26-65 pulgadas altura ajustable e inclinable, con estante, hasta 40kg, vesa max. 400x400mm": "2026-12-23T03:31:20+00:00",
     "italia, lagos del norte de milan a verona: ruta con vuelos, hoteles y coche de alquiler, 6 dias desde 263 €/pers (marzo)": "2026-12-23T03:31:20+00:00",
-    "the last of us hits ps4": "2026-12-23T04:31:23+00:00"
+    "the last of us hits ps4": "2026-12-23T04:31:23+00:00",
+    "[switch] 6 indies nota 71-81 al -80%: winds of change, once upon a jester, mousecraft y mas desde 1,36 € (espana 1,99-3,99 €)": "2026-12-23T06:01:23+00:00",
+    "little kitty: big city - ps5": "2026-12-23T06:01:23+00:00",
+    "arcade1up - nfl blitz arcade machine": "2026-12-23T06:01:23+00:00",
+    "blade carbon racing cockpit": "2026-12-23T06:01:23+00:00",
+    "pantalon de chandal nike aries gris hombre - tallas m y l": "2026-12-23T06:01:23+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
