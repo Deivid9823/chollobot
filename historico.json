@@ -139,16 +139,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B094WLFGD3": {
-    "min_price": 54.99,
-    "ts": "2026-12-10T11:01:15+00:00",
-    "title": "PlayStation 5 - Mando inalámbrico (Varios modelos, Amazon)"
-  },
-  "asin:B0977MZ7D8": {
-    "min_price": 19.99,
-    "ts": "2026-12-10T11:01:15+00:00",
-    "title": "Ubisoft Mario + The Lapins Crétins Sparks of Hope Nintendo Switch"
-  },
   "asin:B0H1J8WN3F": {
     "min_price": 24.78,
     "ts": "2026-12-10T11:31:11+00:00",
@@ -4558,5 +4548,15 @@
     "min_price": 14.0,
     "ts": "2026-12-24T09:01:23+00:00",
     "title": "[CHOLLAZO] Batería externa Xiaomi Power Bank 10000mAh por 14€"
+  },
+  "asin:B07KQ1TM1H": {
+    "min_price": 13.95,
+    "ts": "2026-12-24T11:01:23+00:00",
+    "title": "OhO sunshine Bluetooth Audio Sunglasses"
+  },
+  "asin:B0H8Z4HTG8": {
+    "min_price": 16.95,
+    "ts": "2026-12-24T11:01:23+00:00",
+    "title": "Hornillo de gas portátil con un quemador de hasta 2,5 kW"
   }
 }
