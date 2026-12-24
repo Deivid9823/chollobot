@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2110570|54.99": "2026-12-10T13:21:12+00:00",
-    "asin:B0GX73YS7Y|26.37": "2026-12-10T13:31:11+00:00",
     "id:cm:2110497|60.98": "2026-12-10T13:41:18+00:00",
     "asin:B0FDGH6MN7|99.90": "2026-12-10T13:41:18+00:00",
     "id:cm:2110605|4.00": "2026-12-10T14:21:11+00:00",
@@ -2210,7 +2208,12 @@
     "id:cm:2129655|25.99": "2026-12-24T13:01:21+00:00",
     "asin:B0DHJC3F57|239.99": "2026-12-24T13:01:21+00:00",
     "asin:B0D4XDRRCQ|89.00": "2026-12-24T13:01:21+00:00",
-    "id:cm:2129663|30.00": "2026-12-24T13:01:21+00:00"
+    "id:cm:2129663|30.00": "2026-12-24T13:01:21+00:00",
+    "id:cm:2129505|118.99": "2026-12-24T13:31:20+00:00",
+    "asin:B0H9MBB61B|149.99": "2026-12-24T13:31:20+00:00",
+    "id:cm:2129490|485.10": "2026-12-24T13:31:20+00:00",
+    "id:cm:2129501|210.60": "2026-12-24T13:31:20+00:00",
+    "asin:B0BQ1GDZDT|39.90": "2026-12-24T13:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2226,7 +2229,6 @@
     "code vein ii ps5": "2026-12-13T22:11:10+00:00",
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
-    "amazon echo spot, negro + ring videotimbre con bateria (battery video doorbell) (ultima gen.), gris moteado (devolviendo videotimbre)": "2026-12-10T13:31:11+00:00",
     "control inalambrico para nintendo switch 2 pro": "2026-12-10T13:41:18+00:00",
     "tommy hilfiger denton": "2026-12-10T13:41:18+00:00",
     "two point campus nintendo switch": "2026-12-10T14:21:11+00:00",
@@ -4299,7 +4301,12 @@
     "joggers columbia street tech worldwide negros para hombre": "2026-12-24T13:01:21+00:00",
     "transcend camara accion drivepro body 40 128gb con vision nocturna": "2026-12-24T13:01:21+00:00",
     "altavoz bluetooth beats pill champan (24h bateria, ip67, bluetooth 5.3, audio usb-c, apple/android, 680g)": "2026-12-24T13:01:21+00:00",
-    "adidas - originals pantalon corto vaquero firebird adicolor": "2026-12-24T13:01:21+00:00"
+    "adidas - originals pantalon corto vaquero firebird adicolor": "2026-12-24T13:01:21+00:00",
+    "mario kart: mario y kart estandar lego super mario (72037)": "2026-12-24T13:31:20+00:00",
+    "dron fpv 1080p": "2026-12-24T13:31:20+00:00",
+    "monitor gaming msi mag 272qp qd-oled x50 26,5\" wqhd (500hz, 0,03ms, displayhdr true black 500, hdmi 2.1)": "2026-12-24T13:31:20+00:00",
+    "monitor gaming lg ultragear 34g600a-b 34\" wqhd (160hz, 1ms mbr, va curvo 1800r, hdr10, altavoces, 2×hdmi)": "2026-12-24T13:31:20+00:00",
+    "cecotec comedero dispensador automatico para mascotas con control wifi, camara, grabadora de voz pumba 6000 purrfect meal smart vision. 6l,": "2026-12-24T13:31:20+00:00"
   },
   "directo_hashes": {
     "23b3e55280b93adc": "2026-12-10T14:41:14+00:00",
