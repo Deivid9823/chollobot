@@ -139,21 +139,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0CMCWXPFX": {
-    "min_price": 66.49,
-    "ts": "2026-12-10T15:41:12+00:00",
-    "title": "Tapo C425 - Cámara de Vigilancia WiFi Exterior, Batería 10000mAh, 2K QHD"
-  },
-  "asin:B0BYP2PVXK": {
-    "min_price": 799.0,
-    "ts": "2026-12-10T16:01:13+00:00",
-    "title": "CHOLLAZO SONY BRAVIA KD65X75WL 65''"
-  },
-  "asin:B0DWWQYGG7": {
-    "min_price": 13.29,
-    "ts": "2026-12-10T16:01:13+00:00",
-    "title": "30W Cargador Carga Rapida , 2 Pack USB C Carregador Rapido 2M Cable unidad 6'64"
-  },
   "asin:B0DP3XPHQZ": {
     "min_price": 319.99,
     "ts": "2026-12-10T16:31:10+00:00",
@@ -4568,5 +4553,10 @@
     "min_price": 39.9,
     "ts": "2026-12-24T15:31:35+00:00",
     "title": "Cecotec Comedero Dispensador Automático para Mascotas con Control WiFi, Cámara, Grabadora de Voz Pum"
+  },
+  "asin:B0FBW9Q8HZ": {
+    "min_price": 119.0,
+    "ts": "2026-12-24T16:01:18+00:00",
+    "title": "Hisense PT1 - Proyector Laser Tricroma UHD 4K Smart TV de Tiro Corto, de 80\" a 150\", 2500 Lumen, HDR"
   }
 }
