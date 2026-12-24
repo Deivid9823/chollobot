@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B0BS49D1G5|26.99": "2026-12-10T17:21:14+00:00",
-    "id:cm:2110776|20.91": "2026-12-10T17:21:14+00:00",
-    "asin:B001CJKM24|21.89": "2026-12-10T17:21:14+00:00",
     "id:cm:2110894|145.00": "2026-12-10T17:51:21+00:00",
     "id:cm:2110797|3.47": "2026-12-10T18:01:15+00:00",
     "id:cm:2110847|17.49": "2026-12-10T18:01:15+00:00",
@@ -2205,7 +2202,12 @@
     "asin:B0FBW9Q8HZ|119.00": "2026-12-24T16:01:18+00:00",
     "id:cm:2129803|na": "2026-12-24T16:31:19+00:00",
     "id:cm:2129822|85.41": "2026-12-24T16:31:19+00:00",
-    "id:cm:2129728|629.10": "2026-12-24T17:01:45+00:00"
+    "id:cm:2129728|629.10": "2026-12-24T17:01:45+00:00",
+    "ali:3256813439777252|99.99": "2026-12-24T17:31:16+00:00",
+    "id:tg:cholloterapia/230803|59.99": "2026-12-24T17:31:16+00:00",
+    "id:cm:2129876|337.17": "2026-12-24T17:31:16+00:00",
+    "id:cm:2129825|197.10": "2026-12-24T17:31:16+00:00",
+    "asin:B0DSR9Q461|425.62": "2026-12-24T17:31:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2222,9 +2224,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "proteina grenada 12x": "2026-12-10T17:21:14+00:00",
-    "tinder gold - 12 meses": "2026-12-10T17:21:14+00:00",
-    "nostalgia - maquina de palomitas de maiz, electrica de aire caliente, 2 litros": "2026-12-10T17:21:14+00:00",
     "oporto: vuelos + hotel 4* con desayuno, spa diario y entrada a livraria lello desde 145€/persona [hasta febrero]": "2026-12-10T17:51:21+00:00",
     "metro saga bundle (redux next gen a 0.99€), saga tomb raider, hogwarts legacy, harry potter, cyberpunk 2077, the witcher 3": "2026-12-10T18:01:15+00:00",
     "battlefield 6, a way out, alice: madness returns, dead island 2, need for speed, the surge": "2026-12-10T18:01:15+00:00",
@@ -4290,7 +4289,12 @@
     "hisense pt1 - proyector laser tricroma uhd 4k smart tv de tiro corto, de 80\" a 150\", 2500 lumen, hdr10, contraste nativo 3000:1": "2026-12-24T16:01:18+00:00",
     "calico (android/ios)": "2026-12-24T16:31:19+00:00",
     "monitor gaming - nilox nxm27fhd2001, 27\" full-hd, 200 hz, 1 ms, va, altavoces integrados, hdmi y dp, negro": "2026-12-24T16:31:19+00:00",
-    "proyector laser hisense m2 pro 4k uhd, triple laser rgb, 1300 lumenes, dolby vision, hdr10+, zoom optico, 65\" a 200\", gris": "2026-12-24T17:01:45+00:00"
+    "proyector laser hisense m2 pro 4k uhd, triple laser rgb, 1300 lumenes, dolby vision, hdr10+, zoom optico, 65\" a 200\", gris": "2026-12-24T17:01:45+00:00",
+    "chollazo raton ergonomico vertical logitech lift": "2026-12-24T17:31:16+00:00",
+    "bugani portatil resistente": "2026-12-24T17:31:16+00:00",
+    "macbook air 13” m5 | 24 gb ram | 512 gb ssd | gpu 10 nucleos": "2026-12-24T17:31:16+00:00",
+    "lenovo legion 27u-10, 27\" uhd 4k, 160 hz, 0.5 ms, ips, 2x hdmi 2.1 frl, 1x dp 1.4, altura ajustable": "2026-12-24T17:31:16+00:00",
+    "tcl 55t8d 55 pulgadas qd-mini led 4k hdr10+ smart tv gaming 144hz vrr": "2026-12-24T17:31:16+00:00"
   },
   "directo_hashes": {
     "ff7f952d9179018d": "2026-12-10T21:51:12+00:00",

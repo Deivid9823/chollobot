@@ -139,16 +139,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0BS49D1G5": {
-    "min_price": 26.99,
-    "ts": "2026-12-10T17:21:14+00:00",
-    "title": "PROTEÍNA GRENADA 12X"
-  },
-  "asin:B001CJKM24": {
-    "min_price": 21.89,
-    "ts": "2026-12-10T17:21:14+00:00",
-    "title": "Nostalgia - Máquina de Palomitas de Maíz, Eléctrica de Aire Caliente, 2 Litros"
-  },
   "ali:3256811984777586": {
     "min_price": 24.99,
     "ts": "2026-12-10T18:21:14+00:00",
@@ -4538,5 +4528,15 @@
     "min_price": 119.0,
     "ts": "2026-12-24T16:01:18+00:00",
     "title": "Hisense PT1 - Proyector Laser Tricroma UHD 4K Smart TV de Tiro Corto, de 80\" a 150\", 2500 Lumen, HDR"
+  },
+  "ali:3256813439777252": {
+    "min_price": 99.99,
+    "ts": "2026-12-24T17:31:16+00:00",
+    "title": "CHOLLAZO RATÓN ERGONÓMICO VERTICAL LOGITECH LIFT"
+  },
+  "asin:B0DSR9Q461": {
+    "min_price": 425.62,
+    "ts": "2026-12-24T17:31:16+00:00",
+    "title": "TCL 55T8D 55 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Gaming 144Hz VRR"
   }
 }
