@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0CZPNPGP9|27.90": "2026-12-10T06:11:15+00:00",
-    "id:cm:2109866|32.45": "2026-12-10T06:21:11+00:00",
     "ali:3256812658606314|199.99": "2026-12-10T07:21:12+00:00",
     "asin:B0BYPHSGN5|660.33": "2026-12-10T07:21:12+00:00",
     "asin:B0CVTYZPV2|15.48": "2026-12-10T07:21:12+00:00",
@@ -2227,7 +2225,9 @@
     "asin:B0DYWJJRDV|17.99": "2026-12-24T03:31:20+00:00",
     "id:cm:2129073|9.99": "2026-12-24T03:31:20+00:00",
     "id:cm:2129054|9.99": "2026-12-24T04:01:27+00:00",
-    "id:cm:2129063|9.99": "2026-12-24T04:31:22+00:00"
+    "id:cm:2129063|9.99": "2026-12-24T04:31:22+00:00",
+    "id:cm:2129167|14.99": "2026-12-24T06:31:18+00:00",
+    "id:cm:2127785|9.99": "2026-12-24T06:31:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2238,7 +2238,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "[super historico] chandal adidas essentials 3-stripes por 27,9€": "2026-12-10T06:11:15+00:00",
     "starbites - deluxe edition ps5": "2026-12-14T18:21:15+00:00",
     "oferta samsung galaxy buds4 pro": "2026-12-10T07:31:23+00:00",
     "televisor 55\" sony bravia kd55x85l full array led 4k hdr 120hz (google tv, hdmi 2.1, dolby vision, eco)": "2026-12-10T07:21:12+00:00",
@@ -4326,7 +4325,9 @@
     "turtle beach recon 70 mando con cable, nintendo switch 2": "2026-12-24T03:31:20+00:00",
     "god of war hits ps4": "2026-12-24T03:31:20+00:00",
     "bloodborne hits ps4": "2026-12-24T04:01:27+00:00",
-    "god of war 3 - ed hits remasterizado - ps4": "2026-12-24T04:31:22+00:00"
+    "god of war 3 - ed hits remasterizado - ps4": "2026-12-24T04:31:22+00:00",
+    "camiseta calvin klein jeans con bolsillo negro lavado para hombre": "2026-12-24T06:31:18+00:00",
+    "bloodborne para ps4": "2026-12-24T06:31:18+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
