@@ -1,6 +1,5 @@
 {
   "keys": {
-    "id:cm:2109922|24.99": "2026-12-10T04:21:21+00:00",
     "id:cm:2109702|247.20": "2026-12-10T05:21:10+00:00",
     "id:cm:2109923|0.00": "2026-12-10T06:01:14+00:00",
     "asin:B0CZPNPGP9|27.90": "2026-12-10T06:11:15+00:00",
@@ -2229,7 +2228,8 @@
     "id:cm:2129095|34.90": "2026-12-24T03:31:20+00:00",
     "asin:B0DYWJJRDV|17.99": "2026-12-24T03:31:20+00:00",
     "id:cm:2129073|9.99": "2026-12-24T03:31:20+00:00",
-    "id:cm:2129054|9.99": "2026-12-24T04:01:27+00:00"
+    "id:cm:2129054|9.99": "2026-12-24T04:01:27+00:00",
+    "id:cm:2129063|9.99": "2026-12-24T04:31:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2240,7 +2240,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "valor mortis ps5": "2026-12-10T04:21:21+00:00",
     "xiaomi redmi note 17 pro 5g,version eea,nfc, snapdragon 6s gen 4, pantalla amoled 1.5k": "2026-12-10T05:21:10+00:00",
     "wondering heart gratis para pc en epic games store (para siempre en tu biblioteca)": "2026-12-10T06:01:14+00:00",
     "[super historico] chandal adidas essentials 3-stripes por 27,9€": "2026-12-10T06:11:15+00:00",
@@ -4330,7 +4329,8 @@
     "death stranding 2: on the beach para ps5 en carrefour": "2026-12-24T03:31:20+00:00",
     "turtle beach recon 70 mando con cable, nintendo switch 2": "2026-12-24T03:31:20+00:00",
     "god of war hits ps4": "2026-12-24T03:31:20+00:00",
-    "bloodborne hits ps4": "2026-12-24T04:01:27+00:00"
+    "bloodborne hits ps4": "2026-12-24T04:01:27+00:00",
+    "god of war 3 - ed hits remasterizado - ps4": "2026-12-24T04:31:22+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
