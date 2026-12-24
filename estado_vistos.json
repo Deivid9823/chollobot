@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2110300|19.95": "2026-12-10T10:21:11+00:00",
-    "asin:B0D7QFG96V|19.99": "2026-12-10T10:21:11+00:00",
-    "asin:B0GF9ZNLWM|194.64": "2026-12-10T10:21:11+00:00",
     "id:tg:chollos100x100/1313|20.15": "2026-12-10T10:41:14+00:00",
     "id:cm:2108373|353.00": "2026-12-10T10:51:10+00:00",
     "id:cm:2110346|44.98": "2026-12-10T10:51:10+00:00",
@@ -2214,7 +2211,9 @@
     "id:cm:2129037|17.99": "2026-12-24T09:31:19+00:00",
     "id:cm:2129279|85.11": "2026-12-24T09:31:19+00:00",
     "id:cm:2129189|19.99": "2026-12-24T09:31:19+00:00",
-    "id:cm:2129390|19.95": "2026-12-24T09:31:19+00:00"
+    "id:cm:2129390|19.95": "2026-12-24T09:31:19+00:00",
+    "id:cm:2129497|31.99": "2026-12-24T10:24:16+00:00",
+    "id:cm:2129452|71.91": "2026-12-24T10:24:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2228,9 +2227,6 @@
     "starbites - deluxe edition ps5": "2026-12-14T18:21:15+00:00",
     "anno 117 pax romana ps5": "2026-12-21T18:01:19+00:00",
     "code vein ii ps5": "2026-12-13T22:11:10+00:00",
-    "jack & jones desde 12,99 € | 21 modelos de vaqueros, sudaderas, jerseys y chaquetas. casi todas las tallas disponibles": "2026-12-10T10:21:11+00:00",
-    "vieta pro stream cascos diadema bluetooth 5.4 plegables dual pairing rojo/ tambien en negro": "2026-12-10T10:21:11+00:00",
-    "sony wf-1000xm6 auriculares inalambricos alta gama con cancelacion de ruido": "2026-12-10T10:21:11+00:00",
     "chollazo altavoz tronsmart": "2026-12-10T10:41:14+00:00",
     "viaje a tunez 4 dias en el hotel houda yasmine marine & spa 4*. incluye vuelo. desde 353 por persona. viaje desde diciembre 26 a octubre 27": "2026-12-10T10:51:10+00:00",
     "dublin desde barcelona en enero: vuelos directos, ida y vuelta desde 44,98 € (19,99 € por trayecto) – 5 fechas": "2026-12-10T10:51:10+00:00",
@@ -4305,7 +4301,9 @@
     "marvel cosmic invasion switch 2": "2026-12-24T09:31:19+00:00",
     "teclado keychron k4 he gaming magnetico 96% gateron double-rail magnetic nebula": "2026-12-24T09:31:19+00:00",
     "edifier gm3 plus auriculares inalambricos true wireless rosas, morado o azul": "2026-12-24T09:31:19+00:00",
-    "romancing saga 2 revenge of the seven switch (sp)": "2026-12-24T09:31:19+00:00"
+    "romancing saga 2 revenge of the seven switch (sp)": "2026-12-24T09:31:19+00:00",
+    "camiseta de rugby tommy jeans a rayas rojas y azul marino para hombre": "2026-12-24T10:24:16+00:00",
+    "monitor gaming - lenovo loq 24-10, 23.8\" full-hd, 200 hz, 0.5 ms, ips, 2x hdmi 2.1, 1x dp 1.4, gris": "2026-12-24T10:24:16+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
