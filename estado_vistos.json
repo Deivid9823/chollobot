@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2110613|15.00": "2026-12-10T14:41:14+00:00",
-    "id:cm:2110001|1.30": "2026-12-10T14:51:19+00:00",
-    "asin:B0F2NPNXVP|455.05": "2026-12-10T14:51:19+00:00",
-    "id:cm:2110616|5.11": "2026-12-10T15:01:14+00:00",
     "asin:B07L34DMXM|38.00": "2026-12-10T15:11:14+00:00",
     "asin:B0HLFWNVSY|72.65": "2026-12-10T15:21:13+00:00",
     "id:cm:2110701|na": "2026-12-10T15:31:12+00:00",
@@ -2217,7 +2213,10 @@
     "id:cm:2129731|19.99": "2026-12-24T14:31:24+00:00",
     "asin:B0HCNFFKFL|45.89": "2026-12-24T14:31:24+00:00",
     "id:cm:2129708|399.00": "2026-12-24T14:31:24+00:00",
-    "id:cm:2129450|144.27": "2026-12-24T14:31:24+00:00"
+    "id:cm:2129450|144.27": "2026-12-24T14:31:24+00:00",
+    "id:cm:2129744|27.99": "2026-12-24T15:01:22+00:00",
+    "id:cm:2129298|49.99": "2026-12-24T15:01:22+00:00",
+    "id:cm:2107365|49.00": "2026-12-24T15:01:22+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2234,9 +2233,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "astroneer, starseeker: astroneer expeditions, bendy, retro city rampage dx, bridge constructor studio, bzzzt": "2026-12-10T14:51:19+00:00",
-    "canon eos r50 v - (cuerpo de camara)": "2026-12-10T14:51:19+00:00",
-    "aspiradora portatil 2 en 1 gembird ck-mvc-01 15w bateria succion-soplado 18min": "2026-12-10T15:01:14+00:00",
     "c4 original 60 dosis": "2026-12-10T15:11:14+00:00",
     "tamagotchi neon planets": "2026-12-10T15:21:13+00:00",
     "epic games regala skull and bones deluxe edition [jueves 10, 17:00]": "2026-12-10T15:31:12+00:00",
@@ -4314,10 +4310,12 @@
     "camiseta de punto gofrado calvin klein jeans gris claro para hombre": "2026-12-24T14:31:24+00:00",
     "camara infantil instantanea": "2026-12-24T14:31:24+00:00",
     "smart tv 55\" lg 55qned81b6a qned evo mini led (2026), 4k 60 hz, α7 ai gen9, webos 26, 3x hdmi, earc, vrr, allm, hdr10, airplay": "2026-12-24T14:31:24+00:00",
-    "monitor - philips e-line 325e1c/00, 32\" qhd, 75 hz, 4 ms, va, curvo": "2026-12-24T14:31:24+00:00"
+    "monitor - philips e-line 325e1c/00, 32\" qhd, 75 hz, 4 ms, va, curvo": "2026-12-24T14:31:24+00:00",
+    "pantalones cortos lacoste con cordon y logo azul marino para hombre": "2026-12-24T15:01:22+00:00",
+    "edifier g5bt auriculares gaming inalambricos rgb negros": "2026-12-24T15:01:22+00:00",
+    "proyector laser optoma uz38x uhd 4k": "2026-12-24T15:01:22+00:00"
   },
   "directo_hashes": {
-    "23b3e55280b93adc": "2026-12-10T14:41:14+00:00",
     "d81146aad051e819": "2026-12-10T15:41:12+00:00",
     "c296f7ce84b49c57": "2026-12-10T15:41:12+00:00",
     "77e4b9cf45bec589": "2026-12-10T15:41:12+00:00",
