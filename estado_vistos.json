@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2110497|60.98": "2026-12-10T13:41:18+00:00",
-    "asin:B0FDGH6MN7|99.90": "2026-12-10T13:41:18+00:00",
     "id:cm:2110605|4.00": "2026-12-10T14:21:11+00:00",
     "id:cm:2110613|15.00": "2026-12-10T14:41:14+00:00",
     "id:cm:2110001|1.30": "2026-12-10T14:51:19+00:00",
@@ -2213,7 +2211,10 @@
     "asin:B0H9MBB61B|149.99": "2026-12-24T13:31:20+00:00",
     "id:cm:2129490|485.10": "2026-12-24T13:31:20+00:00",
     "id:cm:2129501|210.60": "2026-12-24T13:31:20+00:00",
-    "asin:B0BQ1GDZDT|39.90": "2026-12-24T13:31:20+00:00"
+    "asin:B0BQ1GDZDT|39.90": "2026-12-24T13:31:20+00:00",
+    "id:cm:2129702|49.99": "2026-12-24T14:01:21+00:00",
+    "id:cm:2129499|126.00": "2026-12-24T14:01:21+00:00",
+    "id:cm:2098828|49.00": "2026-12-24T14:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2229,8 +2230,6 @@
     "code vein ii ps5": "2026-12-13T22:11:10+00:00",
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
-    "control inalambrico para nintendo switch 2 pro": "2026-12-10T13:41:18+00:00",
-    "tommy hilfiger denton": "2026-12-10T13:41:18+00:00",
     "two point campus nintendo switch": "2026-12-10T14:21:11+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "astroneer, starseeker: astroneer expeditions, bendy, retro city rampage dx, bridge constructor studio, bzzzt": "2026-12-10T14:51:19+00:00",
@@ -4306,7 +4305,10 @@
     "dron fpv 1080p": "2026-12-24T13:31:20+00:00",
     "monitor gaming msi mag 272qp qd-oled x50 26,5\" wqhd (500hz, 0,03ms, displayhdr true black 500, hdmi 2.1)": "2026-12-24T13:31:20+00:00",
     "monitor gaming lg ultragear 34g600a-b 34\" wqhd (160hz, 1ms mbr, va curvo 1800r, hdr10, altavoces, 2×hdmi)": "2026-12-24T13:31:20+00:00",
-    "cecotec comedero dispensador automatico para mascotas con control wifi, camara, grabadora de voz pumba 6000 purrfect meal smart vision. 6l,": "2026-12-24T13:31:20+00:00"
+    "cecotec comedero dispensador automatico para mascotas con control wifi, camara, grabadora de voz pumba 6000 purrfect meal smart vision. 6l,": "2026-12-24T13:31:20+00:00",
+    "sobrecamisa de forro polar tommy jeans azul para hombre": "2026-12-24T14:01:21+00:00",
+    "monitor lg ultrawide 29u511a-b 29\" wfhd (21:9, 100hz, 1ms mbr, ips, hdr10, 99% srgb, hdmi + displayport)": "2026-12-24T14:01:21+00:00",
+    "la magia de portaventura world: hotel 4*+media pension+entradas a los dos parques incluidas (hasta mayo)": "2026-12-24T14:01:21+00:00"
   },
   "directo_hashes": {
     "23b3e55280b93adc": "2026-12-10T14:41:14+00:00",
