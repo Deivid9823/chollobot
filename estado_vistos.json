@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2110808|164.00": "2026-12-10T19:21:17+00:00",
-    "id:cm:2110989|801.00": "2026-12-10T19:21:17+00:00",
     "ali:1005012171092338|24.99": "2026-12-10T19:41:23+00:00",
     "id:cm:2109962|29.99": "2026-12-10T20:01:13+00:00",
     "id:cm:2111074|10.00": "2026-12-10T20:11:15+00:00",
@@ -2211,7 +2209,9 @@
     "asin:B00IPHCGRA|4.37": "2026-12-24T18:44:53+00:00",
     "asin:B0F444HLD2|6.50": "2026-12-24T18:44:53+00:00",
     "asin:B0GR9JWH4T|425.62": "2026-12-24T19:01:20+00:00",
-    "asin:B0GY8XZMH2|32.28": "2026-12-24T19:01:20+00:00"
+    "asin:B0GY8XZMH2|32.28": "2026-12-24T19:01:20+00:00",
+    "asin:B0DX2LPV3S|19.90": "2026-12-24T19:31:19+00:00",
+    "ali:3256812336146326|127.99": "2026-12-24T19:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2229,8 +2229,6 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "a preciazo xiaomi powerbank 10000mah cable": "2026-12-10T19:41:23+00:00",
-    "¡varsovia! 2 noches con vuelos+hotel 4* con desayuno+free tour por la ciudad | polonia (ene)": "2026-12-10T19:21:17+00:00",
-    "¡15 dias en tailandia! vuelos + 14 noches en resort 4* junio. mas barato desde barcelona": "2026-12-10T19:21:17+00:00",
     "sniper elite resistance ps5": "2026-12-10T20:01:13+00:00",
     "recopilacion oakley en prive by zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)": "2026-12-10T20:11:15+00:00",
     "panel solar portatil vtoman vs110 110w 18v, 25% eficiencia, ip67, plegable, ajustable y 4 adaptadores": "2026-12-10T20:21:19+00:00",
@@ -4298,7 +4296,9 @@
     "[minimo] camiseta de manga corta jack & jones por 6,5€": "2026-12-24T18:44:53+00:00",
     "chaqueta acolchada con capucha tommy jeans negra para hombre": "2026-12-24T18:44:53+00:00",
     "cerradura de puerta de viaje portatil para usar cuando viajas en hoteles, albergues, escuelas, dormitorios": "2026-12-24T18:44:53+00:00",
-    "fairy fencer f: refrain chord limited edition para nintendo switch": "2026-12-24T19:01:20+00:00"
+    "fairy fencer f: refrain chord limited edition para nintendo switch": "2026-12-24T19:01:20+00:00",
+    "lost soul aside ps5 (rpg de accion / hack & slash, mejorado para ps5 pro, 4k, dualsense, audio 3d, 1j)": "2026-12-24T19:31:19+00:00",
+    "chollito: mueble tv con 8 cajones": "2026-12-24T19:31:19+00:00"
   },
   "directo_hashes": {
     "ff7f952d9179018d": "2026-12-10T21:51:12+00:00",
