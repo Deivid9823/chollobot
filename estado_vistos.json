@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2110414|30.99": "2026-12-10T21:11:12+00:00",
-    "asin:B0GHPKLDJ7|19.07": "2026-12-10T21:21:14+00:00",
-    "asin:B0DHVTN9PR|26.00": "2026-12-10T21:31:16+00:00",
-    "id:cm:2110845|419.00": "2026-12-10T21:31:16+00:00",
-    "id:tg:chollos100x100/1341|39.39": "2026-12-10T21:31:16+00:00",
     "asin:B0F9XH1FGM|296.60": "2026-12-10T21:41:12+00:00",
     "asin:B0DWFMD52T|197.00": "2026-12-10T21:51:12+00:00",
     "asin:B07ZJKRK7P|16.30": "2026-12-10T21:51:12+00:00",
@@ -2202,7 +2197,9 @@
     "asin:B0DX2LPV3S|19.90": "2026-12-24T19:31:19+00:00",
     "ali:3256812336146326|127.99": "2026-12-24T19:31:19+00:00",
     "id:cm:2129879|37.35": "2026-12-24T20:01:22+00:00",
-    "id:tg:tuschollos/106236|659.00": "2026-12-24T20:01:22+00:00"
+    "id:tg:tuschollos/106236|659.00": "2026-12-24T20:01:22+00:00",
+    "ali:1005012522461078|127.99": "2026-12-24T21:31:21+00:00",
+    "id:cm:2129338|1.00": "2026-12-24T21:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2219,11 +2216,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "amazon fire tv stick 4k ultra hd wi-fi 6 hdr10+ negro": "2026-12-10T21:11:12+00:00",
-    "caja surtida de 8 unidades - blokees barrio sesamo precool series 2": "2026-12-10T21:21:14+00:00",
-    "zapatillas adidas own the game 3 (tallas 44 2/3, 46 2/3, 47 1/3 y 49 1/3 - color core black iron talla 44 2/3 y color blanco talla 47 1/3)": "2026-12-10T21:31:16+00:00",
-    "television tv 65 pulgadas samsung television 165,1cm (65\") led samsung tu65u8075huxxc, 4k, tizen, dolby digital plus, usb, 3hdmi, 120hz.": "2026-12-10T21:31:16+00:00",
-    "chollazo arrancador portatil": "2026-12-10T21:31:16+00:00",
     "[chollazo] televisor xiaomi qled 55 a pro 2025 por 296,6€": "2026-12-10T21:41:12+00:00",
     "samsung 9100 pro ssd 1 tb pcie 5.0": "2026-12-10T21:51:12+00:00",
     "jack & jones sweatpants regular fit sweatpants regular fit, con logotipo, pierna entera, entrenamiento": "2026-12-10T21:51:12+00:00",
@@ -4278,9 +4270,10 @@
     "cerradura de puerta de viaje portatil para usar cuando viajas en hoteles, albergues, escuelas, dormitorios": "2026-12-24T18:44:53+00:00",
     "fairy fencer f: refrain chord limited edition para nintendo switch": "2026-12-24T19:01:20+00:00",
     "lost soul aside ps5 (rpg de accion / hack & slash, mejorado para ps5 pro, 4k, dualsense, audio 3d, 1j)": "2026-12-24T19:31:19+00:00",
-    "chollito: mueble tv con 8 cajones": "2026-12-24T19:31:19+00:00",
+    "chollito: mueble tv con 8 cajones": "2026-12-24T21:31:21+00:00",
     "fantasy life i: la pequena ladrona del tiempo - nintendo switch 2 edition": "2026-12-24T20:01:22+00:00",
-    "rebajon lg qned evo ai 50qned86a6c televisor 50\" 4k ultra": "2026-12-24T20:01:22+00:00"
+    "rebajon lg qned evo ai 50qned86a6c televisor 50\" 4k ultra": "2026-12-24T20:01:22+00:00",
+    "flipping death para pc (steam)": "2026-12-24T21:31:21+00:00"
   },
   "directo_hashes": {
     "ff7f952d9179018d": "2026-12-10T21:51:12+00:00",
