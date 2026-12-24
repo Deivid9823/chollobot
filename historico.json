@@ -139,16 +139,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B07L34DMXM": {
-    "min_price": 38.0,
-    "ts": "2026-12-10T15:11:14+00:00",
-    "title": "C4 ORIGINAL 60 DOSIS"
-  },
-  "asin:B0HLFWNVSY": {
-    "min_price": 72.65,
-    "ts": "2026-12-10T15:21:13+00:00",
-    "title": "TAMAGOTCHI NEON PLANETS"
-  },
   "asin:B0CMCWXPFX": {
     "min_price": 66.49,
     "ts": "2026-12-10T15:41:12+00:00",
@@ -4573,5 +4563,10 @@
     "min_price": 45.89,
     "ts": "2026-12-24T14:31:24+00:00",
     "title": "CÁMARA INFANTIL INSTANTÁNEA"
+  },
+  "asin:B0FGY955CK": {
+    "min_price": 39.9,
+    "ts": "2026-12-24T15:31:35+00:00",
+    "title": "Cecotec Comedero Dispensador Automático para Mascotas con Control WiFi, Cámara, Grabadora de Voz Pum"
   }
 }

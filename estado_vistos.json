@@ -1,8 +1,5 @@
 {
   "keys": {
-    "asin:B07L34DMXM|38.00": "2026-12-10T15:11:14+00:00",
-    "asin:B0HLFWNVSY|72.65": "2026-12-10T15:21:13+00:00",
-    "id:cm:2110701|na": "2026-12-10T15:31:12+00:00",
     "id:cm:2070967|na": "2026-12-10T15:41:12+00:00",
     "id:cm:2110695|33.00": "2026-12-10T15:41:12+00:00",
     "asin:B0CMCWXPFX|66.49": "2026-12-10T15:41:12+00:00",
@@ -2216,7 +2213,11 @@
     "id:cm:2129450|144.27": "2026-12-24T14:31:24+00:00",
     "id:cm:2129744|27.99": "2026-12-24T15:01:22+00:00",
     "id:cm:2129298|49.99": "2026-12-24T15:01:22+00:00",
-    "id:cm:2107365|49.00": "2026-12-24T15:01:22+00:00"
+    "id:cm:2107365|49.00": "2026-12-24T15:01:22+00:00",
+    "id:cm:2129520|34.99": "2026-12-24T15:31:35+00:00",
+    "id:cm:2129664|33.26": "2026-12-24T15:31:35+00:00",
+    "asin:B0FGY955CK|39.90": "2026-12-24T15:31:35+00:00",
+    "id:cm:2129707|92.99": "2026-12-24T15:31:35+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2233,9 +2234,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "c4 original 60 dosis": "2026-12-10T15:11:14+00:00",
-    "tamagotchi neon planets": "2026-12-10T15:21:13+00:00",
-    "epic games regala skull and bones deluxe edition [jueves 10, 17:00]": "2026-12-10T15:31:12+00:00",
     "videojuegos rebajados el corte ingles: ps5, ps4, switch 2, xbox": "2026-12-10T15:41:12+00:00",
     "navarra, tafalla. hotel 3* + desayuno + spa + piscinas climatizadas + gimnasio. desde 33€ pp. fechas hasta marzo": "2026-12-10T15:41:12+00:00",
     "tapo c425 - camara de vigilancia wifi exterior, bateria 10000mah, 2k qhd": "2026-12-10T15:41:12+00:00",
@@ -4303,7 +4301,7 @@
     "dron fpv 1080p": "2026-12-24T13:31:20+00:00",
     "monitor gaming msi mag 272qp qd-oled x50 26,5\" wqhd (500hz, 0,03ms, displayhdr true black 500, hdmi 2.1)": "2026-12-24T13:31:20+00:00",
     "monitor gaming lg ultragear 34g600a-b 34\" wqhd (160hz, 1ms mbr, va curvo 1800r, hdr10, altavoces, 2×hdmi)": "2026-12-24T13:31:20+00:00",
-    "cecotec comedero dispensador automatico para mascotas con control wifi, camara, grabadora de voz pumba 6000 purrfect meal smart vision. 6l,": "2026-12-24T13:31:20+00:00",
+    "cecotec comedero dispensador automatico para mascotas con control wifi, camara, grabadora de voz pumba 6000 purrfect meal smart vision. 6l,": "2026-12-24T15:31:35+00:00",
     "sobrecamisa de forro polar tommy jeans azul para hombre": "2026-12-24T14:01:21+00:00",
     "monitor lg ultrawide 29u511a-b 29\" wfhd (21:9, 100hz, 1ms mbr, ips, hdr10, 99% srgb, hdmi + displayport)": "2026-12-24T14:01:21+00:00",
     "la magia de portaventura world: hotel 4*+media pension+entradas a los dos parques incluidas (hasta mayo)": "2026-12-24T14:01:21+00:00",
@@ -4313,7 +4311,10 @@
     "monitor - philips e-line 325e1c/00, 32\" qhd, 75 hz, 4 ms, va, curvo": "2026-12-24T14:31:24+00:00",
     "pantalones cortos lacoste con cordon y logo azul marino para hombre": "2026-12-24T15:01:22+00:00",
     "edifier g5bt auriculares gaming inalambricos rgb negros": "2026-12-24T15:01:22+00:00",
-    "proyector laser optoma uz38x uhd 4k": "2026-12-24T15:01:22+00:00"
+    "proyector laser optoma uz38x uhd 4k": "2026-12-24T15:01:22+00:00",
+    "mando ps5 - fr tec wireless gamepad shadow, compatible con pc, inalambrico, iluminacion rgb, altavoz integrado": "2026-12-24T15:31:35+00:00",
+    "asus prime h610m-d ddr5 microatx | placa base 1700": "2026-12-24T15:31:35+00:00",
+    "raton inalambrico logitech mx master 4 para mac, 8000 ppp, respuesta haptica, rueda magspeed, clics silenciosos, bluetooth, usb-c, gris": "2026-12-24T15:31:35+00:00"
   },
   "directo_hashes": {
     "d81146aad051e819": "2026-12-10T15:41:12+00:00",
