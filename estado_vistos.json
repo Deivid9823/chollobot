@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B005J8V24G|17.50": "2026-12-10T22:11:15+00:00",
-    "ali:3256812294042730|36.70": "2026-12-10T22:21:10+00:00",
     "ali:1005012480357482|36.70": "2026-12-10T22:41:14+00:00",
     "id:cm:2111203|75.65": "2026-12-10T22:41:14+00:00",
     "id:cm:2082435|0.99": "2026-12-10T22:51:11+00:00",
@@ -2197,7 +2195,10 @@
     "ali:1005012522461078|127.99": "2026-12-24T21:31:21+00:00",
     "id:cm:2129338|1.00": "2026-12-24T21:31:21+00:00",
     "asin:B0DXFYNH6S|19.90": "2026-12-24T22:01:37+00:00",
-    "asin:B0HN1386F5|129.99": "2026-12-24T22:01:37+00:00"
+    "asin:B0HN1386F5|129.99": "2026-12-24T22:01:37+00:00",
+    "id:cm:2129999|7.49": "2026-12-24T22:31:21+00:00",
+    "id:cm:2130049|32.99": "2026-12-24T22:31:21+00:00",
+    "asin:B0CCSCH57P|7.94": "2026-12-24T22:31:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2214,7 +2215,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "levi's free normal buckle cinturon hombre": "2026-12-10T22:11:15+00:00",
     "ofertaza nivel laser 4d 16 lineas 360°": "2026-12-10T22:41:14+00:00",
     "sony wh-ch735n auriculares inalambricos con cancelacion de ruido, 75 h de bateria, bluetooth 6.0 multipunto, plegables, negro": "2026-12-10T22:41:14+00:00",
     "prime video: hasta 75% en suscripciones adicionales desde 0,99€/mes": "2026-12-10T22:51:11+00:00",
@@ -4268,10 +4268,12 @@
     "fantasy life i: la pequena ladrona del tiempo - nintendo switch 2 edition": "2026-12-24T20:01:22+00:00",
     "rebajon lg qned evo ai 50qned86a6c televisor 50\" 4k ultra": "2026-12-24T20:01:22+00:00",
     "flipping death para pc (steam)": "2026-12-24T21:31:21+00:00",
-    "auriculares bluetooth 60h": "2026-12-24T22:01:37+00:00"
+    "auriculares bluetooth 60h": "2026-12-24T22:01:37+00:00",
+    "megarrecopilatorio de juegos en rebajas: 84 juegos para switch, playstation y pc desde 0,95 € (mortal kombat, wolfenstein, the sinking city": "2026-12-24T22:31:21+00:00",
+    "joggers cargo de felpa calvin klein jeans negro carbon para hombre (tallas eu 44, 46 y 48)": "2026-12-24T22:31:21+00:00",
+    "enchufe inteligente hama matter 3680 w con control por app y voz": "2026-12-24T22:31:21+00:00"
   },
   "directo_hashes": {
-    "04f5d3b0b6231d5c": "2026-12-10T22:11:15+00:00",
     "942b58ad71dc4618": "2026-12-10T22:51:11+00:00",
     "115f78a71e91438a": "2026-12-10T22:51:11+00:00",
     "9145ceaf6da3702a": "2026-12-10T23:31:13+00:00",
