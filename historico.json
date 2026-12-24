@@ -134,11 +134,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "ali:1005012480357482": {
-    "min_price": 36.7,
-    "ts": "2026-12-10T22:41:14+00:00",
-    "title": "OFERTAZA NIVEL LÁSER 4D 16 LÍNEAS 360°"
-  },
   "asin:B09LS3RMPT": {
     "min_price": 25.1,
     "ts": "2026-12-10T23:31:13+00:00",
@@ -4548,5 +4543,10 @@
     "min_price": 7.94,
     "ts": "2026-12-24T22:31:21+00:00",
     "title": "Enchufe inteligente Hama Matter 3680 W con control por app y voz"
+  },
+  "asin:B08Q3MWSV2": {
+    "min_price": 39.99,
+    "ts": "2026-12-24T23:01:20+00:00",
+    "title": "Auriculares Beats Flex gris humo con chip Apple W1 y 12 h de batería por 39,99 € en Amazon"
   }
 }
