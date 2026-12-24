@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2110392|49.72": "2026-12-10T11:21:12+00:00",
-    "asin:B0H1J8WN3F|24.78": "2026-12-10T11:31:11+00:00",
     "id:cm:2110164|129.99": "2026-12-10T12:01:23+00:00",
     "id:cm:2110447|79.00": "2026-12-10T12:01:23+00:00",
     "asin:B0H37HHRVH|54.99": "2026-12-10T12:21:12+00:00",
@@ -2208,7 +2206,12 @@
     "id:cm:2129530|14.99": "2026-12-24T11:01:23+00:00",
     "asin:B07KQ1TM1H|13.95": "2026-12-24T11:01:23+00:00",
     "asin:B0H8Z4HTG8|16.95": "2026-12-24T11:01:23+00:00",
-    "id:tg:chollosconaura/1312|979.00": "2026-12-24T11:01:23+00:00"
+    "id:tg:chollosconaura/1312|979.00": "2026-12-24T11:01:23+00:00",
+    "id:cm:2129567|35.99": "2026-12-24T11:31:20+00:00",
+    "id:cm:2093501|332.10": "2026-12-24T11:31:20+00:00",
+    "asin:B0HD87B246|161.55": "2026-12-24T11:31:20+00:00",
+    "asin:B0F72CNWTF|129.40": "2026-12-24T11:31:20+00:00",
+    "id:cm:2129563|55.90": "2026-12-24T11:31:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2224,8 +2227,6 @@
     "code vein ii ps5": "2026-12-13T22:11:10+00:00",
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
-    "consola portatil retro anbernic rg34xx (64 gb · 5.000 juegos)": "2026-12-10T11:21:12+00:00",
-    "little live pets my walking pony twinkle (poni interactivo +25 sonidos, 16,7 cm) | envio y devolucion gratis con amazon prime": "2026-12-10T11:31:11+00:00",
     "keep out xgm27prox+ monitor27 360hz 1m hdmi dp mm": "2026-12-10T12:01:23+00:00",
     "moldeador de pelo automatico babyliss style secret air c6688e": "2026-12-10T12:01:23+00:00",
     "call of duty: modern warfare 4 - playstation 5 | disco fisico + descarga de contenido requerida": "2026-12-10T12:21:12+00:00",
@@ -4295,7 +4296,12 @@
     "pantalones cortos tecnicos adidas color block grises para hombre": "2026-12-24T11:01:23+00:00",
     "oho sunshine bluetooth audio sunglasses": "2026-12-24T11:01:23+00:00",
     "hornillo de gas portatil con un quemador de hasta 2,5 kw": "2026-12-24T11:01:23+00:00",
-    "especial navidad": "2026-12-24T11:01:23+00:00"
+    "especial navidad": "2026-12-24T11:01:23+00:00",
+    "fantasy life i: la pequena ladrona del tiempo (nintendo switch) por 35,99 € en la nintendo eshop, minimo historico (-40%)": "2026-12-24T11:31:20+00:00",
+    "monitor gaming - acer predator x27uw3bmiiprx, 27 \" qhd, 240 hz, 0.03 ms, qd-oled, freesync premium pro,ajustable altura,altavoces integrados": "2026-12-24T11:31:20+00:00",
+    "sony bravia 6 oled google-tv, 65 pulgadas": "2026-12-24T11:31:20+00:00",
+    "gigabyte b760m aorus elite wifi6e gen5 - placa base micro-atx, socket intel 1700": "2026-12-24T11:31:20+00:00",
+    "asus prime b760m-k - placa base micro-atx, socket intel 1700": "2026-12-24T11:31:20+00:00"
   },
   "directo_hashes": {
     "23b3e55280b93adc": "2026-12-10T14:41:14+00:00",
