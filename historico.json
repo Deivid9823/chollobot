@@ -119,11 +119,6 @@
     "ts": "2026-12-10T10:01:10+00:00",
     "title": "Samsung Monitor Odyssey G3 G30H 27\" FHD con 200Hz y FreeSyn Premium Pro 200Hz"
   },
-  "asin:B0DQ5Y2V63": {
-    "min_price": 19.6,
-    "ts": "2026-12-10T01:41:18+00:00",
-    "title": "THE CUB - BACK TO EARTH EDITION - NINTENDO SWITCH"
-  },
   "asin:B0CZPNPGP9": {
     "min_price": 26.9,
     "ts": "2026-12-18T00:31:25+00:00",
@@ -4603,5 +4598,10 @@
     "min_price": 5.69,
     "ts": "2026-12-24T00:01:21+00:00",
     "title": "Cable USB-C a USB-C LISEN 240W 1m, trenzado, PD3.1/PD3.2, E-Mark – Color Medianoche"
+  },
+  "asin:B0D426CGKB": {
+    "min_price": 30.51,
+    "ts": "2026-12-24T02:01:20+00:00",
+    "title": "Router WiFi 6 Mesh Linksys Velop Micro 6 (Doble Banda AX3000, hasta 3 Gbps, 186 m²)"
   }
 }
