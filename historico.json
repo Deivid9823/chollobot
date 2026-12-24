@@ -109,11 +109,6 @@
     "ts": "2026-12-12T14:31:15+00:00",
     "title": "Sony BRAVIA KD75X75WL 75 Pulgadas, TV LED con 4K HDR, Google TV, Procesador X1, Eco Pack, Asistentes"
   },
-  "asin:B0DSQ4LRV6": {
-    "min_price": 39.77,
-    "ts": "2026-12-10T18:21:14+00:00",
-    "title": "HyperX Pulsefire Haste 2 S - Ratón Gaming inalámbrico, Carcasa de magnesio, Ultra-Ligero 64g, baterí"
-  },
   "asin:B0CZPNPGP9": {
     "min_price": 26.9,
     "ts": "2026-12-18T00:31:25+00:00",
@@ -138,11 +133,6 @@
     "min_price": 117.9,
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
-  },
-  "ali:3256811984777586": {
-    "min_price": 24.99,
-    "ts": "2026-12-10T18:21:14+00:00",
-    "title": "A PRECIAZO XIAOMI POWERBANK 10000MAH CABLE"
   },
   "ali:1005012171092338": {
     "min_price": 24.99,
@@ -4543,5 +4533,10 @@
     "min_price": 559.13,
     "ts": "2026-12-24T18:01:19+00:00",
     "title": "Acer Swift Go 14 AI Copilot+ PC, Portátil 14.5\", X Plus,16GBRAM, 512GB SSD"
+  },
+  "ali:1005013626092004": {
+    "min_price": 99.99,
+    "ts": "2026-12-24T18:31:41+00:00",
+    "title": "CHOLLAZO RATÓN ERGONÓMICO VERTICAL LOGITECH LIFT"
   }
 }
