@@ -1,6 +1,5 @@
 {
   "keys": {
-    "asin:B0FF5897RY|13.49": "2026-12-09T23:51:11+00:00",
     "id:cm:2109389|39.00": "2026-12-10T00:21:16+00:00",
     "asin:B0CCP9RDLV|36.72": "2026-12-10T00:21:16+00:00",
     "id:cm:2109804|139.30": "2026-12-10T00:41:10+00:00",
@@ -2228,7 +2227,10 @@
     "id:cm:2129031|12.49": "2026-12-23T23:31:18+00:00",
     "id:cm:2127784|9.99": "2026-12-23T23:31:18+00:00",
     "id:cm:2107630|135.00": "2026-12-23T23:31:18+00:00",
-    "id:cm:2128281|44.19": "2026-12-23T23:31:18+00:00"
+    "id:cm:2128281|44.19": "2026-12-23T23:31:18+00:00",
+    "asin:B0FP2QQLKH|14.90": "2026-12-24T00:01:21+00:00",
+    "id:cm:2129077|94.99": "2026-12-24T00:01:21+00:00",
+    "asin:B0CG9KBBBW|5.69": "2026-12-24T00:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2239,7 +2241,6 @@
     "onimusha way of the sword ps5": "2026-12-13T22:11:10+00:00",
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
-    "reebok brooklyn colors mochila para portatil": "2026-12-09T23:51:11+00:00",
     "baseus bowie mc1 pro open-ear": "2026-12-10T00:21:16+00:00",
     "thermalright aqua elite 240 v3 refrigerador de cpu liquido, 240 filas de enfriamiento, 2 x 120mm ventiladores pwm": "2026-12-10T00:21:16+00:00",
     "starlink mini kit por €139.30": "2026-12-10T00:41:10+00:00",
@@ -4328,7 +4329,10 @@
     "middle-earth: shadow of war definitive edition (nintendo switch 2 · 4 expansiones, sistema nemesis, 73gb)": "2026-12-23T23:31:18+00:00",
     "uncharted: the nathan drake collection hits para ps4": "2026-12-23T23:31:18+00:00",
     "honor pad x7b - 4/64gb, lcd 9,7\" 2k 90hz, snapdragon 685, camara 5mp, bateria 8000mah, android 16 - tablet || 128gb por 145€": "2026-12-23T23:31:18+00:00",
-    "placa base asus prime h610m-e-csm lga 1700 ddr5 | micro atx": "2026-12-23T23:31:18+00:00"
+    "placa base asus prime h610m-e-csm lga 1700 ddr5 | micro atx": "2026-12-23T23:31:18+00:00",
+    "john carpenters toxic commando ps5": "2026-12-24T00:01:21+00:00",
+    "torre atx forgeon tiberium evo argb usb-c cristal templado negra": "2026-12-24T00:01:21+00:00",
+    "cable usb-c a usb-c lisen 240w 1m, trenzado, pd3.1/pd3.2, e-mark – color medianoche": "2026-12-24T00:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

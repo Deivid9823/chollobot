@@ -109,11 +109,6 @@
     "ts": "2026-12-12T14:31:15+00:00",
     "title": "Sony BRAVIA KD75X75WL 75 Pulgadas, TV LED con 4K HDR, Google TV, Procesador X1, Eco Pack, Asistentes"
   },
-  "asin:B0FF5897RY": {
-    "min_price": 13.49,
-    "ts": "2026-12-09T23:51:11+00:00",
-    "title": "Reebok Brooklyn Colors Mochila para portátil"
-  },
   "asin:B0CCP9RDLV": {
     "min_price": 36.72,
     "ts": "2026-12-10T00:21:16+00:00",
@@ -4603,5 +4598,15 @@
     "min_price": 17.22,
     "ts": "2026-12-23T23:01:22+00:00",
     "title": "Cableguys Fall Guys Soporte Mando PS5/xbox y Movil"
+  },
+  "asin:B0FP2QQLKH": {
+    "min_price": 14.9,
+    "ts": "2026-12-24T00:01:21+00:00",
+    "title": "John Carpenters Toxic Commando PS5"
+  },
+  "asin:B0CG9KBBBW": {
+    "min_price": 5.69,
+    "ts": "2026-12-24T00:01:21+00:00",
+    "title": "Cable USB-C a USB-C LISEN 240W 1m, trenzado, PD3.1/PD3.2, E-Mark – Color Medianoche"
   }
 }
