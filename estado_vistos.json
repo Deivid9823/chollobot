@@ -1,9 +1,5 @@
 {
   "keys": {
-    "asin:B0G92CHTP7|599.00": "2026-12-10T09:12:11+00:00",
-    "asin:B0GX6YM1GG|139.99": "2026-12-10T09:12:11+00:00",
-    "id:cm:2110224|89.99": "2026-12-10T09:21:40+00:00",
-    "asin:B0FKL8JYGQ|59.00": "2026-12-10T09:31:14+00:00",
     "asin:B0FT8FBMK5|24.90": "2026-12-10T09:41:11+00:00",
     "ali:3256808140586768|28.99": "2026-12-10T09:41:11+00:00",
     "asin:B0GLPFQQ38|117.90": "2026-12-10T09:41:11+00:00",
@@ -2224,7 +2220,11 @@
     "ali:3256811984697995|14.00": "2026-12-24T08:31:19+00:00",
     "asin:B0CGJ1J5KL|13.16": "2026-12-24T08:31:19+00:00",
     "asin:B08VF3CM2W|2.53": "2026-12-24T08:31:19+00:00",
-    "ali:1005012171012747|14.00": "2026-12-24T09:01:23+00:00"
+    "ali:1005012171012747|14.00": "2026-12-24T09:01:23+00:00",
+    "id:cm:2129037|17.99": "2026-12-24T09:31:19+00:00",
+    "id:cm:2129279|85.11": "2026-12-24T09:31:19+00:00",
+    "id:cm:2129189|19.99": "2026-12-24T09:31:19+00:00",
+    "id:cm:2129390|19.95": "2026-12-24T09:31:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2237,10 +2237,6 @@
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
     "starbites - deluxe edition ps5": "2026-12-14T18:21:15+00:00",
     "anno 117 pax romana ps5": "2026-12-21T18:01:19+00:00",
-    "dreame aqua10 ultra roller complete, robot aspirador con mopa aquaroll (30.000 pa) | envio gratis amazon prime": "2026-12-10T09:12:11+00:00",
-    "pack amazon echo show 8 (ultima gen., 8,7\") + ring videotimbre bateria | gris grafito / moteado | envio gratis prime": "2026-12-10T09:12:11+00:00",
-    "auriculares gaming corsair void v2 inalambricos dolby atmos negros - 89,99€ en pccomponentes (-25%)": "2026-12-10T09:21:40+00:00",
-    "dji mic mini (2 tx + 1 rx), audio rico en detalles, microfono lavalier inalambrico": "2026-12-10T09:31:14+00:00",
     "code vein ii ps5": "2026-12-13T22:11:10+00:00",
     "chollito sofa inflable reposapies portatil": "2026-12-10T09:51:12+00:00",
     "jbl live 780nc - auriculares over-ear inalambricos con bluetooth - precio igualado fnac": "2026-12-10T09:41:11+00:00",
@@ -4323,7 +4319,11 @@
     "winters games challenge": "2026-12-24T08:01:21+00:00",
     "[chollazo] bateria externa xiaomi power bank 10000mah por 14€": "2026-12-24T09:01:23+00:00",
     "cooler master hyper 212 black disipador de cpu – acabado aluminio, 4 tubos de calor de contacto directo continuo compacto": "2026-12-24T08:31:19+00:00",
-    "verbatim pila boton de litio premium cr2016 pack 4 pilas 3v 80mah": "2026-12-24T08:31:19+00:00"
+    "verbatim pila boton de litio premium cr2016 pack 4 pilas 3v 80mah": "2026-12-24T08:31:19+00:00",
+    "marvel cosmic invasion switch 2": "2026-12-24T09:31:19+00:00",
+    "teclado keychron k4 he gaming magnetico 96% gateron double-rail magnetic nebula": "2026-12-24T09:31:19+00:00",
+    "edifier gm3 plus auriculares inalambricos true wireless rosas, morado o azul": "2026-12-24T09:31:19+00:00",
+    "romancing saga 2 revenge of the seven switch (sp)": "2026-12-24T09:31:19+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",
