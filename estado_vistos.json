@@ -1,10 +1,5 @@
 {
   "keys": {
-    "ali:1005012844921066|199.99": "2026-12-10T07:31:23+00:00",
-    "id:cm:2110036|569.00": "2026-12-10T07:31:23+00:00",
-    "id:cm:2110080|177.99": "2026-12-10T07:31:23+00:00",
-    "id:tg:chollos100x100/1308|119.99": "2026-12-10T07:51:10+00:00",
-    "id:cm:2110115|1.84": "2026-12-10T08:01:16+00:00",
     "ali:1005012434383232|29.73": "2026-12-10T08:21:13+00:00",
     "ali:3256812248068480|29.73": "2026-12-10T08:31:12+00:00",
     "id:cm:2110083|246.75": "2026-12-10T08:31:12+00:00",
@@ -2227,7 +2222,12 @@
     "id:cm:2127785|9.99": "2026-12-24T06:31:18+00:00",
     "id:cm:2129028|55.26": "2026-12-24T07:01:22+00:00",
     "asin:B08DRNRR52|115.43": "2026-12-24T07:01:22+00:00",
-    "asin:B0BTDRK5ZR|12.49": "2026-12-24T07:31:20+00:00"
+    "asin:B0BTDRK5ZR|12.49": "2026-12-24T07:31:20+00:00",
+    "id:tg:chollos100x100/1796|31.90": "2026-12-24T08:01:21+00:00",
+    "asin:B0GZ3C8ZW8|799.00": "2026-12-24T08:01:21+00:00",
+    "asin:B0DKFGDSY9|5.60": "2026-12-24T08:01:21+00:00",
+    "asin:B0D4Z8NBBL|35.99": "2026-12-24T08:01:21+00:00",
+    "id:cm:2129138|na": "2026-12-24T08:01:21+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2239,11 +2239,6 @@
     "amazon essentials chinos": "2026-12-10T23:31:13+00:00",
     "sony bravia kd75x75wl 75 pulgadas, tv led con 4k hdr, google tv, procesador x1, eco pack, asistentes de voz, bravia core, marco fino, 75\"": "2026-12-12T14:31:15+00:00",
     "starbites - deluxe edition ps5": "2026-12-14T18:21:15+00:00",
-    "oferta samsung galaxy buds4 pro": "2026-12-10T07:31:23+00:00",
-    "ordenador todo en uno 27\" asus v400 aio blanco (intel core 5 210h, 16gb ddr5, 512gb ssd, sin so) + teclado es + raton + camara integrada": "2026-12-10T07:31:23+00:00",
-    "tv nilait prisma 40fd7004svios 40\" led fhd smart tv vidaa": "2026-12-10T07:31:23+00:00",
-    "chollazo philips monitor": "2026-12-10T07:51:10+00:00",
-    "lote togges + the gunk para pc (edicion digital steam) | 96% de descuento | + otros lotes | entrega digital | steam oficial": "2026-12-10T08:01:16+00:00",
     "chollazo altavoz bluetooth tronsmart mirtune h1": "2026-12-10T08:31:12+00:00",
     "gafas ia - meta oakley hstn special edition, camara ultra gran angular 12mp, negro / transparente": "2026-12-10T08:31:12+00:00",
     "motorola edge 50 ultra (1tb) 16gb ram": "2026-12-10T08:31:12+00:00",
@@ -4328,7 +4323,12 @@
     "bloodborne para ps4": "2026-12-24T06:31:18+00:00",
     "team group elite 8gb | memoria ram ddr4 3200mhz cl22": "2026-12-24T07:01:22+00:00",
     "philips radio por internet r8805/10 dab+ radio con spotify connect (bluetooth, temporizador, alarma dual, panel de carga qi para moviles": "2026-12-24T07:01:22+00:00",
-    "pantalon deportivo joma championship vii para hombre": "2026-12-24T07:31:20+00:00"
+    "pantalon deportivo joma championship vii para hombre": "2026-12-24T07:31:20+00:00",
+    "chollazo saros ps5": "2026-12-24T08:01:21+00:00",
+    "aferiy 1800w portatil": "2026-12-24T08:01:21+00:00",
+    "iniu cargador usb c para iphone, 30w 1-paquete pd carga rapida y cable 60w": "2026-12-24T08:01:21+00:00",
+    "elegoo filamento petg rapido 1.75 4kg negro": "2026-12-24T08:01:21+00:00",
+    "winters games challenge": "2026-12-24T08:01:21+00:00"
   },
   "directo_hashes": {
     "3dca18649e0de3f7": "2026-12-10T11:01:15+00:00",

@@ -124,11 +124,6 @@
     "ts": "2026-12-18T00:31:25+00:00",
     "title": "[SÚPER HISTÓRICO] Chándal adidas Essentials 3-Stripes por 26,9€"
   },
-  "ali:1005012844921066": {
-    "min_price": 199.99,
-    "ts": "2026-12-10T07:31:23+00:00",
-    "title": "OFERTA SAMSUNG GALAXY BUDS4 PRO"
-  },
   "ali:1005012434383232": {
     "min_price": 29.73,
     "ts": "2026-12-10T08:21:13+00:00",
@@ -4603,5 +4598,20 @@
     "min_price": 12.49,
     "ts": "2026-12-24T07:31:20+00:00",
     "title": "Pantalón deportivo Joma Championship VII para hombre"
+  },
+  "asin:B0GZ3C8ZW8": {
+    "min_price": 799.0,
+    "ts": "2026-12-24T08:01:21+00:00",
+    "title": "AFERIY 1800W PORTÁTIL"
+  },
+  "asin:B0DKFGDSY9": {
+    "min_price": 5.6,
+    "ts": "2026-12-24T08:01:21+00:00",
+    "title": "INIU Cargador USB C para iPhone, 30W 1-Paquete PD Carga Rápida y Cable 60W"
+  },
+  "asin:B0D4Z8NBBL": {
+    "min_price": 35.99,
+    "ts": "2026-12-24T08:01:21+00:00",
+    "title": "ELEGOO Filamento PETG Rápido 1.75 4KG Negro"
   }
 }
