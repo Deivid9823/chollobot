@@ -13,11 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "soporte ps5/slim/pro horizontal para consola playstation 5": "2026-12-11T23:11:14+00:00",
-    "nintendo tomodachi life: una vida de ensueno switch": "2026-12-11T23:11:14+00:00",
-    "nzxt f120 rgb core - ventilador pc rgb en hub 120mm - negro ventilador rgb de 120mm con 8 led direccionables y aspas semitransparentes": "2026-12-11T23:11:14+00:00",
-    "50 % de descuento en 12 meses de tinder plus y gold para estudiantes en unidays": "2026-12-11T23:21:09+00:00",
-    "tarjeta microsdxc sandisk extreme 256gb (uhs-i, u3, v30, a2, 190mb/s) + adaptador sd": "2026-12-11T23:31:10+00:00",
     "touhou luna nights ps5 a 17.99 /5 year anniversary limited edition ps5 /switch a 39.99": "2026-12-12T00:41:13+00:00",
     "hytera s1 pro hyt-s35 u1 400-470mhz con pantalla oled de 1.3 pulgadas": "2026-12-12T01:51:10+00:00",
     "corsair 3500x argb media-torre atx caja de pc": "2026-12-12T02:33:55+00:00",
@@ -2039,31 +2034,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B09KLKJSQM": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:11:14+00:00"
-    },
-    "id:cm:2112425": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:11:14+00:00"
-    },
-    "asin:B0BYMYZ1FP": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:11:14+00:00"
-    },
-    "id:cm:2112758": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:21:09+00:00"
-    },
-    "asin:B09X7CRKRZ": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:31:10+00:00"
-    },
     "id:cm:2112753": {
       "p": null,
       "t": "",
@@ -7875,7 +7845,7 @@
       "ts": "2026-12-18T16:31:20+00:00"
     },
     "id:cm:2121768": {
-      "p": null,
+      "p": 50.0,
       "t": "",
       "ts": "2026-12-18T16:31:20+00:00"
     },
@@ -8420,7 +8390,7 @@
       "ts": "2026-12-19T13:31:21+00:00"
     },
     "id:cm:2112343": {
-      "p": null,
+      "p": 5.99,
       "t": "",
       "ts": "2026-12-19T13:31:21+00:00"
     },
@@ -9015,7 +8985,7 @@
       "ts": "2026-12-20T15:10:49+00:00"
     },
     "id:cm:2112336": {
-      "p": null,
+      "p": 14.99,
       "t": "",
       "ts": "2026-12-20T15:31:33+00:00"
     },
@@ -12863,6 +12833,26 @@
       "p": 16.73,
       "t": "camiseta calvin klein archive jersey tee. diseno de manga corta y cuello redondo en color gris ideal para el uso diario.",
       "ts": "2026-12-25T23:01:36+00:00"
+    },
+    "id:cm:2130969": {
+      "p": 39.0,
+      "t": "1 noche hotel nerja club by dorobe 3*+ pension completa pxp, 2pminimo/febrero",
+      "ts": "2026-12-25T23:31:20+00:00"
+    },
+    "asin:B0BN7WVRVZ": {
+      "p": 3.99,
+      "t": "cable ethernet cat8- 0,5m nylon trenzado",
+      "ts": "2026-12-25T23:31:20+00:00"
+    },
+    "asin:B0CMQ6ZF6F": {
+      "p": 35.99,
+      "t": "free wolf k8 teclado gaming mecanico inalambrico hotswap rgb arcoiris",
+      "ts": "2026-12-25T23:31:20+00:00"
+    },
+    "id:cm:2130995": {
+      "p": 539.0,
+      "t": "¡vuelo i/v india semana santa! desde barcelona del 10 al 31 de marzo de 2027",
+      "ts": "2026-12-25T23:31:20+00:00"
     }
   },
   "falsos": {
