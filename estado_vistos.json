@@ -13,8 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "chollazo excitpower tablet": "2026-12-11T16:11:15+00:00",
-    "sony 1000x the collexion auriculares de lujo inalambricos noise cancelling, hi-res calidad estudio, 360 spatial audio, estuche resistente": "2026-12-11T16:21:12+00:00",
     "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T17:11:24+00:00",
     "trails in the sky 2nd chapter nintendo switch 2 | solo en tienda (agotado web)": "2026-12-11T16:31:20+00:00",
     "asus rog rapture gt-be19000 - router gaming wifi 7 tribanda, 802.11be, 320 mhz y 4096-qam, mlo, puertos 10g, gaming network, aura rgb": "2026-12-11T17:11:24+00:00",
@@ -2045,7 +2043,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "6d4997ad597c67ee": "2026-12-11T16:21:12+00:00",
     "0f70f893e840aaca": "2026-12-11T19:21:11+00:00",
     "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00",
     "87f0054d59fb867a": "2026-12-11T20:41:17+00:00",
@@ -2083,21 +2080,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:tg:chollos100x100/1366": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:11:15+00:00"
-    },
-    "id:cm:2112116": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:21:12+00:00"
-    },
-    "asin:B0FPX4FCJ5": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:21:12+00:00"
-    },
     "id:cm:2112201": {
       "p": null,
       "t": "",
@@ -12424,7 +12406,7 @@
       "ts": "2026-12-25T10:01:18+00:00"
     },
     "asin:B08DCX3GDL": {
-      "p": null,
+      "p": 501.0,
       "t": "",
       "ts": "2026-12-25T10:01:18+00:00"
     },
@@ -12817,6 +12799,26 @@
       "p": 189.9,
       "t": "reloj inteligente oneplus watch 3. pantalla amoled de 1.32 pulgadas, sistema wear os y procesador snapdragon w5 para un rendimiento fluido.",
       "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "asin:B00HOWBLVE": {
+      "p": 13.59,
+      "t": "cullmann primax 380 tripode cremallera cabezal 3 direcciones plegado 66 159",
+      "ts": "2026-12-25T16:31:19+00:00"
+    },
+    "id:cm:2130535": {
+      "p": null,
+      "t": "gratis planks & powder (microsoft store, pc)",
+      "ts": "2026-12-25T16:31:19+00:00"
+    },
+    "asin:B0FXXRMYL7": {
+      "p": 45.0,
+      "t": "adidas men's chaqueta aislante terrex multi essentials",
+      "ts": "2026-12-25T16:31:19+00:00"
+    },
+    "id:tg:tuschollos/106267": {
+      "p": 19.0,
+      "t": "chollazo jersey multicolor jack & jones",
+      "ts": "2026-12-25T16:31:19+00:00"
     }
   },
   "falsos": {
