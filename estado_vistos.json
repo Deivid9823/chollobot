@@ -1,8 +1,5 @@
 {
   "keys": {
-    "id:cm:2111339|34.99": "2026-12-11T01:51:22+00:00",
-    "id:cm:2073724|175.70": "2026-12-11T02:01:12+00:00",
-    "asin:B0DYCWTP6H|5.69": "2026-12-11T02:01:12+00:00",
     "id:cm:2111232|na": "2026-12-11T04:11:12+00:00",
     "asin:B0H4C7H8SP|24.90": "2026-12-11T04:41:13+00:00",
     "asin:B0CN1LH5DQ|35.61": "2026-12-11T05:41:12+00:00",
@@ -2192,7 +2189,8 @@
     "id:cm:2130060|na": "2026-12-25T00:31:20+00:00",
     "asin:B0HHFHM1NF|33.50": "2026-12-25T01:01:34+00:00",
     "asin:B0F5X3GKKR|39.95": "2026-12-25T01:20:41+00:00",
-    "id:cm:2129587|14.99": "2026-12-25T01:20:41+00:00"
+    "id:cm:2129587|14.99": "2026-12-25T01:20:41+00:00",
+    "id:cm:2130038|2.99": "2026-12-25T02:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2208,9 +2206,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "animal crossing new horizons switch a 34.99 /animal crossing new horizons nsw2 edition nintendo switch 2 a 39.99": "2026-12-11T01:51:22+00:00",
-    "smartwatch samsung galaxy watch 8 bluetooth + gps + control de salud avanzado.": "2026-12-11T02:01:12+00:00",
-    "gianac 100w cable usb c a usb c [2pack 2m] cable usb tipo c carga rapida 5a": "2026-12-11T02:01:12+00:00",
     "neighbors: suburban warfare gratis": "2026-12-11T04:11:12+00:00",
     "godzilla: destroy all monsters melee remastered - ps5": "2026-12-11T04:41:13+00:00",
     "msi mag pano m100l pz – torre gaming micro-atx con panel panoramico de cristal, ventilacion optimizada": "2026-12-11T05:41:12+00:00",
@@ -4257,7 +4252,8 @@
     "traycade (microsoft store)": "2026-12-25T00:31:20+00:00",
     "asus rog eurux gr120 argb white ed. - ventilador pc aspas de polimero de cristal liquido": "2026-12-25T01:01:34+00:00",
     "bandai namco entertainment cyberpunk 2077: ultimate edition (switch 2)": "2026-12-25T01:20:41+00:00",
-    "like a dragon: ishin! ps5": "2026-12-25T01:20:41+00:00"
+    "like a dragon: ishin! ps5": "2026-12-25T01:20:41+00:00",
+    "astroneer steam": "2026-12-25T02:01:16+00:00"
   },
   "directo_hashes": {
     "fd9911fc72b5c14f": "2026-12-11T04:01:15+00:00",
