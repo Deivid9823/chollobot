@@ -1,4 +1,4 @@
-// Cloudflare Worker con Cron Trigger (*/10 * * * *) para disparar workflow_dispatch en CholloBot.
+// Cloudflare Worker con Cron Trigger (*/30 * * * *) para disparar workflow_dispatch en CholloBot.
 export async function dispatchWorkflow(env, fetchImpl = fetch) {
   if (!env.GH_PAT) {
     console.log('GH_PAT no configurado todavía; ejecuta: npx wrangler secret put GH_PAT');

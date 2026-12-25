@@ -89,6 +89,12 @@ BG_IMG_RE = re.compile(r"background-image\s*:\s*url\(['\"]?(https?://[^'\")]+)['
 CHOLLOMETRO_OFFER_ID_RE = re.compile(r"chollometro\.com/ofertas/[^?\s]*-(\d+)/?(?:[?#]|$)", re.I)
 MIN_HIST_RE = re.compile(r"m[ií]nimo\s+hist[oó]rico|precio\s+m[ií]nimo|error\s+de\s+precio|chollazo", re.I)
 
+# Primera línea que solo es un reclamo («¡SÚPER OFERTA!»): el producto viene en la siguiente.
+RECLAMO_RE = re.compile(
+    r"\W*(?:(?:super|mega|ultra|nueva|gran|increible|brutal|top|solo|hoy|flash|nuevo|vuelve|de|el|la|en|minimo|historico|precio|error)\W+)*"
+    r"(?:oferta|ofertas|oferton|chollo|chollazo|preciazo|bajada|descuentazo|minimo|historico|precio|flash|hoy|amazon|aliexpress)\W*"
+)
+
 
 @dataclass
 class Offer:
@@ -489,7 +495,7 @@ def parse_telegram_html(html_text: str, channel: str) -> list[Offer]:
         url = links[0] if links else f"https://t.me/{post_id}"
 
         lines = [ln.strip() for ln in text_el.get_text("\n").splitlines() if len(re.findall(r"[A-Za-z0-9ÁÉÍÓÚÑáéíóúñ]", ln)) >= 4]
-        title = lines[0][:180] if lines else txt[:180]
+        title = next((ln for ln in lines if not RECLAMO_RE.fullmatch(norm(ln))), txt)[:180]
         offers.append(Offer(
             id=f"tg:{post_id}",
             title=title,
@@ -682,6 +688,20 @@ def is_duplicate(offer: Offer, vistos: dict[str, Any], sim_threshold: float = 0.
         if difflib.SequenceMatcher(None, nt, prev_title).ratio() >= sim_threshold:
             return True
     return False
+
+
+def apuntar_oferta(offer: Offer, ofertas: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
+    """Avisos de las últimas 48 h con descuento y enlace: de aquí saca el briefing diario las mejores ofertas."""
+    limite = (now - timedelta(hours=48)).isoformat(timespec="seconds")
+    return [o for o in ofertas if o.get("ts", "") >= limite] + [{
+        "ts": now.isoformat(timespec="seconds"),
+        "titulo": offer.title[:120],
+        "precio": offer.price,
+        "descuento": offer.discount,
+        "temperatura": offer.temp,
+        "perfil": offer.profile,
+        "enlace": offer.final_url or offer.url,
+    }]
 
 
 def mark_seen(offer: Offer, vistos: dict[str, Any], now: datetime | None = None) -> None:
@@ -938,6 +958,7 @@ def run_once(
     vistos["directo_hashes"] = prune_old_entries(vistos.get("directo_hashes", {}), retention, now_utc)
     historico = prune_old_entries(read_json(hist_path, {}), retention, now_utc)
     salud = read_json(salud_path, {})
+    ofertas = read_json(data_dir / "ofertas.json", [])
 
     token, chat_id = resolve_telegram_credentials()
     if not dry_run and (not token or not chat_id):
@@ -1040,6 +1061,7 @@ def run_once(
                 sent_count += 1
             mark_seen(offer, vistos, now_utc)
             update_historico(offer, historico, now_utc)
+            ofertas = apuntar_oferta(offer, ofertas, now_utc)
         except Exception as e:
             log.warning("Error enviando alerta %s (se continúa con el resto): %s", offer.id, e)
 
@@ -1056,6 +1078,7 @@ def run_once(
         write_json(vistos_path, vistos)
         write_json(hist_path, historico)
         write_json(salud_path, salud)
+        write_json(data_dir / "ofertas.json", ofertas)
 
     summary = {
         "raw": len(raw_offers),

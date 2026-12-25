@@ -44,6 +44,25 @@ class TestCholloBot(unittest.TestCase):
         bf_radar.mark_seen(s1, vistos)
         self.assertTrue(bf_radar.is_duplicate(s2, vistos))
 
+    def test_titulo_salta_los_reclamos_de_los_canales(self):
+        def titulo(*lineas):
+            cuerpo = "<br/>".join(lineas)
+            doc = (f'<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="c/1">'
+                   f'<div class="tgme_widget_message_text">{cuerpo} <a href="https://x.es/1">x</a></div></div></div>')
+            return bf_radar.parse_telegram_html(doc, "c")[0].title
+        self.assertEqual(titulo("🔥 ¡SÚPER OFERTA! 🔥", "Monitor LG 27 pulgadas a 99 €"), "Monitor LG 27 pulgadas a 99 €")
+        self.assertEqual(titulo("PRECIO MÍNIMO HISTÓRICO", "Zapatillas Nike"), "Zapatillas Nike")
+        self.assertEqual(titulo("Chollazo mini PC", "Ryzen 7"), "Chollazo mini PC")
+        self.assertEqual(titulo("Precio Nintendo Switch 2", "399 €"), "Precio Nintendo Switch 2")
+
+    def test_ofertas_para_el_briefing_guarda_48_horas(self):
+        ahora = datetime(2026, 12, 25, 12, 0, tzinfo=ZoneInfo("UTC"))
+        viejas = [{"ts": "2026-12-23T11:00:00+00:00", "titulo": "vieja"}, {"ts": "2026-12-24T11:00:00+00:00", "titulo": "ayer"}]
+        o = bf_radar.Offer(id="1", title="Monitor", url="https://a.es", final_url="https://b.es", source="tg:x", price=99.0, discount=45, profile="electronica")
+        res = bf_radar.apuntar_oferta(o, viejas, ahora)
+        self.assertEqual([x["titulo"] for x in res], ["ayer", "Monitor"])
+        self.assertEqual((res[1]["precio"], res[1]["descuento"], res[1]["enlace"]), (99.0, 45, "https://b.es"))
+
     def test_asin_desde_chollometro_amazon(self):
         cm = bf_radar.Offer(
             id="cm:2090594",
