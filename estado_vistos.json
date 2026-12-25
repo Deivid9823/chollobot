@@ -13,7 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "motorola edge 60 5g 12gb/512gb por 322,92 €": "2026-12-11T21:31:12+00:00",
     "star trek: voyager - across the unknown (deluxe edition) ps5": "2026-12-11T21:51:12+00:00",
     "path of exile 2 ps5": "2026-12-11T22:01:19+00:00",
     "chollazo auriculares abiertos": "2026-12-11T22:01:19+00:00",
@@ -2049,11 +2048,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112461": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T21:31:12+00:00"
-    },
     "asin:B0H8YYF22G": {
       "p": null,
       "t": "",
@@ -12838,6 +12832,26 @@
       "p": 23.3,
       "t": "bateria externa movespeed s10. cuenta con capacidad de 10000mah, carga rapida por usb-c de 20w y carga inalambrica magnetica de hasta 15w pa",
       "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "id:cm:2130648": {
+      "p": 149.99,
+      "t": "revit parabolica 2 sudadera con capucha y cremallera para motocicleta rojo/gris",
+      "ts": "2026-12-25T21:31:20+00:00"
+    },
+    "asin:B0G267LR7N": {
+      "p": 36.0,
+      "t": "reebok engine lt basket.",
+      "ts": "2026-12-25T21:31:20+00:00"
+    },
+    "asin:B0DQM6MFCZ": {
+      "p": 17.99,
+      "t": "jack & jones jprblaparker detail l/s, shirt noos hombre (pack de 1)",
+      "ts": "2026-12-25T21:31:20+00:00"
+    },
+    "id:tg:chollistas/70365": {
+      "p": 26.8,
+      "t": "pantalones capri estampados hombre. su diseno corto y desenfadado resulta fresco para el buen tiempo y combina facilmente.",
+      "ts": "2026-12-25T21:31:20+00:00"
     }
   },
   "falsos": {
