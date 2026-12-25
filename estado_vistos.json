@@ -14,10 +14,7 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T17:11:24+00:00",
-    "trails in the sky 2nd chapter nintendo switch 2 | solo en tienda (agotado web)": "2026-12-11T16:31:20+00:00",
     "asus rog rapture gt-be19000 - router gaming wifi 7 tribanda, 802.11be, 320 mhz y 4096-qam, mlo, puertos 10g, gaming network, aura rgb": "2026-12-11T17:11:24+00:00",
-    "recopilacion dolomite en prive by zalando: chaquetas, chalecos, sudaderas y cortavientos (hasta -78 %)": "2026-12-11T16:41:12+00:00",
-    "altavoz inalambrico - sony srs-xb100, bluetooth, portatil, compacto y potente, 16 horas, resistente al agua y al polvo ip67, ecologico,negro": "2026-12-11T17:01:13+00:00",
     "little nightmares enhanced complete edition - ps5": "2026-12-11T17:41:14+00:00",
     "chollazo pantalones adidas": "2026-12-11T17:51:11+00:00",
     "jvc ha-np1t-t nearphones auriculares abiertos, granate": "2026-12-11T17:51:11+00:00",
@@ -2080,26 +2077,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112201": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:31:20+00:00"
-    },
-    "asin:B07MNZNPLZ": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:31:20+00:00"
-    },
-    "id:cm:2112309": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:41:12+00:00"
-    },
-    "id:cm:2112128": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:01:13+00:00"
-    },
     "asin:B0G7TT9DGZ": {
       "p": null,
       "t": "",
@@ -12819,6 +12796,31 @@
       "p": 19.0,
       "t": "chollazo jersey multicolor jack & jones",
       "ts": "2026-12-25T16:31:19+00:00"
+    },
+    "id:cm:2130654": {
+      "p": null,
+      "t": "100.000 creditos gratis (hasta 1.000 $) en perplexity para suscriptores de pago (apps mac, windows y cli) hasta el 2 de enero.",
+      "ts": "2026-12-25T17:01:27+00:00"
+    },
+    "asin:B0CHZ3DH6Q": {
+      "p": 15.36,
+      "t": "gorra adulto the north face",
+      "ts": "2026-12-25T17:01:27+00:00"
+    },
+    "asin:B0DPMQPVQW": {
+      "p": 39.99,
+      "t": "american tourister take2cabin - mochila de viaje expandible 17,3 pulgadas, 55 cm, 42,5/48,5 l, negro (black)",
+      "ts": "2026-12-25T17:01:27+00:00"
+    },
+    "id:cm:2130700": {
+      "p": 26.99,
+      "t": "adidas pantalon jogger essentials fellcozy hombre burdeos.",
+      "ts": "2026-12-25T17:01:27+00:00"
+    },
+    "asin:B0FYQSWL2G": {
+      "p": 41.94,
+      "t": "zapatillas vans knu skool vn0009qcyb21. estilo retro iconico de cana baja con lengueta acolchada y diseno en blanco y negro.",
+      "ts": "2026-12-25T17:01:27+00:00"
     }
   },
   "falsos": {
