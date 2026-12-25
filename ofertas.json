@@ -745,5 +745,59 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://ganga.ad/c3Hu"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "USB-C+HDMI KVM Switch 2 en 1 de salida 4K @ 60Hz de aluminio con puertos USB 3.0",
+    "precio": 14.0,
+    "descuento": 0,
+    "temperatura": 245,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B0FRRPG9S8?tag=pepperegc0e-21&ascsubtag=ppr-es-1057172773"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "Zapatillas Puma Club II Era Ante. Diseño clásico de ante con amortiguación superior para caminatas urbanas llenas de est",
+    "precio": 26.35,
+    "descuento": 62,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0DJ9LJJ6Y?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "Proteína de suero Wheyco Assault. Concentrado de suero ideal para complementar tu alimentación y potenciar el crecimient",
+    "precio": 36.3,
+    "descuento": 38,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://tidd.ly/49JmrCU"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "BARBACOA Barbacoa portátil de carbón plegable. Parrilla de acero resistente y reutilizable para camping, jardín o terraz",
+    "precio": 10.6,
+    "descuento": 37,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4zNrfSl"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "Recopilación de 12 zapatillas en Solebox: Nike, Jordan, ASICS, adidas, Clarks y Reebok desde 27,99€ con código",
+    "precio": 27.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/recopilacion-de-12-zapatillas-en-solebox-nike-jordan-asics-adidas-clarks-y-reebok-desde-2799eur-con-codigo-2130751?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-de-12-zapatillas-en-solebox-nike-jordan-asics-adidas-clarks-y-reebok-desde-2799eur-con-codigo-2130751"
+  },
+  {
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "El monitor BenQ MOBIUZ EX271 de 27\" baja un 37% en PcComponentes y se queda en 119,56€",
+    "precio": 119.56,
+    "descuento": 37,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.blogdechollos.com/ofertas/el-monitor-benq-mobiuz-ex271-de-27-baja-un-37-en-pccomponentes-y-se-queda-en-119-56-2130628/"
   }
 ]

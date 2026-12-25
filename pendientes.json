@@ -483,5 +483,74 @@
       "Pantalón hombre"
     ],
     "enlace": "https://ganga.ad/c3Hu"
+  },
+  {
+    "h": "82d18acdc170",
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "USB-C+HDMI KVM Switch 2 en 1 de salida 4K @ 60Hz de aluminio con puertos USB 3.0",
+    "precio": 14.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 245,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Consolas VIP"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FRRPG9S8?tag=pepperegc0e-21&ascsubtag=ppr-es-1057172773"
+  },
+  {
+    "h": "779e19fde4d2",
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "Zapatillas Puma Club II Era Ante. Diseño clásico de ante con amortiguación superior para caminatas urbanas llenas de estilo.",
+    "precio": 26.35,
+    "antes": null,
+    "descuento": 62,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0DJ9LJJ6Y?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "5af96c25283b",
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "Proteína de suero Wheyco Assault. Concentrado de suero ideal para complementar tu alimentación y potenciar el crecimiento muscular.",
+    "precio": 36.3,
+    "antes": null,
+    "descuento": 38,
+    "temperatura": 0,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Deporte / grabación VIP"
+    ],
+    "enlace": "https://tidd.ly/49JmrCU"
+  },
+  {
+    "h": "e495997ad850",
+    "ts": "2026-12-25T18:01:21+00:00",
+    "titulo": "BARBACOA Barbacoa portátil de carbón plegable. Parrilla de acero resistente y reutilizable para camping, jardín o terraza.",
+    "precio": 10.6,
+    "antes": null,
+    "descuento": 37,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://tidd.ly/4zNrfSl"
   }
 ]

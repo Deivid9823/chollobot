@@ -13,15 +13,7 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "little nightmares enhanced complete edition - ps5": "2026-12-11T17:41:14+00:00",
-    "chollazo pantalones adidas": "2026-12-11T17:51:11+00:00",
-    "jvc ha-np1t-t nearphones auriculares abiertos, granate": "2026-12-11T17:51:11+00:00",
-    "apple airpods 5 con cancelacion activa de ruido, chip h2, audio espacial personalizado, ip57, estuche usb-c, hasta 20 h de bateria, blanco": "2026-12-11T18:01:11+00:00",
-    "oppo watch 5 - 42mm, amoled 1.85\", 3000nits, gps, nfc, spo2, +100 deportes, 10 dias, 5atm + supervooc 45w|| estudiante || 119€ para el resto": "2026-12-11T18:01:11+00:00",
-    "samsonite guardit 3.0 - mochila easyjet para portatil, 35 x 20 x 45 cm, 27.5l, negro (black)": "2026-12-11T18:01:11+00:00",
     "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
-    "tarjeta de memoria sony tough cfexpress tipo a 80gb (800mb/s lectura, 700mb/s escritura)": "2026-12-11T18:01:11+00:00",
-    "minimonitor aoc agon pro cs24a edicion counter-strike 2, 610 hz, 0,5 ms, hdr400 y g-sync por 449,99 € (pvp 699,90 €)": "2026-12-11T18:01:11+00:00",
     "free damm tostada cerveza sin alcohol 0,0%, caja de 24 latas 33 cl": "2026-12-11T18:11:13+00:00",
     "marshall auriculares true wireless marshall minor iv. tambien en mediamarkt": "2026-12-11T18:41:12+00:00",
     "adidas tiro essentials 3-stripes joggers": "2026-12-11T18:41:12+00:00",
@@ -2075,51 +2067,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2111673": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:41:14+00:00"
-    },
-    "id:tg:chollos100x100/1369": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:51:11+00:00"
-    },
-    "asin:B0DK4G3FMS": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:51:11+00:00"
-    },
-    "id:cm:2112251": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
-    "id:cm:2111979": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
-    "asin:B0DXVNPFMG": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
-    "asin:B0FDWRGMM5": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
-    "asin:B08F2RCYGS": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
-    "id:cm:2112386": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:01:11+00:00"
-    },
     "asin:B08L9Z5295": {
       "p": null,
       "t": "",
@@ -12126,7 +12073,7 @@
       "ts": "2026-12-24T18:44:53+00:00"
     },
     "asin:B0GVF2P153": {
-      "p": null,
+      "p": 399.0,
       "t": "",
       "ts": "2026-12-24T18:44:53+00:00"
     },
@@ -12829,6 +12776,36 @@
       "p": 32.99,
       "t": "pantalones deportivos hombre under armour rival light weight joggers",
       "ts": "2026-12-25T17:31:20+00:00"
+    },
+    "asin:B0FRRPG9S8": {
+      "p": 14.0,
+      "t": "usb-c+hdmi kvm switch 2 en 1 de salida 4k @ 60hz de aluminio con puertos usb 3.0",
+      "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "asin:B0DJ9LJJ6Y": {
+      "p": 26.35,
+      "t": "zapatillas puma club ii era ante. diseno clasico de ante con amortiguacion superior para caminatas urbanas llenas de estilo.",
+      "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "id:tg:chollistas/70304": {
+      "p": 36.3,
+      "t": "proteina de suero wheyco assault. concentrado de suero ideal para complementar tu alimentacion y potenciar el crecimiento muscular.",
+      "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "id:tg:chollistas/70305": {
+      "p": 10.6,
+      "t": "barbacoa barbacoa portatil de carbon plegable. parrilla de acero resistente y reutilizable para camping, jardin o terraza.",
+      "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "id:cm:2130751": {
+      "p": 27.99,
+      "t": "recopilacion de 12 zapatillas en solebox: nike, jordan, asics, adidas, clarks y reebok desde 27,99€ con codigo",
+      "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "id:tg:bdchollos/62170": {
+      "p": 119.56,
+      "t": "el monitor benq mobiuz ex271 de 27\" baja un 37% en pccomponentes y se queda en 119,56€",
+      "ts": "2026-12-25T18:01:21+00:00"
     }
   },
   "falsos": {
