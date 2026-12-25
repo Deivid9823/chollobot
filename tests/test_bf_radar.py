@@ -84,6 +84,10 @@ class TestCholloBot(unittest.TestCase):
             ("PVP: 161,90 € y ahora 49,99 €", 49.99),
             ("Juego por 9,99 € en PlayStation Store (antes 39,99 €)", 9.99),
             ("Monitor Koorui por 89,99€", 89.99),
+            ("Televisor TCL por 1.065,18 €", 1065.18),
+            ("TCL a 1.299€ (antes: 1.899€)", 1299.0),
+            ("PRECIO: 16.34€ ❌ (Antes: 23.01€)", 16.34),
+            ("Precio oficial ➡️ 999 € ✅ Precio oferta ➡️ 694,50 €", 694.50),
         ):
             self.assertEqual(bf_radar.parse_price_from_text(texto), precio, texto)
 
@@ -112,6 +116,23 @@ class TestCholloBot(unittest.TestCase):
         for titulo, k in (('Monitor 27" Full HD 180 Hz', dict(price=139.99)), ("Monitor táctil para coche 10 pulgadas", dict(price=40.0, discount=30)),
                           ("Monitor de bebé 5 pulgadas", dict(price=40.0, discount=30))):
             self.assertIsNone(perfil(titulo, **k), titulo)
+
+    def test_portatil_de_512_gb_no_es_un_vaquero_ni_un_juguete_electronica(self):
+        def perfil(titulo, **k):
+            return bf_radar.classify_offer(bf_radar.Offer(id="1", title=titulo, url="https://x.es", source="t", discount=50, **k), self.cfg)[0]
+        self.assertEqual(perfil("Portátil CHUWI CoreBook (i5, 16/512 GB)", price=418.0), "electronica")
+        self.assertEqual(perfil("Levi's 512 Slim Taper", price=39.0), "ropa")
+        self.assertIsNone(perfil("Juego de viaje Ratón Ratonera", price=4.48))
+        self.assertIsNone(perfil("Barbie Fashionistas", price=6.99, text="x" * 230 + " tablet"))
+
+    def test_canal_parado_o_sin_mensajes_cuenta_como_fallo(self):
+        ahora = datetime(2026, 12, 25, 12, tzinfo=ZoneInfo("UTC"))
+        self.assertIn("01/04/2026", bf_radar.canal_parado('<time datetime="2026-04-01T11:57:00+00:00">', ahora))
+        self.assertEqual(bf_radar.canal_parado('<time class="t" datetime="2026-12-24T11:57:00+00:00">', ahora), "")
+        self.assertEqual(bf_radar.canal_parado("", ahora), "")
+
+    def test_id_de_amazon_en_enlaces_de_ofertitas(self):
+        self.assertEqual(bf_radar.extract_canonical_id("https://www.ofertitas.es/tienda/?asin=B0BZWN35ZN&o=tg")[0], "B0BZWN35ZN")
 
     def test_ofertas_para_el_briefing_guarda_48_horas(self):
         ahora = datetime(2026, 12, 25, 12, 0, tzinfo=ZoneInfo("UTC"))

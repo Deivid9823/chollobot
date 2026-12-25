@@ -19,21 +19,28 @@
     "chollometro_directo": [],
     "telegram_channels": [
       "tuschollos",
-      "koimoroo",
       "Cholloterapia",
       "ChollosConAura",
-      "chollos_espana",
       "cholloschina",
       "chollos100x100",
-      "ofertas_espana",
-      "viajesbaratos",
-      "holidayguru"
+      "ofertitas",
+      "chollistas",
+      "nolodejesescapar",
+      "compradiccion",
+      "ofertos",
+      "bdchollos",
+      "gangas",
+      "chollosandro4all",
+      "viajerospiratas"
     ]
   },
   "shorteners": [
     "amzn.to",
     "amzlink.to",
     "btz.es",
+    "chollo.me",
+    "a.tulink.eu",
+    "link.amazon",
     "chz.to",
     "bit.ly",
     "t.co",
@@ -65,7 +72,8 @@
       "min_discount": 20,
       "min_temp": 100,
       "topes": { "full hd": 110, "qhd": 160, "4k": 200, "oled": 400 },
-      "excluir": ["coche", "bebe", "cardiaco", "tension", "soporte", "brazo", "portatil tactil"]
+      "min_precio": 40,
+      "excluir": ["coche", "bebe", "cardiaco", "tension", "reloj", "pulsera", "soporte", "brazo"]
     }
   },
   "profiles": {
@@ -156,7 +164,8 @@
       ],
       "blacklist": [
         "play store", "app store", "plugin", "vst", "xbox",
-        "recopilación ofertas", "recopilacion ofertas"
+        "recopilación ofertas", "recopilacion ofertas",
+        "juguete", "juguetes", "muñeca", "barbie", "peluche", "ratonera"
       ]
     },
     "viajes": {

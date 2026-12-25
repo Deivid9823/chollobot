@@ -28,7 +28,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus, urlparse
@@ -67,7 +67,8 @@ GLOBAL_EXCLUDE = (
 MYSTERY_RE = re.compile(
     r"adivinas?\s+qu[eé]\s+es|producto\s+sorpresa|chollo\s+misterio|oferta\s+misterio", re.I
 )
-PRICE_RE = re.compile(r"(?:€\s*)?(\d{1,4}(?:[.,]\d{1,2})?)\s*€|€\s*(\d{1,4}(?:[.,]\d{1,2})?)")
+NUM = r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d{1,4}(?:[.,]\d{1,2})?)"  # 1.065,18 · 29,99 · 23.01
+PRICE_RE = re.compile(rf"{NUM}\s*€|€\s*{NUM}")
 DISC_PRICE_BEFORE_RE = re.compile(
     r"\b(?:descuento|dto|ahorro|ahorra|ahorras|menos|cupon|rebaja)(?:\s+(?:de|del|en|por|adicional))?\s*$"
 )
@@ -75,7 +76,7 @@ DISC_PRICE_AFTER_RE = re.compile(
     r"^(?:de\s+|del\s+|en\s+|por\s+)?(?:descuento|dto\b|ahorro|menos|cupon|rebaja)\b"
 )
 DISC_RE = re.compile(
-    r"(?:-\s*(\d{1,2})\s*%|(\d{1,2})\s*%\s*(?:dto|descuento|menos|off|rebaja)|baj[ao]\s+un\s+(\d{1,2})\s*%)",
+    r"(?:-\s*(\d{1,2})\s*%|(\d{1,2})\s*%\s*(?:de\s+)?(?:dto|descuento|menos|off|rebaja)|descuento:\s*(\d{1,2})\s*%|baj[ao]\s+un\s+(\d{1,2})\s*%)",
     re.I,
 )
 ASIN_RE = re.compile(
@@ -88,14 +89,14 @@ IMG_EXT_RE = re.compile(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", re.I)
 BG_IMG_RE = re.compile(r"background-image\s*:\s*url\(['\"]?(https?://[^'\")]+)['\"]?\)", re.I)
 CHOLLOMETRO_OFFER_ID_RE = re.compile(r"chollometro\.com/ofertas/[^?\s]*-(\d+)/?(?:[?#]|$)", re.I)
 # «❌ Antes: 85,00€ 💰 Oferta 29,99€»: el primero es el precio viejo.
-PRICE_OLD_RE = re.compile(r"\b(?:antes|pvpr?|p\.v\.p\.?|precio (?:anterior|original|habitual|recomendado))\s*:?\s*(?:de\s*)?$")
-PRICE_NOW_RE = re.compile(r"\b(?:oferta|ahora)\s*:?\s*(\d{1,4}(?:[.,]\d{1,2})?)\s*€", re.I)
+PRICE_OLD_RE = re.compile(r"\b(?:antes|pvpr?|p\.v\.p\.?|precio (?:anterior|original|habitual|recomendado|oficial|mediano))\s*:?\s*(?:de\s*)?$")
+PRICE_NOW_RE = re.compile(rf"\b(?:oferta|ahora)[^\w\-]{{0,6}}{NUM}\s*€", re.I)
 MIN_HIST_RE = re.compile(r"m[ií]nimo\s+hist[oó]rico|precio\s+m[ií]nimo|error\s+de\s+precio", re.I)
 
 # Primera línea que solo es un reclamo («¡SÚPER OFERTA!»): el producto viene en la siguiente.
 RECLAMO_RE = re.compile(
-    r"\W*(?:(?:super|mega|ultra|nueva|gran|increible|brutal|top|solo|hoy|flash|nuevo|vuelve|de|el|la|en|minimo|historico|precio|error)\W+)*"
-    r"(?:oferta|ofertas|oferton|chollo|chollazo|preciazo|bajada|descuentazo|minimo|historico|precio|flash|hoy|amazon|aliexpress)\W*"
+    r"\W*(?:(?:super|mega|ultra|nueva|gran|increible|brutal|top|solo|hoy|flash|nuevo|vuelve|de|el|la|en|minimo|historico|precio|error|oferta|bajadon)\W+)*"
+    r"(?:oferta|ofertas|oferton|chollo|chollazo|preciazo|bajada|bajadon|descuentazo|minimo|historico|precio|flash|hoy|amazon|aliexpress|miravia)\W*"
 )
 
 
@@ -157,22 +158,26 @@ def _is_discount_amount_context(text: str, start: int, end: int) -> bool:
     return False
 
 
+def _numero(raw: str) -> float:
+    if "," in raw or re.fullmatch(r"\d{1,3}(?:\.\d{3})+", raw):
+        raw = raw.replace(".", "").replace(",", ".")
+    return float(raw)
+
+
 def parse_price_from_text(text: str) -> float | None:
     if not text:
         return None
     if re.search(r"\bgratis\b", text, re.I) and not re.search(r"env[ií]o\s+gratis", text, re.I):
         return 0.0
-    ahora = PRICE_NOW_RE.search(text) if re.search(r"\bantes\b", text, re.I) else None
+    ahora = PRICE_NOW_RE.search(text) if re.search(r"\bantes\b|precio oficial", text, re.I) else None
     if ahora:
-        return float(ahora.group(1).replace(",", "."))
+        return _numero(ahora.group(1))
     for m in PRICE_RE.finditer(text):
         if _is_discount_amount_context(text, m.start(), m.end()):
             continue
         raw = (m.group(1) or m.group(2) or "").strip()
-        if "," in raw:
-            raw = raw.replace(".", "").replace(",", ".")
         try:
-            val = float(raw)
+            val = _numero(raw)
             if 0 <= val < 50000:
                 return val
         except ValueError:
@@ -303,7 +308,7 @@ def extract_canonical_id(url: str) -> tuple[str, str]:
     """Devuelve (asin, canonical_id) donde canonical_id es 'asin:<ASIN>' o 'ali:<ID>' o ''."""
     if not url:
         return "", ""
-    m = ASIN_RE.search(url)
+    m = ASIN_RE.search(url) or re.search(r"[?&]asin=([A-Z0-9]{10})(?:&|$)", url, re.I)  # ofertitas.es/tienda/?asin=…
     if m:
         asin = m.group(1).upper()
         return asin, f"asin:{asin}"
@@ -455,6 +460,12 @@ def parse_directo_html(html_text: str, page_url: str, seen_hashes: dict[str, Any
     return offers, new_hashes
 
 
+def canal_parado(html_text: str, now: datetime, dias: int = 10) -> str:
+    fechas = [datetime.fromisoformat(x) for x in re.findall(r'<time[^>]*datetime="([^"]+)"', html_text)]
+    ultimo = max(fechas) if fechas else now
+    return f"sin mensajes desde el {ultimo:%d/%m/%Y}" if (now - ultimo).days >= dias else ""
+
+
 def parse_telegram_html(html_text: str, channel: str) -> list[Offer]:
     soup = BeautifulSoup(html_text, "html.parser")
     wraps = soup.select(".tgme_widget_message_wrap")
@@ -484,7 +495,7 @@ def parse_telegram_html(html_text: str, channel: str) -> list[Offer]:
 
         links: list[str] = []
         for a in msg.select("a[href]"):
-            href = (a.get("href") or "").strip()
+            href = unescape((a.get("href") or "").strip())
             if not href.startswith("http") or "t.me/" in href.lower():
                 continue
             if IMG_EXT_RE.search(href):
@@ -579,6 +590,8 @@ def monitor_de_rebajas(offer: Offer, config: dict[str, Any], minimo: bool) -> bo
         return False
     if not re.search(r"\d\s*(?:hz|pulgadas|\")|full.?hd|\bfhd\b|qhd|uhd|\b4k\b|oled", t):
         return False
+    if offer.price is not None and offer.price < float(reb.get("min_precio", 40)):
+        return False
     if minimo or offer.discount >= int(reb.get("min_discount", 20)) or offer.temp >= int(reb.get("min_temp", 100)):
         return True
     topes = reb.get("topes", {})
@@ -670,7 +683,8 @@ def classify_offer(
     ropa = profs.get("ropa", {})
     if any(has_term(t, kw) for kw in ropa.get("keywords", [])):
         if not any(has_term(t, bad) for bad in ropa.get("blacklist", [])):
-            is_trouser = any(has_term(t, tw) for tw in ropa.get("trouser_terms", []))
+            # 501, 511… solo son vaqueros junto a Levi's: «16/512 GB» es un portátil
+            is_trouser = any(has_term(t, tw) for tw in ropa.get("trouser_terms", []) if not tw.isdigit() or "levi" in t)
             known_brand = any(has_term(t, b) for b in ropa.get("known_brands", []))
             min_d = int(ropa.get("min_discount", 45))
             max_p = float(ropa.get("max_price_known_brand", 35.0))
@@ -718,7 +732,9 @@ def classify_offer(
     elec = profs.get("electronica", {})
     if any(has_term(t, bad) for bad in elec.get("blacklist", [])):
         return None, []
-    if any(has_term(t, kw) for kw in elec.get("keywords", [])) or norm(offer.category) in ("electronica", "informatica", "gaming", "telefonia"):
+    # Título y principio del mensaje: más abajo solo hay compatibilidades («para Xiaomi, Switch, tablet…»)
+    cabeza = norm(f"{offer.title} {offer.text[:220]}")
+    if any(has_term(cabeza, kw) for kw in elec.get("keywords", [])) or norm(offer.category) in ("electronica", "informatica", "gaming", "telefonia"):
         if "auriculares" in t or "buds" in t or "airpods" in t:
             if _is_audio_blacklisted(t, vip.get("audio_blacklist", [])):
                 return None, []
@@ -1074,8 +1090,12 @@ def run_once(
         sid = f"tg:{ch}"
         try:
             html_txt = fetch_html(f"https://t.me/s/{ch}", timeout=12.0, use_cffi=False)
-            raw_offers.extend(parse_telegram_html(html_txt, ch))
-            update_source_health(salud, sid, True, now=now_utc)
+            found = parse_telegram_html(html_txt, ch)
+            raw_offers.extend(found)
+            parado = canal_parado(html_txt, now_utc) if found else "no tiene mensajes públicos"
+            should_alert, msg = update_source_health(salud, sid, not parado, parado, fail_threshold, now_utc)
+            if should_alert:
+                health_alerts.append(msg)
         except Exception as e:
             log.warning("Fuente %s falló: %s", sid, e)
             should_alert, msg = update_source_health(salud, sid, False, str(e), fail_threshold, now_utc)

@@ -5,7 +5,7 @@ Bot de Telegram que mira ofertas cada 30 minutos y te avisa de las que encajan c
 ## Cómo funciona hoy
 
 1. **Cloudflare** (`deploy/cf-cron/`) da la señal cada 30 min y lanza el workflow de GitHub `CholloBot 24/7`.
-2. **GitHub Actions** ejecuta `python bot.py --once`: lee Chollometro y 10 canales de Telegram, filtra con `config.json`, quita repetidos y te manda las ofertas.
+2. **GitHub Actions** ejecuta `python bot.py --once`: lee Chollometro y 14 canales de Telegram, filtra con `config.json`, quita repetidos y te manda las ofertas.
 3. **La memoria** (ofertas vistas, precios mínimos, salud de las fuentes) se guarda en la rama `bot-state`.
 4. **Respaldo**: GitHub lo intenta también por su cuenta cada 30 min, con retrasos. Si Cloudflare va bien, termina en segundos. Si no, hace él el barrido y te avisa por Telegram a las 3 horas (`vigia.py`).
 
