@@ -1,12 +1,5 @@
 {
   "keys": {
-    "asin:B0F1918M68|89.00": "2026-12-11T11:41:14+00:00",
-    "id:cm:2111882|93.95": "2026-12-11T11:41:14+00:00",
-    "id:cm:2111862|9.99": "2026-12-11T11:41:14+00:00",
-    "id:cm:2111972|9.99": "2026-12-11T11:51:13+00:00",
-    "id:cm:2111984|na": "2026-12-11T12:01:14+00:00",
-    "id:cm:2111293|33.00": "2026-12-11T12:01:14+00:00",
-    "id:cm:2111995|366.00": "2026-12-11T12:01:14+00:00",
     "id:cm:2111978|14.90": "2026-12-11T12:11:10+00:00",
     "id:cm:2111388|26.90": "2026-12-11T12:11:10+00:00",
     "id:cm:2112008|49.99": "2026-12-11T12:11:10+00:00",
@@ -2171,7 +2164,11 @@
     "asin:B0D4Z94RPK|36.00": "2026-12-25T11:01:20+00:00",
     "id:cm:2130342|10.00": "2026-12-25T11:31:36+00:00",
     "asin:B0HF9KP9NM|199.89": "2026-12-25T11:31:36+00:00",
-    "id:cm:2130476|45.00": "2026-12-25T11:31:36+00:00"
+    "id:cm:2130476|45.00": "2026-12-25T11:31:36+00:00",
+    "id:cm:2130407|44.97": "2026-12-25T12:01:20+00:00",
+    "id:cm:2130516|na": "2026-12-25T12:01:20+00:00",
+    "asin:B0F627K74P|33.37": "2026-12-25T12:01:20+00:00",
+    "asin:B0DDDKC6V9|15.26": "2026-12-25T12:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2187,13 +2184,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "acer nitro v 15, portatil gaming 15.6\" full hd, core i7, rtx 5060, 16gb ram": "2026-12-11T11:41:14+00:00",
-    "corsair sf850 850 w sfx 80 plus platinum | totalmente modular | atx 3.1 y pcie 5.1 |": "2026-12-11T11:41:14+00:00",
-    "saga resident evil 4, village, remake trilogy / bloodborne, metro, bioshock, monster hunter, 007 , the last of us, spyro, sonic": "2026-12-11T11:41:14+00:00",
-    "baileys 700ml + taza de regalo(tambien en tienda fisica)": "2026-12-11T11:51:13+00:00",
-    "seleccion cazachollos amazon segunda mano 36 (descuentos del 83% al 40% · como nuevo y muy bueno)": "2026-12-11T12:01:14+00:00",
-    "escapada rural en arnes, a los pies del parque natural dels ports. desde 33 euros por persona por noche. media pension. viaje hasta marzo 27": "2026-12-11T12:01:14+00:00",
-    "cerdena: 4 noches en hotel 4* + una en ferry + pension completa con bebida 366€/p": "2026-12-11T12:01:14+00:00",
     "ps5 grand theft auto v": "2026-12-11T12:11:10+00:00",
     "ps5 outbound": "2026-12-11T12:11:10+00:00",
     "botas geox u faloria b abx hombre grises por 49,99 € (pvp 161,90 €) en spartoo": "2026-12-11T12:11:10+00:00",
@@ -4214,10 +4204,13 @@
     "elegoo filamento petg rapido 1.75 4kg negro, blanco, rojo, azul velocidad 30-600mm/s, precision dimensional +/- 0,02mm": "2026-12-25T11:01:20+00:00",
     "fatal fury: city of the wolves - special edition ps5": "2026-12-25T11:31:36+00:00",
     "dron 4k uhd plegable": "2026-12-25T11:31:36+00:00",
-    "nike men's barcelona fc regular-fit track jacket": "2026-12-25T11:31:36+00:00"
+    "nike men's barcelona fc regular-fit track jacket": "2026-12-25T11:31:36+00:00",
+    "ua jet '25 zapatillas de baloncesto unisex tallas varias de la 40 a la 52.5": "2026-12-25T12:01:20+00:00",
+    "¡la saga assassin's creed se viene de rebajas en steam!": "2026-12-25T12:01:20+00:00",
+    "tenda re3l wi-fi 7 router be3600 de doble banda, wifi mesh, 3 x puertos gigabit wan/lan, 5 antenas verticales, 4k-qam, mlo, nfc": "2026-12-25T12:01:20+00:00",
+    "zero to dance hero (nintendo switch)": "2026-12-25T12:01:20+00:00"
   },
   "directo_hashes": {
-    "70ac29422975bb19": "2026-12-11T12:01:14+00:00",
     "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00",
     "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",
     "6d4997ad597c67ee": "2026-12-11T16:21:12+00:00",

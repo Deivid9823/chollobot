@@ -124,11 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0F1918M68": {
-    "min_price": 89.0,
-    "ts": "2026-12-11T11:41:14+00:00",
-    "title": "Acer Nitro V 15, Portátil Gaming 15.6\" Full HD, Core i7, RTX 5060, 16GB RAM"
-  },
   "asin:B0DYHBW9Q9": {
     "min_price": 15.3,
     "ts": "2026-12-11T12:51:13+00:00",
@@ -4548,5 +4543,15 @@
     "min_price": 199.89,
     "ts": "2026-12-25T11:31:36+00:00",
     "title": "DRON 4K UHD PLEGABLE"
+  },
+  "asin:B0F627K74P": {
+    "min_price": 33.37,
+    "ts": "2026-12-25T12:01:20+00:00",
+    "title": "Tenda RE3L Wi-Fi 7 Router BE3600 de Doble Banda, WiFi Mesh, 3 x Puertos Gigabit WAN/LAN, 5 Antenas V"
+  },
+  "asin:B0DDDKC6V9": {
+    "min_price": 15.26,
+    "ts": "2026-12-25T12:01:20+00:00",
+    "title": "Zero to Dance Hero (Nintendo Switch)"
   }
 }
