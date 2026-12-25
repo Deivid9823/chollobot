@@ -538,5 +538,95 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.amazon.es/dp/B0BT87VH8G?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "LG OLED evo G6 G64LW 55\"",
+    "precio": 1279.0,
+    "descuento": 0,
+    "temperatura": 203,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0GYPN5KK9?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057137001"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Amazon Basics Termómetro infrarrojos compacto",
+    "precio": 12.9,
+    "descuento": 0,
+    "temperatura": 216,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B083V88KDH?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057137012"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Jersey con estampado navideño y cuello redondo de Hombre TEX tallas S y L",
+    "precio": 9.99,
+    "descuento": 0,
+    "temperatura": 212,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/jersey-con-estampado-navideno-y-cuello-redondo-de-hombre-tex-tallas-s-y-l-2129709?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=jersey-con-estampado-navideno-y-cuello-redondo-de-hombre-tex-tallas-s-y-l-2129709"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Tocadiscos Muse MT-107BTO Estéreo, transmisor de Bluetooth - Gris oscuro",
+    "precio": 151.2,
+    "descuento": 0,
+    "temperatura": 206,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/tocadiscos-muse-mt-107bto-estereo-transmisor-de-bluetooth-gris-oscuro-2129800?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tocadiscos-muse-mt-107bto-estereo-transmisor-de-bluetooth-gris-oscuro-2129800"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Zapatillas adidas Park ST 2.0",
+    "precio": 41.18,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0DHZSTX3F?smid=A1AT7YVPFBWXBL&tag=pepperugc-21&ascsubtag=ppr-es-1057137049"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "NordVPN Basic VPN Service (PC, Android, Mac, iOS) (10 Dispositivos, 1 año) - NordVPN Clave - GLOBAL",
+    "precio": 13.04,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "suscripciones",
+    "enlace": "https://www.chollometro.com/ofertas/nordvpn-basic-vpn-service-pc-android-mac-ios-10-dispositivos-1-ano-nordvpn-clave-global-2130649?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nordvpn-basic-vpn-service-pc-android-mac-ios-10-dispositivos-1-ano-nordvpn-clave-global-2130649"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Bota de fútbol F50 Hyperfast League césped natural seco",
+    "precio": 49.5,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/bota-de-futbol-f50-hyperfast-league-cesped-natural-seco-2130651?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bota-de-futbol-f50-hyperfast-league-cesped-natural-seco-2130651"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "CHAQUETA TOMMY HILFIGER",
+    "precio": 82.94,
+    "descuento": 64,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0FDL6YXCB&o=tg"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Zapatillas Adidas Hombre Vs Pace 2.0 Shoes. Un estilo versátil con diseño en tonos oliva y negro para tus looks diarios.",
+    "precio": 37.95,
+    "descuento": 31,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0BJL2HC1J?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T16:01:20+00:00",
+    "titulo": "Reloj inteligente OnePlus Watch 3. Pantalla AMOLED de 1.32 pulgadas, sistema Wear OS y procesador Snapdragon W5 para un ",
+    "precio": 189.9,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4jrcyy8"
   }
 ]

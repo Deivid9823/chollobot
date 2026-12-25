@@ -13,11 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "chollazo utrai 1500a arrancador coche": "2026-12-11T15:41:11+00:00",
-    "portatil lg gram book de 16′′ con ryzen ai 5 430, 16 gb y ssd de 512 gb por 581,95 € con recogida en punto nacex shop": "2026-12-11T15:41:11+00:00",
-    "soundcore boom 2 plus | altavoz bluetooth": "2026-12-11T15:41:11+00:00",
-    "street fighter 6, street fighter 30th anniversary, devil may cry 5 devil hunter, dispatch, monster hunter stories, ace attorney, capcom": "2026-12-11T16:01:14+00:00",
-    "assassins creed valhalla (europe) (pc) - steam gift": "2026-12-11T16:01:14+00:00",
     "chollazo excitpower tablet": "2026-12-11T16:11:15+00:00",
     "sony 1000x the collexion auriculares de lujo inalambricos noise cancelling, hi-res calidad estudio, 360 spatial audio, estuche resistente": "2026-12-11T16:21:12+00:00",
     "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T17:11:24+00:00",
@@ -2050,7 +2045,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",
     "6d4997ad597c67ee": "2026-12-11T16:21:12+00:00",
     "0f70f893e840aaca": "2026-12-11T19:21:11+00:00",
     "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00",
@@ -2089,31 +2083,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "ali:1005010131197665": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T15:41:11+00:00"
-    },
-    "id:cm:2112239": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T15:41:11+00:00"
-    },
-    "id:cm:2112247": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T15:41:11+00:00"
-    },
-    "id:cm:2112191": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:01:14+00:00"
-    },
-    "id:cm:2111362": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T16:01:14+00:00"
-    },
     "id:tg:chollos100x100/1366": {
       "p": null,
       "t": "",
@@ -11540,7 +11509,7 @@
       "ts": "2026-12-23T17:01:31+00:00"
     },
     "asin:B0D2LMV6B3": {
-      "p": null,
+      "p": 60.98,
       "t": "",
       "ts": "2026-12-23T17:01:31+00:00"
     },
@@ -12798,6 +12767,56 @@
       "p": 12.99,
       "t": "sudadera joma championship vii verde blanco. diseno deportivo con cremallera corta y excelente transpirabilidad para entrenar con total como",
       "ts": "2026-12-25T15:31:18+00:00"
+    },
+    "asin:B0GYPN5KK9": {
+      "p": 1279.0,
+      "t": "lg oled evo g6 g64lw 55\"",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "asin:B083V88KDH": {
+      "p": 12.9,
+      "t": "amazon basics termometro infrarrojos compacto",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "id:cm:2129709": {
+      "p": 9.99,
+      "t": "jersey con estampado navideno y cuello redondo de hombre tex tallas s y l",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "id:cm:2129800": {
+      "p": 151.2,
+      "t": "tocadiscos muse mt-107bto estereo, transmisor de bluetooth - gris oscuro",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "asin:B0DHZSTX3F": {
+      "p": 41.18,
+      "t": "zapatillas adidas park st 2.0",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "id:cm:2130649": {
+      "p": 13.04,
+      "t": "nordvpn basic vpn service (pc, android, mac, ios) (10 dispositivos, 1 ano) - nordvpn clave - global",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "id:cm:2130651": {
+      "p": 49.5,
+      "t": "bota de futbol f50 hyperfast league cesped natural seco",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "asin:B0FDL6YXCB": {
+      "p": 82.94,
+      "t": "chaqueta tommy hilfiger",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "asin:B0BJL2HC1J": {
+      "p": 37.95,
+      "t": "zapatillas adidas hombre vs pace 2.0 shoes. un estilo versatil con diseno en tonos oliva y negro para tus looks diarios.",
+      "ts": "2026-12-25T16:01:20+00:00"
+    },
+    "id:tg:chollistas/70268": {
+      "p": 189.9,
+      "t": "reloj inteligente oneplus watch 3. pantalla amoled de 1.32 pulgadas, sistema wear os y procesador snapdragon w5 para un rendimiento fluido.",
+      "ts": "2026-12-25T16:01:20+00:00"
     }
   },
   "falsos": {
