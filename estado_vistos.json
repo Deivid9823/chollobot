@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2111398|22.90": "2026-12-11T12:41:11+00:00",
-    "id:cm:2111988|na": "2026-12-11T12:51:13+00:00",
-    "asin:B0DYHBW9Q9|15.30": "2026-12-11T12:51:13+00:00",
-    "asin:B0F4RQ9K6S|12.99": "2026-12-11T13:01:11+00:00",
-    "id:cm:2111690|32.90": "2026-12-11T13:01:11+00:00",
     "id:cm:2112079|35.90": "2026-12-11T13:21:11+00:00",
     "id:cm:2112004|9.85": "2026-12-11T13:21:11+00:00",
     "id:cm:2112119|6.29": "2026-12-11T13:41:12+00:00",
@@ -2177,7 +2172,18 @@
     "asin:B0D5HQ4MLS|37.50": "2026-12-25T12:31:22+00:00",
     "asin:B0FBX8SN35|12.01": "2026-12-25T12:31:22+00:00",
     "asin:B0DHXGDWZV|31.43": "2026-12-25T12:31:22+00:00",
-    "id:tg:tuschollos/106248|89.91": "2026-12-25T12:31:22+00:00"
+    "id:tg:tuschollos/106248|89.91": "2026-12-25T12:31:22+00:00",
+    "asin:B09PNNBMYX|14.50": "2026-12-25T13:01:18+00:00",
+    "asin:B0GVG91SH8|32.49": "2026-12-25T13:01:18+00:00",
+    "asin:B083X25B6K|59.90": "2026-12-25T13:01:18+00:00",
+    "asin:B0FCG4B4C7|219.00": "2026-12-25T13:01:18+00:00",
+    "id:cm:2128457|63.00": "2026-12-25T13:01:18+00:00",
+    "ali:3256813195013536|93.80": "2026-12-25T13:01:18+00:00",
+    "asin:B0GVG98P86|34.90": "2026-12-25T13:01:18+00:00",
+    "id:tg:chollos100x100/1802|27.99": "2026-12-25T13:01:18+00:00",
+    "id:tg:compradiccion/34690|0.00": "2026-12-25T13:01:18+00:00",
+    "id:tg:compradiccion/34693|9.99": "2026-12-25T13:01:18+00:00",
+    "id:tg:compradiccion/34696|0.00": "2026-12-25T13:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2193,11 +2199,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "nintendo switch king of tokyo, ps5 por 26,90€": "2026-12-11T12:41:11+00:00",
-    "recopilacion videojuegos en oferta (mediamarkt)": "2026-12-11T12:51:13+00:00",
-    "2 pack 45w cargador carga rapida for samsung galaxy s26/s25/s24/s23/s23+/s23 ultra/s22/s21/s20/note20/10/9/8/a73/a53/s10": "2026-12-11T12:51:13+00:00",
-    "robocop: rogue city - unfinished business /ps5": "2026-12-11T13:01:11+00:00",
-    "ps5 ghost of tsushima (director's cut)": "2026-12-11T13:01:11+00:00",
     "recopilacion dsquared2 en prive by zalando: vaqueros, gafas de sol, camisetas, sudadera y zapatillas (hasta -72 %, desde 35,90 €)": "2026-12-11T13:21:11+00:00",
     "cronos: the new dawn pc": "2026-12-11T13:21:11+00:00",
     "final fantasy ix (pc) por 6,29 € en gog | entrega digital instantanea": "2026-12-11T13:41:12+00:00",
@@ -4226,7 +4227,18 @@
     "camisa levi's": "2026-12-25T12:31:22+00:00",
     "hifuture hi-lume reloj inteligente con llamadas bluetooth, monitor de frecuencia cardiaca y spo2, mas de 100 deportes, ip68, pantalla 1,83\", negro/verde/dorado": "2026-12-25T12:31:22+00:00",
     "chollazo zapatillas duramo": "2026-12-25T12:31:22+00:00",
-    "dto. extra en monitores como este monitor gaming philips evnia 260 hz": "2026-12-25T12:31:22+00:00"
+    "dto. extra en monitores como este monitor gaming philips evnia 260 hz": "2026-12-25T12:31:22+00:00",
+    "camiseta levi's big & tall graphic tee. luce el iconico logo batwing con algodon de gran calidad y ajuste comodo para tu dia a dia.": "2026-12-25T13:01:18+00:00",
+    "zapatillas adidas galaxy": "2026-12-25T13:01:18+00:00",
+    "jbl quantum 400 auriculares para gamers": "2026-12-25T13:01:18+00:00",
+    "samsung galaxy watch8": "2026-12-25T13:01:18+00:00",
+    "ruta guiada en moto de nieve con hotel 3* desde 63€ | grau roig, andorra | marzo": "2026-12-25T13:01:18+00:00",
+    "[super historico] monitor gaming xiaomi g27i 2026 por 93,8€": "2026-12-25T13:01:18+00:00",
+    "[sensacional] zapatillas adidas vl court lo por 34,9€": "2026-12-25T13:01:18+00:00",
+    "chollazo puma sudadera": "2026-12-25T13:01:18+00:00",
+    "cuatro dias de baloncesto gratis en dazn": "2026-12-25T13:01:18+00:00",
+    "movistar plus": "2026-12-25T13:01:18+00:00",
+    "siete dias de suscripcion gratis en dazn": "2026-12-25T13:01:18+00:00"
   },
   "directo_hashes": {
     "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00",

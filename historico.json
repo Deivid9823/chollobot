@@ -124,16 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0DYHBW9Q9": {
-    "min_price": 15.3,
-    "ts": "2026-12-11T12:51:13+00:00",
-    "title": "2 Pack 45W Cargador Carga Rapida for Samsung Galaxy S26/S25/S24/S23/S23+/S23 Ultra/S22/S21/S20/Note2"
-  },
-  "asin:B0F4RQ9K6S": {
-    "min_price": 12.99,
-    "ts": "2026-12-11T13:01:11+00:00",
-    "title": "RoboCop: Rogue City - Unfinished Business /PS5"
-  },
   "asin:B07N2V1JC4": {
     "min_price": 24.0,
     "ts": "2026-12-11T14:01:11+00:00",
@@ -4603,5 +4593,35 @@
     "min_price": 31.43,
     "ts": "2026-12-25T12:31:22+00:00",
     "title": "CHOLLAZO ZAPATILLAS DURAMO"
+  },
+  "asin:B09PNNBMYX": {
+    "min_price": 14.5,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "Camiseta Levi's Big & Tall Graphic Tee. Luce el icónico logo Batwing con algodón de gran calidad y a"
+  },
+  "asin:B0GVG91SH8": {
+    "min_price": 32.49,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "ZAPATILLAS ADIDAS GALAXY"
+  },
+  "asin:B083X25B6K": {
+    "min_price": 59.9,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "JBL Quantum 400 Auriculares para gamers"
+  },
+  "asin:B0FCG4B4C7": {
+    "min_price": 219.0,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "Samsung Galaxy Watch8"
+  },
+  "ali:3256813195013536": {
+    "min_price": 93.8,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "[SÚPER HISTÓRICO] Monitor gaming Xiaomi G27i 2026 por 93,8€"
+  },
+  "asin:B0GVG98P86": {
+    "min_price": 34.9,
+    "ts": "2026-12-25T13:01:18+00:00",
+    "title": "[SENSACIONAL] Zapatillas adidas VL Court Lo por 34,9€"
   }
 }
