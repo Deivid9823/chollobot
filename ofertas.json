@@ -916,5 +916,32 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://tidd.ly/4BorJjD"
+  },
+  {
+    "ts": "2026-12-25T20:01:18+00:00",
+    "titulo": "Sudadera con Capucha Jack&Jones Corte Relaxed fit (tallas de XS a XXL, varios colores según talla)",
+    "precio": 15.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FWL1FG4B?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057212393"
+  },
+  {
+    "ts": "2026-12-25T20:01:18+00:00",
+    "titulo": "Camiseta hombre Levi's Red Tab Vintage Tee (varios colores, tallas de S a XL)",
+    "precio": 9.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FC6WXG26?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057212405"
+  },
+  {
+    "ts": "2026-12-25T20:01:18+00:00",
+    "titulo": "Camiseta Jack&Jones JJEOrganic Relaxed Tee SS O-Neck de corte relajado (tallas de XS a XXL y varios colores)",
+    "precio": 8.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FWKV8T37?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057212412"
   }
 ]

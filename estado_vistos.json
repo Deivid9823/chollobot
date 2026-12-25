@@ -13,11 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
-    "juego nintendo rhythm paradise groove switch estandar": "2026-12-11T19:41:13+00:00",
-    "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00",
-    "holiday encore 2026: humble 15th anniversary - indie icons / humble 15th anniversary - survival of the fittest y mas bundles": "2026-12-11T19:51:26+00:00",
-    "marshall altavoz marshall woburn iii bluetooth 90w. tambien en mediamarkt": "2026-12-11T20:01:17+00:00",
     "teclado mecanico royal kludge rkr 108 iso-es – 100%, phantom switch creamy, hot-swap, gasket mount, pbt double-shot y rgb": "2026-12-11T20:21:14+00:00",
     "donner auriculares inalambricos bluetooth 5.2, cancelacion de ruido, bass potentes, llamadas nitidas con 4 mic, 32h, app": "2026-12-11T20:41:17+00:00",
     "juego de 2 canaletas para escritorio": "2026-12-11T20:51:13+00:00",
@@ -2025,7 +2020,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00",
     "87f0054d59fb867a": "2026-12-11T20:41:17+00:00",
     "4aef3ba23a6e3607": "2026-12-11T20:41:17+00:00",
     "ec172fd9bdb1d28e": "2026-12-11T23:01:13+00:00",
@@ -2061,31 +2055,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112431": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:41:13+00:00"
-    },
-    "asin:B0030IT780": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:41:13+00:00"
-    },
-    "asin:B0FQPDZCMM": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:51:26+00:00"
-    },
-    "id:cm:2112491": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:51:26+00:00"
-    },
-    "id:cm:2112354": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T20:01:17+00:00"
-    },
     "id:cm:2110138": {
       "p": null,
       "t": "",
@@ -12840,6 +12809,21 @@
       "p": 61.0,
       "t": "auriculares inalambricos nothing ear. cuenta con cancelacion activa de ruido de hasta 45 db y transductores de 11 mm para disfrutar de un so",
       "ts": "2026-12-25T19:31:18+00:00"
+    },
+    "asin:B0FWL1FG4B": {
+      "p": 15.99,
+      "t": "sudadera con capucha jack&jones corte relaxed fit (tallas de xs a xxl, varios colores segun talla)",
+      "ts": "2026-12-25T20:01:18+00:00"
+    },
+    "asin:B0FC6WXG26": {
+      "p": 9.99,
+      "t": "camiseta hombre levi's red tab vintage tee (varios colores, tallas de s a xl)",
+      "ts": "2026-12-25T20:01:18+00:00"
+    },
+    "asin:B0FWKV8T37": {
+      "p": 8.99,
+      "t": "camiseta jack&jones jjeorganic relaxed tee ss o-neck de corte relajado (tallas de xs a xxl y varios colores)",
+      "ts": "2026-12-25T20:01:18+00:00"
     }
   },
   "falsos": {
