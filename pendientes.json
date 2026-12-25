@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "h": "a6e5c0ad7998",
+    "ts": "2026-12-25T20:31:20+00:00",
+    "titulo": "Gorra Tous con logo en relieve lateral (2 colores disponibles)",
+    "precio": 15.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 200,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Gorra"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/gorra-tous-logo-gris-oscuro-2130181?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gorra-tous-logo-gris-oscuro-2130181"
+  },
+  {
+    "h": "cd202627973e",
+    "ts": "2026-12-25T20:31:20+00:00",
+    "titulo": "Cargador Carga Rápida 25W USB-C PD 3.0 PPS con Cable USB-C de 1,8 m",
+    "precio": 6.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 225,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0GVSKHR7M?smid=A2VB7KRFPQ5EDQ&tag=pepperegc0e-21&ascsubtag=ppr-es-1057222774"
+  }
+]

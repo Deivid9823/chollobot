@@ -13,7 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "teclado mecanico royal kludge rkr 108 iso-es – 100%, phantom switch creamy, hot-swap, gasket mount, pbt double-shot y rgb": "2026-12-11T20:21:14+00:00",
     "donner auriculares inalambricos bluetooth 5.2, cancelacion de ruido, bass potentes, llamadas nitidas con 4 mic, 32h, app": "2026-12-11T20:41:17+00:00",
     "juego de 2 canaletas para escritorio": "2026-12-11T20:51:13+00:00",
     "revolut banca para estudiantes: mas de 6 suscripciones gratis en un solo paquete (chatgpt go, canva pro, superhuman, kickresume y mas": "2026-12-11T20:51:13+00:00",
@@ -2055,11 +2054,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2110138": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T20:21:14+00:00"
-    },
     "asin:B0B5K473P1": {
       "p": null,
       "t": "",
@@ -12824,6 +12818,16 @@
       "p": 8.99,
       "t": "camiseta jack&jones jjeorganic relaxed tee ss o-neck de corte relajado (tallas de xs a xxl y varios colores)",
       "ts": "2026-12-25T20:01:18+00:00"
+    },
+    "id:cm:2130181": {
+      "p": 15.0,
+      "t": "gorra tous con logo en relieve lateral (2 colores disponibles)",
+      "ts": "2026-12-25T20:31:20+00:00"
+    },
+    "asin:B0GVSKHR7M": {
+      "p": 6.99,
+      "t": "cargador carga rapida 25w usb-c pd 3.0 pps con cable usb-c de 1,8 m",
+      "ts": "2026-12-25T20:31:20+00:00"
     }
   },
   "falsos": {
