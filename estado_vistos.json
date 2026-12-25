@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2111299|296.95": "2026-12-11T07:41:13+00:00",
-    "asin:B0GTWFMCJ7|49.67": "2026-12-11T07:51:11+00:00",
     "id:cm:2111380|4.50": "2026-12-11T08:11:20+00:00",
     "id:cm:2111574|33.95": "2026-12-11T08:11:20+00:00",
     "id:cm:2111594|17.00": "2026-12-11T08:21:10+00:00",
@@ -2184,7 +2182,8 @@
     "id:cm:2130136|35.95": "2026-12-25T03:01:20+00:00",
     "id:cm:2129711|881.10": "2026-12-25T04:01:20+00:00",
     "id:cm:2130127|19.99": "2026-12-25T07:31:36+00:00",
-    "id:tg:tuschollos/106246|16.99": "2026-12-25T07:31:36+00:00"
+    "id:tg:tuschollos/106246|16.99": "2026-12-25T07:31:36+00:00",
+    "id:cm:2129769|54.95": "2026-12-25T08:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2201,8 +2200,6 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T08:41:19+00:00",
-    "auriculares sony wh-1000xm6": "2026-12-11T07:41:13+00:00",
-    "neptunia game maker r:evolution – limited edition (nintendo switch)": "2026-12-11T07:51:11+00:00",
     "bioshock: legacy collection": "2026-12-11T08:11:20+00:00",
     "teclado gaming royal kludge rkr87pro iso-es rgb hot-swappable switch brown half grey": "2026-12-11T08:11:20+00:00",
     "recopilacion boss hombre en prive by zalando: camisetas, polos, sudaderas, chaquetas y zapatillas (hasta -72 %, desde 17 €)": "2026-12-11T08:21:10+00:00",
@@ -4241,10 +4238,10 @@
     "asus prime h610m-e-csm lan gigabit atx 24 pines intel h610 lga 1700 2 ranuras m.2 placa base": "2026-12-25T03:01:20+00:00",
     "proyector laser hisense c3 trichroma, 4k, 2500 lumenes ansi, hasta 300\", dolby vision, imax enhanced, vidaa u9, jbl 2x10 w, hdmi 2.1": "2026-12-25T04:01:20+00:00",
     "mando powera advantage para nintendo switch 2 cable usb 3 m negro botones programables": "2026-12-25T07:31:36+00:00",
-    "ofertaza estatua brazo mecanico ciberpunk soporte gaming": "2026-12-25T07:31:36+00:00"
+    "ofertaza estatua brazo mecanico ciberpunk soporte gaming": "2026-12-25T07:31:36+00:00",
+    "royal kludge rks98 iso-es hot-swappable switch beige wireless blackberry": "2026-12-25T08:01:20+00:00"
   },
   "directo_hashes": {
-    "5d1cae36b10a87cd": "2026-12-11T08:01:14+00:00",
     "7665583f46fdb2fc": "2026-12-11T11:11:09+00:00",
     "6ba380170a12e56e": "2026-12-11T11:31:12+00:00",
     "9771b6ed469ac750": "2026-12-11T11:31:12+00:00",
