@@ -14,7 +14,6 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
-    "free damm tostada cerveza sin alcohol 0,0%, caja de 24 latas 33 cl": "2026-12-11T18:11:13+00:00",
     "marshall auriculares true wireless marshall minor iv. tambien en mediamarkt": "2026-12-11T18:41:12+00:00",
     "adidas tiro essentials 3-stripes joggers": "2026-12-11T18:41:12+00:00",
     "recopilacion calzado deportivo en prive by zalando: under armour, jordan, salomon, merrell y mas (hasta -60 %)": "2026-12-11T19:11:11+00:00",
@@ -2067,11 +2066,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B08L9Z5295": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:11:13+00:00"
-    },
     "id:cm:2112339": {
       "p": null,
       "t": "",
@@ -12806,6 +12800,36 @@
       "p": 119.56,
       "t": "el monitor benq mobiuz ex271 de 27\" baja un 37% en pccomponentes y se queda en 119,56€",
       "ts": "2026-12-25T18:01:21+00:00"
+    },
+    "id:cm:2130005": {
+      "p": 265.0,
+      "t": "tenerife todo incluido semana santa 2027: vuelo + hotel 4* bluesea costa jardin & spa, 3 noches desde malaga(mas aeropuertos en descripcion)",
+      "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "asin:B0DMPSGCXK": {
+      "p": 32.59,
+      "t": "zapatillas reebok finale.",
+      "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "asin:B0FC2W6FS3": {
+      "p": 30.0,
+      "t": "zapatillas reebok reebok smash edge.",
+      "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "asin:B0FB37BJTZ": {
+      "p": 11.06,
+      "t": "gorra columbia provisions",
+      "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "id:tg:chollistas/70310": {
+      "p": 26.0,
+      "t": "videojuego ubisoft far cry 6 para playstation 5. sumergete en una apasionante aventura de accion en mundo abierto con el mayor mapa hasta la",
+      "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "id:tg:chollistas/70312": {
+      "p": 143.1,
+      "t": "tablet teclast t65. pantalla ips de 13,4 pulgadas a 120 hz, procesador de 8 nucleos y conectividad 4g lte para maxima fluidez.",
+      "ts": "2026-12-25T18:31:18+00:00"
     }
   },
   "falsos": {
