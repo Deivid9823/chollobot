@@ -87,7 +87,10 @@ URL_RE = re.compile(r"https?://[^\s<>\"'()]+")
 IMG_EXT_RE = re.compile(r"\.(?:jpg|jpeg|png|webp|gif)(?:\?|$)", re.I)
 BG_IMG_RE = re.compile(r"background-image\s*:\s*url\(['\"]?(https?://[^'\")]+)['\"]?\)", re.I)
 CHOLLOMETRO_OFFER_ID_RE = re.compile(r"chollometro\.com/ofertas/[^?\s]*-(\d+)/?(?:[?#]|$)", re.I)
-MIN_HIST_RE = re.compile(r"m[ií]nimo\s+hist[oó]rico|precio\s+m[ií]nimo|error\s+de\s+precio|chollazo", re.I)
+# «❌ Antes: 85,00€ 💰 Oferta 29,99€»: el primero es el precio viejo.
+PRICE_OLD_RE = re.compile(r"\b(?:antes|pvpr?|p\.v\.p\.?|precio (?:anterior|original|habitual|recomendado))\s*:?\s*(?:de\s*)?$")
+PRICE_NOW_RE = re.compile(r"\b(?:oferta|ahora)\s*:?\s*(\d{1,4}(?:[.,]\d{1,2})?)\s*€", re.I)
+MIN_HIST_RE = re.compile(r"m[ií]nimo\s+hist[oó]rico|precio\s+m[ií]nimo|error\s+de\s+precio", re.I)
 
 # Primera línea que solo es un reclamo («¡SÚPER OFERTA!»): el producto viene en la siguiente.
 RECLAMO_RE = re.compile(
@@ -147,7 +150,7 @@ def _is_discount_amount_context(text: str, start: int, end: int) -> bool:
         return True
     before = norm(raw_before)
     after = norm(text[end:min(len(text), end + 35)])
-    if DISC_PRICE_BEFORE_RE.search(before):
+    if DISC_PRICE_BEFORE_RE.search(before) or PRICE_OLD_RE.search(before):
         return True
     if DISC_PRICE_AFTER_RE.search(after):
         return True
@@ -159,6 +162,9 @@ def parse_price_from_text(text: str) -> float | None:
         return None
     if re.search(r"\bgratis\b", text, re.I) and not re.search(r"env[ií]o\s+gratis", text, re.I):
         return 0.0
+    ahora = PRICE_NOW_RE.search(text) if re.search(r"\bantes\b", text, re.I) else None
+    if ahora:
+        return float(ahora.group(1).replace(",", "."))
     for m in PRICE_RE.finditer(text):
         if _is_discount_amount_context(text, m.start(), m.end()):
             continue
@@ -544,6 +550,42 @@ def _is_audio_blacklisted(text_norm: str, audio_blacklist: list[str]) -> bool:
     return any(has_term(cleaned, bad) for bad in audio_blacklist)
 
 
+def rebajas_activas(config: dict[str, Any], now: datetime | None = None) -> bool:
+    hasta = config.get("rebajas", {}).get("hasta", "")
+    return bool(hasta) and (now or datetime.now(ZoneInfo("Europe/Madrid"))).date().isoformat() <= hasta
+
+
+def prenda_de_rebajas(offer: Offer, config: dict[str, Any], minimo: bool) -> str | None:
+    """Ropa de hombre que no son pantalones: marca conocida con buen descuento o por debajo del tope de esa prenda."""
+    reb = config.get("rebajas", {}).get("ropa", {})
+    titulo, t = norm(offer.title), norm(f"{offer.title} {offer.text}")
+    prenda = next((p for p in reb.get("topes", {}) if any(has_term(titulo, v) for v in (p, p + "s", p.removesuffix("s")))), None)
+    malas = [*config.get("profiles", {}).get("ropa", {}).get("blacklist", []), *reb.get("excluir", [])]
+    if not prenda or any(has_term(t, x) for x in malas) or re.search(r"\d\s*(?:y|a|-|/)\s*\d+\s*anos", t):
+        return None
+    if offer.temp >= int(reb.get("min_temp", 200)):
+        return prenda
+    if not any(has_term(t, m) for m in reb.get("marcas", [])):
+        return None
+    barata = offer.price is not None and 0 < offer.price <= float(reb["topes"][prenda])
+    return prenda if minimo or barata or offer.discount >= int(reb.get("min_discount", 45)) else None
+
+
+def monitor_de_rebajas(offer: Offer, config: dict[str, Any], minimo: bool) -> bool:
+    """Monitor de ordenador (no de coche ni de bebé) con algo de descuento o por debajo del tope de su tipo."""
+    reb = config.get("rebajas", {}).get("monitores", {})
+    titulo, t = norm(offer.title), norm(f"{offer.title} {offer.text}")
+    if not (has_term(titulo, "monitor") or has_term(titulo, "monitores")) or any(has_term(titulo, x) for x in reb.get("excluir", [])):
+        return False
+    if not re.search(r"\d\s*(?:hz|pulgadas|\")|full.?hd|\bfhd\b|qhd|uhd|\b4k\b|oled", t):
+        return False
+    if minimo or offer.discount >= int(reb.get("min_discount", 20)) or offer.temp >= int(reb.get("min_temp", 100)):
+        return True
+    topes = reb.get("topes", {})
+    tipo = "oled" if "oled" in t else "4k" if re.search(r"\b4k\b|uhd", t) else "qhd" if re.search(r"qhd|1440p", t) else "full hd"
+    return offer.price is not None and 0 < offer.price <= float(topes.get(tipo, 0))
+
+
 def es_juego(offer: Offer, config: dict[str, Any]) -> bool:
     """Un videojuego cualquiera de consola: ni consolas, mandos o saldo, ni los juegos que David sigue por su nombre."""
     profs = config.get("profiles", {})
@@ -555,7 +597,9 @@ def es_juego(offer: Offer, config: dict[str, Any]) -> bool:
     return not any(has_term(t, x) for x in otros)
 
 
-def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, Any] | None = None) -> tuple[str | None, list[str]]:
+def classify_offer(
+    offer: Offer, config: dict[str, Any], historico: dict[str, Any] | None = None, now: datetime | None = None,
+) -> tuple[str | None, list[str]]:
     full = f"{offer.title} {offer.text} {offer.category} {offer.merchant}"
     t = norm(full)
     if any(x in t for x in GLOBAL_EXCLUDE):
@@ -644,6 +688,14 @@ def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, An
                 if is_hist_low:
                     r.append("Mínimo histórico")
                 return "ropa", r
+
+    # 2b) Hasta que acaben las rebajas: el resto de la ropa y los monitores, con filtros más abiertos
+    if rebajas_activas(config, now):
+        prenda = prenda_de_rebajas(offer, config, is_hist_low or is_price_error)
+        if prenda:
+            return "ropa", [prenda.capitalize()] + (["Mínimo histórico"] if is_hist_low else [])
+        if monitor_de_rebajas(offer, config, is_hist_low or is_price_error):
+            return "electronica", ["Monitor"] + (["Mínimo histórico"] if is_hist_low else [])
 
     # 3) Suscripciones digitales (título para evitar falsos positivos por "envío con Prime")
     subs = profs.get("suscripciones", {})

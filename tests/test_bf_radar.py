@@ -76,6 +76,43 @@ class TestCholloBot(unittest.TestCase):
         self.assertFalse(bf_radar.es_juego(o, self.cfg))
         self.assertIsNotNone(bf_radar.classify_offer(o, self.cfg)[0])
 
+    def test_precio_de_oferta_y_no_el_de_antes(self):
+        for texto, precio in (
+            ("Sudadera PUMA KING ❌ Antes: 85,00€ 💰 Oferta 29,99€ (-65% 🔥 )", 29.99),
+            ("Otros números a 41,93€!!! ❌ Antes: 60,00€ 💰 Oferta 33,10€ (-45%)", 33.10),
+            ("Botas Geox por 49,99 € (PVP 161,90 €) en Spartoo", 49.99),
+            ("PVP: 161,90 € y ahora 49,99 €", 49.99),
+            ("Juego por 9,99 € en PlayStation Store (antes 39,99 €)", 9.99),
+            ("Monitor Koorui por 89,99€", 89.99),
+        ):
+            self.assertEqual(bf_radar.parse_price_from_text(texto), precio, texto)
+
+    def test_chollazo_no_es_minimo_historico(self):
+        o = bf_radar.Offer(id="1", title="CHOLLAZO TELEVISOR QNED", url="https://x.es", source="t", price=399.0)
+        self.assertIsNone(bf_radar.classify_offer(o, self.cfg)[0])
+        o.text = "Mínimo histórico"
+        self.assertEqual(bf_radar.classify_offer(o, self.cfg)[0], "electronica")
+
+    def test_rebajas_ropa_de_marca_y_monitores_hasta_la_fecha(self):
+        en, fuera = datetime(2027, 1, 31, 12, tzinfo=ZoneInfo("Europe/Madrid")), datetime(2027, 2, 1, 12, tzinfo=ZoneInfo("Europe/Madrid"))
+
+        def perfil(titulo, now=en, **k):
+            return bf_radar.classify_offer(bf_radar.Offer(id="1", title=titulo, url="https://x.es", source="t", **k), self.cfg, now=now)[0]
+        ropa = (("Sudadera PUMA con capucha", dict(price=27.99)), ("Zapatillas adidas Runfalcon", dict(price=70.0, discount=50)),
+                ("Chaqueta Helly Hansen", dict(price=87.7, text="mínimo histórico")), ("Abrigo sin marca", dict(price=50.0, temp=250)))
+        for titulo, k in ropa:
+            self.assertEqual(perfil(titulo, **k), "ropa", titulo)
+            self.assertIsNone(perfil(titulo, now=fuera, **k), titulo)
+        for titulo, k in (("Sudadera RESYLA MEN", dict(price=14.69, discount=60)), ("Zapatillas adidas mujer", dict(price=30.0, discount=60)),
+                          ("Joma Chaqueta Urban IV 7 y 8 años", dict(price=18.99)), ("Zapatillas Nike", dict(price=79.99, discount=10))):
+            self.assertIsNone(perfil(titulo, **k), titulo)
+        for titulo, k in (('Monitor gaming Philips 23.8" Full-HD 260 Hz, compatible Xbox', dict(price=89.91, discount=25)),
+                          ('Monitor 27" QHD 180 Hz', dict(price=149.0)), ('Monitor LG 27" 4K', dict(price=300.0, temp=120))):
+            self.assertEqual(perfil(titulo, **k), "electronica", titulo)
+        for titulo, k in (('Monitor 27" Full HD 180 Hz', dict(price=139.99)), ("Monitor táctil para coche 10 pulgadas", dict(price=40.0, discount=30)),
+                          ("Monitor de bebé 5 pulgadas", dict(price=40.0, discount=30))):
+            self.assertIsNone(perfil(titulo, **k), titulo)
+
     def test_ofertas_para_el_briefing_guarda_48_horas(self):
         ahora = datetime(2026, 12, 25, 12, 0, tzinfo=ZoneInfo("UTC"))
         viejas = [{"ts": "2026-12-23T11:00:00+00:00", "titulo": "vieja"}, {"ts": "2026-12-24T11:00:00+00:00", "titulo": "ayer"}]

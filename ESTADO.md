@@ -1,5 +1,5 @@
 # ESTADO · CholloBot
-Actualizado: 2026-12-25 13:25 · Claude Code
+Actualizado: 2026-12-25 13:35 · Claude Code
 
 ## Hecho
 - Fase 1 y 2 (`bf_radar.py`, `bot.py --once [--dry-run]`, `config.json`, `.github/workflows/chollobot.yml`, `deploy/`): rastreo 24/7 en GitHub Actions con estado en rama huérfana `bot-state`.
@@ -11,6 +11,8 @@ Actualizado: 2026-12-25 13:25 · Claude Code
 - 25/12: los avisos ya no se titulan «¡Súper oferta!» a secas: sale el nombre del producto
 - 25/12: guarda descuento y enlace de los avisos de 48 h, para las mejores ofertas del briefing
 - 25/12: menos avisos de juegos: solo con un 50 % de descuento, 500° o error de precio; consolas, mandos, FC, NBA 2K y Mario Kart siguen igual
+- 25/12: hasta el 31 de enero avisa también de ropa de marca (sudaderas, camisetas, chaquetas, zapatillas…) y de más monitores
+- 25/12: arreglado el precio de los avisos de «tuschollos» (salía el de antes de la rebaja) y ya no llama «mínimo histórico» a todo lo que pone «chollazo»
 - 25/12: instrucciones al día con cómo funciona ahora
 
 ## En curso

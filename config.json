@@ -43,6 +43,31 @@
     "a.aliexpress.com",
     "chollometro.com/visit"
   ],
+  "rebajas": {
+    "hasta": "2027-01-31",
+    "ropa": {
+      "min_discount": 45,
+      "min_temp": 200,
+      "topes": {
+        "sudadera": 30, "camiseta": 12, "polo": 15, "camisa": 20, "jersey": 25, "chaqueta": 45, "cazadora": 45,
+        "cortavientos": 35, "chaleco": 35, "forro polar": 25, "abrigo": 60, "parka": 60, "plumifero": 60,
+        "zapatillas": 45, "botas": 50, "gorra": 10, "calcetines": 8, "boxer": 12
+      },
+      "marcas": [
+        "nike", "jordan", "adidas", "puma", "under armour", "new balance", "reebok", "asics", "converse", "vans",
+        "skechers", "joma", "champion", "columbia", "the north face", "helly hansen", "timberland", "carhartt",
+        "dickies", "levi", "jack & jones", "tommy", "calvin klein", "lacoste", "lyle & scott", "superdry", "pepe jeans",
+        "dockers", "geox", "hummel", "umbro", "kappa", "fila", "ellesse", "jack wolfskin", "salomon"
+      ],
+      "excluir": ["niños", "niñas", "chica", "ropa de cama", "disfraz"]
+    },
+    "monitores": {
+      "min_discount": 20,
+      "min_temp": 100,
+      "topes": { "full hd": 110, "qhd": 160, "4k": 200, "oled": 400 },
+      "excluir": ["coche", "bebe", "cardiaco", "tension", "soporte", "brazo", "portatil tactil"]
+    }
+  },
   "profiles": {
     "ropa": {
       "min_discount": 45,
