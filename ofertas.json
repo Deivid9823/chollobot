@@ -709,5 +709,41 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.amazon.es/dp/B0FYQSWL2G?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Transmisor y Receptor HDMI Inalámbrico USB-C SUIDEK 5 GHz (1080P, hasta 30 m)",
+    "precio": 16.0,
+    "descuento": 80,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0DYJ82RC2?smid=A1SGCPNEYN56UD&tag=pepperegc0e-21&ascsubtag=ppr-es-1057164636"
+  },
+  {
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "¡OFERTA FLASH EN DEPORTE_OUTLET!",
+    "precio": 8.15,
+    "descuento": 65,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://tidd.ly/4BbtNeI"
+  },
+  {
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Smartphone POCO X8 6GB+128GB. Pantalla AMOLED de 6,83 pulgadas y 3500 nits, procesador Snapdragon 6s Gen 4 y batería gig",
+    "precio": 269.9,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0HJWTP1JK?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Pantalones Deportivos Hombre Under Armour Rival Light Weight Joggers",
+    "precio": 32.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://ganga.ad/c3Hu"
   }
 ]

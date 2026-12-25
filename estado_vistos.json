@@ -13,8 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "aferiy estacion de alimentacion portatil de 800 w, carga rapida en 1 hora": "2026-12-11T17:11:24+00:00",
-    "asus rog rapture gt-be19000 - router gaming wifi 7 tribanda, 802.11be, 320 mhz y 4096-qam, mlo, puertos 10g, gaming network, aura rgb": "2026-12-11T17:11:24+00:00",
     "little nightmares enhanced complete edition - ps5": "2026-12-11T17:41:14+00:00",
     "chollazo pantalones adidas": "2026-12-11T17:51:11+00:00",
     "jvc ha-np1t-t nearphones auriculares abiertos, granate": "2026-12-11T17:51:11+00:00",
@@ -2077,16 +2075,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B0G7TT9DGZ": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:11:24+00:00"
-    },
-    "asin:B0DDB42DV3": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T17:11:24+00:00"
-    },
     "id:cm:2111673": {
       "p": null,
       "t": "",
@@ -12821,6 +12809,26 @@
       "p": 41.94,
       "t": "zapatillas vans knu skool vn0009qcyb21. estilo retro iconico de cana baja con lengueta acolchada y diseno en blanco y negro.",
       "ts": "2026-12-25T17:01:27+00:00"
+    },
+    "asin:B0DYJ82RC2": {
+      "p": 16.0,
+      "t": "transmisor y receptor hdmi inalambrico usb-c suidek 5 ghz (1080p, hasta 30 m)",
+      "ts": "2026-12-25T17:31:20+00:00"
+    },
+    "id:tg:chollistas/70289": {
+      "p": 8.15,
+      "t": "¡oferta flash en deporte_outlet!",
+      "ts": "2026-12-25T17:31:20+00:00"
+    },
+    "asin:B0HJWTP1JK": {
+      "p": 269.9,
+      "t": "smartphone poco x8 6gb+128gb. pantalla amoled de 6,83 pulgadas y 3500 nits, procesador snapdragon 6s gen 4 y bateria gigante de 8340 mah con",
+      "ts": "2026-12-25T17:31:20+00:00"
+    },
+    "id:tg:Gangas/130685": {
+      "p": 32.99,
+      "t": "pantalones deportivos hombre under armour rival light weight joggers",
+      "ts": "2026-12-25T17:31:20+00:00"
     }
   },
   "falsos": {

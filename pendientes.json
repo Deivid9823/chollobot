@@ -413,5 +413,75 @@
       "Mira si queda la 46"
     ],
     "enlace": "https://www.amazon.es/dp/B0FYQSWL2G?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "62dd3099c58a",
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Transmisor y Receptor HDMI Inalámbrico USB-C SUIDEK 5 GHz (1080P, hasta 30 m)",
+    "precio": 16.0,
+    "antes": null,
+    "descuento": 80,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0DYJ82RC2?smid=A1SGCPNEYN56UD&tag=pepperegc0e-21&ascsubtag=ppr-es-1057164636"
+  },
+  {
+    "h": "4cf64ae838b7",
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "¡OFERTA FLASH EN DEPORTE_OUTLET!",
+    "precio": 8.15,
+    "antes": null,
+    "descuento": 65,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://tidd.ly/4BbtNeI"
+  },
+  {
+    "h": "4054db3918af",
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Smartphone POCO X8 6GB+128GB. Pantalla AMOLED de 6,83 pulgadas y 3500 nits, procesador Snapdragon 6s Gen 4 y batería gigante de 8340 mAh con carga rápida de 67 ",
+    "precio": 269.9,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0HJWTP1JK?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "2ffdfe192d02",
+    "ts": "2026-12-25T17:31:20+00:00",
+    "titulo": "Pantalones Deportivos Hombre Under Armour Rival Light Weight Joggers",
+    "precio": 32.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://ganga.ad/c3Hu"
   }
 ]
