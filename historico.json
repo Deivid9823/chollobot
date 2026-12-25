@@ -3775,9 +3775,9 @@
     "title": "D-link - Sfp + direct attach stacking cable"
   },
   "asin:B0HHMJ4XX9": {
-    "min_price": 39.99,
-    "ts": "2026-12-22T08:31:20+00:00",
-    "title": "SMARTWATCH IP68 30DÍAS"
+    "min_price": 19.99,
+    "ts": "2026-12-25T02:31:23+00:00",
+    "title": "Reloj Inteligente Hombre Militar (Realizar/Recibir Llamadas),1.45\" Smartwatch con Linterna LED y Brú"
   },
   "asin:B0HLMFTZ5S": {
     "min_price": 47.99,
@@ -4562,6 +4562,11 @@
   "asin:B0F5X3GKKR": {
     "min_price": 39.95,
     "ts": "2026-12-25T01:20:41+00:00",
+    "title": "BANDAI NAMCO Entertainment Cyberpunk 2077: Ultimate Edition (Switch 2)"
+  },
+  "asin:B0F8N67HCF": {
+    "min_price": 39.95,
+    "ts": "2026-12-25T02:31:23+00:00",
     "title": "BANDAI NAMCO Entertainment Cyberpunk 2077: Ultimate Edition (Switch 2)"
   }
 }
