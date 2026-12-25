@@ -1,9 +1,5 @@
 {
   "keys": {
-    "id:cm:2111378|19.00": "2026-12-11T07:11:06+00:00",
-    "ali:3256812903781605|89.00": "2026-12-11T07:21:13+00:00",
-    "id:cm:2111429|49.32": "2026-12-11T07:21:13+00:00",
-    "asin:B0CZ7C6QBQ|24.78": "2026-12-11T07:31:11+00:00",
     "id:cm:2111299|296.95": "2026-12-11T07:41:13+00:00",
     "asin:B0GTWFMCJ7|49.67": "2026-12-11T07:51:11+00:00",
     "id:cm:2111380|4.50": "2026-12-11T08:11:20+00:00",
@@ -2186,7 +2182,9 @@
     "asin:B0F8N67HCF|39.95": "2026-12-25T02:31:23+00:00",
     "asin:B0HHMJ4XX9|19.99": "2026-12-25T02:31:23+00:00",
     "id:cm:2130136|35.95": "2026-12-25T03:01:20+00:00",
-    "id:cm:2129711|881.10": "2026-12-25T04:01:20+00:00"
+    "id:cm:2129711|881.10": "2026-12-25T04:01:20+00:00",
+    "id:cm:2130127|19.99": "2026-12-25T07:31:36+00:00",
+    "id:tg:tuschollos/106246|16.99": "2026-12-25T07:31:36+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2202,10 +2200,7 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "auriculares inalambricos jbl tune buds azul": "2026-12-11T07:11:06+00:00",
     "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T08:41:19+00:00",
-    "monitor samsung essential s3 s30gd 27\" ips full hd 100 hz (ls27d300) - 5 ms, 178°, sin marcos, flicker free, eye saver, hdmi, vesa": "2026-12-11T07:21:13+00:00",
-    "dungeon munchies deluxe edition ps5": "2026-12-11T07:31:11+00:00",
     "auriculares sony wh-1000xm6": "2026-12-11T07:41:13+00:00",
     "neptunia game maker r:evolution – limited edition (nintendo switch)": "2026-12-11T07:51:11+00:00",
     "bioshock: legacy collection": "2026-12-11T08:11:20+00:00",
@@ -4244,7 +4239,9 @@
     "astroneer steam": "2026-12-25T02:01:16+00:00",
     "reloj inteligente hombre militar (realizar/recibir llamadas),1.45\" smartwatch con linterna led y brujula, bateria de 960 mah, pulsometro": "2026-12-25T02:31:23+00:00",
     "asus prime h610m-e-csm lan gigabit atx 24 pines intel h610 lga 1700 2 ranuras m.2 placa base": "2026-12-25T03:01:20+00:00",
-    "proyector laser hisense c3 trichroma, 4k, 2500 lumenes ansi, hasta 300\", dolby vision, imax enhanced, vidaa u9, jbl 2x10 w, hdmi 2.1": "2026-12-25T04:01:20+00:00"
+    "proyector laser hisense c3 trichroma, 4k, 2500 lumenes ansi, hasta 300\", dolby vision, imax enhanced, vidaa u9, jbl 2x10 w, hdmi 2.1": "2026-12-25T04:01:20+00:00",
+    "mando powera advantage para nintendo switch 2 cable usb 3 m negro botones programables": "2026-12-25T07:31:36+00:00",
+    "ofertaza estatua brazo mecanico ciberpunk soporte gaming": "2026-12-25T07:31:36+00:00"
   },
   "directo_hashes": {
     "5d1cae36b10a87cd": "2026-12-11T08:01:14+00:00",
