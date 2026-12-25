@@ -14,8 +14,6 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
-    "marshall auriculares true wireless marshall minor iv. tambien en mediamarkt": "2026-12-11T18:41:12+00:00",
-    "adidas tiro essentials 3-stripes joggers": "2026-12-11T18:41:12+00:00",
     "recopilacion calzado deportivo en prive by zalando: under armour, jordan, salomon, merrell y mas (hasta -60 %)": "2026-12-11T19:11:11+00:00",
     "encodya para pc en steam por 1,49 € · aventura grafica con subtitulos en espanol": "2026-12-11T19:11:11+00:00",
     "juego nintendo rhythm paradise groove switch estandar": "2026-12-11T19:41:13+00:00",
@@ -2066,16 +2064,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112339": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:41:12+00:00"
-    },
-    "id:cm:2112443": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T18:41:12+00:00"
-    },
     "id:cm:2112479": {
       "p": null,
       "t": "",
@@ -7862,7 +7850,7 @@
       "ts": "2026-12-18T12:31:17+00:00"
     },
     "id:cm:2121990": {
-      "p": null,
+      "p": 3.99,
       "t": "",
       "ts": "2026-12-18T12:31:17+00:00"
     },
@@ -12830,6 +12818,21 @@
       "p": 143.1,
       "t": "tablet teclast t65. pantalla ips de 13,4 pulgadas a 120 hz, procesador de 8 nucleos y conectividad 4g lte para maxima fluidez.",
       "ts": "2026-12-25T18:31:18+00:00"
+    },
+    "asin:B0DNTNN6GH": {
+      "p": 11.99,
+      "t": "gorra levi's lfa lm headgear para hombre. diseno versatil en color caviar de talla unica ideal para completar cualquier look diario.",
+      "ts": "2026-12-25T19:01:21+00:00"
+    },
+    "asin:B0DYL2MXM3": {
+      "p": 44.97,
+      "t": "zapatillas de running nike run defy mix. su diseno en color negro y blanco ofrece amortiguacion y gran estilo para tus entrenamientos en car",
+      "ts": "2026-12-25T19:01:21+00:00"
+    },
+    "id:tg:nolodejesescapar/49030": {
+      "p": 119.5,
+      "t": "descuento! monitor gaming benq mobiuz ex271 de 27\" full hd ips 180hz a 119,5€",
+      "ts": "2026-12-25T19:01:21+00:00"
     }
   },
   "falsos": {

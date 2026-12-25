@@ -853,5 +853,32 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://tidd.ly/4AOIK5p"
+  },
+  {
+    "ts": "2026-12-25T19:01:21+00:00",
+    "titulo": "Gorra Levi's Lfa LM Headgear para Hombre. Diseño versátil en color caviar de talla única ideal para completar cualquier ",
+    "precio": 11.99,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0DNTNN6GH?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T19:01:21+00:00",
+    "titulo": "Zapatillas de running Nike Run Defy Mix. Su diseño en color negro y blanco ofrece amortiguación y gran estilo para tus e",
+    "precio": 44.97,
+    "descuento": 25,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0DYL2MXM3?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T19:01:21+00:00",
+    "titulo": "Descuento! Monitor gaming BenQ MOBIUZ EX271 de 27\" Full HD IPS 180Hz a 119,5€",
+    "precio": 119.5,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://nolodejesescapar.com/?p=198479"
   }
 ]

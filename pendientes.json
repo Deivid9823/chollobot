@@ -658,5 +658,40 @@
       "Mínimo histórico"
     ],
     "enlace": "https://tidd.ly/4AOIK5p"
+  },
+  {
+    "h": "1c31aa79d0b2",
+    "ts": "2026-12-25T19:01:21+00:00",
+    "titulo": "Gorra Levi's Lfa LM Headgear para Hombre. Diseño versátil en color caviar de talla única ideal para completar cualquier look diario.",
+    "precio": 11.99,
+    "antes": null,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Gorra"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0DNTNN6GH?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "ad9a20a3da01",
+    "ts": "2026-12-25T19:01:21+00:00",
+    "titulo": "Zapatillas de running Nike Run Defy Mix. Su diseño en color negro y blanco ofrece amortiguación y gran estilo para tus entrenamientos en carretera.",
+    "precio": 44.97,
+    "antes": null,
+    "descuento": 25,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0DYL2MXM3?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
   }
 ]
