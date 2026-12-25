@@ -124,16 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "ali:1005013090096357": {
-    "min_price": 89.0,
-    "ts": "2026-12-11T08:41:19+00:00",
-    "title": "CHOLLO NOTHING EAR AURICULARES INALÁMBRICOS ANC 40,5H"
-  },
-  "asin:B094D3K2W9": {
-    "min_price": 8.94,
-    "ts": "2026-12-11T08:41:19+00:00",
-    "title": "Amazon Basics - Paquete de 24 pilas alcalinas AA y AAA de alto rendimiento, 12 pilas AA y 12 pilas A"
-  },
   "asin:B0GR6CNRSS": {
     "min_price": 17.9,
     "ts": "2026-12-11T09:51:13+00:00",
@@ -4538,5 +4528,20 @@
     "min_price": 97.65,
     "ts": "2026-12-25T08:31:38+00:00",
     "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Ratón de Juego RGB ergonómico inalámbrico Totalmen"
+  },
+  "asin:B0DWXK17NN": {
+    "min_price": 97.65,
+    "ts": "2026-12-25T09:01:18+00:00",
+    "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Ratón de Juego RGB ergonómico inalámbrico Totalmen"
+  },
+  "asin:B0GQM9743J": {
+    "min_price": 5.9,
+    "ts": "2026-12-25T09:01:18+00:00",
+    "title": "TMEZON Timbre Inalámbrico Exterior Impermeable con Receptor USB,60 Melodías,5 Volumen,Timbre RGB"
+  },
+  "asin:B0G1ZLCYZC": {
+    "min_price": 32.99,
+    "ts": "2026-12-25T09:01:18+00:00",
+    "title": "Under Armour Rival Light Weight Joggers."
   }
 }

@@ -1,10 +1,5 @@
 {
   "keys": {
-    "ali:1005013090096357|89.00": "2026-12-11T08:41:19+00:00",
-    "asin:B094D3K2W9|8.94": "2026-12-11T08:41:19+00:00",
-    "id:cm:2111635|13.50": "2026-12-11T08:51:14+00:00",
-    "id:cm:2111639|29.99": "2026-12-11T09:01:14+00:00",
-    "id:cm:2110983|25.71": "2026-12-11T09:01:14+00:00",
     "id:cm:2111658|12.90": "2026-12-11T09:31:16+00:00",
     "id:cm:2111545|39.90": "2026-12-11T09:31:16+00:00",
     "id:cm:2111623|9.85": "2026-12-11T09:31:16+00:00",
@@ -2176,7 +2171,12 @@
     "id:cm:2130267|12.23": "2026-12-25T08:31:38+00:00",
     "asin:B0DG837JYP|97.65": "2026-12-25T08:31:38+00:00",
     "id:cm:2130120|33.26": "2026-12-25T08:31:38+00:00",
-    "id:cm:2127855|9.95": "2026-12-25T08:31:38+00:00"
+    "id:cm:2127855|9.95": "2026-12-25T08:31:38+00:00",
+    "asin:B0DWXK17NN|97.65": "2026-12-25T09:01:18+00:00",
+    "asin:B0GQM9743J|5.90": "2026-12-25T09:01:18+00:00",
+    "id:cm:2130304|206.00": "2026-12-25T09:01:18+00:00",
+    "id:cm:2130298|69.00": "2026-12-25T09:01:18+00:00",
+    "asin:B0G1ZLCYZC|32.99": "2026-12-25T09:01:18+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2192,11 +2192,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "chollo nothing ear auriculares inalambricos anc 40,5h": "2026-12-11T08:41:19+00:00",
-    "amazon basics - paquete de 24 pilas alcalinas aa y aaa de alto rendimiento, 12 pilas aa y 12 pilas aaa, 1,5 voltios, vida util de 10 anos cr": "2026-12-11T08:41:19+00:00",
-    "recopilacion adidas originals y calvin klein en prive by zalando: zapatillas, chaquetas, sudaderas y camisetas (hasta -71 %, desde 13,50 €)": "2026-12-11T08:51:14+00:00",
-    "thrustmaster th8s shifter add-on - palanca cambios - multiplataforma": "2026-12-11T09:01:14+00:00",
-    "auriculares gaming con microfono steelseries arctis nova 1 - negro": "2026-12-11T09:01:14+00:00",
     "resident evil 4 remake ps5": "2026-12-11T09:31:16+00:00",
     "altavoz portatil anker boom 3i flotante, por bateria, potencia 50w, 16 horas, bluetooth": "2026-12-11T09:31:16+00:00",
     "shadow of the tomb raider definitive edition ps4": "2026-12-11T09:31:16+00:00",
@@ -4223,8 +4218,12 @@
     "ofertaza estatua brazo mecanico ciberpunk soporte gaming": "2026-12-25T07:31:36+00:00",
     "royal kludge rks98 iso-es hot-swappable switch beige wireless blackberry": "2026-12-25T08:01:20+00:00",
     "funda folio targus click-in oro rosa ipad 10a gen -68% minimo historico en pccomponentes": "2026-12-25T08:31:38+00:00",
-    "razer basilisk v3 pro 35k phantom green edition - raton de juego rgb ergonomico inalambrico totalmente personalizable (rueda de 4": "2026-12-25T08:31:38+00:00",
-    "placa base asus prime h610m-e-csm (lga 1700, ddr5 hasta 96gb, 2x m.2, micro-atx) |": "2026-12-25T08:31:38+00:00"
+    "razer basilisk v3 pro 35k phantom green edition - raton de juego rgb ergonomico inalambrico totalmente personalizable (rueda de 4": "2026-12-25T09:01:18+00:00",
+    "placa base asus prime h610m-e-csm (lga 1700, ddr5 hasta 96gb, 2x m.2, micro-atx) |": "2026-12-25T08:31:38+00:00",
+    "tmezon timbre inalambrico exterior impermeable con receptor usb,60 melodias,5 volumen,timbre rgb": "2026-12-25T09:01:18+00:00",
+    "microsoft surface laptop 7 13,8\" intel core ultra 5 236v 16gb ram 256gb ssd 5g/lte w11 pro": "2026-12-25T09:01:18+00:00",
+    "londres en 2027: vuelos i/v + 2 noches desde barcelona por 69€/persona | febrero 2027 | y salidas desde 74€ en madrid, malaga y valencia": "2026-12-25T09:01:18+00:00",
+    "under armour rival light weight joggers.": "2026-12-25T09:01:18+00:00"
   },
   "directo_hashes": {
     "7665583f46fdb2fc": "2026-12-11T11:11:09+00:00",
