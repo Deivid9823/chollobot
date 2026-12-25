@@ -1051,5 +1051,41 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://tidd.ly/3TTsYXw"
+  },
+  {
+    "ts": "2026-12-25T22:01:18+00:00",
+    "titulo": "Gorra DC Shoes DC Cap Star Vintage Strapback para Hombre",
+    "precio": 10.99,
+    "descuento": 0,
+    "temperatura": 218,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0DPB9F4K1?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057252327"
+  },
+  {
+    "ts": "2026-12-25T22:01:18+00:00",
+    "titulo": "The Seven Enchantments",
+    "precio": null,
+    "descuento": 0,
+    "temperatura": 598,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/the-seven-enchantments-2130907?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-seven-enchantments-2130907"
+  },
+  {
+    "ts": "2026-12-25T22:01:18+00:00",
+    "titulo": "Mars Gaming MCPU-, Disipador CPU 300W TDP, 6x Heatpipes HCT, Ventilador 120mm, Pantalla LCD, ARGB Dual Zone Infinity Mir",
+    "precio": 19.46,
+    "descuento": 0,
+    "temperatura": 219,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0G1CGCZVP?tag=pepperegc0e-21&ascsubtag=ppr-es-1057252346"
+  },
+  {
+    "ts": "2026-12-25T22:01:18+00:00",
+    "titulo": "Sudadera con capucha y cremallera Nike Tech Boreas marrón para hombre",
+    "precio": 69.99,
+    "descuento": 60,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/sudadera-con-capucha-y-cremallera-nike-tech-boreas-marron-para-hombre-2130939?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sudadera-con-capucha-y-cremallera-nike-tech-boreas-marron-para-hombre-2130939"
   }
 ]
