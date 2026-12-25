@@ -961,5 +961,59 @@
     "temperatura": 225,
     "perfil": "electronica",
     "enlace": "https://www.amazon.es/dp/B0GVSKHR7M?smid=A2VB7KRFPQ5EDQ&tag=pepperegc0e-21&ascsubtag=ppr-es-1057222774"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Alpha Industries Camiseta hombre. Otros colores precio similar",
+    "precio": 14.32,
+    "descuento": 0,
+    "temperatura": 225,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B006VD26O8?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057232240"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Camiseta de punto gofrado Tommy Jeans azul marino para hombre",
+    "precio": 15.99,
+    "descuento": 71,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/camiseta-de-punto-gofrado-tommy-jeans-azul-marino-para-hombre-2130900?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camiseta-de-punto-gofrado-tommy-jeans-azul-marino-para-hombre-2130900"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "CHOLLAZO PEPE JEANS SUDADERA AZUL MARINO",
+    "precio": 39.9,
+    "descuento": 49,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.zalando-prive.es/campaigns/ZZO4UWL/articles/ZZO44XU29-K00?navigationSource=catalog&catalog-type=campaign&sv1=affiliate&sv_campaign_id=738201&awc=15573_1798232505_ce3cab74174a22d0c420b4f53ef523b8&utm_source=affiliate_awin&utm_medium=Zalando_Lounge_ES_15573&utm_campaign=_0&utm_content=tuschollos.com_738201"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Zapatillas infantiles Adidas Tensaur Sport 3.0. Diseño ligero con cierre de velcro perfecto para el uso diario y deporti",
+    "precio": 19.74,
+    "descuento": 48,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FW54B6FV?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Camiseta Levi's Red Tab Vintage Tea Garment Dye Mulled. Estilo retro teñido en prenda con ajuste clásico para un look ca",
+    "precio": 9.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0G1TDS196?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Batería externa MOVESPEED S10. Cuenta con capacidad de 10000mAh, carga rápida por USB-C de 20W y carga inalámbrica magné",
+    "precio": 23.3,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://tidd.ly/4fTiHSO"
   }
 ]

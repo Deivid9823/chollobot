@@ -32,5 +32,110 @@
       "Electrónica"
     ],
     "enlace": "https://www.amazon.es/dp/B0GVSKHR7M?smid=A2VB7KRFPQ5EDQ&tag=pepperegc0e-21&ascsubtag=ppr-es-1057222774"
+  },
+  {
+    "h": "c70ff285e94b",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Alpha Industries Camiseta hombre. Otros colores precio similar",
+    "precio": 14.32,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 225,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Camiseta"
+    ],
+    "enlace": "https://www.amazon.es/dp/B006VD26O8?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057232240"
+  },
+  {
+    "h": "db9f214cc967",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Camiseta de punto gofrado Tommy Jeans azul marino para hombre",
+    "precio": 15.99,
+    "antes": null,
+    "descuento": 71,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/camiseta-de-punto-gofrado-tommy-jeans-azul-marino-para-hombre-2130900?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camiseta-de-punto-gofrado-tommy-jeans-azul-marino-para-hombre-2130900"
+  },
+  {
+    "h": "02efbda719e3",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "CHOLLAZO PEPE JEANS SUDADERA AZUL MARINO",
+    "precio": 39.9,
+    "antes": null,
+    "descuento": 49,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.zalando-prive.es/campaigns/ZZO4UWL/articles/ZZO44XU29-K00?navigationSource=catalog&catalog-type=campaign&sv1=affiliate&sv_campaign_id=738201&awc=15573_1798232505_ce3cab74174a22d0c420b4f53ef523b8&utm_source=affiliate_awin&utm_medium=Zalando_Lounge_ES_15573&utm_campaign=_0&utm_content=tuschollos.com_738201"
+  },
+  {
+    "h": "9cb10725ac06",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Zapatillas infantiles Adidas Tensaur Sport 3.0. Diseño ligero con cierre de velcro perfecto para el uso diario y deportivo de los más pequeños.",
+    "precio": 19.74,
+    "antes": null,
+    "descuento": 48,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FW54B6FV?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "68cd30e83402",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Camiseta Levi's Red Tab Vintage Tea Garment Dye Mulled. Estilo retro teñido en prenda con ajuste clásico para un look casual y versátil.",
+    "precio": 9.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Camiseta",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0G1TDS196?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "86c1b25e1eed",
+    "ts": "2026-12-25T21:01:20+00:00",
+    "titulo": "Batería externa MOVESPEED S10. Cuenta con capacidad de 10000mAh, carga rápida por USB-C de 20W y carga inalámbrica magnética de hasta 15W para mantener tus disp",
+    "precio": 23.3,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Deporte / grabación VIP",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4fTiHSO"
   }
 ]

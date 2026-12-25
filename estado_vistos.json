@@ -13,9 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "donner auriculares inalambricos bluetooth 5.2, cancelacion de ruido, bass potentes, llamadas nitidas con 4 mic, 32h, app": "2026-12-11T20:41:17+00:00",
-    "juego de 2 canaletas para escritorio": "2026-12-11T20:51:13+00:00",
-    "revolut banca para estudiantes: mas de 6 suscripciones gratis en un solo paquete (chatgpt go, canva pro, superhuman, kickresume y mas": "2026-12-11T20:51:13+00:00",
     "motorola edge 60 5g 12gb/512gb por 322,92 €": "2026-12-11T21:31:12+00:00",
     "star trek: voyager - across the unknown (deluxe edition) ps5": "2026-12-11T21:51:12+00:00",
     "path of exile 2 ps5": "2026-12-11T22:01:19+00:00",
@@ -2019,8 +2016,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "87f0054d59fb867a": "2026-12-11T20:41:17+00:00",
-    "4aef3ba23a6e3607": "2026-12-11T20:41:17+00:00",
     "ec172fd9bdb1d28e": "2026-12-11T23:01:13+00:00",
     "cf5ca534ed307ef5": "2026-12-12T04:21:14+00:00",
     "42051b8ce01401e2": "2026-12-12T05:31:13+00:00",
@@ -2054,21 +2049,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B0B5K473P1": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T20:41:17+00:00"
-    },
-    "asin:B09J5G336P": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T20:51:13+00:00"
-    },
-    "id:cm:2112608": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T20:51:13+00:00"
-    },
     "id:cm:2112461": {
       "p": null,
       "t": "",
@@ -11170,7 +11150,7 @@
       "ts": "2026-12-23T12:01:16+00:00"
     },
     "asin:B0CQX3JH76": {
-      "p": null,
+      "p": 332.83,
       "t": "",
       "ts": "2026-12-23T12:01:16+00:00"
     },
@@ -12490,7 +12470,7 @@
       "ts": "2026-12-25T14:01:22+00:00"
     },
     "asin:B0FP5BVG3M": {
-      "p": null,
+      "p": 112.59,
       "t": "",
       "ts": "2026-12-25T14:01:22+00:00"
     },
@@ -12828,6 +12808,36 @@
       "p": 6.99,
       "t": "cargador carga rapida 25w usb-c pd 3.0 pps con cable usb-c de 1,8 m",
       "ts": "2026-12-25T20:31:20+00:00"
+    },
+    "asin:B006VD26O8": {
+      "p": 14.32,
+      "t": "alpha industries camiseta hombre. otros colores precio similar",
+      "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "id:cm:2130900": {
+      "p": 15.99,
+      "t": "camiseta de punto gofrado tommy jeans azul marino para hombre",
+      "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "id:tg:tuschollos/106281": {
+      "p": 39.9,
+      "t": "chollazo pepe jeans sudadera azul marino",
+      "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "asin:B0FW54B6FV": {
+      "p": 19.74,
+      "t": "zapatillas infantiles adidas tensaur sport 3.0. diseno ligero con cierre de velcro perfecto para el uso diario y deportivo de los mas pequen",
+      "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "asin:B0G1TDS196": {
+      "p": 9.99,
+      "t": "camiseta levi's red tab vintage tea garment dye mulled. estilo retro tenido en prenda con ajuste clasico para un look casual y versatil.",
+      "ts": "2026-12-25T21:01:20+00:00"
+    },
+    "id:tg:chollistas/70354": {
+      "p": 23.3,
+      "t": "bateria externa movespeed s10. cuenta con capacidad de 10000mah, carga rapida por usb-c de 20w y carga inalambrica magnetica de hasta 15w pa",
+      "ts": "2026-12-25T21:01:20+00:00"
     }
   },
   "falsos": {
