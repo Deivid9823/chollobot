@@ -124,11 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0FQP2W4Z4": {
-    "min_price": 758.0,
-    "ts": "2026-12-11T10:11:12+00:00",
-    "title": "LG OLED48C54LA - TV 48\", OLED EVO 4K, Smart TV AI C5, WebOS 26"
-  },
   "asin:B07M6TKSTX": {
     "min_price": 18.3,
     "ts": "2026-12-11T10:51:12+00:00",
@@ -4543,5 +4538,10 @@
     "min_price": 501.0,
     "ts": "2026-12-25T10:01:18+00:00",
     "title": "Teleconversor Nikon NIKKOR Z TC-2.0x para Nikon Serie Z por 501€ en Amazon"
+  },
+  "asin:B0HW88WFN9": {
+    "min_price": 59.9,
+    "ts": "2026-12-25T10:31:18+00:00",
+    "title": "Duskbloods - Nintendo Switch 2"
   }
 }
