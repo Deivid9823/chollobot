@@ -1,7 +1,5 @@
 {
   "keys": {
-    "id:cm:2111319|9.99": "2026-12-11T00:51:14+00:00",
-    "id:cm:2102917|29.99": "2026-12-11T00:51:14+00:00",
     "id:cm:2111339|34.99": "2026-12-11T01:51:22+00:00",
     "id:cm:2073724|175.70": "2026-12-11T02:01:12+00:00",
     "asin:B0DYCWTP6H|5.69": "2026-12-11T02:01:12+00:00",
@@ -2191,7 +2189,8 @@
     "id:cm:2130124|499.99": "2026-12-25T00:01:19+00:00",
     "asin:B0D52RYKYB|117.00": "2026-12-25T00:31:20+00:00",
     "asin:B08QBJFNSV|39.99": "2026-12-25T00:31:20+00:00",
-    "id:cm:2130060|na": "2026-12-25T00:31:20+00:00"
+    "id:cm:2130060|na": "2026-12-25T00:31:20+00:00",
+    "asin:B0HHFHM1NF|33.50": "2026-12-25T01:01:34+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2207,8 +2206,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "ubisoft assassin's creed mirage para playstation": "2026-12-11T00:51:14+00:00",
-    "jvc ha-s75n-b auriculares de diadema bluetooth con cancelacion de ruido anc y 50h de autonomia negro": "2026-12-11T00:51:14+00:00",
     "animal crossing new horizons switch a 34.99 /animal crossing new horizons nsw2 edition nintendo switch 2 a 39.99": "2026-12-11T01:51:22+00:00",
     "smartwatch samsung galaxy watch 8 bluetooth + gps + control de salud avanzado.": "2026-12-11T02:01:12+00:00",
     "gianac 100w cable usb c a usb c [2pack 2m] cable usb tipo c carga rapida 5a": "2026-12-11T02:01:12+00:00",
@@ -4255,7 +4252,8 @@
     "asus rog ryujin iii wb white edition": "2026-12-25T00:31:20+00:00",
     "oppo reno16 f 5g 8gb 256gb 6,57\" blanco incluye funda y cargador 45w": "2026-12-25T00:01:19+00:00",
     "oppo reno16 5g 8gb 512gb 6.32\" negro purpura incluye enco x3s, funda y cargador 80w": "2026-12-25T00:01:19+00:00",
-    "traycade (microsoft store)": "2026-12-25T00:31:20+00:00"
+    "traycade (microsoft store)": "2026-12-25T00:31:20+00:00",
+    "asus rog eurux gr120 argb white ed. - ventilador pc aspas de polimero de cristal liquido": "2026-12-25T01:01:34+00:00"
   },
   "directo_hashes": {
     "fd9911fc72b5c14f": "2026-12-11T04:01:15+00:00",
