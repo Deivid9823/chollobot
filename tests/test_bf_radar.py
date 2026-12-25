@@ -110,12 +110,48 @@ class TestCholloBot(unittest.TestCase):
         for titulo, k in (("Sudadera RESYLA MEN", dict(price=14.69, discount=60)), ("Zapatillas adidas mujer", dict(price=30.0, discount=60)),
                           ("Joma Chaqueta Urban IV 7 y 8 años", dict(price=18.99)), ("Zapatillas Nike", dict(price=79.99, discount=10))):
             self.assertIsNone(perfil(titulo, **k), titulo)
-        for titulo, k in (('Monitor gaming Philips 23.8" Full-HD 260 Hz, compatible Xbox', dict(price=89.91, discount=25)),
-                          ('Monitor 27" QHD 180 Hz', dict(price=149.0)), ('Monitor LG 27" 4K', dict(price=300.0, temp=120))):
-            self.assertEqual(perfil(titulo, **k), "electronica", titulo)
-        for titulo, k in (('Monitor 27" Full HD 180 Hz', dict(price=139.99)), ("Monitor táctil para coche 10 pulgadas", dict(price=40.0, discount=30)),
-                          ("Monitor de bebé 5 pulgadas", dict(price=40.0, discount=30))):
+
+    def test_monitores_solo_en_el_presupuesto(self):
+        def perfil(titulo, **k):
+            return bf_radar.classify_offer(bf_radar.Offer(id="1", title=titulo, url="https://x.es", source="t", **k), self.cfg)[0]
+        for titulo, precio in (('Monitor gaming Philips 23.8" Full-HD 260 Hz, compatible Xbox', 89.91), ('Monitor 27" QHD 200 Hz', 119.0), ("El monitor gaming KOORUI G2711V", 70.0)):
+            self.assertEqual(perfil(titulo, price=precio), "electronica", titulo)
+        for titulo, k in (('Monitor 27" QHD 180 Hz', dict(price=149.0, discount=60)), ('Monitor LG 27" 4K', dict(price=300.0, temp=900)), ('Monitor 19" 60 Hz', dict(price=45.0, discount=50)),
+                          ("Monitor táctil para coche 10 pulgadas", dict(price=80.0, discount=30)), ("Monitor de bebé 5 pulgadas", dict(price=80.0, discount=30))):
             self.assertIsNone(perfil(titulo, **k), titulo)
+        self.assertEqual(perfil('Monitor OLED 27" 240 Hz', price=150.0, text="error de precio"), "electronica")
+        sin = {**self.cfg, "busco": {}}
+        for desc, esperado in ((10, None), (40, "electronica")):
+            o = bf_radar.Offer(id="1", title='Monitor 27" QHD', url="https://x.es", source="t", price=300.0, discount=desc)
+            self.assertEqual(bf_radar.classify_offer(o, sin)[0], esperado)
+
+    def test_talla_46(self):
+        for texto, hay in (
+            ("Disponibles en muchos números del 41⅓ al 49⅓ (41⅓, 42, 42⅔, 44⅔, 45⅓, 48 y 49⅓). Antes: 80,00€", False),
+            ("Zapatillas unisex tallas varias de la 40 a la 52.5 | 44,97€", True),
+            ("Tallas- 38, 38.5, 39 | 49,99€", False), ("Tallas 44, 45 y 46", True), ("Tallas 42, 43 y 44 , y del 41 al 48,5", True),
+            ("Core Black, 40 2/3 EU ✨ para hombre", False), ("Tan Durabuck, 45 EU · Muchos números y colores disponibles", None),
+            ("Zapatillas adidas, 46 EU", True), ("Zapatillas Puma por 34,9€ · Precio del 23/12/2026", None), ("Zapatillas Munich por 46€", None),
+            ("Zapatilla Strutter https://x.es/a-29-94-bajo-su-media-de-43-49", None),
+        ):
+            self.assertIs(bf_radar.tiene_talla(texto, 46), hay, texto)
+
+    def test_la_talla_se_dice_en_el_aviso(self):
+        def clasifica(texto):
+            o = bf_radar.Offer(id="1", title="Zapatillas adidas Runfalcon hombre", url="https://x.es", source="t", price=30.0, text=texto)
+            return bf_radar.classify_offer(o, self.cfg, now=datetime(2027, 1, 2, tzinfo=ZoneInfo("Europe/Madrid")))
+        self.assertIn("Talla 46 disponible", clasifica("Tallas del 40 al 47")[1])
+        self.assertIn("Mira si queda la 46", clasifica("")[1])
+        self.assertIsNone(clasifica("Tallas 39, 40 y 41")[0])
+
+    def test_chollosconaura_titulo_descuento_y_falsos_chollos(self):
+        doc = ('<div class="tgme_widget_message_wrap"><div class="tgme_widget_message" data-post="c/1"><div class="tgme_widget_message_text">'
+               '🤯<br/>¡Chollazo!<br/>30,50 €<br/>(−45 % bajo lo habitual)<br/>Reebok Nano X5<br/>Categoría: zapatillas para hombre <a href="https://x.es/1">x</a></div></div></div>')
+        o = bf_radar.parse_telegram_html(doc, "c")[0]
+        self.assertEqual((o.title, o.price, o.discount), ("Reebok Nano X5", 30.5, 45))
+        self.assertEqual(bf_radar.classify_offer(o, self.cfg, now=datetime(2027, 1, 2, tzinfo=ZoneInfo("Europe/Madrid")))[0], "ropa")
+        falso = bf_radar.Offer(id="2", title="Anunciado: −52 %. ¿Chollo? No.", url="https://x.es", source="t", price=23.99, discount=52, text="Auriculares inalámbricos")
+        self.assertIsNone(bf_radar.classify_offer(falso, self.cfg)[0])
 
     def test_portatil_de_512_gb_no_es_un_vaquero_ni_un_juguete_electronica(self):
         def perfil(titulo, **k):

@@ -14,7 +14,8 @@ Bot de Telegram que mira ofertas cada 30 minutos y te avisa de las que encajan c
 Todo está en `config.json`; al subirlo a GitHub se aplica en el siguiente barrido.
 
 - `profiles`: palabras, descuento mínimo y exclusiones de cada perfil (`vip`, `ropa`, `suscripciones`, `electronica`, `viajes`).
-- `rebajas`: hasta la fecha de `hasta` (31/01/2027) avisa también de ropa de hombre que no sean pantalones y de más monitores. Ropa: marca de la lista con un 45 % de descuento o por debajo del tope de esa prenda (`topes`), o 200° en Chollometro. Monitores: un 20 %, 100° o por debajo del tope de su tipo. Pasada la fecha, vuelve solo a lo de siempre.
+- `busco`: tu talla de calzado (`talla_calzado`) y el precio de monitor que buscas (`monitor.precio`, mínimo y máximo). El calzado sin tu talla y los monitores fuera de ese precio no llegan. Cuando compres el monitor, borra el bloque `monitor` y vuelven a la regla normal de electrónica (35 % de descuento o 200°).
+- `rebajas`: hasta la fecha de `hasta` (31/01/2027) avisa también de ropa de hombre que no sean pantalones: marca de la lista con un 45 % de descuento o por debajo del tope de esa prenda (`topes`), o 200° en Chollometro. Pasada la fecha, vuelve solo a lo de siempre.
 - `profiles.juegos`: los juegos de consola solo avisan con un 50 % de descuento (`min_discount`), 500° en Chollometro (`min_temp`) o error de precio. Los de `favoritos` (Mario Kart, NBA 2K, FC…), las consolas y los mandos siguen las reglas de `vip`.
 - `max_alerts_per_run`: máximo de avisos por barrido.
 - `night_quiet`: de 00:30 a 08:00 llegan sin sonido, salvo los de `vip` y los de -70 % o más.
