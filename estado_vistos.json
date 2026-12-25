@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2111780|30.90": "2026-12-11T10:41:13+00:00",
-    "id:cm:2111645|8.00": "2026-12-11T10:41:13+00:00",
-    "asin:B07M6TKSTX|18.30": "2026-12-11T10:51:12+00:00",
-    "id:cm:2111775|23.90": "2026-12-11T11:01:13+00:00",
-    "id:cm:2071127|5.99": "2026-12-11T11:01:13+00:00",
-    "id:cm:2111879|156.99": "2026-12-11T11:01:13+00:00",
     "id:cm:2085248|2.00": "2026-12-11T11:11:09+00:00",
     "id:cm:2111905|60.70": "2026-12-11T11:11:09+00:00",
     "asin:B0HMGFW6LJ|59.99": "2026-12-11T11:21:12+00:00",
@@ -2175,7 +2169,11 @@
     "asin:B0BHLH9BSC|12.99": "2026-12-25T10:01:18+00:00",
     "asin:B08DCX3GDL|501.00": "2026-12-25T10:01:18+00:00",
     "asin:B0HW88WFN9|59.90": "2026-12-25T10:31:18+00:00",
-    "id:cm:2130241|44.99": "2026-12-25T10:33:42+00:00"
+    "id:cm:2130241|44.99": "2026-12-25T10:33:42+00:00",
+    "asin:B0GZKY262Y|673.69": "2026-12-25T11:01:20+00:00",
+    "asin:B0FP2X7BJW|28.39": "2026-12-25T11:01:20+00:00",
+    "asin:B0H37HHRVH|45.90": "2026-12-25T11:01:20+00:00",
+    "asin:B0D4Z94RPK|36.00": "2026-12-25T11:01:20+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2191,11 +2189,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "ps5 star wars zero company": "2026-12-11T10:41:13+00:00",
-    "big box call of duty: black ops iiii - limited edition gear crate": "2026-12-11T10:41:13+00:00",
-    "ps5 sonic racing crossworlds": "2026-12-11T11:01:13+00:00",
-    "kingdom come: deliverance, kingdom come: deliverance ii": "2026-12-11T11:01:13+00:00",
-    "caja corsair warthog negra, e-atx, radiadores 360 mm en 3 posiciones y soporte para placas de conexion inversa": "2026-12-11T11:01:13+00:00",
     "oferta black friday: movistar plus+ 2 € durante 2 meses": "2026-12-11T11:11:09+00:00",
     "mirilla digital wifi imou vd1 con pantalla 4,3\" + microsd 32 gb a 60,70 € · minimo (detecta al de las encuestas antes de que llame)": "2026-12-11T11:11:09+00:00",
     "smartwatch 112 modos": "2026-12-11T11:21:12+00:00",
@@ -4221,7 +4214,11 @@
     "dragon ball z: kakarot": "2026-12-25T10:01:18+00:00",
     "teleconversor nikon nikkor z tc-2.0x para nikon serie z por 501€ en amazon": "2026-12-25T10:01:18+00:00",
     "duskbloods - nintendo switch 2": "2026-12-25T10:31:18+00:00",
-    "colmi gafas ar v03 round": "2026-12-25T10:33:42+00:00"
+    "colmi gafas ar v03 round": "2026-12-25T10:33:42+00:00",
+    "sony bravia 2 ii 65 pulgadas tv 4k smart tv (google tv), procesador x1, escalado 4k, dolby atmos y dts:x, compatible con ps5, 65s20m2": "2026-12-25T11:01:20+00:00",
+    "starbites - deluxe edition nintendo switch": "2026-12-25T11:01:20+00:00",
+    "call of duty: modern warfare 4 - playstation 5 | disco fisico + descarga de contenido requerida": "2026-12-25T11:01:20+00:00",
+    "elegoo filamento petg rapido 1.75 4kg negro, blanco, rojo, azul velocidad 30-600mm/s, precision dimensional +/- 0,02mm": "2026-12-25T11:01:20+00:00"
   },
   "directo_hashes": {
     "7665583f46fdb2fc": "2026-12-11T11:11:09+00:00",

@@ -124,11 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B07M6TKSTX": {
-    "min_price": 18.3,
-    "ts": "2026-12-11T10:51:12+00:00",
-    "title": "¡Súper oferta!"
-  },
   "asin:B0HMGFW6LJ": {
     "min_price": 59.99,
     "ts": "2026-12-11T11:21:12+00:00",
@@ -1480,9 +1475,9 @@
     "title": "Videojuego Bluey's Quest for the Gold Pen - Nintendo Switch (Edición física, 9 niveles, Español, PEG"
   },
   "asin:B0FP2X7BJW": {
-    "min_price": 30.5,
-    "ts": "2026-12-14T22:21:08+00:00",
-    "title": "Videojuego STARBITES - Deluxe Edition Nintendo Switch (RPG por turnos con mechas, Mini libro de arte"
+    "min_price": 28.39,
+    "ts": "2026-12-25T11:01:20+00:00",
+    "title": "STARBITES - Deluxe Edition Nintendo Switch"
   },
   "asin:B07MHCP7M7": {
     "min_price": 59.99,
@@ -4543,5 +4538,20 @@
     "min_price": 59.9,
     "ts": "2026-12-25T10:31:18+00:00",
     "title": "Duskbloods - Nintendo Switch 2"
+  },
+  "asin:B0GZKY262Y": {
+    "min_price": 673.69,
+    "ts": "2026-12-25T11:01:20+00:00",
+    "title": "Sony BRAVIA 2 II 65 Pulgadas TV 4K Smart TV (Google TV), Procesador X1, Escalado 4K, Dolby Atmos y D"
+  },
+  "asin:B0H37HHRVH": {
+    "min_price": 45.9,
+    "ts": "2026-12-25T11:01:20+00:00",
+    "title": "Call of Duty: Modern Warfare 4 - PlayStation 5 | Disco físico + descarga de contenido requerida"
+  },
+  "asin:B0D4Z94RPK": {
+    "min_price": 36.0,
+    "ts": "2026-12-25T11:01:20+00:00",
+    "title": "ELEGOO Filamento PETG Rápido 1.75 4KG Negro, Blanco, Rojo, Azul Velocidad 30-600mm/s, Precisión Dime"
   }
 }
