@@ -412,5 +412,32 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.amazon.es/dp/B0G27FWG1T?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057107795"
+  },
+  {
+    "ts": "2026-12-25T14:31:23+00:00",
+    "titulo": "CHOLLITO ALTAVOZ XIAOMI SOUND POCKET 5W",
+    "precio": 15.31,
+    "descuento": 51,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.aliexpress.com/item/1005012648163482.html?aff_fcid=ce7377e667fe4fa3aeb1018ad1249915-1798209112209-03714-_c3AdXkCK&tt=CPS_NORMAL&aff_fsk=_c3AdXkCK&aff_platform=shareComponent-detail&sk=_c3AdXkCK&aff_trace_key=ce7377e667fe4fa3aeb1018ad1249915-1798209112209-03714-_c3AdXkCK&terminal_id=9abfe76be7de44faa88aaa8e4949154e&afSmartRedirect=y"
+  },
+  {
+    "ts": "2026-12-25T14:31:23+00:00",
+    "titulo": "Tommy Hilfiger gorra Unisex Adulto",
+    "precio": 12.83,
+    "descuento": 0,
+    "temperatura": 221,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0GLJ483QY?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057114344"
+  },
+  {
+    "ts": "2026-12-25T14:31:23+00:00",
+    "titulo": "[SÚPER HISTÓRICO] Monitor gaming Xiaomi G27i 2026 por 93,8€",
+    "precio": 93.8,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.aliexpress.com/item/1005013381328288.html?aff_fcid=aa9d16a54f8743e4af3cc16f4f31f780-1798209116080-08351-_c3DL1Ajs&tt=CPS_NORMAL&aff_fsk=_c3DL1Ajs&aff_platform=shareComponent-detail&sk=_c3DL1Ajs&aff_trace_key=aa9d16a54f8743e4af3cc16f4f31f780-1798209116080-08351-_c3DL1Ajs&terminal_id=c76f62b0b7934328965ab88004fd4866&afSmartRedirect=y"
   }
 ]
