@@ -13,11 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "path of exile 2 ps5": "2026-12-11T22:01:19+00:00",
-    "chollazo auriculares abiertos": "2026-12-11T22:01:19+00:00",
-    "back then ps5": "2026-12-11T22:11:11+00:00",
-    "amazon basics caja de seguridad en forma de libro - cerradura con combinacion, grande, negro": "2026-12-11T22:21:11+00:00",
-    "the riftbreaker para pc (steam) por 7,49 € — minimo historico en tiendas oficiales": "2026-12-11T22:31:13+00:00",
     "creatina monohidrato en polvo (200 mesh) 1kg": "2026-12-11T23:01:13+00:00",
     "tablet android tcl tab a1 11\" 2.1k 90hz (mediatek helio g100, 6gb/128gb, 8000 mah) incluye funda y t-pen 2)": "2026-12-11T23:01:13+00:00",
     "soporte ps5/slim/pro horizontal para consola playstation 5": "2026-12-11T23:11:14+00:00",
@@ -2047,31 +2042,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112673": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T22:01:19+00:00"
-    },
-    "id:tg:chollos100x100/1376": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T22:01:19+00:00"
-    },
-    "id:cm:2112667": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T22:11:11+00:00"
-    },
-    "asin:B078HDCWXM": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T22:21:11+00:00"
-    },
-    "id:cm:2112704": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T22:31:13+00:00"
-    },
     "id:cm:2093886": {
       "p": null,
       "t": "",
@@ -12866,6 +12836,26 @@
       "p": 69.99,
       "t": "sudadera con capucha y cremallera nike tech boreas marron para hombre",
       "ts": "2026-12-25T22:01:18+00:00"
+    },
+    "id:cm:2130922": {
+      "p": 79.0,
+      "t": "zapatillas trail running nnormal kjerag v1 (negro) - vibram megagrip, varias tallas",
+      "ts": "2026-12-25T22:31:22+00:00"
+    },
+    "asin:B0HHMVJY3Y": {
+      "p": 1299.0,
+      "t": "xiaomi 18 pro max 12+512 gb rojo con pantalla trasera",
+      "ts": "2026-12-25T22:31:22+00:00"
+    },
+    "asin:B0FR4TDZX3": {
+      "p": 22.99,
+      "t": "final fantasy vii remake intergrade",
+      "ts": "2026-12-25T22:31:22+00:00"
+    },
+    "id:cm:2130962": {
+      "p": 74.99,
+      "t": "chaqueta harrington tommy jeans a cuadros azul marino para hombre",
+      "ts": "2026-12-25T22:31:22+00:00"
     }
   },
   "falsos": {
