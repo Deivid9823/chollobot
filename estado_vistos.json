@@ -13,8 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "creatina monohidrato en polvo (200 mesh) 1kg": "2026-12-11T23:01:13+00:00",
-    "tablet android tcl tab a1 11\" 2.1k 90hz (mediatek helio g100, 6gb/128gb, 8000 mah) incluye funda y t-pen 2)": "2026-12-11T23:01:13+00:00",
     "soporte ps5/slim/pro horizontal para consola playstation 5": "2026-12-11T23:11:14+00:00",
     "nintendo tomodachi life: una vida de ensueno switch": "2026-12-11T23:11:14+00:00",
     "nzxt f120 rgb core - ventilador pc rgb en hub 120mm - negro ventilador rgb de 120mm con 8 led direccionables y aspas semitransparentes": "2026-12-11T23:11:14+00:00",
@@ -2009,7 +2007,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "ec172fd9bdb1d28e": "2026-12-11T23:01:13+00:00",
     "cf5ca534ed307ef5": "2026-12-12T04:21:14+00:00",
     "42051b8ce01401e2": "2026-12-12T05:31:13+00:00",
     "24c250273b044d5e": "2026-12-12T06:51:13+00:00",
@@ -2042,16 +2039,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2093886": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:01:13+00:00"
-    },
-    "asin:B0HHMXG4CF": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T23:01:13+00:00"
-    },
     "asin:B09KLKJSQM": {
       "p": null,
       "t": "",
@@ -12856,6 +12843,26 @@
       "p": 74.99,
       "t": "chaqueta harrington tommy jeans a cuadros azul marino para hombre",
       "ts": "2026-12-25T22:31:22+00:00"
+    },
+    "id:cm:2130825": {
+      "p": 104.99,
+      "t": "superdry hooded faux fur fuji mid length coat.. - abrigo de invierno - dark oxblood",
+      "ts": "2026-12-25T23:01:36+00:00"
+    },
+    "asin:B0HJ2S51C8": {
+      "p": 39.99,
+      "t": "baseus bc2s auriculares abiertos, auriculares de clip cloudcomfort, hi-res & ldac, superbass 2.0 (varios colores)",
+      "ts": "2026-12-25T23:01:36+00:00"
+    },
+    "id:cm:2130971": {
+      "p": 19.99,
+      "t": "jersey suave de cuello redondo jack & jones a rayas grises para hombre",
+      "ts": "2026-12-25T23:01:36+00:00"
+    },
+    "asin:B0FVXFDYRF": {
+      "p": 16.73,
+      "t": "camiseta calvin klein archive jersey tee. diseno de manga corta y cuello redondo en color gris ideal para el uso diario.",
+      "ts": "2026-12-25T23:01:36+00:00"
     }
   },
   "falsos": {
