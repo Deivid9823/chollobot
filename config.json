@@ -94,6 +94,19 @@
         "tripode", "trípode", "power bank", "powerbank"
       ]
     },
+    "juegos": {
+      "min_discount": 50,
+      "min_temp": 500,
+      "plataformas": ["ps4", "ps5", "playstation 4", "playstation 5", "nintendo switch", "switch", "switch 2", "xbox"],
+      "favoritos": ["mario kart", "nba 2k", "2k27", "fc 25", "fc 26", "fc 27", "it takes two", "split fiction", "cooperativo"],
+      "no_son_juegos": [
+        "consola", "mando", "mandos", "dualsense", "controller", "joy-con", "volante", "headset",
+        "ps5 slim", "ps5 pro", "ps5 digital", "switch oled", "switch lite", "psn", "eshop", "saldo",
+        "tarjeta", "suscripcion", "plus", "game pass", "switch online",
+        "funda", "carcasa", "estuche", "soporte", "base de carga", "disco duro", "cascos", "inalambrico",
+        "thrustmaster", "shifter", "gigabit", "ethernet", "puertos"
+      ]
+    },
     "suscripciones": {
       "keywords": [
         "game pass", "ps plus", "playstation plus", "spotify", "youtube premium",

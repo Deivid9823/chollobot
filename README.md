@@ -14,6 +14,7 @@ Bot de Telegram que mira ofertas cada 30 minutos y te avisa de las que encajan c
 Todo está en `config.json`; al subirlo a GitHub se aplica en el siguiente barrido.
 
 - `profiles`: palabras, descuento mínimo y exclusiones de cada perfil (`vip`, `ropa`, `suscripciones`, `electronica`, `viajes`).
+- `profiles.juegos`: los juegos de consola solo avisan con un 50 % de descuento (`min_discount`), 500° en Chollometro (`min_temp`) o error de precio. Los de `favoritos` (Mario Kart, NBA 2K, FC…), las consolas y los mandos siguen las reglas de `vip`.
 - `max_alerts_per_run`: máximo de avisos por barrido.
 - `night_quiet`: de 00:30 a 08:00 llegan sin sonido, salvo los de `vip` y los de -70 % o más.
 - `sources.telegram_channels`: canales que se leen.

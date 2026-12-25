@@ -1,5 +1,5 @@
 # ESTADO · CholloBot
-Actualizado: 2026-12-25 13:20 · Claude Code
+Actualizado: 2026-12-25 13:25 · Claude Code
 
 ## Hecho
 - Fase 1 y 2 (`bf_radar.py`, `bot.py --once [--dry-run]`, `config.json`, `.github/workflows/chollobot.yml`, `deploy/`): rastreo 24/7 en GitHub Actions con estado en rama huérfana `bot-state`.
@@ -10,13 +10,14 @@ Actualizado: 2026-12-25 13:20 · Claude Code
 - 25/12: si caduca el token de GitHub, el bot sigue mirando ofertas con el respaldo (menos a menudo) y te avisa por Telegram con el arreglo
 - 25/12: los avisos ya no se titulan «¡Súper oferta!» a secas: sale el nombre del producto
 - 25/12: guarda descuento y enlace de los avisos de 48 h, para las mejores ofertas del briefing
+- 25/12: menos avisos de juegos: solo con un 50 % de descuento, 500° o error de precio; consolas, mandos, FC, NBA 2K y Mario Kart siguen igual
 - 25/12: instrucciones al día con cómo funciona ahora
 
 ## En curso
 
 ## Siguiente
 - David, 26/12: renovar el token de GitHub (caduca ese día) con `deploy/cf-cron/renovar_token.bat`
-- David: decidir si quiere menos avisos (salen unos 145 al día; 3 de cada 10 son de consolas)
+- Mirar en una semana cuántos avisos al día quedan (eran unos 145)
 
 ## No tocar
 - `.env` (token de Telegram): nunca leer, imprimir ni commitear.

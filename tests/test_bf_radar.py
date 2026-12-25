@@ -55,6 +55,27 @@ class TestCholloBot(unittest.TestCase):
         self.assertEqual(titulo("Chollazo mini PC", "Ryzen 7"), "Chollazo mini PC")
         self.assertEqual(titulo("Precio Nintendo Switch 2", "399 €"), "Precio Nintendo Switch 2")
 
+    def test_juegos_solo_con_buen_descuento_o_muy_votados(self):
+        def perfil(titulo, **k):
+            return bf_radar.classify_offer(bf_radar.Offer(id="1", title=titulo, url="https://x.es", source="t", price=30.0, **k), self.cfg)[0]
+        for flojo in (dict(discount=30), dict(discount=49), dict(temp=250), dict(text="Mínimo histórico"), dict(category="Gaming", temp=300)):
+            self.assertIsNone(perfil("Code Vein II PS5", **flojo), flojo)
+            self.assertIsNone(perfil("Zero to Dance Hero (Nintendo Switch)", **flojo), flojo)
+        for bueno in (dict(discount=50), dict(temp=500), dict(text="error de precio")):
+            self.assertEqual(perfil("Code Vein II PS5", **bueno), "vip", bueno)
+
+    def test_consolas_mandos_y_juegos_favoritos_siguen_como_antes(self):
+        for titulo in ("Consola Nintendo Switch 2", "PS5 Slim 1TB", "Mando DualSense PS5", "NBA 2K27 PS5", "Split Fiction PS5",
+                       "Mario Kart World Switch 2", "Saldo PSN 50 € PS5", "SSD 2TB compatible PS5"):
+            o = bf_radar.Offer(id="1", title=titulo, url="https://x.es", source="t", price=40.0, discount=25)
+            self.assertFalse(bf_radar.es_juego(o, self.cfg), titulo)
+            self.assertEqual(bf_radar.classify_offer(o, self.cfg)[0], "vip", titulo)
+
+    def test_un_switch_de_red_no_es_un_juego(self):
+        o = bf_radar.Offer(id="1", title="Switch TP-Link TL-SG116P 16 puertos Gigabit PoE", url="https://x.es", source="t", price=60.0, discount=36, category="Informática")
+        self.assertFalse(bf_radar.es_juego(o, self.cfg))
+        self.assertIsNotNone(bf_radar.classify_offer(o, self.cfg)[0])
+
     def test_ofertas_para_el_briefing_guarda_48_horas(self):
         ahora = datetime(2026, 12, 25, 12, 0, tzinfo=ZoneInfo("UTC"))
         viejas = [{"ts": "2026-12-23T11:00:00+00:00", "titulo": "vieja"}, {"ts": "2026-12-24T11:00:00+00:00", "titulo": "ayer"}]

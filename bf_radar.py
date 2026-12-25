@@ -544,6 +544,17 @@ def _is_audio_blacklisted(text_norm: str, audio_blacklist: list[str]) -> bool:
     return any(has_term(cleaned, bad) for bad in audio_blacklist)
 
 
+def es_juego(offer: Offer, config: dict[str, Any]) -> bool:
+    """Un videojuego cualquiera de consola: ni consolas, mandos o saldo, ni los juegos que David sigue por su nombre."""
+    profs = config.get("profiles", {})
+    juegos = profs.get("juegos", {})
+    t = norm(offer.title)
+    if not any(has_term(t, p) for p in juegos.get("plataformas", [])):
+        return False
+    otros = [*juegos.get("no_son_juegos", []), *juegos.get("favoritos", []), *profs.get("electronica", {}).get("keywords", [])]
+    return not any(has_term(t, x) for x in otros)
+
+
 def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, Any] | None = None) -> tuple[str | None, list[str]]:
     full = f"{offer.title} {offer.text} {offer.category} {offer.merchant}"
     t = norm(full)
@@ -567,6 +578,12 @@ def classify_offer(offer: Offer, config: dict[str, Any], historico: dict[str, An
     is_price_error = offer.discount >= price_err_pct or "error de precio" in t
 
     profs = config.get("profiles", {})
+
+    # 0) Juegos de consola: eran 3 de cada 10 avisos. Que el canal diga «mínimo histórico» no basta.
+    if es_juego(offer, config):
+        juegos = profs.get("juegos", {})
+        if not (is_price_error or offer.discount >= int(juegos.get("min_discount", 50)) or offer.temp >= int(juegos.get("min_temp", 500))):
+            return None, []
 
     # 1) VIP (prioritario desde >= 25% dto o mínimo/error; nunca silenciado de noche)
     vip = profs.get("vip", {})
