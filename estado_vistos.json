@@ -1,7 +1,5 @@
 {
   "keys": {
-    "asin:B0FL7QLH89|32.99": "2026-12-10T23:41:14+00:00",
-    "id:cm:2111315|14.50": "2026-12-11T00:01:14+00:00",
     "id:cm:2110762|229.50": "2026-12-11T00:11:15+00:00",
     "id:cm:2110987|0.97": "2026-12-11T00:11:15+00:00",
     "id:cm:2110796|5.99": "2026-12-11T00:21:11+00:00",
@@ -2191,7 +2189,11 @@
     "id:cm:2129999|7.49": "2026-12-24T22:31:21+00:00",
     "id:cm:2130049|32.99": "2026-12-24T22:31:21+00:00",
     "asin:B0CCSCH57P|7.94": "2026-12-24T22:31:21+00:00",
-    "asin:B08Q3MWSV2|39.99": "2026-12-24T23:01:20+00:00"
+    "asin:B08Q3MWSV2|39.99": "2026-12-24T23:01:20+00:00",
+    "asin:B09QLG3QWH|68.00": "2026-12-25T00:01:19+00:00",
+    "asin:B086ZSKZ9G|117.00": "2026-12-25T00:01:19+00:00",
+    "id:cm:2130128|298.99": "2026-12-25T00:01:19+00:00",
+    "id:cm:2130124|499.99": "2026-12-25T00:01:19+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2207,8 +2209,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "logitech g- auriculares inalambricos para gaming g321 lightspeed": "2026-12-10T23:41:14+00:00",
-    "recopilacion napapijri en prive by zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)": "2026-12-11T00:01:14+00:00",
     "gafas ia - ray-ban meta wayfarer (gen 2), negro brillante, lentes en verde, talla estandar": "2026-12-11T00:11:15+00:00",
     "before your eyes para pc en steam por 0,97 €": "2026-12-11T00:11:15+00:00",
     "dead space, it takes two, unravel, limbo & inside, dying light 2 stay human, trilogia mafia": "2026-12-11T00:21:11+00:00",
@@ -4257,10 +4257,13 @@
     "megarrecopilatorio de juegos en rebajas: 84 juegos para switch, playstation y pc desde 0,95 € (mortal kombat, wolfenstein, the sinking city": "2026-12-24T22:31:21+00:00",
     "joggers cargo de felpa calvin klein jeans negro carbon para hombre (tallas eu 44, 46 y 48)": "2026-12-24T22:31:21+00:00",
     "enchufe inteligente hama matter 3680 w con control por app y voz": "2026-12-24T22:31:21+00:00",
-    "auriculares beats flex gris humo con chip apple w1 y 12 h de bateria por 39,99 € en amazon": "2026-12-24T23:01:20+00:00"
+    "auriculares beats flex gris humo con chip apple w1 y 12 h de bateria por 39,99 € en amazon": "2026-12-24T23:01:20+00:00",
+    "pepe jeans pms30839": "2026-12-25T00:01:19+00:00",
+    "asus rog ryujin iii wb white edition": "2026-12-25T00:01:19+00:00",
+    "oppo reno16 f 5g 8gb 256gb 6,57\" blanco incluye funda y cargador 45w": "2026-12-25T00:01:19+00:00",
+    "oppo reno16 5g 8gb 512gb 6.32\" negro purpura incluye enco x3s, funda y cargador 80w": "2026-12-25T00:01:19+00:00"
   },
   "directo_hashes": {
-    "c39b77d1cf1c1f5e": "2026-12-10T23:51:17+00:00",
     "fd9911fc72b5c14f": "2026-12-11T04:01:15+00:00",
     "6aa7b53c80db1889": "2026-12-11T04:01:15+00:00",
     "4f6cd3a4bb02b23d": "2026-12-11T05:01:10+00:00",
