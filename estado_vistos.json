@@ -1,11 +1,5 @@
 {
   "keys": {
-    "id:cm:2112166|29.30": "2026-12-11T14:41:15+00:00",
-    "id:cm:2112183|39.59": "2026-12-11T14:41:15+00:00",
-    "id:cm:2112184|24.48": "2026-12-11T14:41:15+00:00",
-    "id:cm:2112181|669.00": "2026-12-11T14:41:15+00:00",
-    "asin:B0BRQFQVJX|29.99": "2026-12-11T14:51:14+00:00",
-    "id:cm:2112206|na": "2026-12-11T15:01:15+00:00",
     "id:cm:2112238|29.90": "2026-12-11T15:31:13+00:00",
     "ali:3256809944882913|62.14": "2026-12-11T15:31:13+00:00",
     "ali:1005010131197665|62.14": "2026-12-11T15:41:11+00:00",
@@ -2181,7 +2175,13 @@
     "asin:B0G27FWG1T|24.00": "2026-12-25T14:01:22+00:00",
     "ali:1005012648163482|15.31": "2026-12-25T14:31:23+00:00",
     "asin:B0GLJ483QY|12.83": "2026-12-25T14:31:23+00:00",
-    "ali:1005013381328288|93.80": "2026-12-25T14:31:23+00:00"
+    "ali:1005013381328288|93.80": "2026-12-25T14:31:23+00:00",
+    "id:tg:chollistas/70245|15.57": "2026-12-25T15:01:16+00:00",
+    "asin:B0FK2MKMWF|25.97": "2026-12-25T15:01:16+00:00",
+    "asin:B0DP7Q2W2W|50.00": "2026-12-25T15:01:16+00:00",
+    "id:cm:2130628|119.56": "2026-12-25T15:01:16+00:00",
+    "id:tg:chollistas/70249|16.69": "2026-12-25T15:01:16+00:00",
+    "id:tg:chollistas/70251|24.00": "2026-12-25T15:01:16+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2197,12 +2197,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "resident evil requiem, resident evil village gold , saga resident evil": "2026-12-11T14:41:15+00:00",
-    "pragmata - nintendo switch 2": "2026-12-11T14:41:15+00:00",
-    "puma x-cell nova | running | 2 colores, todas las tallas | tienda puma outlet la roca village (bcn)": "2026-12-11T14:41:15+00:00",
-    "relojes hamilton khaki field expedition auto | mov. automatico (h10) | 2 colores y en 37 y 41mm | outlet larocavillage (bcn)": "2026-12-11T14:41:15+00:00",
-    "palanca de cambios thrustmaster th8s shifter add-on (8 marchas 7+r, sensores h.e.a.r.t., pc, ps5, ps4, xbox series/one)": "2026-12-11T14:51:14+00:00",
-    "gog winter sale (hasta -90%): kingdom come ii, final fantasy xii, cyberpunk 2077, fallout, metro, doom, tomb raider, blasphemous y mas": "2026-12-11T15:01:15+00:00",
     "recopilacion hackett london y lyle & scott en prive by zalando: chaquetas, pantalones, camisas y abrigos (hasta -79 %, desde 29,90 €)": "2026-12-11T15:31:13+00:00",
     "chollazo utrai 1500a arrancador coche": "2026-12-11T15:41:11+00:00",
     "portatil lg gram book de 16′′ con ryzen ai 5 430, 16 gb y ssd de 512 gb por 581,95 € con recogida en punto nacex shop": "2026-12-11T15:41:11+00:00",
@@ -4232,7 +4226,13 @@
     "ventilador be quiet! light wings lx 120mm pwm argb negro (minimo historico)": "2026-12-25T14:01:22+00:00",
     "levi's 557 western straight - jeans hombre. tallas 32w/34l 34w/30l 36w/30l otras tallas similar": "2026-12-25T14:01:22+00:00",
     "reebok reebok viva speed zapatillas hombre": "2026-12-25T14:01:22+00:00",
-    "tommy hilfiger gorra unisex adulto": "2026-12-25T14:31:23+00:00"
+    "tommy hilfiger gorra unisex adulto": "2026-12-25T14:31:23+00:00",
+    "panel solar plegable 4 pliegues 100w. carga rapida por usb y 5v cc para energia portatil en cualquier lugar.": "2026-12-25T15:01:16+00:00",
+    "zapatillas de deporte skechers bounder pro. comodidad superior y diseno ligero con amortiguacion flexible para el dia a dia.": "2026-12-25T15:01:16+00:00",
+    "nike w ld-1000 sneakermujer": "2026-12-25T15:01:16+00:00",
+    "monitor benq mobiuz ex271 27\" ips fullhd 180hz hdr400 freesync con altavoces": "2026-12-25T15:01:16+00:00",
+    "pantalones deportivos nclagen pantalones de yoga. tejido suave con sensacion de segunda piel y cintura alta de corte recto para entrenar con total comodidad.": "2026-12-25T15:01:16+00:00",
+    "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
     "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",

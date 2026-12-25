@@ -124,11 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0BRQFQVJX": {
-    "min_price": 29.99,
-    "ts": "2026-12-11T14:51:14+00:00",
-    "title": "Palanca de Cambios Thrustmaster TH8S Shifter Add-On (8 Marchas 7+R, Sensores H.E.A.R.T., PC, PS5, PS"
-  },
   "ali:3256809944882913": {
     "min_price": 62.14,
     "ts": "2026-12-11T15:31:13+00:00",
@@ -4668,5 +4663,15 @@
     "min_price": 93.8,
     "ts": "2026-12-25T14:31:23+00:00",
     "title": "[SÚPER HISTÓRICO] Monitor gaming Xiaomi G27i 2026 por 93,8€"
+  },
+  "asin:B0FK2MKMWF": {
+    "min_price": 25.97,
+    "ts": "2026-12-25T15:01:16+00:00",
+    "title": "Zapatillas de deporte Skechers Bounder Pro. Comodidad superior y diseño ligero con amortiguación fle"
+  },
+  "asin:B0DP7Q2W2W": {
+    "min_price": 50.0,
+    "ts": "2026-12-25T15:01:16+00:00",
+    "title": "NIKE W Ld-1000 SneakerMujer"
   }
 }
