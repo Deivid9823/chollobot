@@ -14,8 +14,6 @@
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
     "aspiradora sin cable mova s2 detect (33.000 pa) por 99€ | envio y devolucion gratis con amazon prime": "2026-12-11T19:51:26+00:00",
-    "recopilacion calzado deportivo en prive by zalando: under armour, jordan, salomon, merrell y mas (hasta -60 %)": "2026-12-11T19:11:11+00:00",
-    "encodya para pc en steam por 1,49 € · aventura grafica con subtitulos en espanol": "2026-12-11T19:11:11+00:00",
     "juego nintendo rhythm paradise groove switch estandar": "2026-12-11T19:41:13+00:00",
     "digitus usb a adaptador serie - conversor rs232 - usb 2.0 tipo-a a dsub 9m - chipset ftdi ft232rl - incluye cable de 80 cm": "2026-12-11T19:41:13+00:00",
     "holiday encore 2026: humble 15th anniversary - indie icons / humble 15th anniversary - survival of the fittest y mas bundles": "2026-12-11T19:51:26+00:00",
@@ -2027,7 +2025,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "0f70f893e840aaca": "2026-12-11T19:21:11+00:00",
     "81eb4c34f9a42269": "2026-12-11T19:41:13+00:00",
     "87f0054d59fb867a": "2026-12-11T20:41:17+00:00",
     "4aef3ba23a6e3607": "2026-12-11T20:41:17+00:00",
@@ -2064,16 +2061,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112479": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:11:11+00:00"
-    },
-    "id:cm:2112303": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-11T19:11:11+00:00"
-    },
     "id:cm:2112431": {
       "p": null,
       "t": "",
@@ -12833,6 +12820,26 @@
       "p": 119.5,
       "t": "descuento! monitor gaming benq mobiuz ex271 de 27\" full hd ips 180hz a 119,5€",
       "ts": "2026-12-25T19:01:21+00:00"
+    },
+    "asin:B0D4XTCY6L": {
+      "p": 89.0,
+      "t": "altavoz bluetooth beats pill con 24 h de autonomia – apple y android (3 colores)",
+      "ts": "2026-12-25T19:31:18+00:00"
+    },
+    "asin:B0CSP1YQHN": {
+      "p": 28.49,
+      "t": "easysmx x15 mando pc inalambrico con luz rgb – gamepad hall joystick y trigger 1000mah, bateria recargable para pc/switch/movil/tableta",
+      "ts": "2026-12-25T19:31:18+00:00"
+    },
+    "id:tg:chollistas/70330": {
+      "p": 12.9,
+      "t": "movil [preciazo] [preciazo] auriculares redmi buds. ofrece hasta 36 horas de duracion junto con el estuche.",
+      "ts": "2026-12-25T19:31:18+00:00"
+    },
+    "id:tg:chollistas/70331": {
+      "p": 61.0,
+      "t": "auriculares inalambricos nothing ear. cuenta con cancelacion activa de ruido de hasta 45 db y transductores de 11 mm para disfrutar de un so",
+      "ts": "2026-12-25T19:31:18+00:00"
     }
   },
   "falsos": {
