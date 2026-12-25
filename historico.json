@@ -124,16 +124,6 @@
     "ts": "2026-12-13T22:01:18+00:00",
     "title": "JBL Live 780NC - Auriculares Over-ear Inalámbricos con Bluetooth - PRECIO IGUALADO FNAC"
   },
-  "asin:B0GR6CNRSS": {
-    "min_price": 17.9,
-    "ts": "2026-12-11T09:51:13+00:00",
-    "title": "Story of Seasons: Grand Bazaar - PS5"
-  },
-  "asin:B0GSBXLXD3": {
-    "min_price": 26.9,
-    "ts": "2026-12-11T09:51:13+00:00",
-    "title": "Terminator 2D: NO FATE (PS4)"
-  },
   "asin:B0FQP2W4Z4": {
     "min_price": 758.0,
     "ts": "2026-12-11T10:11:12+00:00",
@@ -1820,9 +1810,9 @@
     "title": "DELL 27 Monitor - SE2726H, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT"
   },
   "asin:B0BHLH9BSC": {
-    "min_price": 13.97,
-    "ts": "2026-12-15T10:11:11+00:00",
-    "title": "Dragon Ball Z: Kakarot PS5"
+    "min_price": 12.99,
+    "ts": "2026-12-25T10:01:18+00:00",
+    "title": "Dragon Ball Z: Kakarot"
   },
   "asin:B07DM6YN7G": {
     "min_price": 12.31,
@@ -4548,5 +4538,10 @@
     "min_price": 159.99,
     "ts": "2026-12-25T09:31:21+00:00",
     "title": "CHOLLAZOS PARA LA LIMPIEZA DEL HOGAR"
+  },
+  "asin:B08DCX3GDL": {
+    "min_price": 501.0,
+    "ts": "2026-12-25T10:01:18+00:00",
+    "title": "Teleconversor Nikon NIKKOR Z TC-2.0x para Nikon Serie Z por 501€ en Amazon"
   }
 }
