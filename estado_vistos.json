@@ -1,10 +1,5 @@
 {
   "keys": {
-    "id:cm:2085248|2.00": "2026-12-11T11:11:09+00:00",
-    "id:cm:2111905|60.70": "2026-12-11T11:11:09+00:00",
-    "asin:B0HMGFW6LJ|59.99": "2026-12-11T11:21:12+00:00",
-    "id:cm:2077444|27.90": "2026-12-11T11:21:12+00:00",
-    "asin:B0F1TDLB5Y|6.78": "2026-12-11T11:31:12+00:00",
     "asin:B0F1918M68|89.00": "2026-12-11T11:41:14+00:00",
     "id:cm:2111882|93.95": "2026-12-11T11:41:14+00:00",
     "id:cm:2111862|9.99": "2026-12-11T11:41:14+00:00",
@@ -2173,7 +2168,10 @@
     "asin:B0GZKY262Y|673.69": "2026-12-25T11:01:20+00:00",
     "asin:B0FP2X7BJW|28.39": "2026-12-25T11:01:20+00:00",
     "asin:B0H37HHRVH|45.90": "2026-12-25T11:01:20+00:00",
-    "asin:B0D4Z94RPK|36.00": "2026-12-25T11:01:20+00:00"
+    "asin:B0D4Z94RPK|36.00": "2026-12-25T11:01:20+00:00",
+    "id:cm:2130342|10.00": "2026-12-25T11:31:36+00:00",
+    "asin:B0HF9KP9NM|199.89": "2026-12-25T11:31:36+00:00",
+    "id:cm:2130476|45.00": "2026-12-25T11:31:36+00:00"
   },
   "titles": {
     "¡super oferta!": "2026-12-23T11:31:22+00:00",
@@ -2189,11 +2187,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "oferta black friday: movistar plus+ 2 € durante 2 meses": "2026-12-11T11:11:09+00:00",
-    "mirilla digital wifi imou vd1 con pantalla 4,3\" + microsd 32 gb a 60,70 € · minimo (detecta al de las encuestas antes de que llame)": "2026-12-11T11:11:09+00:00",
-    "smartwatch 112 modos": "2026-12-11T11:21:12+00:00",
-    "switch ea sports fc 27": "2026-12-11T11:21:12+00:00",
-    "cajita hello kitty sweetheart playset (sanrio) por 6,78 € | envio gratis con amazon prime": "2026-12-11T11:31:12+00:00",
     "acer nitro v 15, portatil gaming 15.6\" full hd, core i7, rtx 5060, 16gb ram": "2026-12-11T11:41:14+00:00",
     "corsair sf850 850 w sfx 80 plus platinum | totalmente modular | atx 3.1 y pcie 5.1 |": "2026-12-11T11:41:14+00:00",
     "saga resident evil 4, village, remake trilogy / bloodborne, metro, bioshock, monster hunter, 007 , the last of us, spyro, sonic": "2026-12-11T11:41:14+00:00",
@@ -4218,12 +4211,12 @@
     "sony bravia 2 ii 65 pulgadas tv 4k smart tv (google tv), procesador x1, escalado 4k, dolby atmos y dts:x, compatible con ps5, 65s20m2": "2026-12-25T11:01:20+00:00",
     "starbites - deluxe edition nintendo switch": "2026-12-25T11:01:20+00:00",
     "call of duty: modern warfare 4 - playstation 5 | disco fisico + descarga de contenido requerida": "2026-12-25T11:01:20+00:00",
-    "elegoo filamento petg rapido 1.75 4kg negro, blanco, rojo, azul velocidad 30-600mm/s, precision dimensional +/- 0,02mm": "2026-12-25T11:01:20+00:00"
+    "elegoo filamento petg rapido 1.75 4kg negro, blanco, rojo, azul velocidad 30-600mm/s, precision dimensional +/- 0,02mm": "2026-12-25T11:01:20+00:00",
+    "fatal fury: city of the wolves - special edition ps5": "2026-12-25T11:31:36+00:00",
+    "dron 4k uhd plegable": "2026-12-25T11:31:36+00:00",
+    "nike men's barcelona fc regular-fit track jacket": "2026-12-25T11:31:36+00:00"
   },
   "directo_hashes": {
-    "7665583f46fdb2fc": "2026-12-11T11:11:09+00:00",
-    "6ba380170a12e56e": "2026-12-11T11:31:12+00:00",
-    "9771b6ed469ac750": "2026-12-11T11:31:12+00:00",
     "70ac29422975bb19": "2026-12-11T12:01:14+00:00",
     "ba63f3337f5a5be9": "2026-12-11T14:21:14+00:00",
     "2a7c7560896e4d24": "2026-12-11T15:41:11+00:00",
