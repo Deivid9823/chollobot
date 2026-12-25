@@ -4,20 +4,42 @@ Bot de Telegram que mira ofertas cada 30 minutos y te avisa de las que encajan c
 
 ## Cómo funciona hoy
 
-1. **Cloudflare** (`deploy/cf-cron/`) da la señal cada 30 min y lanza el workflow de GitHub `CholloBot 24/7`.
-2. **GitHub Actions** ejecuta `python bot.py --once`: lee Chollometro y 14 canales de Telegram, filtra con `config.json`, quita repetidos y te manda las ofertas.
+1. **Cloudflare** (`deploy/cf-cron/`) lanza el workflow de GitHub `CholloBot 24/7` cada 30 min, y también cuando escribes al bot.
+2. **GitHub Actions** ejecuta `python bot.py --once`: lee Chollometro y 14 canales de Telegram, filtra con `config.json` y quita repetidos. Lo urgente te llega al momento; el resto, en un resumen a las 14:00 y otro a las 21:00.
 3. **La memoria** (ofertas vistas, precios mínimos, salud de las fuentes) se guarda en la rama `bot-state`.
 4. **Respaldo**: GitHub lo intenta también por su cuenta cada 30 min, con retrasos. Si Cloudflare va bien, termina en segundos. Si no, hace él el barrido y te avisa por Telegram a las 3 horas (`vigia.py`).
+
+## Qué llega al momento
+
+Monitores en tu presupuesto, calzado con tu talla confirmada, errores de precio y lo que pidas con `/busco`. Un producto que ya viste solo vuelve si baja un 10 % o más, y te dice a cuánto lo viste.
+
+## Órdenes en Telegram
+
+| Escribe | Qué hace |
+|---|---|
+| `/busco aspiradora 100-200` | Te avisa al momento si sale en ese precio (`hasta 80`, `80€` o sin precio también valen) |
+| `/comprado monitor` | Deja de buscarlo y no avisa de más en 90 días |
+| `/silenciar zapatillas` · `/silenciar ropa 7d` | Nada de eso: por palabras o por tipo (`ropa`, `juegos`, `electronica`, `viajes`, `suscripciones`) |
+| `/activar zapatillas` | Vuelve a avisar |
+| `/resumen` | Lo que hay en cola, ahora |
+| `/pausa 3d` · `/reanudar` | Sin avisos (`12h`, o sin nada hasta que lo reanudes) |
+| `/ajustes` | Lo que tiene apuntado, con botones para quitarlo |
+| `3 7` | Descarta la 3 y la 7 del último resumen |
+
+Cada aviso lleva el botón «No me interesa». El bot contesta en menos de un minuto si Cloudflare tiene los datos de Telegram (`deploy/cf-cron/desplegar.bat`, una vez); si no, en el siguiente barrido.
+
+El repositorio es público: lo que apuntes con estas órdenes se guarda en la rama `bot-state` y cualquiera puede verlo.
 
 ## Cambiar qué avisos llegan
 
 Todo está en `config.json`; al subirlo a GitHub se aplica en el siguiente barrido.
 
 - `profiles`: palabras, descuento mínimo y exclusiones de cada perfil (`vip`, `ropa`, `suscripciones`, `electronica`, `viajes`).
-- `busco`: tu talla de calzado (`talla_calzado`) y el precio de monitor que buscas (`monitor.precio`, mínimo y máximo). El calzado sin tu talla y los monitores fuera de ese precio no llegan. Cuando compres el monitor, borra el bloque `monitor` y vuelven a la regla normal de electrónica (35 % de descuento o 200°).
+- `busco`: tu talla de calzado (`talla_calzado`) y el precio de monitor que buscas (`monitor.precio`, mínimo y máximo). El calzado sin tu talla y los monitores fuera de ese precio no llegan. Se cambia desde Telegram con `/busco monitor 130-160` o `/comprado monitor`.
 - `rebajas`: hasta la fecha de `hasta` (31/01/2027) avisa también de ropa de hombre que no sean pantalones: marca de la lista con un 45 % de descuento o por debajo del tope de esa prenda (`topes`), o 200° en Chollometro. Pasada la fecha, vuelve solo a lo de siempre.
 - `profiles.juegos`: los juegos de consola solo avisan con un 50 % de descuento (`min_discount`), 500° en Chollometro (`min_temp`) o error de precio. Los de `favoritos` (Mario Kart, NBA 2K, FC…), las consolas y los mandos siguen las reglas de `vip`.
-- `max_alerts_per_run`: máximo de avisos por barrido.
+- `resumen`: horas y máximo de ofertas de cada resumen, en total y por grupo.
+- `max_alerts_per_run`: máximo de avisos al momento por barrido.
 - `night_quiet`: de 00:30 a 08:00 llegan sin sonido, salvo los de `vip` y los de -70 % o más.
 - `sources.telegram_channels`: canales que se leen.
 

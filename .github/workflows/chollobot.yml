@@ -12,6 +12,11 @@ on:
         required: false
         default: false
         type: boolean
+      solo_ordenes:
+        description: 'Solo contesta a lo que David ha escrito en Telegram, sin mirar ofertas'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: chollobot-run
@@ -44,6 +49,15 @@ jobs:
             echo "Rama bot-state aun no existe; se inicia estado limpio."
           fi
 
+      - name: Atender Telegram (órdenes y botones)
+        id: mando
+        if: inputs.dry_run != true
+        continue-on-error: true # si Telegram falla, se hace el barrido igualmente
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 mando.py
+
       - name: Vigilar el disparador (solo en el respaldo)
         id: vigia
         if: github.event_name == 'schedule'
@@ -58,7 +72,7 @@ jobs:
           python3 vigia.py
 
       - name: Configurar Python 3.12 con cache pip
-        if: steps.vigia.outputs.barrer != 'false'
+        if: steps.vigia.outputs.barrer != 'false' && inputs.solo_ordenes != true
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -66,13 +80,13 @@ jobs:
           cache-dependency-path: requirements.txt
 
       - name: Instalar dependencias
-        if: steps.vigia.outputs.barrer != 'false'
+        if: steps.vigia.outputs.barrer != 'false' && inputs.solo_ordenes != true
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Ejecutar barrido --once
-        if: steps.vigia.outputs.barrer != 'false'
+        if: steps.vigia.outputs.barrer != 'false' && inputs.solo_ordenes != true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -84,7 +98,7 @@ jobs:
           fi
 
       - name: Persistir estado en rama huerfana bot-state
-        if: ${{ inputs.dry_run != true && steps.vigia.outputs.barrer != 'false' }}
+        if: ${{ inputs.dry_run != true && (steps.mando.outputs.cambios == 'true' || (steps.vigia.outputs.barrer != 'false' && inputs.solo_ordenes != true)) }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"

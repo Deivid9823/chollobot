@@ -33,7 +33,7 @@ class TestCholloBot(unittest.TestCase):
         self.assertEqual(o1.asin, "B09G9FPHY6")
         self.assertEqual(o1.canonical_id, "asin:B09G9FPHY6")
 
-        vistos: dict = {"keys": {}, "titles": {}}
+        vistos: dict = {}
         self.assertFalse(bf_radar.is_duplicate(o1, vistos))
         bf_radar.mark_seen(o1, vistos)
         self.assertTrue(bf_radar.is_duplicate(o2, vistos))
@@ -192,8 +192,8 @@ class TestCholloBot(unittest.TestCase):
             bf_radar.enrich_offer_url(cm)
         self.assertEqual(cm.asin, "B0FPNFD29W")
         self.assertEqual(cm.canonical_id, "asin:B0FPNFD29W")
-        kb = bf_radar.build_inline_keyboard(cm, interactive=False)
-        self.assertTrue(any("keepa.com/#!product/9-B0FPNFD29W" in b["url"] for row in kb["inline_keyboard"] for b in row))
+        kb = bf_radar.build_inline_keyboard(cm)
+        self.assertTrue(any("keepa.com/#!product/9-B0FPNFD29W" in b.get("url", "") for row in kb["inline_keyboard"] for b in row))
 
     def test_parser_precio_ignora_euros_de_descuento_ahorro_cupon(self):
         self.assertIsNone(
@@ -317,14 +317,14 @@ class TestCholloBot(unittest.TestCase):
             source="rss:subiendo", merchant="Amazon", category="Gaming",
             price=399.0, temp=620, profile="vip",
         )
-        # Botones en --once: Ver oferta + Keepa + Comparar tiendas (todos URL, sin callbacks)
-        kb_once = bf_radar.build_inline_keyboard(offer, interactive=False)
+        # Botones: Ver oferta + Keepa + Comparar tiendas (enlaces) y «No me interesa» (lo atiende mando.py)
+        kb_once = bf_radar.build_inline_keyboard(offer)
         all_btns = [b for row in kb_once["inline_keyboard"] for b in row]
         texts = [b["text"] for b in all_btns]
         self.assertIn("🛒 Ver oferta", texts)
         self.assertIn("📊 Keepa", texts)
         self.assertIn("🔍 Comparar tiendas", texts)
-        self.assertTrue(all("url" in b and "callback_data" not in b for b in all_btns))
+        self.assertEqual([b["text"] for b in all_btns if "callback_data" in b], ["🚫 No me interesa"])
 
         # Caption incluye pie original
         cap = bf_radar.format_alert(offer, now=datetime(2026, 11, 26, 1, 5, tzinfo=ZoneInfo("Europe/Madrid")))
@@ -371,7 +371,7 @@ class TestCholloBot(unittest.TestCase):
         <rss version="2.0" xmlns:pepper="http://www.pepper.com/rss">
           <channel>
             <item>
-              <title>420° - Amazfit Active 2 Smartwatch 5ATM -35%</title>
+              <title>420° - Monitor LG 27 pulgadas Full HD -35%</title>
               <link>https://www.amazon.es/dp/B09G9FPHY6</link>
               <category>Electrónica</category>
               <description>Oferta flash 89,99 €</description>
@@ -466,13 +466,13 @@ class TestCholloBot(unittest.TestCase):
         <rss version="2.0" xmlns:pepper="http://www.pepper.com/rss">
           <channel>
             <item>
-              <title>600° - Amazfit Active 2 Smartwatch 5ATM -35%</title>
+              <title>600° - Monitor LG 24 pulgadas Full HD -35%</title>
               <link>https://www.amazon.es/dp/B000000001</link>
               <category>Electrónica</category>
               <pepper:merchant name="Amazon" price="99,00 €"/>
             </item>
             <item>
-              <title>500° - Xiaomi Watch S3 Smartwatch 5ATM -35%</title>
+              <title>500° - Monitor Koorui 27 pulgadas 180 Hz -35%</title>
               <link>https://www.amazon.es/dp/B000000002</link>
               <category>Electrónica</category>
               <pepper:merchant name="Amazon" price="89,00 €"/>

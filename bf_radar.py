@@ -9,8 +9,8 @@ Motor Black Friday 24/7 para CholloBot (--once / --dry-run y reutilizable en mod
 - Perfiles: vip, ropa (pantalones hombre), suscripciones, electronica (con blacklist), viajes + filtro misterio
 - Deduplicación canónica (acortadores y enlaces Amazon de Chollometro -> ASIN/AliExpress + precio; respaldo por título)
 - Tarjeta visual original en Pillow (visual.radar_card con termómetro 0°–1000°+ y cajas Temperatura/Categoría/Perfil)
-- Botones inline URL (Ver oferta + Keepa + Comparar tiendas; sin callbacks en modo --once) y silencio nocturno Europe/Madrid
-- Persistencia centralizada en data/ (estado_vistos.json, historico.json, salud_fuentes.json) con poda > 14 días
+- Lo urgente llega al momento; el resto, en dos resúmenes al día. Órdenes, botones y silenciados: mando.py
+- Persistencia en data/ (estado_vistos, historico, salud_fuentes, ofertas, ajustes y pendientes .json) con poda > 14 días
 """
 from __future__ import annotations
 
@@ -24,7 +24,6 @@ import os
 import re
 import sys
 import tempfile
-import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -38,7 +37,9 @@ import requests
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
+import mando
 import visual
+from mando import has_term, norm
 
 try:
     from curl_cffi import requests as cffi_requests
@@ -120,24 +121,10 @@ class Offer:
     canonical_id: str = ""
     profile: str = ""
     reasons: list[str] = field(default_factory=list)
+    antes: float | None = None  # precio al que David ya lo vio, si ahora ha bajado
 
 
 # ───────────────────────── utilidades y persistencia ─────────────────────────
-
-def norm(text: str) -> str:
-    s = unicodedata.normalize("NFKD", text or "")
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    return re.sub(r"\s+", " ", s).strip()
-
-
-def has_term(text_norm: str, term: str) -> bool:
-    t = norm(term)
-    if not t:
-        return False
-    if re.fullmatch(r"[a-z0-9]{1,8}", t):
-        return re.search(rf"(?<![a-z0-9]){re.escape(t)}(?![a-z0-9])", text_norm) is not None
-    return t in text_norm
-
 
 def fmt_price(p: float | None) -> str:
     if p is None:
@@ -579,7 +566,7 @@ def prenda_de_rebajas(offer: Offer, config: dict[str, Any], minimo: bool) -> str
     titulo, t = titulo_y_categoria(offer), norm(f"{offer.title} {offer.text}")
     prenda = next((p for p in reb.get("topes", {}) if any(has_term(titulo, v) for v in (p, p + "s", p.removesuffix("s")))), None)
     malas = [*config.get("profiles", {}).get("ropa", {}).get("blacklist", []), *reb.get("excluir", [])]
-    if not prenda or any(has_term(t, x) for x in malas) or re.search(r"\d\s*(?:y|a|-|/)\s*\d+\s*anos", t):
+    if not prenda or any(has_term(t, x) for x in malas) or "mujer" in titulo or re.search(r"\d\s*(?:y|a|-|/)\s*\d+\s*anos", t):
         return None
     if offer.temp >= int(reb.get("min_temp", 200)):
         return prenda
@@ -629,7 +616,10 @@ def es_juego(offer: Offer, config: dict[str, Any]) -> bool:
     profs = config.get("profiles", {})
     juegos = profs.get("juegos", {})
     t = norm(offer.title)
-    if not any(has_term(t, p) for p in juegos.get("plataformas", [])):
+    en = t
+    if norm(offer.category) in ("gaming", "videojuegos"):  # «Rayman: 30th Anniversary» no dice la consola en el título
+        en = norm(f"{offer.title} {offer.merchant} {offer.text[:160]}")
+    if not any(has_term(en, p) for p in juegos.get("plataformas", []) + (juegos.get("tiendas", []) if en != t else [])):
         return False
     otros = [*juegos.get("no_son_juegos", []), *juegos.get("favoritos", []), *profs.get("electronica", {}).get("keywords", [])]
     return not any(has_term(t, x) for x in otros)
@@ -661,8 +651,11 @@ def classify_offer(
 
     profs = config.get("profiles", {})
 
-    # 0) Lo que David busca con medida: monitor por presupuesto y calzado de su talla
+    # 0) Lo que David busca con medida: sus /busco, el monitor por presupuesto y el calzado de su talla
     busco = config.get("busco", {})
+    for b in busco.get("lista", []):
+        if mando.coincide(offer.title, b["texto"]) and (not b["precio"] or (offer.price is not None and b["precio"][0] <= offer.price <= b["precio"][1])):
+            return "busco", [f"Lo que buscas: {b['texto']}"] + (["Mínimo histórico"] if is_hist_low else [])
     if busco.get("monitor") and es_monitor(offer, config):
         bajo, alto = busco["monitor"]["precio"]
         if offer.price is not None and bajo <= offer.price <= alto:
@@ -679,7 +672,7 @@ def classify_offer(
     # 0b) Juegos de consola: eran 3 de cada 10 avisos. Que el canal diga «mínimo histórico» no basta.
     if es_juego(offer, config):
         juegos = profs.get("juegos", {})
-        if not (is_price_error or offer.discount >= int(juegos.get("min_discount", 50)) or offer.temp >= int(juegos.get("min_temp", 500))):
+        if not (is_price_error or offer.discount >= int(juegos.get("min_discount", 50)) or offer.temp >= int(juegos.get("min_temp", 500)) or has_term(norm(offer.title), "gratis")):
             return None, []
 
     # 1) VIP (prioritario desde >= 25% dto o mínimo/error; nunca silenciado de noche)
@@ -713,9 +706,7 @@ def classify_offer(
             reasons.append("Deporte / grabación VIP")
 
     if vip_hit and (offer.discount >= vip_min or is_hist_low or is_price_error or offer.temp >= 200):
-        if is_price_error:
-            reasons.append("Error de precio")
-        elif is_hist_low:
+        if is_hist_low:
             reasons.append("Mínimo histórico")
         return "vip", reasons + aviso_talla
 
@@ -778,9 +769,7 @@ def classify_offer(
                 return None, []
         if offer.discount >= int(elec.get("min_discount", 35)) or is_hist_low or is_price_error or offer.temp >= int(elec.get("min_temp", 200)):
             r = ["Electrónica"]
-            if is_price_error:
-                r.append("Error de precio")
-            elif is_hist_low:
+            if is_hist_low:
                 r.append("Mínimo histórico")
             return "electronica", r
 
@@ -789,28 +778,119 @@ def classify_offer(
 
 # ───────────────────────── deduplicación ─────────────────────────
 
-def dedup_key(offer: Offer) -> str:
-    price_part = f"{offer.price:.2f}" if offer.price is not None else "na"
-    if offer.canonical_id:
-        return f"{offer.canonical_id}|{price_part}"
-    return f"id:{offer.id}|{price_part}"
+GANCHOS = set("chollo chollazo chollito oferta oferton preciazo rebaja descuento amazon super historico sensacional minimo precio euros".split())
+BAJA_DE_VERDAD = 0.9  # se vuelve a avisar de un producto si cuesta al menos un 10 % menos
+
+
+def producto_id(offer: Offer) -> str:
+    return offer.canonical_id or f"id:{offer.id}"
+
+
+def _palabras(titulo_norm: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]{2,}", titulo_norm) if w not in GANCHOS and w not in mando.VACIAS and not w.isdigit()}
+
+
+def _mismo_precio(a: float | None, b: float | None) -> bool:
+    return a is not None and b is not None and abs(a - b) <= 0.01 * max(a, b)
+
+
+def _producto_visto(offer: Offer, productos: dict[str, Any], sim: float) -> dict[str, Any] | None:
+    pid = producto_id(offer)
+    if pid in productos:
+        return productos[pid]
+    nt = norm(offer.title)
+    mias = _palabras(nt)
+    for otro, p in productos.items():
+        t2 = p.get("t") or ""
+        if not t2:
+            continue
+        suyas = _palabras(t2)
+        comunes, menor = len(mias & suyas), min(len(mias), len(suyas)) or 1
+        # Mismo precio y casi las mismas palabras: es el mismo producto en otro canal
+        if _mismo_precio(offer.price, p.get("p")) and (comunes >= 3 and comunes / menor >= 0.6 or comunes >= 2 and comunes == menor):
+            return p
+        # Mismo título: solo si ninguno de los dos lleva identificador propio y el título dice qué modelo es
+        if not (offer.canonical_id and not otro.startswith("id:")) and len(nt) >= 12:
+            parecido = difflib.SequenceMatcher(None, nt, t2)
+            if parecido.quick_ratio() >= sim and parecido.ratio() >= sim and (len(mias) >= 4 or offer.price is None or not p.get("p")):
+                return p
+    return None
+
+
+def migrar_vistos(vistos: dict[str, Any]) -> None:
+    """Formato anterior al 25/12/2026: claves «producto|precio» → un registro por producto, sin precio.
+
+    El precio no se hereda: hasta ese día, en algunos canales se guardaba el de antes de la rebaja y daría bajadas falsas.
+    """
+    productos = vistos.setdefault("productos", {})
+    for clave, ts in vistos.pop("keys", {}).items():
+        pid = clave.rpartition("|")[0]
+        productos[pid] = {"p": None, "t": "", "ts": max(ts, productos.get(pid, {}).get("ts", ""))}
 
 
 def is_duplicate(offer: Offer, vistos: dict[str, Any], sim_threshold: float = 0.84) -> bool:
-    keys = vistos.setdefault("keys", {})
-    titles = vistos.setdefault("titles", {})
-    k = dedup_key(offer)
-    if k in keys:
-        return True
-    if offer.canonical_id:
+    """¿Ya se avisó? Si ha bajado un 10 % o más, no cuenta como repetida y apunta el precio anterior en offer.antes."""
+    previo = _producto_visto(offer, vistos.setdefault("productos", {}), sim_threshold)
+    if previo is None:
+        nt = norm(offer.title)  # títulos guardados con el formato anterior: caducan solos en 14 días
+        return not offer.canonical_id and len(nt) >= 12 and any(
+            difflib.SequenceMatcher(None, nt, t).ratio() >= sim_threshold for t in vistos.get("titles", {})
+        )
+    if previo.get("p") and offer.price is not None and offer.price <= previo["p"] * BAJA_DE_VERDAD:
+        offer.antes = previo["p"]
         return False
-    nt = norm(offer.title)
-    if len(nt) < 12:
-        return False
-    for prev_title in titles:
-        if difflib.SequenceMatcher(None, nt, prev_title).ratio() >= sim_threshold:
+    if previo.get("p") is None:
+        previo["p"] = offer.price  # desde aquí ya se puede saber si baja
+    return True
+
+
+# «Anunciado: −52 %. ¿Chollo? No. <producto> hoy: 23,99 €. Su precio medio real: 24,52 €» (ChollosConAura, uno al día)
+FALSO_RE = re.compile(rf"¿Chollo\?\s*No\.\s*(.{{4,120}}?)\s+hoy:\s*{NUM}\s*€", re.I | re.S)
+
+
+GENERICAS = set("auriculares inalambricos bluetooth zapatillas zapatos botas hombre mujer unisex pantalones jeans camiseta sudadera "
+                "chaqueta cargador cable raton teclado reloj inteligente smartwatch altavoz portatil robot aspirador aceite".split())
+
+
+def chollos_falsos(html_text: str) -> dict[str, float]:
+    texto = BeautifulSoup(html_text, "html.parser").get_text(" ") if "¿Chollo?" in html_text else ""
+    return {norm(m.group(1)): _numero(m.group(2)) for m in FALSO_RE.finditer(texto)}
+
+
+def es_falso(offer: Offer, falsos: dict[str, Any]) -> bool:
+    """El mismo producto, a un precio parecido, que otro canal ha comprobado que no está rebajado."""
+    mias = _palabras(norm(offer.title))
+    for titulo, f in falsos.items():
+        suyas = _palabras(titulo)
+        comunes = len(mias & suyas)
+        if not (mias & suyas) - GENERICAS:
+            continue  # «Auriculares inalámbricos Bluetooth» puede ser cualquiera: hace falta la marca o el modelo
+        if comunes >= 2 and comunes / (min(len(mias), len(suyas)) or 1) >= 0.6 and offer.price and abs(offer.price - f["p"]) <= 0.1 * f["p"]:
             return True
     return False
+
+
+ERROR_PRECIO_RE = re.compile(r"(?<!no es )(?<!no es un )error de precio")
+
+
+def es_urgente(offer: Offer) -> bool:
+    """Lo que llega al momento; el resto espera al resumen."""
+    return any(
+        r in ("Monitor en tu presupuesto", "Error de precio") or r.startswith("Lo que buscas") or (r.startswith("Talla ") and r.endswith("disponible"))
+        for r in offer.reasons
+    )
+
+
+def tipos_de(offer: Offer, config: dict[str, Any]) -> list[str]:
+    return [offer.profile] + (["juegos"] if es_juego(offer, config) else [])
+
+
+def a_la_cola(offer: Offer, tipos: list[str], now: datetime) -> dict[str, Any]:
+    return {
+        "h": mando.huella(producto_id(offer)), "ts": now.isoformat(timespec="seconds"), "titulo": offer.title[:160], "precio": offer.price,
+        "antes": offer.antes, "descuento": offer.discount, "temperatura": offer.temp, "perfil": offer.profile, "tipos": tipos,
+        "motivos": offer.reasons, "enlace": offer.final_url or offer.url,
+    }
 
 
 def apuntar_oferta(offer: Offer, ofertas: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
@@ -828,11 +908,12 @@ def apuntar_oferta(offer: Offer, ofertas: list[dict[str, Any]], now: datetime) -
 
 
 def mark_seen(offer: Offer, vistos: dict[str, Any], now: datetime | None = None) -> None:
+    productos = vistos.setdefault("productos", {})
+    previo = _producto_visto(offer, productos, 0.84)
+    if previo is not None and offer.price is not None:
+        previo["p"] = offer.price
     ts = (now or datetime.now(ZoneInfo("UTC"))).isoformat(timespec="seconds")
-    vistos.setdefault("keys", {})[dedup_key(offer)] = ts
-    nt = norm(offer.title)
-    if len(nt) >= 12:
-        vistos.setdefault("titles", {})[nt] = ts
+    productos[producto_id(offer)] = {"p": offer.price, "t": norm(offer.title)[:140], "ts": ts}
 
 
 def update_historico(offer: Offer, historico: dict[str, Any], now: datetime | None = None) -> None:
@@ -877,18 +958,14 @@ def comparison_search_url(title: str) -> str:
     return f"https://www.google.com/search?tbm=shop&hl=es&gl=es&q={quote_plus(q)}"
 
 
-def build_inline_keyboard(offer: Offer, interactive: bool = False) -> dict[str, Any]:
+def build_inline_keyboard(offer: Offer) -> dict[str, Any]:
     url = offer.final_url or offer.url
     row1 = [{"text": "🛒 Ver oferta", "url": url}]
     if offer.asin:
         row1.append({"text": "📊 Keepa", "url": f"https://keepa.com/#!product/9-{offer.asin}"})
     row2 = [{"text": "🔍 Comparar tiendas", "url": comparison_search_url(offer.title)}]
     rows = [row1, row2]
-    if interactive:
-        rows.append([
-            {"text": "🔇 Silenciar", "callback_data": f"mute:{offer.profile[:20]}"},
-            {"text": "⭐ Guardar", "callback_data": f"save:{offer.id[:40]}"},
-        ])
+    rows.append([{"text": "🚫 No me interesa", "callback_data": f"no:{mando.huella(producto_id(offer))}"}])
     return {"inline_keyboard": rows}
 
 
@@ -957,6 +1034,8 @@ def format_alert(offer: Offer, now: datetime | None = None, max_len: int = 1000)
     origin = f"{offer.temp}° en Chollometro" if offer.temp else escape(offer.source)
     if offer.profile == "suscripciones":
         head = f"🎟️ <b>PROMO / SUSCRIPCIÓN</b> · {origin}"
+    elif offer.profile == "busco":
+        head = f"🔎 <b>LO QUE BUSCAS</b> · {origin}"
     elif offer.profile == "vip":
         head = f"⭐ <b>VIP · {rib}</b> · {origin}"
     else:
@@ -968,6 +1047,8 @@ def format_alert(offer: Offer, now: datetime | None = None, max_len: int = 1000)
     why_txt = f" ({escape(reasons_raw)})" if reasons_raw else ""
     prof_txt = f"\n🎯 Perfil: {escape(offer.profile)}{why_txt}" if offer.profile else ""
     footer = f"<i>{seen_at}. El precio puede cambiar.</i>"
+    antes_txt = f"\n📉 <b>Ha bajado:</b> lo viste a {fmt_price(offer.antes)}" if offer.antes else ""
+    prof_txt = antes_txt + prof_txt
     meta = f"💶 <b>{fmt_price(offer.price)}</b>{disc_txt} · 🏬 {escape((offer.merchant or '¿?')[:50])}{cat_txt}{prof_txt}"
 
     title_raw = (offer.title or "").strip()[:280]
@@ -1058,12 +1139,13 @@ def resolve_telegram_credentials() -> tuple[str, str]:
 
 def run_once(
     dry_run: bool = False,
-    interactive: bool = False,
     data_dir: Path = DATA_DIR,
     config_path: Path = CONFIG_PATH,
     now: datetime | None = None,
 ) -> dict[str, Any]:
-    cfg = load_config(config_path)
+    ajustes = mando.leer_ajustes(data_dir)
+    cfg = mando.aplicar(load_config(config_path), ajustes)
+    pendientes = mando.leer(data_dir / "pendientes.json", [])
     retention = int(cfg.get("retention_days", 14))
     max_alerts = int(cfg.get("max_alerts_per_run", 15))
     short_timeout = float(cfg.get("shortener_timeout_sec", 4.0))
@@ -1075,11 +1157,14 @@ def run_once(
     hist_path = data_dir / "historico.json"
     salud_path = data_dir / "salud_fuentes.json"
 
-    vistos = read_json(vistos_path, {"keys": {}, "titles": {}, "directo_hashes": {}})
-    vistos["keys"] = prune_old_entries(vistos.get("keys", {}), retention, now_utc)
+    vistos = read_json(vistos_path, {"productos": {}, "titles": {}, "directo_hashes": {}})
+    formato_viejo = "keys" in vistos
+    migrar_vistos(vistos)
+    vistos["productos"] = prune_old_entries(vistos["productos"], retention, now_utc)
+    vistos["falsos"] = prune_old_entries(vistos.get("falsos", {}), retention, now_utc)
     vistos["titles"] = prune_old_entries(vistos.get("titles", {}), retention, now_utc)
     vistos["directo_hashes"] = prune_old_entries(vistos.get("directo_hashes", {}), retention, now_utc)
-    historico = prune_old_entries(read_json(hist_path, {}), retention, now_utc)
+    historico = {} if formato_viejo else prune_old_entries(read_json(hist_path, {}), retention, now_utc)
     salud = read_json(salud_path, {})
     ofertas = read_json(data_dir / "ofertas.json", [])
 
@@ -1130,6 +1215,8 @@ def run_once(
             html_txt = fetch_html(f"https://t.me/s/{ch}", timeout=12.0, use_cffi=False)
             found = parse_telegram_html(html_txt, ch)
             raw_offers.extend(found)
+            for titulo, precio in chollos_falsos(html_txt).items():
+                vistos["falsos"].setdefault(titulo, {"p": precio, "ts": now_utc.isoformat(timespec="seconds")})
             parado = canal_parado(html_txt, now_utc) if found else "no tiene mensajes públicos"
             should_alert, msg = update_source_health(salud, sid, not parado, parado, fail_threshold, now_utc)
             if should_alert:
@@ -1141,6 +1228,7 @@ def run_once(
                 health_alerts.append(msg)
 
     matched: list[Offer] = []
+    falsas = 0
     for offer in raw_offers:
         try:
             asin0, cid0 = extract_canonical_id(offer.url)
@@ -1154,14 +1242,36 @@ def run_once(
                 enrich_offer_url(offer, timeout=short_timeout, shorteners=shorteners)
             offer.profile = profile
             offer.reasons = reasons
+            if ERROR_PRECIO_RE.search(norm(f"{offer.title} {offer.text}")):
+                offer.reasons.append("Error de precio")
+            if mando.huella(producto_id(offer)) in ajustes["descartados"]:
+                continue
+            if profile != "busco" and mando.esta_silenciado(titulo_y_categoria(offer), tipos_de(offer, cfg), ajustes, now_utc):
+                continue
             if is_duplicate(offer, vistos):
+                continue
+            if es_falso(offer, vistos["falsos"]):
+                falsas += 1
                 continue
             matched.append(offer)
         except Exception as e:
             log.warning("Error procesando oferta %s: %s", getattr(offer, "id", "?"), e)
 
-    matched.sort(key=lambda o: (0 if o.profile == "vip" else 1, -o.discount, -o.temp))
-    to_send = matched[:max_alerts]
+    # Lo urgente llega al momento; el resto espera al resumen de las 14:00 o las 21:00. En pausa, todo a la cola.
+    parado = mando.en_pausa(ajustes, now_utc)
+    to_send = [] if parado else [o for o in matched if es_urgente(o)][:max_alerts]
+    en_cola = 0
+    for offer in matched:
+        if offer in to_send or (es_urgente(offer) and not parado) or is_duplicate(offer, vistos):
+            continue
+        ficha = a_la_cola(offer, tipos_de(offer, cfg), now_utc)
+        pendientes = [p for p in pendientes if p["h"] != ficha["h"]] + [ficha]
+        mark_seen(offer, vistos, now_utc)
+        update_historico(offer, historico, now_utc)
+        ofertas = apuntar_oferta(offer, ofertas, now_utc)
+        en_cola += 1
+        if dry_run:
+            log.info("[DRY-RUN] a la cola (%s) %s | %s | %s", offer.profile, offer.title[:70], fmt_price(offer.price), ", ".join(offer.reasons))
 
     sent_count = 0
     cards_ok = 0
@@ -1170,7 +1280,7 @@ def run_once(
             if is_duplicate(offer, vistos):
                 continue
             silent = should_silence(offer.profile, offer.discount, now=now_utc, config=cfg)
-            kb = build_inline_keyboard(offer, interactive=interactive)
+            kb = build_inline_keyboard(offer)
             caption = format_alert(offer, now=now_utc)
             card_bytes = generate_card_image(offer)
             if card_bytes:
@@ -1201,7 +1311,16 @@ def run_once(
             except Exception as e:
                 log.warning("Error enviando aviso de salud: %s", e)
 
+    resumidas = 0
+    if mando.toca_resumen(ajustes, cfg, now_utc) and not dry_run:
+        try:
+            resumidas = mando.enviar_resumen(mando.Telegram(token, chat_id), ajustes, cfg, pendientes, now_utc)
+        except Exception as e:
+            log.warning("Resumen sin enviar, se reintenta en el siguiente barrido: %s", type(e).__name__)
+
     if not dry_run:
+        mando.guardar(data_dir / "ajustes.json", ajustes)
+        mando.guardar(data_dir / "pendientes.json", mando.limpiar_pendientes(pendientes, ajustes, now_utc))
         write_json(vistos_path, vistos)
         write_json(hist_path, historico)
         write_json(salud_path, salud)
@@ -1213,6 +1332,9 @@ def run_once(
         "selected": len(to_send),
         "cards_generated": cards_ok,
         "sent": sent_count,
+        "en_cola": en_cola,
+        "resumen": resumidas,
+        "falsas": falsas,
         "health_alerts": len(health_alerts),
         "dry_run": dry_run,
     }
@@ -1226,7 +1348,7 @@ def cli(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="No envía a Telegram ni guarda estado")
     args = parser.parse_args(argv)
     logging.basicConfig(format="%(asctime)s %(levelname)s %(message)s", level=logging.INFO)
-    res = run_once(dry_run=args.dry_run, interactive=False)
+    res = run_once(dry_run=args.dry_run)
     print(json.dumps(res, ensure_ascii=False))
     return 0
 

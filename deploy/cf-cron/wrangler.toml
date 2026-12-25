@@ -3,7 +3,7 @@ main = "worker.js"
 compatibility_date = "2026-10-01"
 
 [triggers]
-crons = ["*/30 * * * *"]
+crons = ["* * * * *"] # a las :00 y :30, barrido; el resto de minutos, escucha Telegram
 
 [vars]
 GH_OWNER = "Deivid9823"
