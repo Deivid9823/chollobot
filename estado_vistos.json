@@ -1997,7 +1997,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "42051b8ce01401e2": "2026-12-12T05:31:13+00:00",
     "24c250273b044d5e": "2026-12-12T06:51:13+00:00",
     "32cafafcf3b30872": "2026-12-12T07:41:14+00:00",
     "a6a53357ac838e40": "2026-12-12T08:31:09+00:00",
@@ -12837,6 +12836,11 @@
       "p": 90.04,
       "t": "shark stainstriker px200eut limpiatapicerias portatil 450w",
       "ts": "2026-12-26T04:01:16+00:00"
+    },
+    "id:cm:2130947": {
+      "p": 82.28,
+      "t": "tarjeta microsdxc silicon power sp512gbstxdu3v20ab 512gb 100mb/s uhs-i u3 v30",
+      "ts": "2026-12-26T05:31:30+00:00"
     }
   },
   "falsos": {
