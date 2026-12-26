@@ -964,5 +964,125 @@
       "Mira si queda la 46"
     ],
     "enlace": "https://www.amazon.es/dp/B0GPFKC9ML?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "0c95f501fe09",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "Grupo Erik - Alfombrilla XXL Los Simpson (80 × 35 cm)",
+    "precio": 12.77,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 229,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FR5GGLCF?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057390283"
+  },
+  {
+    "h": "131f0e5581f2",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "DECATHLON Forro Polar Hombre Cremallera Gris Oscuro",
+    "precio": 12.06,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 249,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Forro polar"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/decathlon-forro-polar-hombre-cremallera-gris-oscuro-2131319?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=decathlon-forro-polar-hombre-cremallera-gris-oscuro-2131319"
+  },
+  {
+    "h": "653a7ea6aabc",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "Shatterwall",
+    "precio": null,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 204,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/shatterwall-2131098?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=shatterwall-2131098"
+  },
+  {
+    "h": "cbc26544cf00",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "BATERÍA EXTERNA INTENSO",
+    "precio": 8.9,
+    "antes": null,
+    "descuento": 44,
+    "temperatura": 0,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Deporte / grabación VIP"
+    ],
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B07Z6N28RD&o=tg"
+  },
+  {
+    "h": "01d1e4a9460e",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "Auriculares deportivos SHOKZ OpenRun Pro 2. Con tecnología de conducción ósea, bluetooth 5.3 y 12 horas de batería.",
+    "precio": 126.58,
+    "antes": null,
+    "descuento": 58,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://tidd.ly/3VA5VBS"
+  },
+  {
+    "h": "f31ae5b6527d",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "Colchón Colchón Inflable Portátil PVC Plegable con Almohada Cama de Aire. Su práctico diseño con almohada integrada ofrece el máximo confort tanto en acampadas ",
+    "precio": 12.83,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4uqwaHN"
+  },
+  {
+    "h": "59216c1350d9",
+    "ts": "2026-12-26T10:01:19+00:00",
+    "titulo": "Levi's 501 Original Short Bottom Place",
+    "precio": 32.5,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FC71M6K6?linkCode=ml1&linkId=b7036ce279da94a567d6270ad6478173&gaOptInStatus=true&btn_type=ss&btn_ref=srctok-6499c3dda3a7a78a&tag=ofertos03-21"
   }
 ]
