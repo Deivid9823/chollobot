@@ -13,8 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "tocadiscos inalambrico bluetooth sony ps-lx5bt (con cupon descuento) en amazon": "2026-12-12T10:41:13+00:00",
-    "hp laserjet pro mfp 2302sdw": "2026-12-12T11:01:10+00:00",
     "chollazo blackview tablet": "2026-12-12T11:11:11+00:00",
     "monitor pc curvo 86,3cm (34\") samsung viewfinity s5 ls34h550gauxen, 120 hz, uwqhd, 21:9": "2026-12-12T11:21:12+00:00",
     "amazon basics soporte ergonomico ventilado para laptop, ajustable en 7 niveles, malla de acero para enfriamiento - hasta 17 pulgadas": "2026-12-12T11:31:11+00:00",
@@ -2000,16 +1998,6 @@
       "p": null,
       "t": "",
       "ts": "2026-12-18T19:01:22+00:00"
-    },
-    "asin:B0GFGLZ3FR": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T10:41:13+00:00"
-    },
-    "id:cm:2106400": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T11:01:10+00:00"
     },
     "id:tg:chollos100x100/1386": {
       "p": null,
@@ -12027,7 +12015,7 @@
       "ts": "2026-12-25T12:31:22+00:00"
     },
     "asin:B0B9BQPLSL": {
-      "p": null,
+      "p": 40.49,
       "t": "",
       "ts": "2026-12-25T12:31:22+00:00"
     },
@@ -12840,6 +12828,21 @@
       "p": 20.84,
       "t": "monedero pepe jeans",
       "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "asin:B0GN42MYWB": {
+      "p": 23.38,
+      "t": "2x l'or espresso cafe ristretto decaffeinato | total 100 capsulas (0,25€ unidad) · 23,38€ con mas suscripciones",
+      "ts": "2026-12-26T11:01:15+00:00"
+    },
+    "asin:B0HJQW7GY1": {
+      "p": 229.99,
+      "t": "android 17 30gb ram",
+      "ts": "2026-12-26T11:01:15+00:00"
+    },
+    "asin:B08TQQJVJ5": {
+      "p": 5.66,
+      "t": "simulador raton rii",
+      "ts": "2026-12-26T11:01:15+00:00"
     }
   },
   "falsos": {

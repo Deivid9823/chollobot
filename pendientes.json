@@ -1186,5 +1186,56 @@
       "Pantalón hombre"
     ],
     "enlace": "https://www.ofertitas.es/tienda/?asin=B0CDXCSWMB&o=tg"
+  },
+  {
+    "h": "a64c3b664c01",
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "2x L'OR Espresso Café Ristretto Decaffeinato | total 100 Cápsulas (0,25€ unidad) · 23,38€ con más suscripciones",
+    "precio": 23.38,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 192,
+    "perfil": "suscripciones",
+    "tipos": [
+      "suscripciones"
+    ],
+    "motivos": [
+      "Suscripción / promo digital"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0GN42MYWB?tag=pepperugc-21&ascsubtag=ppr-es-1057409761"
+  },
+  {
+    "h": "64a34ec21440",
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "ANDROID 17 30GB RAM",
+    "precio": 229.99,
+    "antes": null,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0HJQW7GY1?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "h": "8a90b58d380b",
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "SIMULADOR RATÓN RII",
+    "precio": 5.66,
+    "antes": null,
+    "descuento": 43,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B08TQQJVJ5&o=tg"
   }
 ]

@@ -1573,5 +1573,32 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.ofertitas.es/tienda/?asin=B0CDXCSWMB&o=tg"
+  },
+  {
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "2x L'OR Espresso Café Ristretto Decaffeinato | total 100 Cápsulas (0,25€ unidad) · 23,38€ con más suscripciones",
+    "precio": 23.38,
+    "descuento": 0,
+    "temperatura": 192,
+    "perfil": "suscripciones",
+    "enlace": "https://www.amazon.es/dp/B0GN42MYWB?tag=pepperugc-21&ascsubtag=ppr-es-1057409761"
+  },
+  {
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "ANDROID 17 30GB RAM",
+    "precio": 229.99,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0HJQW7GY1?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-26T11:01:15+00:00",
+    "titulo": "SIMULADOR RATÓN RII",
+    "precio": 5.66,
+    "descuento": 43,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B08TQQJVJ5&o=tg"
   }
 ]
