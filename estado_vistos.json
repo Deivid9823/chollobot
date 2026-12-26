@@ -13,14 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "baseus security s1 lite [4-cam] camara vigilancia wifi exterior solar ip67": "2026-12-12T07:41:14+00:00",
-    "vieta pro microcadena hi-fi compacta vieta pro melody, 2.0, 100 w - negro": "2026-12-12T07:41:14+00:00",
-    "iconic puzzles - barcelona camiseta, producto oficial, puzzles de madera 500 piezas": "2026-12-12T07:41:14+00:00",
-    "the way remastered": "2026-12-12T07:51:14+00:00",
-    "hytera s1 pro hyt-s35 b1 uhf 446 mhz con bateria de 2200 mah y pantalla oled de 1,3 pulgadas": "2026-12-12T07:51:14+00:00",
-    "pack 2x amazon echo spot (ultima generacion, devolviendo el enchufe)": "2026-12-12T07:51:14+00:00",
-    "recopilacion ideas regalo en prive by zalando: ropa interior y pijamas dkny, jack & jones, cr7 y lascana (hasta -76 %)": "2026-12-12T08:01:11+00:00",
-    "auriculares inalambricos con sonido hifi, 50 db cancelacion activa de ruido hibrida, 6 microfonos hd y efecto audio espacial, 2025": "2026-12-12T08:01:11+00:00",
     "mueble para tv con luces led, 108 × 30 × 57 cm, mesa de television con 3 cajones, 3 compartimentos": "2026-12-12T08:11:09+00:00",
     "recopilacion timberland en prive by zalando: chaquetas, sudaderas, pantalones y camisas (hasta -80 %)": "2026-12-12T08:31:09+00:00",
     "altavoz bluetooth led": "2026-12-12T08:31:09+00:00",
@@ -1991,7 +1983,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "32cafafcf3b30872": "2026-12-12T07:41:14+00:00",
     "a6a53357ac838e40": "2026-12-12T08:31:09+00:00",
     "fa11ed28ba20bf82": "2026-12-12T09:51:10+00:00",
     "74d994939e30e495": "2026-12-12T13:31:14+00:00",
@@ -2020,46 +2011,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B0FM82MTYR": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:41:14+00:00"
-    },
-    "id:cm:2112881": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:41:14+00:00"
-    },
-    "asin:B0CN1PN7NK": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:41:14+00:00"
-    },
-    "id:cm:2112899": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:51:14+00:00"
-    },
-    "id:cm:2112800": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:51:14+00:00"
-    },
-    "asin:B0F9FJQG5R": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:51:14+00:00"
-    },
-    "id:cm:2112952": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T08:01:11+00:00"
-    },
-    "id:cm:2112942": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T08:01:11+00:00"
-    },
     "asin:B0F8N38ZLZ": {
       "p": null,
       "t": "",
@@ -12829,6 +12780,21 @@
       "p": 13.73,
       "t": "camisa jack & jones",
       "ts": "2026-12-26T07:31:21+00:00"
+    },
+    "asin:B07P8QWTC7": {
+      "p": 5.65,
+      "t": "joma - camiseta deportiva manga larga hombre.",
+      "ts": "2026-12-26T08:01:26+00:00"
+    },
+    "id:cm:2131114": {
+      "p": 1.99,
+      "t": "alex kidd in miracle world dx (ps4 y ps5, digital) - playstation store",
+      "ts": "2026-12-26T08:01:26+00:00"
+    },
+    "id:cm:2131170": {
+      "p": 30.25,
+      "t": "zapatilla adidas disney mickey mouse grand court",
+      "ts": "2026-12-26T08:01:26+00:00"
     }
   },
   "falsos": {
