@@ -1681,5 +1681,23 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://tidd.ly/4B0nfzh"
+  },
+  {
+    "ts": "2026-12-26T13:01:23+00:00",
+    "titulo": "Zapatillas running Nike ACG Pegasus Trail - Hombre",
+    "precio": 66.9,
+    "descuento": 0,
+    "temperatura": 206,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/zapatillas-running-nike-acg-pegasus-trail-hombre-2131143?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zapatillas-running-nike-acg-pegasus-trail-hombre-2131143"
+  },
+  {
+    "ts": "2026-12-26T13:01:23+00:00",
+    "titulo": "Zapatillas New Balance 1906 unisex en color Shipyard/Oregano",
+    "precio": 100.0,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/zapatillas-new-balance-1906-unisex-en-color-shipyardoregano-2131500?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-new-balance-1906-unisex-en-color-shipyardoregano-2131500"
   }
 ]

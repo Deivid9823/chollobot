@@ -13,10 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "necrophosis: full consciousness ps5 fisico, incluye the shore, envio gratis a oficina de correos": "2026-12-12T12:41:10+00:00",
-    "recopilacion sudaderas en prive by zalando: gant, tommy jeans, vans, rains, g-star, lee y mas, hasta -77%": "2026-12-12T12:51:12+00:00",
-    "conduccion osea inalambrica": "2026-12-12T13:01:16+00:00",
-    "a preciazo auriculares steelseries nova 3p": "2026-12-12T13:01:16+00:00",
     "nintendo switch sports resort nintendo switch 2 | recogida en tienda gratis": "2026-12-12T13:21:13+00:00",
     "naiad ps5 fisico": "2026-12-12T13:21:13+00:00",
     "kingroon secador de filamentos kr02 caja de secado 2kg pla petg abs": "2026-12-12T13:31:14+00:00",
@@ -1990,26 +1986,6 @@
       "p": null,
       "t": "",
       "ts": "2026-12-19T22:01:23+00:00"
-    },
-    "id:cm:2113338": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T12:41:10+00:00"
-    },
-    "id:cm:2113374": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T12:51:12+00:00"
-    },
-    "asin:B0HT9XR4Z3": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T13:01:16+00:00"
-    },
-    "asin:B0F5GRCTLT": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T13:01:16+00:00"
     },
     "id:cm:2113321": {
       "p": null,
@@ -7127,7 +7103,7 @@
       "ts": "2026-12-18T06:31:23+00:00"
     },
     "asin:B0F58HXKG3": {
-      "p": null,
+      "p": 24.99,
       "t": "",
       "ts": "2026-12-18T06:31:23+00:00"
     },
@@ -12815,6 +12791,16 @@
       "p": 172.6,
       "t": "smartphone poco c95 pro 6gb/128gb. pantalla fluida a 120hz, enorme bateria de 7500mah con carga rapida y camara dual de 50mp.",
       "ts": "2026-12-26T12:31:25+00:00"
+    },
+    "id:cm:2131143": {
+      "p": 66.9,
+      "t": "zapatillas running nike acg pegasus trail - hombre",
+      "ts": "2026-12-26T13:01:23+00:00"
+    },
+    "id:cm:2131500": {
+      "p": 100.0,
+      "t": "zapatillas new balance 1906 unisex en color shipyard/oregano",
+      "ts": "2026-12-26T13:01:23+00:00"
     }
   },
   "falsos": {
