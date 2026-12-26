@@ -1258,5 +1258,23 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.amazon.es/dp/B0CMCWXPFX?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=velardemp-21&linkId=B0CMCWXPFX_1796073401844"
+  },
+  {
+    "ts": "2026-12-26T07:31:21+00:00",
+    "titulo": "SUDADERA ADIDAS SQUADRA",
+    "precio": 21.95,
+    "descuento": 51,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0CZ7JHKH2&o=tg"
+  },
+  {
+    "ts": "2026-12-26T07:31:21+00:00",
+    "titulo": "CAMISA JACK & JONES",
+    "precio": 13.73,
+    "descuento": 66,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0G26BVM1S&o=tg"
   }
 ]

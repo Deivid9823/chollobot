@@ -13,9 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "recopilacion poc en prive by zalando: cascos, gafas, protecciones y ropa de ciclismo y esqui (hasta -76 %)": "2026-12-12T07:11:13+00:00",
-    "panasonic sc-pmx110 microcadena premium, sonido estereo 180w reproductor cd, radio dab+, fm e internet, bluetooth, spotify connect, usb": "2026-12-12T07:11:13+00:00",
-    "recopilacion bolsos de diseno en prive by zalando: karl lagerfeld, dkny, tory burch, michael kors y mas (hasta -65 %)": "2026-12-12T07:31:10+00:00",
     "baseus security s1 lite [4-cam] camara vigilancia wifi exterior solar ip67": "2026-12-12T07:41:14+00:00",
     "vieta pro microcadena hi-fi compacta vieta pro melody, 2.0, 100 w - negro": "2026-12-12T07:41:14+00:00",
     "iconic puzzles - barcelona camiseta, producto oficial, puzzles de madera 500 piezas": "2026-12-12T07:41:14+00:00",
@@ -2023,21 +2020,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112862": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:11:13+00:00"
-    },
-    "asin:B0HD156QVL": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:11:13+00:00"
-    },
-    "id:cm:2112898": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:31:10+00:00"
-    },
     "asin:B0FM82MTYR": {
       "p": null,
       "t": "",
@@ -12259,7 +12241,7 @@
       "ts": "2026-12-25T13:01:18+00:00"
     },
     "ali:3256813195013536": {
-      "p": null,
+      "p": 99.8,
       "t": "",
       "ts": "2026-12-25T13:01:18+00:00"
     },
@@ -12837,6 +12819,16 @@
       "p": 65.9,
       "t": "chollazo camara exterior tapo c425 2k",
       "ts": "2026-12-26T07:01:19+00:00"
+    },
+    "asin:B0CZ7JHKH2": {
+      "p": 21.95,
+      "t": "sudadera adidas squadra",
+      "ts": "2026-12-26T07:31:21+00:00"
+    },
+    "asin:B0G26BVM1S": {
+      "p": 13.73,
+      "t": "camisa jack & jones",
+      "ts": "2026-12-26T07:31:21+00:00"
     }
   },
   "falsos": {

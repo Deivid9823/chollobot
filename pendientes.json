@@ -602,5 +602,39 @@
       "Mínimo histórico"
     ],
     "enlace": "https://www.amazon.es/dp/B0CMCWXPFX?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=velardemp-21&linkId=B0CMCWXPFX_1796073401844"
+  },
+  {
+    "h": "e52d0cc7ca32",
+    "ts": "2026-12-26T07:31:21+00:00",
+    "titulo": "SUDADERA ADIDAS SQUADRA",
+    "precio": 21.95,
+    "antes": null,
+    "descuento": 51,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Sudadera"
+    ],
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0CZ7JHKH2&o=tg"
+  },
+  {
+    "h": "e87d3e4e53ec",
+    "ts": "2026-12-26T07:31:21+00:00",
+    "titulo": "CAMISA JACK & JONES",
+    "precio": 13.73,
+    "antes": null,
+    "descuento": 66,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Camisa"
+    ],
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0G26BVM1S&o=tg"
   }
 ]
