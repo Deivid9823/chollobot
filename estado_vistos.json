@@ -13,9 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "chollazo insta360 go ultra mini camara": "2026-12-12T08:41:10+00:00",
-    "cartucho fisico evercade activision collection 2 (15 clasicos de los 80, manual a color, super pocket)": "2026-12-12T08:41:10+00:00",
-    "granada en hotel 3*+desayuno (hasta febrero)": "2026-12-12T09:01:11+00:00",
     "megarecopilatorio nintendo switch y switch 2: 119 juegos con enlace directo de tienda (hasta -80 % )": "2026-12-12T09:21:23+00:00",
     "hot wheels infinite rush para switch 2 y ps5": "2026-12-12T09:21:23+00:00",
     "ark: survival ascended -75% en steam [prueba gratis hasta el 17 dic.]": "2026-12-12T09:31:11+00:00",
@@ -2007,21 +2004,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "ali:3256812589676791": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T08:41:10+00:00"
-    },
-    "asin:B0GQ5GLVMN": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T08:41:10+00:00"
-    },
-    "id:cm:2112744": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T09:01:11+00:00"
-    },
     "id:cm:2113077": {
       "p": null,
       "t": "",
@@ -12786,6 +12768,41 @@
       "p": 599.9,
       "t": "google pixel 11 - smartphone android libre - 256gb (aun mas barato, 599.00€ con prime student)",
       "ts": "2026-12-26T08:31:22+00:00"
+    },
+    "id:cm:2131010": {
+      "p": 169.15,
+      "t": "sonos ace auriculares diadema inalambricos | anc, dolby atmos, aptx lossless, bluetooth 5.4, usb-c, multipunto, 30h (negro o blanco)",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "id:cm:2131162": {
+      "p": 19.99,
+      "t": "assassin's creed shadows standard edition",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "id:cm:2131161": {
+      "p": 799.99,
+      "t": "garmin fenix 8 pro microled 51 mm lte, zafiro y titanio",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "id:cm:2130946": {
+      "p": 13.16,
+      "t": "disipador cpu am5 \"cooler master hyper 212\"",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "id:cm:2131033": {
+      "p": 152.15,
+      "t": "barra de sonido sonos ray negro o blanco",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "asin:B0C1CVF624": {
+      "p": 17.99,
+      "t": "camisa de manga larga jack & jones parker. un basico versatil y elegante perfecto para tus looks diarios o eventos especiales.",
+      "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "asin:B0DB2HLSS9": {
+      "p": 60.0,
+      "t": "raton logitech mx ergo s. diseno ergonomico avanzado con trackball ajustable y reduccion de fatiga muscular del brazo.",
+      "ts": "2026-12-26T09:01:32+00:00"
     }
   },
   "falsos": {
