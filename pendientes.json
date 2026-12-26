@@ -311,5 +311,91 @@
       "Gorra"
     ],
     "enlace": "https://www.amazon.es/dp/B0F5BFHZXF?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "981f5dd970ab",
+    "ts": "2026-12-26T15:31:25+00:00",
+    "titulo": "Sudadera Deportiva Joma Faraón (Tallas 6XS a L, excepto M)",
+    "precio": 10.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Sudadera"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0107S4CFS?smid=A1AT7YVPFBWXBL&tag=pepperugc-21&ascsubtag=ppr-es-1057487819"
+  },
+  {
+    "h": "4ad37ea1d58f",
+    "ts": "2026-12-26T15:31:25+00:00",
+    "titulo": "Gorra The North Face Horizon",
+    "precio": 8.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Gorra"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/gorra-the-north-face-horizon-2131634?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gorra-the-north-face-horizon-2131634"
+  },
+  {
+    "h": "a466b6ffeec3",
+    "ts": "2026-12-26T15:31:25+00:00",
+    "titulo": "MASAJEADOR SNAILAX MINI",
+    "precio": 79.99,
+    "antes": null,
+    "descuento": 38,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0H6B3L2T4?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "h": "efd1f89ba5ea",
+    "ts": "2026-12-26T15:31:25+00:00",
+    "titulo": "CHOLLAZO CAMISETA DEPORTIVA",
+    "precio": 14.97,
+    "antes": null,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Camiseta"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0C12N795Z?linkCode=ogi&th=1&psc=1&language=es_ES"
+  },
+  {
+    "h": "5847e11dc96d",
+    "ts": "2026-12-26T15:31:25+00:00",
+    "titulo": "Teléfono inteligente Cubot KingKong Mini 4. Su formato compacto de 4,7 pulgadas con 90 Hz, 6GB de RAM, NFC y cámara de 48MP ofrece máxima resistencia en tamaño ",
+    "precio": 137.9,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4AhLOGE"
   }
 ]
