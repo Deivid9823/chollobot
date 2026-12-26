@@ -1843,5 +1843,32 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.amazon.es/dp/B0CZCNVG93?tag=fanstarwars-21"
+  },
+  {
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "CMF by Nothing Watch 3 Pro (4 colores)",
+    "precio": 69.0,
+    "descuento": 0,
+    "temperatura": 259,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0F66VB1SV?linkCode=ogi&th=1&psc=1&tag=pepperegc0e-21&ascsubtag=ppr-es-1057479204"
+  },
+  {
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "Cortador de pelo ENCHEN Beardo 2. Su conexión tipo-C y diseño portátil permiten un aseo cómodo y sin cables en cualquier",
+    "precio": 12.8,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4htRuGl"
+  },
+  {
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "Gorra Adidas Running Essential. Diseño clásico de 6 paneles en color blanco con detalles reflectantes ideal para salir a",
+    "precio": 11.9,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0F5BFHZXF?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
   }
 ]

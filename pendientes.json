@@ -259,5 +259,57 @@
       "Gorra"
     ],
     "enlace": "https://www.amazon.es/dp/B0CZCNVG93?tag=fanstarwars-21"
+  },
+  {
+    "h": "2122848b7e6a",
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "CMF by Nothing Watch 3 Pro (4 colores)",
+    "precio": 69.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 259,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0F66VB1SV?linkCode=ogi&th=1&psc=1&tag=pepperegc0e-21&ascsubtag=ppr-es-1057479204"
+  },
+  {
+    "h": "8ba15e5ec09d",
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "Cortador de pelo ENCHEN Beardo 2. Su conexión tipo-C y diseño portátil permiten un aseo cómodo y sin cables en cualquier lugar.",
+    "precio": 12.8,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4htRuGl"
+  },
+  {
+    "h": "696cf824b755",
+    "ts": "2026-12-26T15:01:22+00:00",
+    "titulo": "Gorra Adidas Running Essential. Diseño clásico de 6 paneles en color blanco con detalles reflectantes ideal para salir a correr protegido.",
+    "precio": 11.9,
+    "antes": null,
+    "descuento": 52,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Gorra"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0F5BFHZXF?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
   }
 ]

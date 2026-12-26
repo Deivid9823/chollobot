@@ -12,10 +12,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "dron fpv mini 4k": "2026-12-12T14:41:23+00:00",
-    "videojuego mouse: p.i. for hire para nintendo switch 2 (edicion fisica, shooter noir animacion anos 30, detective jack pepper)": "2026-12-12T14:51:10+00:00",
-    "videojuego fisico mouse: p.i. for hire - ps5 (shooter noir animacion anos 30, troy baker, espanol)": "2026-12-12T15:01:10+00:00",
-    "sony sel70350g, objetivo 70-350 mm f4.5-6.3 g superteleobjetivo zoom aps-c, con oss": "2026-12-12T15:01:10+00:00",
     "recopilacion rossignol en prive by zalando: chaquetas de esqui, forros polares, pantalones, sudaderas y camisetas (hasta -58 %)": "2026-12-12T15:21:09+00:00",
     "recopilacion coach en prive by zalando: bolsos, zapatillas, sudadera, joyas y accesorios (hasta -71 %)": "2026-12-12T15:51:15+00:00",
     "oferton freidora xiaomi": "2026-12-12T15:51:15+00:00",
@@ -1982,20 +1978,10 @@
       "t": "",
       "ts": "2026-12-21T13:01:20+00:00"
     },
-    "id:cm:2077507": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T14:51:10+00:00"
-    },
     "asin:B0GTR8256K": {
       "p": null,
       "t": "",
       "ts": "2026-12-15T20:11:11+00:00"
-    },
-    "asin:B07X5DGGMQ": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T15:01:10+00:00"
     },
     "id:cm:2113528": {
       "p": null,
@@ -12831,6 +12817,21 @@
       "p": 9.95,
       "t": "gorra adidas baseball cotton new logo hat. diseno clasico en algodon con ajuste comodo y logo bordado iconico.",
       "ts": "2026-12-26T14:31:19+00:00"
+    },
+    "asin:B0F66VB1SV": {
+      "p": 69.0,
+      "t": "cmf by nothing watch 3 pro (4 colores)",
+      "ts": "2026-12-26T15:01:22+00:00"
+    },
+    "id:tg:chollistas/70517": {
+      "p": 12.8,
+      "t": "cortador de pelo enchen beardo 2. su conexion tipo-c y diseno portatil permiten un aseo comodo y sin cables en cualquier lugar.",
+      "ts": "2026-12-26T15:01:22+00:00"
+    },
+    "asin:B0F5BFHZXF": {
+      "p": 11.9,
+      "t": "gorra adidas running essential. diseno clasico de 6 paneles en color blanco con detalles reflectantes ideal para salir a correr protegido.",
+      "ts": "2026-12-26T15:01:22+00:00"
     }
   },
   "falsos": {
