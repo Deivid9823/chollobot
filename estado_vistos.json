@@ -13,8 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "soporte portatil plegable. laptop stand. 7 angulos. elevador portatil. refrigeracion": "2026-12-12T06:41:15+00:00",
-    "megarecopilatorio de mas de 80 juegos fisicos de ps5 rebajados: spider-man 2, tekken 8, nioh 3, yakuza y mas (hasta -87 %)": "2026-12-12T07:01:12+00:00",
     "recopilacion poc en prive by zalando: cascos, gafas, protecciones y ropa de ciclismo y esqui (hasta -76 %)": "2026-12-12T07:11:13+00:00",
     "panasonic sc-pmx110 microcadena premium, sonido estereo 180w reproductor cd, radio dab+, fm e internet, bluetooth, spotify connect, usb": "2026-12-12T07:11:13+00:00",
     "recopilacion bolsos de diseno en prive by zalando: karl lagerfeld, dkny, tory burch, michael kors y mas (hasta -65 %)": "2026-12-12T07:31:10+00:00",
@@ -1996,7 +1994,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "24c250273b044d5e": "2026-12-12T06:51:13+00:00",
     "32cafafcf3b30872": "2026-12-12T07:41:14+00:00",
     "a6a53357ac838e40": "2026-12-12T08:31:09+00:00",
     "fa11ed28ba20bf82": "2026-12-12T09:51:10+00:00",
@@ -2026,16 +2023,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "asin:B0G2S7CR1G": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T06:41:15+00:00"
-    },
-    "id:cm:2112822": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T07:01:12+00:00"
-    },
     "id:cm:2112862": {
       "p": null,
       "t": "",
@@ -12840,6 +12827,16 @@
       "p": 179.99,
       "t": "logitech g g923 racing wheel and pedals para pc - negro trueforce 1000 hz, pedales de alta respuesta",
       "ts": "2026-12-26T06:31:18+00:00"
+    },
+    "id:cm:2131088": {
+      "p": 4.0,
+      "t": "adidas - tiro24 football shorts",
+      "ts": "2026-12-26T07:01:19+00:00"
+    },
+    "asin:B0CMCWXPFX": {
+      "p": 65.9,
+      "t": "chollazo camara exterior tapo c425 2k",
+      "ts": "2026-12-26T07:01:19+00:00"
     }
   },
   "falsos": {

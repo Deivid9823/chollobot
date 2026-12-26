@@ -1240,5 +1240,23 @@
     "temperatura": 201,
     "perfil": "electronica",
     "enlace": "https://www.amazon.es/dp/B0HBX91GYB?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057331914"
+  },
+  {
+    "ts": "2026-12-26T07:01:19+00:00",
+    "titulo": "adidas - Tiro24 Football Shorts",
+    "precio": 4.0,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/adidas-tiro24-football-shorts-2131088?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-tiro24-football-shorts-2131088"
+  },
+  {
+    "ts": "2026-12-26T07:01:19+00:00",
+    "titulo": "CHOLLAZO CÁMARA EXTERIOR TAPO C425 2K",
+    "precio": 65.9,
+    "descuento": 56,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0CMCWXPFX?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=velardemp-21&linkId=B0CMCWXPFX_1796073401844"
   }
 ]
