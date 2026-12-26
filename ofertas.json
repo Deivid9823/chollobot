@@ -1744,5 +1744,59 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://tidd.ly/4AxPLqU"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "Sonos Barra de Sonido ARC Ultra con Dolby Atmos y Control por Voz - Sonido Envolvente 9.1.4 para la Tele y la música - B",
+    "precio": 721.65,
+    "descuento": 0,
+    "temperatura": 221,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0DDZ6P92X?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057463379"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "Geox J Fadinlight Zapatillas Infantiles Stitch Azul Marino/Fucsia de Disney. Tallas 28 al 35",
+    "precio": 39.0,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/geox-j-fadinlight-zapatillas-infantiles-stitch-azul-marinofucsia-de-disney-tallas-28-al-35-2131560?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=geox-j-fadinlight-zapatillas-infantiles-stitch-azul-marinofucsia-de-disney-tallas-28-al-35-2131560"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "Chaqueta Levi's Castro con cremallera para hombre (S a XL)",
+    "precio": 39.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/chaqueta-levis-castro-con-cremallera-para-hombre-s-a-xl-2131554?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaqueta-levis-castro-con-cremallera-para-hombre-s-a-xl-2131554"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "ZAPATILLAS PUMA TAZON",
+    "precio": 37.37,
+    "descuento": 42,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B01H4CWG9E&o=tg"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "Sudadera Jack & Jones Male Sudadera Corte Relaxed Polyester Turquesa M. Con corte relaxed en poliéster suave ideal para ",
+    "precio": 19.12,
+    "descuento": 29,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0G95XZGYQ?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-26T14:01:22+00:00",
+    "titulo": "Monitor gaming Xiaomi G27i 2026. Panel IPS rápido de 27 pulgadas con 200 Hz y HDR 400 para una fluidez brutal.",
+    "precio": 99.8,
+    "descuento": 9,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4B1ybwn"
   }
 ]
