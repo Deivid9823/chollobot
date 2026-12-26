@@ -1600,5 +1600,32 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.ofertitas.es/tienda/?asin=B08TQQJVJ5&o=tg"
+  },
+  {
+    "ts": "2026-12-26T11:31:30+00:00",
+    "titulo": "Battlefield 6 Standard Edition PS5 | Videojuegos | Castellano + EA SPORTS FC 26 Standard Edition PS5 | Disco",
+    "precio": 33.06,
+    "descuento": 0,
+    "temperatura": 204,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B0HC3R3CNT?smid=A1AT7YVPFBWXBL&tag=pepperugc-21&ascsubtag=ppr-es-1057420830"
+  },
+  {
+    "ts": "2026-12-26T11:31:30+00:00",
+    "titulo": "PALO SELFIE TRÍPODE",
+    "precio": 9.06,
+    "descuento": 40,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0FYDLMRWD&o=tg"
+  },
+  {
+    "ts": "2026-12-26T11:31:30+00:00",
+    "titulo": "Reloj Inteligente Xiaomi Smartwatch 2025. Cuenta con modos deportivos avanzados, llamadas Bluetooth directas y monitoriz",
+    "precio": 23.71,
+    "descuento": 64,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4DmAn38"
   }
 ]
