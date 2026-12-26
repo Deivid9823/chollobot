@@ -13,10 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "final fantasy vii rebirth - gkc switch 2": "2026-12-12T10:11:12+00:00",
-    "resident evil 4 -75% en steam [hasta el 17 dic.]": "2026-12-12T10:21:08+00:00",
-    "torre pc caja midi tower darkflash ds900g negra (vidrio templado, atx/micro-atx/itx, gpu 425mm, liquida)": "2026-12-12T10:31:11+00:00",
-    "zapatillas skechers hotshot pyke hombre (plantilla memory foam, tallas 41 a 46) | envio y devolucion gratis con amazon prime": "2026-12-12T10:31:11+00:00",
     "tocadiscos inalambrico bluetooth sony ps-lx5bt (con cupon descuento) en amazon": "2026-12-12T10:41:13+00:00",
     "hp laserjet pro mfp 2302sdw": "2026-12-12T11:01:10+00:00",
     "chollazo blackview tablet": "2026-12-12T11:11:11+00:00",
@@ -2004,26 +2000,6 @@
       "p": null,
       "t": "",
       "ts": "2026-12-18T19:01:22+00:00"
-    },
-    "id:cm:2113021": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T10:11:12+00:00"
-    },
-    "id:cm:2113177": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T10:21:08+00:00"
-    },
-    "id:cm:2112595": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T10:31:11+00:00"
-    },
-    "asin:B0DJ3TP31C": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T10:31:11+00:00"
     },
     "asin:B0GFGLZ3FR": {
       "p": null,
@@ -12046,7 +12022,7 @@
       "ts": "2026-12-25T12:31:22+00:00"
     },
     "asin:B07SD3W9SN": {
-      "p": null,
+      "p": 29.94,
       "t": "",
       "ts": "2026-12-25T12:31:22+00:00"
     },
@@ -12834,6 +12810,36 @@
       "p": 32.5,
       "t": "levi's 501 original short bottom place",
       "ts": "2026-12-26T10:01:19+00:00"
+    },
+    "asin:B0F3DHLW8R": {
+      "p": 9.0,
+      "t": "adidas linear baseball cap – gorra unisex en 3 colores y varias tallas",
+      "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "id:cm:2131021": {
+      "p": 15.69,
+      "t": "cargador universal usb-c de 130w para portatil",
+      "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "id:cm:2131363": {
+      "p": 14.0,
+      "t": "camiseta helly hansen hh logo 3.0 hombre azul marino -60% | 14€ (antes 35€) tallas s/m/l en el corte ingles",
+      "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "id:cm:2131360": {
+      "p": 30.0,
+      "t": "recopilacion zalando moda hombre",
+      "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "asin:B06XHF8NSN": {
+      "p": 19.66,
+      "t": "pantalones helly hansen",
+      "ts": "2026-12-26T10:31:23+00:00"
+    },
+    "asin:B0CDXCSWMB": {
+      "p": 20.84,
+      "t": "monedero pepe jeans",
+      "ts": "2026-12-26T10:31:23+00:00"
     }
   },
   "falsos": {

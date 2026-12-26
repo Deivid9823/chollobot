@@ -288,5 +288,20 @@
     "min_price": 32.5,
     "ts": "2026-12-26T10:01:19+00:00",
     "title": "Levi's 501 Original Short Bottom Place"
+  },
+  "asin:B0F3DHLW8R": {
+    "min_price": 9.0,
+    "ts": "2026-12-26T10:31:23+00:00",
+    "title": "Adidas Linear Baseball Cap – Gorra unisex en 3 colores y varias tallas"
+  },
+  "asin:B06XHF8NSN": {
+    "min_price": 19.66,
+    "ts": "2026-12-26T10:31:23+00:00",
+    "title": "PANTALONES HELLY HANSEN"
+  },
+  "asin:B0CDXCSWMB": {
+    "min_price": 20.84,
+    "ts": "2026-12-26T10:31:23+00:00",
+    "title": "MONEDERO PEPE JEANS"
   }
 }
