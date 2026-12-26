@@ -1288,5 +1288,73 @@
       "Electrónica"
     ],
     "enlace": "https://tidd.ly/4DmAn38"
+  },
+  {
+    "h": "bbb52ec8af15",
+    "ts": "2026-12-26T12:01:19+00:00",
+    "titulo": "JBL Junior 320 BT, Auriculares Supraaurales para Niños, Violeta (varios colores)",
+    "precio": 40.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 204,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0DN6Q5QL9?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057429685"
+  },
+  {
+    "h": "8890dce85504",
+    "ts": "2026-12-26T12:01:19+00:00",
+    "titulo": "Túnez 5* 7 noches media pensión + vuelos desde Barcelona 22-29 ene 2027 (449 €/pers., 898 € total 2 adultos)",
+    "precio": 449.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "viajes",
+    "tipos": [
+      "viajes"
+    ],
+    "motivos": [
+      "Viajes BCN / hoteles / cruceros"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/tunez-5-7-noches-media-pension-vuelos-desde-barcelona-22-29-ene-2027-449-eurpers-898-eur-total-2-adultos-2131463?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tunez-5-7-noches-media-pension-vuelos-desde-barcelona-22-29-ene-2027-449-eurpers-898-eur-total-2-adultos-2131463"
+  },
+  {
+    "h": "17b2097e9fb1",
+    "ts": "2026-12-26T12:01:19+00:00",
+    "titulo": "CHÁNDAL UNDER ARMOUR KNIT",
+    "precio": 37.97,
+    "antes": null,
+    "descuento": 49,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0C5F63C2L&o=tg"
+  },
+  {
+    "h": "75e6b2bc5c9f",
+    "ts": "2026-12-26T12:01:19+00:00",
+    "titulo": "Sudadera Adidas Essentials Linear Fleece Hoodie Sweatshirt. Diseño cálido de forro polar suave y cómodo corte clásico para diario.",
+    "precio": 31.74,
+    "antes": null,
+    "descuento": 47,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Sudadera"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0CZP8TCJN?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
   }
 ]

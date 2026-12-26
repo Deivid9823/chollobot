@@ -13,12 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "brigandine abyss deluxe edition nintendo switch 2 (game-key card, sin espanol)": "2026-12-12T11:41:14+00:00",
-    "crunchyroll mega fan anual por ~5,59 € al ano": "2026-12-12T11:51:08+00:00",
-    "bose quietcomfort earbuds true wireless": "2026-12-12T11:51:08+00:00",
-    "baseus enerfill fc41 25.000 mah 145w, 2 cables usb-c integrados y pantalla digital (gris oscuro)": "2026-12-12T12:01:13+00:00",
-    "chollazo nikon z30": "2026-12-12T12:01:13+00:00",
-    "anunciado: −63 %. ¿chollo? no.": "2026-12-12T12:01:13+00:00",
     "ritual para parejas: masaje en pareja con tratamiento facial opcional.serenitee boutique spa, barcelona": "2026-12-12T12:11:09+00:00",
     "experiencia navidena:paseo en velero de madera barcelona con bebida o musica del 12 de diciembre al 6 de enero": "2026-12-12T12:11:09+00:00",
     "mortal kombat 1 ps5 (sp)": "2026-12-12T12:21:12+00:00",
@@ -1996,35 +1990,10 @@
       "t": "",
       "ts": "2026-12-18T19:01:22+00:00"
     },
-    "id:cm:2113269": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T11:41:14+00:00"
-    },
-    "id:cm:2113283": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T11:51:08+00:00"
-    },
     "asin:B0D8BZDPXB": {
       "p": null,
       "t": "",
       "ts": "2026-12-19T22:01:23+00:00"
-    },
-    "asin:B0GGXQFT7Q": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T12:01:13+00:00"
-    },
-    "asin:B0B5FCK2KN": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T12:01:13+00:00"
-    },
-    "id:tg:chollosconaura/1067": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T12:01:13+00:00"
     },
     "id:cm:2113309": {
       "p": null,
@@ -12840,12 +12809,36 @@
       "p": 23.71,
       "t": "reloj inteligente xiaomi smartwatch 2025. cuenta con modos deportivos avanzados, llamadas bluetooth directas y monitorizacion completa de sa",
       "ts": "2026-12-26T11:31:30+00:00"
+    },
+    "asin:B0DN6Q5QL9": {
+      "p": 40.0,
+      "t": "jbl junior 320 bt, auriculares supraaurales para ninos, violeta (varios colores)",
+      "ts": "2026-12-26T12:01:19+00:00"
+    },
+    "id:cm:2131463": {
+      "p": 449.0,
+      "t": "tunez 5* 7 noches media pension + vuelos desde barcelona 22-29 ene 2027 (449 €/pers., 898 € total 2 adultos)",
+      "ts": "2026-12-26T12:01:19+00:00"
+    },
+    "asin:B0C5F63C2L": {
+      "p": 37.97,
+      "t": "chandal under armour knit",
+      "ts": "2026-12-26T12:01:19+00:00"
+    },
+    "asin:B0CZP8TCJN": {
+      "p": 31.74,
+      "t": "sudadera adidas essentials linear fleece hoodie sweatshirt. diseno calido de forro polar suave y comodo corte clasico para diario.",
+      "ts": "2026-12-26T12:01:19+00:00"
     }
   },
   "falsos": {
     "auriculares inalambricos bluetooth": {
       "p": 23.99,
       "ts": "2026-12-25T15:11:13+00:00"
+    },
+    "jack & jones jacmick solid trunks 3": {
+      "p": 19.99,
+      "ts": "2026-12-26T12:01:19+00:00"
     }
   }
 }
