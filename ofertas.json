@@ -1393,5 +1393,68 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.amazon.es/dp/B0DB2HLSS9?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Chaleco de Hidratación SALOMON Active Skin 4 (Negro) - 4 L (Tallas XS a L)",
+    "precio": 62.99,
+    "descuento": 0,
+    "temperatura": 220,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0C5LYPKYY?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380795"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Adidas Men's Zapatilla Strutter",
+    "precio": 29.94,
+    "descuento": 0,
+    "temperatura": 196,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B07SFMD3GT?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380810"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Barra de Sonido Sonos Beam (2ª gen.) Wi-Fi - Blanco o Negro",
+    "precio": 296.65,
+    "descuento": 0,
+    "temperatura": 203,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "PRECIAZO TOP FUNDA PROTECTORA MANDO SPIDER NEGRA",
+    "precio": 2.78,
+    "descuento": 81,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://onelink.shein.com/65/6cdvuaee5rfy?ismg_ol=1IomCG40CzE_01_KOC-C"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "PRECIAZO CHAQUETA BOMBER",
+    "precio": 26.3,
+    "descuento": 47,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B091TVM42Z?linkCode=ogi&th=1&psc=1&language=es_ES"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Zapatillas deportivas Skechers Glide-Step Pro Waverra. Suela geométrica Glide-Step y parte superior de malla transpirabl",
+    "precio": 41.94,
+    "descuento": 48,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0GPFKC9ML?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Monitor - BenQ GW2491P, 23.8\" Full-HD, 120 Hz, 1 ms, IPS, Altura Ajustable, Tecnología Eye-Care, Negro",
+    "precio": 71.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/monitor-benq-gw2491p-238-full-hd-120-hz-1-ms-ips-altura-ajustable-tecnologia-eye-care-negro-2131315?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=monitor-benq-gw2491p-238-full-hd-120-hz-1-ms-ips-altura-ajustable-tecnologia-eye-care-negro-2131315"
   }
 ]

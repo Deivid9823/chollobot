@@ -13,10 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "megarecopilatorio nintendo switch y switch 2: 119 juegos con enlace directo de tienda (hasta -80 % )": "2026-12-12T09:21:23+00:00",
-    "hot wheels infinite rush para switch 2 y ps5": "2026-12-12T09:21:23+00:00",
-    "ark: survival ascended -75% en steam [prueba gratis hasta el 17 dic.]": "2026-12-12T09:31:11+00:00",
-    "suikoden i & ii hd remaster gate rune & dunan unification wars day one edition switch (sp)": "2026-12-12T09:31:11+00:00",
     "the blood of dawnwalker (ps5) - edicion fisica por 46,90€": "2026-12-12T09:51:10+00:00",
     "rayneo air 4 pro (gafas ar/xr, hdr10, pantalla 201\", audio b&o) – a 1 € de su minimo historico": "2026-12-12T09:51:10+00:00",
     "videojuego fisico tomb raider: definitive edition - ps4 (incluye todos los dlc, doblaje en espanol)": "2026-12-12T09:51:10+00:00",
@@ -2004,26 +2000,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2113077": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T09:21:23+00:00"
-    },
-    "id:cm:2112836": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T09:21:23+00:00"
-    },
-    "id:cm:2113087": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T09:31:11+00:00"
-    },
-    "id:cm:2113047": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T09:31:11+00:00"
-    },
     "asin:B0HGR7WNZV": {
       "p": null,
       "t": "",
@@ -12803,6 +12779,41 @@
       "p": 60.0,
       "t": "raton logitech mx ergo s. diseno ergonomico avanzado con trackball ajustable y reduccion de fatiga muscular del brazo.",
       "ts": "2026-12-26T09:01:32+00:00"
+    },
+    "asin:B0C5LYPKYY": {
+      "p": 62.99,
+      "t": "chaleco de hidratacion salomon active skin 4 (negro) - 4 l (tallas xs a l)",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "asin:B07SFMD3GT": {
+      "p": 29.94,
+      "t": "adidas men's zapatilla strutter",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "id:cm:2131031": {
+      "p": 296.65,
+      "t": "barra de sonido sonos beam (2a gen.) wi-fi - blanco o negro",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "id:tg:tuschollos/106296": {
+      "p": 2.78,
+      "t": "preciazo top funda protectora mando spider negra",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "asin:B091TVM42Z": {
+      "p": 26.3,
+      "t": "preciazo chaqueta bomber",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "asin:B0GPFKC9ML": {
+      "p": 41.94,
+      "t": "zapatillas deportivas skechers glide-step pro waverra. suela geometrica glide-step y parte superior de malla transpirable para una pisada ul",
+      "ts": "2026-12-26T09:31:19+00:00"
+    },
+    "id:cm:2131315": {
+      "p": 71.99,
+      "t": "monitor - benq gw2491p, 23.8\" full-hd, 120 hz, 1 ms, ips, altura ajustable, tecnologia eye-care, negro",
+      "ts": "2026-12-26T09:31:19+00:00"
     }
   },
   "falsos": {

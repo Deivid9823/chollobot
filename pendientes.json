@@ -860,5 +860,109 @@
       "Electrónica"
     ],
     "enlace": "https://www.amazon.es/dp/B0DB2HLSS9?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "b002ef5aa164",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Chaleco de Hidratación SALOMON Active Skin 4 (Negro) - 4 L (Tallas XS a L)",
+    "precio": 62.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 220,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Chaleco"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0C5LYPKYY?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380795"
+  },
+  {
+    "h": "a2075130cac7",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Adidas Men's Zapatilla Strutter",
+    "precio": 29.94,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 196,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.amazon.es/dp/B07SFMD3GT?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380810"
+  },
+  {
+    "h": "4f6ded3c32dd",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Barra de Sonido Sonos Beam (2ª gen.) Wi-Fi - Blanco o Negro",
+    "precio": 296.65,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 203,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031"
+  },
+  {
+    "h": "0fa8659291c8",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "PRECIAZO TOP FUNDA PROTECTORA MANDO SPIDER NEGRA",
+    "precio": 2.78,
+    "antes": null,
+    "descuento": 81,
+    "temperatura": 0,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Consolas VIP"
+    ],
+    "enlace": "https://onelink.shein.com/65/6cdvuaee5rfy?ismg_ol=1IomCG40CzE_01_KOC-C"
+  },
+  {
+    "h": "f28d50239f74",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "PRECIAZO CHAQUETA BOMBER",
+    "precio": 26.3,
+    "antes": null,
+    "descuento": 47,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Chaqueta"
+    ],
+    "enlace": "https://www.amazon.es/dp/B091TVM42Z?linkCode=ogi&th=1&psc=1&language=es_ES"
+  },
+  {
+    "h": "461fdf6c39f4",
+    "ts": "2026-12-26T09:31:19+00:00",
+    "titulo": "Zapatillas deportivas Skechers Glide-Step Pro Waverra. Suela geométrica Glide-Step y parte superior de malla transpirable para una pisada ultraligera y cómoda.",
+    "precio": 41.94,
+    "antes": null,
+    "descuento": 48,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0GPFKC9ML?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
   }
 ]
