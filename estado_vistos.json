@@ -13,7 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "touhou luna nights ps5 a 17.99 /5 year anniversary limited edition ps5 /switch a 39.99": "2026-12-12T00:41:13+00:00",
     "hytera s1 pro hyt-s35 u1 400-470mhz con pantalla oled de 1.3 pulgadas": "2026-12-12T01:51:10+00:00",
     "corsair 3500x argb media-torre atx caja de pc": "2026-12-12T02:33:55+00:00",
     "auriculares inalambricos sony wh-ch535 – bluetooth 6.0, 55 h de bateria, multipunto, y 360 reality audio (varios colores precio en cesta)": "2026-12-12T03:31:11+00:00",
@@ -2034,11 +2033,6 @@
     "1a5123d4686e6828": "2026-12-14T11:31:15+00:00"
   },
   "productos": {
-    "id:cm:2112753": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T00:41:13+00:00"
-    },
     "id:cm:2112803": {
       "p": null,
       "t": "",
@@ -12858,6 +12852,11 @@
       "p": 0.0,
       "t": "socio infantil del fc barcelona gratis hasta el 7 de enero (ahorro 112€)",
       "ts": "2026-12-26T00:31:31+00:00"
+    },
+    "asin:B00NQ4LS5I": {
+      "p": 35.0,
+      "t": "verbatim store 'n' go v3 usb stick i pen drive usb 3.2 gen 1 i 256gb i memory stick con mecanismo deslizante i usb 3 con interfaz",
+      "ts": "2026-12-26T01:01:19+00:00"
     }
   },
   "falsos": {
