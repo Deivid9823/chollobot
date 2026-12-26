@@ -13,9 +13,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "ring intercom audio y video + ring camara": "2026-12-14T10:41:12+00:00",
     "screamer ps5": "2026-12-15T14:31:10+00:00",
-    "nintendo switch sports resort nintendo switch 2 | recogida en tienda gratis": "2026-12-12T13:21:13+00:00",
-    "naiad ps5 fisico": "2026-12-12T13:21:13+00:00",
-    "kingroon secador de filamentos kr02 caja de secado 2kg pla petg abs": "2026-12-12T13:31:14+00:00",
     "under armour jet '23 - zapatillas de baloncesto": "2026-12-12T13:51:11+00:00",
     "oppo pad 5 pro - 8gb/256gb, 13.2\" uhd 3.4k 144hz, snapdragon 8 elite gen 5, dolby atmos, 13380mah, 67w | estudiantes | 489€ para el resto": "2026-12-12T13:51:11+00:00",
     "tirado de precio calefactor dreo": "2026-12-12T14:01:11+00:00",
@@ -1946,8 +1943,6 @@
     "auriculares inalambricos oppo enco buds3s. disfruta de conexion bluetooth 5.4, drivers de 12,4 milimetros y una autonomia total de hasta 54 horas.": "2026-12-25T15:01:16+00:00"
   },
   "directo_hashes": {
-    "74d994939e30e495": "2026-12-12T13:31:14+00:00",
-    "ee1069a54efb018c": "2026-12-12T13:31:14+00:00",
     "09f7ea8c501f7811": "2026-12-12T15:31:12+00:00",
     "925a22d5d1a428c7": "2026-12-12T17:51:12+00:00",
     "3e0cc03556cc9766": "2026-12-12T18:31:12+00:00",
@@ -1986,21 +1981,6 @@
       "p": null,
       "t": "",
       "ts": "2026-12-19T22:01:23+00:00"
-    },
-    "id:cm:2113321": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T13:21:13+00:00"
-    },
-    "id:cm:2113403": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T13:21:13+00:00"
-    },
-    "id:cm:2091589": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-12T13:31:14+00:00"
     },
     "id:cm:2111589": {
       "p": null,
@@ -12801,6 +12781,31 @@
       "p": 100.0,
       "t": "zapatillas new balance 1906 unisex en color shipyard/oregano",
       "ts": "2026-12-26T13:01:23+00:00"
+    },
+    "asin:B0BG3B6NQJ": {
+      "p": 18.25,
+      "t": "gant reg archive shield ss t-shirt camiseta hombre (pack de 1)",
+      "ts": "2026-12-26T13:31:18+00:00"
+    },
+    "ali:3256811596176238": {
+      "p": 18.36,
+      "t": "precio top compresor de aire portatil digital con lampara led",
+      "ts": "2026-12-26T13:31:18+00:00"
+    },
+    "asin:B0F442FDWX": {
+      "p": 22.94,
+      "t": "sudadera jack & jones",
+      "ts": "2026-12-26T13:31:18+00:00"
+    },
+    "id:tg:chollistas/70489": {
+      "p": 15.2,
+      "t": "altavoz karaoke ipsdi. incluye dos microfonos inalambricos y luces led para animar fiestas con reproduccion desde tarjetas tf y usb.",
+      "ts": "2026-12-26T13:31:18+00:00"
+    },
+    "id:tg:chollistas/70490": {
+      "p": 18.2,
+      "t": "movil [minimo [minimo actual] auriculares redmi. ofrecer llamadas mas claras.",
+      "ts": "2026-12-26T13:31:18+00:00"
     }
   },
   "falsos": {
