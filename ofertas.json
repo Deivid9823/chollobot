@@ -1303,5 +1303,32 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.chollometro.com/ofertas/zapatilla-adidas-disney-mickey-mouse-grand-court-2131170?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatilla-adidas-disney-mickey-mouse-grand-court-2131170"
+  },
+  {
+    "ts": "2026-12-26T08:31:22+00:00",
+    "titulo": "Zapatillas Hombre Munich Open 01 (Tallas 40 a 46)",
+    "precio": 21.0,
+    "descuento": 0,
+    "temperatura": 212,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FFTH45W8?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057359805"
+  },
+  {
+    "ts": "2026-12-26T08:31:22+00:00",
+    "titulo": "Teléfono Inalámbrico Single Panasonic KX-TG6851SPB - Negro",
+    "precio": 29.99,
+    "descuento": 0,
+    "temperatura": 210,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020"
+  },
+  {
+    "ts": "2026-12-26T08:31:22+00:00",
+    "titulo": "Google Pixel 11 - Smartphone Android Libre - 256GB (Aún más barato, 599.00€ con prime student)",
+    "precio": 599.9,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "suscripciones",
+    "enlace": "https://www.amazon.es/dp/B0H62MVFND?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057359832"
   }
 ]
