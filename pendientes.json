@@ -1356,5 +1356,41 @@
       "Sudadera"
     ],
     "enlace": "https://www.amazon.es/dp/B0CZP8TCJN?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "3b10b4edc3a5",
+    "ts": "2026-12-26T12:31:25+00:00",
+    "titulo": "Videojuego FATAL FURY: City of the Wolves - Deluxe Edition - PS5. La esperada entrega de lucha con renovados gráficos y combates intensos para tu consola.",
+    "precio": 26.0,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "vip",
+    "tipos": [
+      "vip"
+    ],
+    "motivos": [
+      "Consolas VIP",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4iZ58lI"
+  },
+  {
+    "h": "c9d0f26b030b",
+    "ts": "2026-12-26T12:31:25+00:00",
+    "titulo": "Smartphone POCO C95 Pro 6GB/128GB. Pantalla fluida a 120Hz, enorme batería de 7500mAh con carga rápida y cámara dual de 50MP.",
+    "precio": 172.6,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4B0nfzh"
   }
 ]
