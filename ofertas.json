@@ -2221,5 +2221,50 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://tidd.ly/4Bakiwe"
+  },
+  {
+    "ts": "2026-12-27T05:32:18+00:00",
+    "titulo": "JOMA- Camiseta Deportiva Manga Corta",
+    "precio": 4.99,
+    "descuento": 0,
+    "temperatura": 215,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B00J28D2ZQ?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057687746"
+  },
+  {
+    "ts": "2026-12-27T05:32:18+00:00",
+    "titulo": "Eneba: Cupón del 15% Para Cualquier Juego o DLC",
+    "precio": null,
+    "descuento": 0,
+    "temperatura": 266,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/eneba-cupon-del-15-para-cualquier-juego-o-dlc-2132047?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=eneba-cupon-del-15-para-cualquier-juego-o-dlc-2132047"
+  },
+  {
+    "ts": "2026-12-27T05:32:18+00:00",
+    "titulo": "Camiseta Nike Legend Icon del Miami Dolphins - Hombre",
+    "precio": 6.0,
+    "descuento": 0,
+    "temperatura": 212,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/camiseta-nike-legend-icon-del-miami-dolphins-hombre-2131971?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=camiseta-nike-legend-icon-del-miami-dolphins-hombre-2131971"
+  },
+  {
+    "ts": "2026-12-27T05:32:18+00:00",
+    "titulo": "1 Alfombrilla De Ratón En Español Con Atajos De Teclado Para Excel, Word, Ppt, 300 X 250 Mm Base Antideslizante De Polié",
+    "precio": 6.74,
+    "descuento": 0,
+    "temperatura": 240,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0GRZBHNQH?smid=A31Y7CXWDQN16S&tag=pepperegc0e-21&ascsubtag=ppr-es-1057687750"
+  },
+  {
+    "ts": "2026-12-27T05:32:18+00:00",
+    "titulo": "Soundcore Space One Pro Auriculares Inalámbricos con Cancelación de Ruido Activa Blanco Crema",
+    "precio": 84.89,
+    "descuento": 0,
+    "temperatura": 207,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/soundcore-space-one-pro-auriculares-inalambricos-con-cancelacion-de-ruido-activa-blanco-crema-2126643?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=soundcore-space-one-pro-auriculares-inalambricos-con-cancelacion-de-ruido-activa-blanco-crema-2126643"
   }
 ]
