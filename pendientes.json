@@ -1,1 +1,159 @@
-[]
+[
+  {
+    "h": "2a761cff0b97",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Vaqueros slim fit hombre JACK & JONES Jjiglenn Jjicon (Blue Denim)",
+    "precio": 23.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 257,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.amazon.es/dp/B075VH6DHW?tag=pepperegc0e-21&ascsubtag=ppr-es-1058059070"
+  },
+  {
+    "h": "1a0d57dbeb9d",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "NNormal cadí Zapatillas de trail running hombre",
+    "precio": 105.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 203,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/nnormal-tomir-20-2132827?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nnormal-tomir-20-2132827"
+  },
+  {
+    "h": "9e6b71bc7ef2",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Recopilación amigo invisible Flying Tiger desde 0,75€ hasta 4€: juegos, tazas, calcetines y portavelas rebajados",
+    "precio": 0.75,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 219,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Calcetines"
+    ],
+    "enlace": "https://www.chollometro.com/ofertas/recopilacion-amigo-invisible-flying-tiger-desde-075eur-hasta-4eur-juegos-tazas-calcetines-y-portavelas-rebajados-2132785?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-amigo-invisible-flying-tiger-desde-075eur-hasta-4eur-juegos-tazas-calcetines-y-portavelas-rebajados-2132785"
+  },
+  {
+    "h": "3c3f42c09a0c",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "CHOLLAZO CHAQUETA BOMBER",
+    "precio": 19.99,
+    "antes": null,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Chaqueta"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0F445V1QX?linkCode=ogi&th=1&psc=1&language=es_ES"
+  },
+  {
+    "h": "2fd6884b2f31",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Smartphone POCO M8 5G NFC. Disfruta de su pantalla Flow AMOLED de 120 Hz, potente procesador Snapdragon 6 Gen 3 y gran batería de 5520 mAh con carga rápida.",
+    "precio": 249.3,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4ujsxn2"
+  },
+  {
+    "h": "5c775adeaa3c",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Licuadora y procesador de alimentos TKKEACE. Potencia de 2000 W y diseño de uso comercial para preparar batidos y triturar hielo.",
+    "precio": 19.5,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4uldgSG"
+  },
+  {
+    "h": "ea9d92241b3d",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Pantalones cargo slim Jack & Jones. Diseño casual con prácticos bolsillos laterales, ideal para disfrutar de la comodidad y lucir un estilo urbano y moderno.",
+    "precio": 25.0,
+    "antes": null,
+    "descuento": 58,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Pantalón hombre"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FWKV1R4V?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "h": "c68658b40b0c",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "Consola portátil retro de videojuegos. Pantalla LCD a color de 3 pulgadas y divertido formato de 8 bits para jugar en cualquier lugar.",
+    "precio": 16.8,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://tidd.ly/4B7hZdn"
+  },
+  {
+    "h": "a9c955d9d25a",
+    "ts": "2026-12-28T02:03:53+00:00",
+    "titulo": "La chaqueta Joma Basilea de hombre baja a 21,99€ en Amazon, 33€ menos que antes",
+    "precio": 21.99,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Chaqueta"
+    ],
+    "enlace": "https://www.blogdechollos.com/ofertas/la-chaqueta-joma-basilea-de-hombre-baja-a-21-99-en-amazon-33-menos-que-antes-2133111/"
+  }
+]
