@@ -1,248 +1,5 @@
 [
   {
-    "ts": "2026-12-26T04:01:16+00:00",
-    "titulo": "Shark StainStriker PX200EUT limpiatapicerías portátil 450W",
-    "precio": 90.04,
-    "descuento": 0,
-    "temperatura": 203,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0CXMC73YV?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057316506"
-  },
-  {
-    "ts": "2026-12-26T05:31:30+00:00",
-    "titulo": "Tarjeta MicroSDXC Silicon Power SP512GBSTXDU3V20AB 512GB 100MB/s UHS-I U3 V30",
-    "precio": 82.28,
-    "descuento": 0,
-    "temperatura": 200,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/tarjeta-microsdxc-silicon-power-sp512gbstxdu3v20ab-512gb-100mbs-uhs-i-u3-v30-2130947?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tarjeta-microsdxc-silicon-power-sp512gbstxdu3v20ab-512gb-100mbs-uhs-i-u3-v30-2130947"
-  },
-  {
-    "ts": "2026-12-26T06:31:18+00:00",
-    "titulo": "Logitech G G923 Racing Wheel and Pedals para PC - Negro TRUEFORCE 1000 Hz, pedales de alta respuesta",
-    "precio": 179.99,
-    "descuento": 0,
-    "temperatura": 201,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0HBX91GYB?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057331914"
-  },
-  {
-    "ts": "2026-12-26T07:01:19+00:00",
-    "titulo": "adidas - Tiro24 Football Shorts",
-    "precio": 4.0,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/adidas-tiro24-football-shorts-2131088?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-tiro24-football-shorts-2131088"
-  },
-  {
-    "ts": "2026-12-26T07:01:19+00:00",
-    "titulo": "CHOLLAZO CÁMARA EXTERIOR TAPO C425 2K",
-    "precio": 65.9,
-    "descuento": 56,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0CMCWXPFX?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=velardemp-21&linkId=B0CMCWXPFX_1796073401844"
-  },
-  {
-    "ts": "2026-12-26T07:31:21+00:00",
-    "titulo": "SUDADERA ADIDAS SQUADRA",
-    "precio": 21.95,
-    "descuento": 51,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B0CZ7JHKH2&o=tg"
-  },
-  {
-    "ts": "2026-12-26T07:31:21+00:00",
-    "titulo": "CAMISA JACK & JONES",
-    "precio": 13.73,
-    "descuento": 66,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B0G26BVM1S&o=tg"
-  },
-  {
-    "ts": "2026-12-26T08:01:26+00:00",
-    "titulo": "Joma - Camiseta Deportiva Manga Larga Hombre.",
-    "precio": 5.65,
-    "descuento": 0,
-    "temperatura": 195,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B07P8QWTC7?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057350524"
-  },
-  {
-    "ts": "2026-12-26T08:01:26+00:00",
-    "titulo": "Alex Kidd in Miracle World DX (PS4 y PS5, digital) - PlayStation Store",
-    "precio": 1.99,
-    "descuento": 90,
-    "temperatura": 235,
-    "perfil": "vip",
-    "enlace": "https://www.chollometro.com/ofertas/alex-kidd-in-miracle-world-dx-ps4-y-ps5-digital-playstation-store-2131114?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alex-kidd-in-miracle-world-dx-ps4-y-ps5-digital-playstation-store-2131114"
-  },
-  {
-    "ts": "2026-12-26T08:01:26+00:00",
-    "titulo": "Zapatilla adidas Disney Mickey Mouse Grand Court",
-    "precio": 30.25,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/zapatilla-adidas-disney-mickey-mouse-grand-court-2131170?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatilla-adidas-disney-mickey-mouse-grand-court-2131170"
-  },
-  {
-    "ts": "2026-12-26T08:31:22+00:00",
-    "titulo": "Zapatillas Hombre Munich Open 01 (Tallas 40 a 46)",
-    "precio": 21.0,
-    "descuento": 0,
-    "temperatura": 212,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0FFTH45W8?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057359805"
-  },
-  {
-    "ts": "2026-12-26T08:31:22+00:00",
-    "titulo": "Teléfono Inalámbrico Single Panasonic KX-TG6851SPB - Negro",
-    "precio": 29.99,
-    "descuento": 0,
-    "temperatura": 210,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020"
-  },
-  {
-    "ts": "2026-12-26T08:31:22+00:00",
-    "titulo": "Google Pixel 11 - Smartphone Android Libre - 256GB (Aún más barato, 599.00€ con prime student)",
-    "precio": 599.9,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "suscripciones",
-    "enlace": "https://www.amazon.es/dp/B0H62MVFND?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057359832"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Sonos Ace Auriculares Diadema Inalámbricos | ANC, Dolby Atmos, aptX Lossless, Bluetooth 5.4, USB-C, Multipunto, 30h (Neg",
-    "precio": 169.15,
-    "descuento": 0,
-    "temperatura": 220,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/sonos-ace-auriculares-diadema-inalambricos-anc-dolby-atmos-aptx-lossless-bluetooth-54-usb-c-multipunto-30h-negro-o-blanco-2131010?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sonos-ace-auriculares-diadema-inalambricos-anc-dolby-atmos-aptx-lossless-bluetooth-54-usb-c-multipunto-30h-negro-o-blanco-2131010"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Assassin's Creed Shadows Standard Edition",
-    "precio": 19.99,
-    "descuento": 0,
-    "temperatura": 231,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/assassins-creed-shadows-standard-edition-2131162?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=assassins-creed-shadows-standard-edition-2131162"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Garmin fēnix 8 Pro MicroLED 51 mm LTE, zafiro y titanio",
-    "precio": 799.99,
-    "descuento": 0,
-    "temperatura": 227,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/garmin-fenix-8-pro-microled-51-mm-lte-zafiro-y-titanio-2131161?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=garmin-fenix-8-pro-microled-51-mm-lte-zafiro-y-titanio-2131161"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Disipador CPU AM5 \"Cooler Master Hyper 212\"",
-    "precio": 13.16,
-    "descuento": 0,
-    "temperatura": 225,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/disipador-cpu-am5-cooler-master-hyper-212-2130946?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=disipador-cpu-am5-cooler-master-hyper-212-2130946"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Barra de sonido Sonos Ray Negro o Blanco",
-    "precio": 152.15,
-    "descuento": 0,
-    "temperatura": 227,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-ray-negro-o-blanco-2131033?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=barra-de-sonido-sonos-ray-negro-o-blanco-2131033"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Camisa de manga larga Jack & Jones Parker. Un básico versátil y elegante perfecto para tus looks diarios o eventos espec",
-    "precio": 17.99,
-    "descuento": 64,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0C1CVF624?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-26T09:01:32+00:00",
-    "titulo": "Ratón Logitech MX Ergo S. Diseño ergonómico avanzado con trackball ajustable y reducción de fatiga muscular del brazo.",
-    "precio": 60.0,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0DB2HLSS9?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "Chaleco de Hidratación SALOMON Active Skin 4 (Negro) - 4 L (Tallas XS a L)",
-    "precio": 62.99,
-    "descuento": 0,
-    "temperatura": 220,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0C5LYPKYY?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380795"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "Adidas Men's Zapatilla Strutter",
-    "precio": 29.94,
-    "descuento": 0,
-    "temperatura": 196,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B07SFMD3GT?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057380810"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "Barra de Sonido Sonos Beam (2ª gen.) Wi-Fi - Blanco o Negro",
-    "precio": 296.65,
-    "descuento": 0,
-    "temperatura": 203,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "PRECIAZO TOP FUNDA PROTECTORA MANDO SPIDER NEGRA",
-    "precio": 2.78,
-    "descuento": 81,
-    "temperatura": 0,
-    "perfil": "vip",
-    "enlace": "https://onelink.shein.com/65/6cdvuaee5rfy?ismg_ol=1IomCG40CzE_01_KOC-C"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "PRECIAZO CHAQUETA BOMBER",
-    "precio": 26.3,
-    "descuento": 47,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B091TVM42Z?linkCode=ogi&th=1&psc=1&language=es_ES"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "Zapatillas deportivas Skechers Glide-Step Pro Waverra. Suela geométrica Glide-Step y parte superior de malla transpirabl",
-    "precio": 41.94,
-    "descuento": 48,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0GPFKC9ML?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-26T09:31:19+00:00",
-    "titulo": "Monitor - BenQ GW2491P, 23.8\" Full-HD, 120 Hz, 1 ms, IPS, Altura Ajustable, Tecnología Eye-Care, Negro",
-    "precio": 71.99,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/monitor-benq-gw2491p-238-full-hd-120-hz-1-ms-ips-altura-ajustable-tecnologia-eye-care-negro-2131315?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=monitor-benq-gw2491p-238-full-hd-120-hz-1-ms-ips-altura-ajustable-tecnologia-eye-care-negro-2131315"
-  },
-  {
     "ts": "2026-12-26T10:01:19+00:00",
     "titulo": "Grupo Erik - Alfombrilla XXL Los Simpson (80 × 35 cm)",
     "precio": 12.77,
@@ -1600,5 +1357,140 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.blogdechollos.com/ofertas/la-chaqueta-joma-basilea-de-hombre-baja-a-21-99-en-amazon-33-menos-que-antes-2133111/"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Ellesse LOCHI - Chaqueta de entrenamiento (2 colores)",
+    "precio": 24.0,
+    "descuento": 0,
+    "temperatura": 248,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/ellesse-lochi-chaqueta-de-entrenamiento-2-colores-2133608?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ellesse-lochi-chaqueta-de-entrenamiento-2-colores-2133608"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Altavoz Bluetooth Bose SoundLink Flex (2.ª Gen.) Arenisca (IP67, 12h, PositionIQ, Bluetooth 5.3, USB-C)",
+    "precio": 91.11,
+    "descuento": 0,
+    "temperatura": 247,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0D6W8GSL3?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058148817"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "REEBOK - Camisetas Santo (x3) - Multicolor",
+    "precio": 16.99,
+    "descuento": 0,
+    "temperatura": 245,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/reebok-camisetas-santo-x3-multicolor-2133446?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=reebok-camisetas-santo-x3-multicolor-2133446"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "DIM - Boxer Mix And Colors (x3) - algodón - varios colores",
+    "precio": 8.99,
+    "descuento": 0,
+    "temperatura": 297,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/dim-boxer-mix-and-colors-x3-algodon-varios-colores-2133591?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dim-boxer-mix-and-colors-x3-algodon-varios-colores-2133591"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Recopilación mandos Nintendo Switch 2 y Classics (Joy-Con 2 - 62€, GameCube -48€, Nintendo 64 -34€, PowerA Lumectra - 27",
+    "precio": 34.99,
+    "descuento": 30,
+    "temperatura": 275,
+    "perfil": "vip",
+    "enlace": "https://www.chollometro.com/ofertas/recopilacion-mandos-nintendo-switch-2-y-classics-joy-con-2-62eur-gamecube-48eur-nintendo-64-27eur-34eur-powera-lumectra-2133595?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-mandos-nintendo-switch-2-y-classics-joy-con-2-62eur-gamecube-48eur-nintendo-64-27eur-34eur-powera-lumectra-2133595"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Ls Sportiva Mutant Hombre Zapatillas Trail Running",
+    "precio": 85.0,
+    "descuento": 0,
+    "temperatura": 283,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/ls-sportiva-mutant-hombre-zapatillas-trail-running-2133590?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ls-sportiva-mutant-hombre-zapatillas-trail-running-2133590"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "MechDefender - Tower Defense (PC, Epic Games Store)",
+    "precio": 0.17,
+    "descuento": 95,
+    "temperatura": 213,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/mechdefender-tower-defense-pc-epic-games-store-2133302?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mechdefender-tower-defense-pc-epic-games-store-2133302"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Título: OM SYSTEM M.Zuiko Digital 25mm F1.8 II (Micro 4/3, sellado IPX1, 156g) por 290€ con cupón de 60€",
+    "precio": 290.0,
+    "descuento": 35,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0DV9N147M?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058148843"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "Sudadera con capucha PUMA Essentials No. 1 Logo Hombre Negra (Tallas S, L y XL)",
+    "precio": 21.0,
+    "descuento": 58,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0D2R5BZSY?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058148847"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "A PRECIAZO ESCRITORIO EN FORMA DE L CON ILUMINACIÓN LED Y ENCHUFES",
+    "precio": 152.96,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.aliexpress.us/item/3256812912995026.html?aff_fcid=442ede0f531c4143a814e0149f1f9465-1798450920539-06294-_c4sVJEha&aff_fsk=_c4sVJEha&aff_platform=api-new-link-generate&sk=_c4sVJEha&aff_trace_key=442ede0f531c4143a814e0149f1f9465-1798450920539-06294-_c4sVJEha&terminal_id=7845025b31f74428b58dc9c6527b0927&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "PUMA Zapatillas para Interior Varion II",
+    "precio": 23.2,
+    "descuento": 35,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0BLHRNGNK?tag=chollosauratg-21&ascsubtag=srctok-344312f132f5e415&btn_type=ss&btn_ref=srctok-344312f132f5e415"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "PRECIAZO BOTAS PINEHURST",
+    "precio": 47.87,
+    "descuento": 20,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B095HZGKPS?linkCode=ogi&th=1&psc=1&language=es_ES"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "CAMISETA UNDER ARMOUR",
+    "precio": 13.97,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0C12KW5SH&o=tg"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "CAMISETA ADIDAS ENTRADA26",
+    "precio": 13.75,
+    "descuento": 45,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0F3N7HNFD&o=tg"
+  },
+  {
+    "ts": "2026-12-28T09:41:42+00:00",
+    "titulo": "PANTALÓN CORTO ADIDAS",
+    "precio": 13.95,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0CZ9RV4XN&o=tg"
   }
 ]
