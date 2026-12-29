@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "h": "1b8a3c4825fb",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "BISOUSOX Calcetines Divertidos para Hombres 39-46 Regalo para Hombres Algodón Colorido Calcetines de Vestir para Hombre",
+    "precio": 10.82,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 200,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Calcetines"
+    ],
+    "enlace": "https://www.amazon.es/dp/B086X52CTN?smid=A2GRV1UFBYKCFH&tag=pepperegc0e-21&ascsubtag=ppr-es-1058467500"
+  },
+  {
+    "h": "c8aa8cca5941",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "Calcetines adidas",
+    "precio": 5.85,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 210,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Calcetines"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0BP2QRWDR?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058467501"
+  },
+  {
+    "h": "0aea74215d02",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "Belkin kit de carga 5 en 1: batería externa 10.000 mAh, 2 cargadores USB-C 25 W, cable USB-C 60 W y estuche",
+    "precio": 23.61,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 297,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0FG8FLJLR?tag=pepperegc0e-21&ascsubtag=ppr-es-1058467504"
+  },
+  {
+    "h": "f34e7c21d690",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "COMPRESOR PORTÁTIL 8000mAh",
+    "precio": 49.99,
+    "antes": null,
+    "descuento": 51,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0HJ5RJQCD?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "h": "56c2c8dec83e",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "Xiaomi Buds 3 Star Wars Edition",
+    "precio": 49.0,
+    "antes": null,
+    "descuento": 23,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "tipos": [
+      "electronica"
+    ],
+    "motivos": [
+      "Electrónica",
+      "Mínimo histórico"
+    ],
+    "enlace": "https://www.amazon.es/dp/B0BW1685QN?tag=chollosauratg-21&ascsubtag=srctok-02334a102cc677d8&btn_type=ss&btn_ref=srctok-02334a102cc677d8"
+  },
+  {
+    "h": "c484aa976954",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "Zapatillas running Nike Hm4400. Suela plana y diseño práctico en color negro, ideales para acompañar sus carreras diarias.",
+    "precio": 39.65,
+    "antes": null,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Zapatillas",
+      "Mira si queda la 46"
+    ],
+    "enlace": "https://tidd.ly/4Dj2JLN"
+  },
+  {
+    "h": "aa75fee41d6e",
+    "ts": "2026-12-29T03:12:30+00:00",
+    "titulo": "Amazon deja el polo Joma Hobby para hombre a 7,65€, lejos de los 20,71€ de media en 90 días",
+    "precio": 7.65,
+    "antes": null,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "tipos": [
+      "ropa"
+    ],
+    "motivos": [
+      "Polo"
+    ],
+    "enlace": "https://www.blogdechollos.com/ofertas/amazon-deja-el-polo-joma-hobby-para-hombre-a-7-65-lejos-de-los-20-71-de-media-en-90-dias-2134284/"
+  }
+]
