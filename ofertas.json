@@ -1,50 +1,5 @@
 [
   {
-    "ts": "2026-12-27T05:32:18+00:00",
-    "titulo": "JOMA- Camiseta Deportiva Manga Corta",
-    "precio": 4.99,
-    "descuento": 0,
-    "temperatura": 215,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B00J28D2ZQ?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1057687746"
-  },
-  {
-    "ts": "2026-12-27T05:32:18+00:00",
-    "titulo": "Eneba: Cupón del 15% Para Cualquier Juego o DLC",
-    "precio": null,
-    "descuento": 0,
-    "temperatura": 266,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/eneba-cupon-del-15-para-cualquier-juego-o-dlc-2132047?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=eneba-cupon-del-15-para-cualquier-juego-o-dlc-2132047"
-  },
-  {
-    "ts": "2026-12-27T05:32:18+00:00",
-    "titulo": "Camiseta Nike Legend Icon del Miami Dolphins - Hombre",
-    "precio": 6.0,
-    "descuento": 0,
-    "temperatura": 212,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/camiseta-nike-legend-icon-del-miami-dolphins-hombre-2131971?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=camiseta-nike-legend-icon-del-miami-dolphins-hombre-2131971"
-  },
-  {
-    "ts": "2026-12-27T05:32:18+00:00",
-    "titulo": "1 Alfombrilla De Ratón En Español Con Atajos De Teclado Para Excel, Word, Ppt, 300 X 250 Mm Base Antideslizante De Polié",
-    "precio": 6.74,
-    "descuento": 0,
-    "temperatura": 240,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0GRZBHNQH?smid=A31Y7CXWDQN16S&tag=pepperegc0e-21&ascsubtag=ppr-es-1057687750"
-  },
-  {
-    "ts": "2026-12-27T05:32:18+00:00",
-    "titulo": "Soundcore Space One Pro Auriculares Inalámbricos con Cancelación de Ruido Activa Blanco Crema",
-    "precio": 84.89,
-    "descuento": 0,
-    "temperatura": 207,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/soundcore-space-one-pro-auriculares-inalambricos-con-cancelacion-de-ruido-activa-blanco-crema-2126643?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=soundcore-space-one-pro-auriculares-inalambricos-con-cancelacion-de-ruido-activa-blanco-crema-2126643"
-  },
-  {
     "ts": "2026-12-27T12:02:18+00:00",
     "titulo": "Sudadera NIKE NFL Madrid - 2 modelos",
     "precio": 16.0,
@@ -961,5 +916,104 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.chollometro.com/ofertas/zapatillas-salomon-xc-roam-azules-unisex-por-60eur-50-tallas-42-a-47-2134648?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-salomon-xc-roam-azules-unisex-por-60eur-50-tallas-42-a-47-2134648"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Hyper Drive USB C Hub, Net 6 en 2 para MacBook Pro Air",
+    "precio": 8.48,
+    "descuento": 0,
+    "temperatura": 214,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B07D35JNSJ?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058566637"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Camiseta Real Betis Segunda Equipación Hombre 24/25",
+    "precio": 23.99,
+    "descuento": 0,
+    "temperatura": 239,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/camiseta-futbol-segunda-equipacion-hombre-2425-2134591?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=camiseta-futbol-segunda-equipacion-hombre-2425-2134591"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Pack 36 Pilas Alcalinas AA Amazon Basics (1,5V, Vida Útil 10 Años) | 10,09€ con Suscríbete y Ahorra (11,21€ Compra Única",
+    "precio": 10.09,
+    "descuento": 40,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B094D541XW?tag=pepperegc0e-21&ascsubtag=ppr-es-1058566667"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "CALENTADOR KQWVZ 800W",
+    "precio": 17.99,
+    "descuento": 44,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0H7R2MZFV?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "JACK & JONES SLIM CHINOS",
+    "precio": 39.99,
+    "descuento": 55,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0CXQ55QFQ?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "ZAPATILLAS ADIDAS CRAZYCHAOS",
+    "precio": 35.94,
+    "descuento": 55,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0D1CKXHQX&o=tg"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Videojuego Saros PlayStation 5 Edición Estándar. Sumérgete en una apasionante aventura con gráficos asombrosos y tiempos",
+    "precio": 36.84,
+    "descuento": 54,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B0G6ZHJ9X9?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Consola Nintendo Switch OLED. Disfruta de una vibrante pantalla de siete pulgadas y almacenamiento interno de sesenta y ",
+    "precio": 309.0,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/49FqAYI"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Cámara de vigilancia Tapo C200P2. Vigila cada rincón en resolución FHD 1080p con giro de 360 grados y visión nocturna ní",
+    "precio": 59.99,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0CDCL38KZ?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Teléfono inteligente DOOGEE M30. Pantalla de 6,88 pulgadas, 256 GB de almacenamiento, cámara de 64 MP y gran batería de ",
+    "precio": 150.3,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4B5Cffd"
+  },
+  {
+    "ts": "2026-12-29T10:49:56+00:00",
+    "titulo": "Pack HyperX Cloud III S + Pulsefire Haste 2 Wireless por 109,99 €",
+    "precio": 109.99,
+    "descuento": 58,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=544659&clickref=lr-tecnologia-telegram-andro4all-chollos-oferta-de-compras-hyperx-cloud3s-2026-12-24&ued=https%3A%2F%2Fwww.pccomponentes.com%2Fhyperx-cloud-iii-s-auriculares-gaming-inalambricos-plus-pulsefire-haste-2-wireless-raton-gaming-26000dpi"
   }
 ]
