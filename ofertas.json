@@ -1,86 +1,5 @@
 [
   {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Vaqueros slim fit hombre JACK & JONES Jjiglenn Jjicon (Blue Denim)",
-    "precio": 23.99,
-    "descuento": 0,
-    "temperatura": 257,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B075VH6DHW?tag=pepperegc0e-21&ascsubtag=ppr-es-1058059070"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "NNormal cadí Zapatillas de trail running hombre",
-    "precio": 105.99,
-    "descuento": 0,
-    "temperatura": 203,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/nnormal-tomir-20-2132827?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nnormal-tomir-20-2132827"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Recopilación amigo invisible Flying Tiger desde 0,75€ hasta 4€: juegos, tazas, calcetines y portavelas rebajados",
-    "precio": 0.75,
-    "descuento": 0,
-    "temperatura": 219,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/recopilacion-amigo-invisible-flying-tiger-desde-075eur-hasta-4eur-juegos-tazas-calcetines-y-portavelas-rebajados-2132785?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-amigo-invisible-flying-tiger-desde-075eur-hasta-4eur-juegos-tazas-calcetines-y-portavelas-rebajados-2132785"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "CHOLLAZO CHAQUETA BOMBER",
-    "precio": 19.99,
-    "descuento": 50,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0F445V1QX?linkCode=ogi&th=1&psc=1&language=es_ES"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Smartphone POCO M8 5G NFC. Disfruta de su pantalla Flow AMOLED de 120 Hz, potente procesador Snapdragon 6 Gen 3 y gran b",
-    "precio": 249.3,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/4ujsxn2"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Licuadora y procesador de alimentos TKKEACE. Potencia de 2000 W y diseño de uso comercial para preparar batidos y tritur",
-    "precio": 19.5,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/4uldgSG"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Pantalones cargo slim Jack & Jones. Diseño casual con prácticos bolsillos laterales, ideal para disfrutar de la comodida",
-    "precio": 25.0,
-    "descuento": 58,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0FWKV1R4V?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "Consola portátil retro de videojuegos. Pantalla LCD a color de 3 pulgadas y divertido formato de 8 bits para jugar en cu",
-    "precio": 16.8,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/4B7hZdn"
-  },
-  {
-    "ts": "2026-12-28T02:03:53+00:00",
-    "titulo": "La chaqueta Joma Basilea de hombre baja a 21,99€ en Amazon, 33€ menos que antes",
-    "precio": 21.99,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.blogdechollos.com/ofertas/la-chaqueta-joma-basilea-de-hombre-baja-a-21-99-en-amazon-33-menos-que-antes-2133111/"
-  },
-  {
     "ts": "2026-12-28T09:41:42+00:00",
     "titulo": "Ellesse LOCHI - Chaqueta de entrenamiento (2 colores)",
     "precio": 24.0,
@@ -853,5 +772,95 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.ofertitas.es/tienda/?asin=B0D2Y24JYL&o=tg"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Hollow Knight Nintendo Switch 2 Edition ( +4 DLCs gratis, manual 28 págs., mapa de Hallownest y compatible Switch)",
+    "precio": 35.99,
+    "descuento": 0,
+    "temperatura": 214,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B0H342LD6M?psc=1&tag=pepperegc0e-21&ascsubtag=ppr-es-1058884133"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Cargador de pared - Baseus PicoGo AE21, 100W, Triple carga rápida, USB y Tipo-C, Con cable 150 , Pantalla digital en tie",
+    "precio": 29.99,
+    "descuento": 0,
+    "temperatura": 211,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/cargador-de-pared-baseus-picogo-ae21-100w-triple-carga-rapida-usb-y-tipo-c-con-cable-150-pantalla-digital-en-tiempo-real-universal-2133668?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=cargador-de-pared-baseus-picogo-ae21-100w-triple-carga-rapida-usb-y-tipo-c-con-cable-150-pantalla-digital-en-tiempo-real-universal-2133668"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "DJI Flip (control remoto con pantalla RC 2), < 249 g dron con seguimiento, cámara 4K UHD para adultos",
+    "precio": 409.0,
+    "descuento": 0,
+    "temperatura": 215,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B07FTJ8RXY?smid=A16FNGFJN3SQ3Q&tag=pepperegc0e-21&ascsubtag=ppr-es-1058884138"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Lenovo IdeaPad Slim 3 15IWC11, 15.3\" WUXGA, Intel Core 5 315, 8GB RAM, 512GB SSD, HD Graphics, Sin sistema operativo, Si",
+    "precio": 429.0,
+    "descuento": 0,
+    "temperatura": 215,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15iwc11-153-wuxga-intel-core-5-315-8gb-ram-512gb-ssd-hd-graphics-sin-sistema-operativo-sin-cargador-gris-2135246?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lenovo-ideapad-slim-3-15iwc11-153-wuxga-intel-core-5-315-8gb-ram-512gb-ssd-hd-graphics-sin-sistema-operativo-sin-cargador-gris-2135246"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Iphone Duo 256GB",
+    "precio": 2001.24,
+    "descuento": 0,
+    "temperatura": 292,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/iphone-duo-256gb-2135895?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=iphone-duo-256gb-2135895"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Hori - Mando con cable HORIPAD Turbo (Negro) para Nintendo Switch 2/PC – Licencia oficial",
+    "precio": 23.99,
+    "descuento": 0,
+    "temperatura": 203,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B0F7TJWJHX?smid=AJMTZJ89DZ07Z&tag=pepperegc0e-21&ascsubtag=ppr-es-1058884152"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Chaleco Atlético Madrid",
+    "precio": 30.0,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/chaleco-atletico-madrid-2136151?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaleco-atletico-madrid-2136151"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Zapatillas de adidas adiZERO Stabile 5-Tool 115",
+    "precio": 13.65,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/zapatillas-de-adidas-adizero-stabile-5-tool-115-2136144?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-de-adidas-adizero-stabile-5-tool-115-2136144"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Nike - chándal atlético de Madrid. Tallas XS a XXL",
+    "precio": 35.0,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/nike-chandal-atletico-de-madrid-tallas-xs-a-xxl-2136141?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nike-chandal-atletico-de-madrid-tallas-xs-a-xxl-2136141"
+  },
+  {
+    "ts": "2026-12-30T07:12:19+00:00",
+    "titulo": "Zapatillas unisex Converse Chuck Taylor All Star Lift (tallas grandes)",
+    "precio": 9.75,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/zapatillas-unisex-converse-chuck-taylor-all-star-lift-tallas-grandes-2136140?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-unisex-converse-chuck-taylor-all-star-lift-tallas-grandes-2136140"
   }
 ]
