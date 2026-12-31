@@ -1,104 +1,5 @@
 [
   {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Hyper Drive USB C Hub, Net 6 en 2 para MacBook Pro Air",
-    "precio": 8.48,
-    "descuento": 0,
-    "temperatura": 214,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B07D35JNSJ?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058566637"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Camiseta Real Betis Segunda Equipación Hombre 24/25",
-    "precio": 23.99,
-    "descuento": 0,
-    "temperatura": 239,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/camiseta-futbol-segunda-equipacion-hombre-2425-2134591?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=camiseta-futbol-segunda-equipacion-hombre-2425-2134591"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Pack 36 Pilas Alcalinas AA Amazon Basics (1,5V, Vida Útil 10 Años) | 10,09€ con Suscríbete y Ahorra (11,21€ Compra Única",
-    "precio": 10.09,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B094D541XW?tag=pepperegc0e-21&ascsubtag=ppr-es-1058566667"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "CALENTADOR KQWVZ 800W",
-    "precio": 17.99,
-    "descuento": 44,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0H7R2MZFV?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "JACK & JONES SLIM CHINOS",
-    "precio": 39.99,
-    "descuento": 55,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0CXQ55QFQ?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "ZAPATILLAS ADIDAS CRAZYCHAOS",
-    "precio": 35.94,
-    "descuento": 55,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B0D1CKXHQX&o=tg"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Videojuego Saros PlayStation 5 Edición Estándar. Sumérgete en una apasionante aventura con gráficos asombrosos y tiempos",
-    "precio": 36.84,
-    "descuento": 54,
-    "temperatura": 0,
-    "perfil": "vip",
-    "enlace": "https://www.amazon.es/dp/B0G6ZHJ9X9?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Consola Nintendo Switch OLED. Disfruta de una vibrante pantalla de siete pulgadas y almacenamiento interno de sesenta y ",
-    "precio": 309.0,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/49FqAYI"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Cámara de vigilancia Tapo C200P2. Vigila cada rincón en resolución FHD 1080p con giro de 360 grados y visión nocturna ní",
-    "precio": 59.99,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0CDCL38KZ?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Teléfono inteligente DOOGEE M30. Pantalla de 6,88 pulgadas, 256 GB de almacenamiento, cámara de 64 MP y gran batería de ",
-    "precio": 150.3,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/4B5Cffd"
-  },
-  {
-    "ts": "2026-12-29T10:49:56+00:00",
-    "titulo": "Pack HyperX Cloud III S + Pulsefire Haste 2 Wireless por 109,99 €",
-    "precio": 109.99,
-    "descuento": 58,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=544659&clickref=lr-tecnologia-telegram-andro4all-chollos-oferta-de-compras-hyperx-cloud3s-2026-12-24&ued=https%3A%2F%2Fwww.pccomponentes.com%2Fhyperx-cloud-iii-s-auriculares-gaming-inalambricos-plus-pulsefire-haste-2-wireless-raton-gaming-26000dpi"
-  },
-  {
     "ts": "2026-12-29T18:46:03+00:00",
     "titulo": "Recopilación zapatillas running",
     "precio": 29.99,
@@ -1033,5 +934,149 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.chollometro.com/ofertas/monitor-iiyama-prolite-xb2796qsc-b1-27-qhd-ips-usb-c-65-w-altura-regulable-2137601?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=monitor-iiyama-prolite-xb2796qsc-b1-27-qhd-ips-usb-c-65-w-altura-regulable-2137601"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Mirilla digital WiFi EZVIZ DP2C dorada Full HD 1080p, pantalla 4,3\", 155°, visión nocturna y audio bidireccional",
+    "precio": 59.99,
+    "descuento": 0,
+    "temperatura": 200,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/mirilla-digital-wifi-ezviz-dp2c-dorada-full-hd-1080p-pantalla-43-155-vision-nocturna-y-audio-bidireccional-2138114?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mirilla-digital-wifi-ezviz-dp2c-dorada-full-hd-1080p-pantalla-43-155-vision-nocturna-y-audio-bidireccional-2138114"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Chaqueta Jack & Jones",
+    "precio": 26.94,
+    "descuento": 0,
+    "temperatura": 248,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0CPYNFPYK?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1059426419"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "CALEFACTOR NEW VERSATILE 2000W",
+    "precio": 13.62,
+    "descuento": 0,
+    "temperatura": 233,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B08JTGQQCM?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1059426425"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Zapatillas MTB Five Ten Trailcross Pro Clip-In grises, envío gratis",
+    "precio": 121.0,
+    "descuento": 0,
+    "temperatura": 247,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/zapatillas-mtb-five-ten-trailcross-pro-clip-in-grises-envio-gratis-2137780?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zapatillas-mtb-five-ten-trailcross-pro-clip-in-grises-envio-gratis-2137780"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Radio FM DIY para Montar: Kit de Altavoz Portátil [Nuevos Usuarios]",
+    "precio": 7.57,
+    "descuento": 0,
+    "temperatura": 247,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/radio-fm-diy-para-montar-kit-de-altavoz-portatil-nuevos-usuarios-2136820?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=radio-fm-diy-para-montar-kit-de-altavoz-portatil-nuevos-usuarios-2136820"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Google Pixel 11 Pro XL (512GB)",
+    "precio": 999.9,
+    "descuento": 0,
+    "temperatura": 915,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0H62DS4LY?tag=pepperegc0e-21&ascsubtag=ppr-es-1059426438"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "CHOLLITO SUDADERA CON CAPUCHA UNDER ARMOUR GRIS",
+    "precio": 15.5,
+    "descuento": 76,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.zalando-prive.es/campaigns/ZZO4UU1/articles/ZZO2QDF61-C00?sv1=affiliate&sv_campaign_id=738201&awc=15573_1798738174_89caf11b9f9d534564bb5721a01cadbf&utm_source=affiliate_awin&utm_medium=Zalando_Lounge_ES_15573&utm_campaign=_0&utm_content=tuschollos.com_738201"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "GANGA SMARTWATCH RUIMEN CON LLAMADAS",
+    "precio": 19.54,
+    "descuento": 67,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0C8CK2TRK/?tag=velardemp-21&psc=1"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "OFERTAZA SOPORTE ERGONÓMICO PARA TECLADO UNIVERSAL",
+    "precio": 2.32,
+    "descuento": 55,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://onelink.shein.com/65/6cyo4lg4b4n5?ismg_ol=ADZggC775UL_01_KOC-C"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "CALENTADOR PORTÁTIL 360º",
+    "precio": 16.99,
+    "descuento": 53,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0HGLD1P3N?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "TABLET ANDROID 15” TOP",
+    "precio": 164.99,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0FRMC8FLH?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "PANTALÓN CHINO LEVI'S",
+    "precio": 39.5,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0FCG15SGZ&o=tg"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "SMART TV XIAOMI",
+    "precio": 290.77,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0H44PLCP3&o=tg"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "PANTALÓN CORTO UNDER ARMOUR",
+    "precio": 19.97,
+    "descuento": 33,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B07D1858XZ&o=tg"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "Zapatillas de gimnasio New Balance 237. Diseño retro con amortiguación ligera para caminar con total comodidad todo el d",
+    "precio": 50.0,
+    "descuento": 29,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0CKWJZ8LX?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-31T17:29:20+00:00",
+    "titulo": "POCO F9 Pro por 549,50 €",
+    "precio": 549.5,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.awin1.com/cread.php?awinmid=11640&awinaffid=544659&clickref=lr-tecnologia-telegram-andro4all-chollos-oferta-de-compras-poco-f9pro-2026-12-22&ued=https%3A%2F%2Fes.aliexpress.com%2Fitem%2F1005013696791336.html"
   }
 ]
