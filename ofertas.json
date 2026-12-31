@@ -1,158 +1,5 @@
 [
   {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Recopilación zapatillas running",
-    "precio": 29.99,
-    "descuento": 0,
-    "temperatura": 216,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/httpswwwdecathlonesespzapatillas-running-mujer-joma-vitaly-verde-rosax9055680m9055680-2135101?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=httpswwwdecathlonesespzapatillas-running-mujer-joma-vitaly-verde-rosax9055680m9055680-2135101"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "TCL 65T8D 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Gaming 144Hz VRR",
-    "precio": 521.1,
-    "descuento": 0,
-    "temperatura": 245,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0GR9FLCYT?tag=pepperegc0e-21&ascsubtag=ppr-es-1058710170"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Zapatillas SKECHERS - Slip-on de cuña",
-    "precio": 15.21,
-    "descuento": 0,
-    "temperatura": 228,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/zapatillas-skechers-slip-on-de-cuna-2135555?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zapatillas-skechers-slip-on-de-cuna-2135555"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Altavoz bluetooth - Sonos Era 100sl, Alimentación por Cable, WiFi 6, Control Táctil Intuitivo, Sonido Estéreo, Negro",
-    "precio": 135.0,
-    "descuento": 0,
-    "temperatura": 207,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/altavoz-bluetooth-sonos-era-100sl-alimentacion-por-cable-wifi-6-control-tactil-intuitivo-sonido-estereo-negro-2135614?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=altavoz-bluetooth-sonos-era-100sl-alimentacion-por-cable-wifi-6-control-tactil-intuitivo-sonido-estereo-negro-2135614"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Zapatillas de pádel Kappa Kombat Padel Loop - Unisex",
-    "precio": 17.99,
-    "descuento": 0,
-    "temperatura": 221,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/zapatillas-de-padel-kappa-kombat-padel-loop-unisex-2134755?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zapatillas-de-padel-kappa-kombat-padel-loop-unisex-2134755"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "DUBLÍN ¡ENTRE CASTILLOS Y PUBS! ¡2 NOCHES! Vuelos+Hotel 3* o Apartahotel 4* a elegir con DESAYUNO en pleno centro+Free T",
-    "precio": 151.0,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "viajes",
-    "enlace": "https://www.chollometro.com/ofertas/dublin-entre-castillos-y-pubs-2-noches-vueloshotel-3-o-apartahotel-4-a-elegir-con-desayuno-en-pleno-centrofree-tour-irlanda-feb-2135656?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dublin-entre-castillos-y-pubs-2-noches-vueloshotel-3-o-apartahotel-4-a-elegir-con-desayuno-en-pleno-centrofree-tour-irlanda-feb-2135656"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "CHOLLAZO: SOPLADOR INALÁMBRICO CON 2 BATERÍAS",
-    "precio": 41.05,
-    "descuento": 41,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.aliexpress.com/item/1005013177022489.html?aff_fcid=a4b5c6ae7b9b4c46ab735a3c675971d7-1798569972802-05785-_c31cKHr2&aff_fsk=_c31cKHr2&aff_platform=api-new-link-generate&sk=_c31cKHr2&aff_trace_key=a4b5c6ae7b9b4c46ab735a3c675971d7-1798569972802-05785-_c31cKHr2&terminal_id=c8986b5128324e54bf4194919be607a7&afSmartRedirect=y"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "CHOLLAZO: VIDEOPORTERO INALÁMBRICO CON PANTALLA IPS",
-    "precio": 33.61,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.aliexpress.com/item/1005012137845845.html?aff_fcid=f4823c8148014817a0874e9e7dbe7816-1798569973120-08621-_c3tLaS4Y&aff_fsk=_c3tLaS4Y&aff_platform=api-new-link-generate&sk=_c3tLaS4Y&aff_trace_key=f4823c8148014817a0874e9e7dbe7816-1798569973120-08621-_c3tLaS4Y&terminal_id=4bb4012eb74b49d3b7dcb69b8592dcde&afSmartRedirect=y"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "CHOLLITO: RATÓN INALÁMBRICO LOGITECH G PRO X2",
-    "precio": 139.99,
-    "descuento": 22,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0G3QGG18R/?tag=velardemp-21&psc=1"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "VIGILANCIA 4MP 360°",
-    "precio": 29.99,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0H8PB24D9?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Jack & Jones Jpstpaul Flake Cargo Noos",
-    "precio": 22.8,
-    "descuento": 30,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B07C29WD1G?tag=chollosauratg-21&ascsubtag=srctok-61c48ec149bb3614&btn_type=ss&btn_ref=srctok-61c48ec149bb3614"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Chaqueta",
-    "precio": 37.6,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0CPGVCZ99?tag=chollosauratg-21&ascsubtag=srctok-1647f819396f68b2&btn_type=ss&btn_ref=srctok-1647f819396f68b2"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "ZAPATILLAS PUMA SMASH",
-    "precio": 28.95,
-    "descuento": 47,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B09YY1NSDM&o=tg"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Consola de juegos retro portátil R36S. Equipada con sistema Linux, pantalla IPS de 3,5 pulgadas y miles de clásicos para",
-    "precio": 37.0,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/4zyikos"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Smartphone Redmi Note 17 5G 128GB. Pantalla AMOLED FHD de 6,99 pulgadas con protección ocular, procesador Snapdragon 4 G",
-    "precio": 215.0,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://tidd.ly/3Y5cJIr"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Zapatillas Puma Suede XL Lth en Privé by Zalando",
-    "precio": 38.9,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/zapatillas-puma-suede-xl-lth-en-prive-by-zalando-2135686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-puma-suede-xl-lth-en-prive-by-zalando-2135686"
-  },
-  {
-    "ts": "2026-12-29T18:46:03+00:00",
-    "titulo": "Zapatillas Puma Easy Rider Vintage unisex negras -60% (varias tallas) en Puma",
-    "precio": 40.0,
-    "descuento": 60,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/zapatillas-puma-easy-rider-vintage-unisex-negras-60-varias-tallas-en-puma-2135668?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-puma-easy-rider-vintage-unisex-negras-60-varias-tallas-en-puma-2135668"
-  },
-  {
     "ts": "2026-12-30T00:28:09+00:00",
     "titulo": "TCL 65C7L 65 Pulgadas SQD-Mini LED",
     "precio": 854.1,
@@ -1078,5 +925,176 @@
     "temperatura": 0,
     "perfil": "electronica",
     "enlace": "https://www.awin1.com/cread.php?awinmid=11640&awinaffid=544659&clickref=lr-tecnologia-telegram-andro4all-chollos-oferta-de-compras-poco-f9pro-2026-12-22&ued=https%3A%2F%2Fes.aliexpress.com%2Fitem%2F1005013696791336.html"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "OREO Original galletas rellenas sabor vainilla, Pack 20 x 66g · 10,01€ con más suscripciones",
+    "precio": 10.56,
+    "descuento": 0,
+    "temperatura": 187,
+    "perfil": "suscripciones",
+    "enlace": "https://www.amazon.es/dp/B073PBWJX7?tag=pepperugc-21&ascsubtag=ppr-es-1059498269"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Rebajas Under Armour (web oficial): hasta -50% + 15% EXTRA con código, sin pedido mínimo | Sudaderas, chándales, zapatil",
+    "precio": null,
+    "descuento": 50,
+    "temperatura": 184,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/rebajas-under-armour-web-oficial-hasta-50-15-extra-con-codigo-sin-pedido-minimo-sudaderas-chandales-zapatillas-2138057?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rebajas-under-armour-web-oficial-hasta-50-15-extra-con-codigo-sin-pedido-minimo-sudaderas-chandales-zapatillas-2138057"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Lenovo ThinkPad T14s Gen 5 (14\", Ultra 7 155U, 16GB, 512GB, QWERTY ES)",
+    "precio": 991.35,
+    "descuento": 0,
+    "temperatura": 233,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0DV5QZFND?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1059498274"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Samsung T9 Tarjeta microSD, 512 GB, Con Adaptador SD, UHS-I U3, FullHD, 4K UHD, Lectura 200MB/s, Escritura 130MB/s",
+    "precio": 102.71,
+    "descuento": 0,
+    "temperatura": 239,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0GMRS65SD?ref=cm_sw_r_cso_cp_mwn_dp_HHKDSANAJDB9XPFPYS1P&ref_=cm_sw_r_cso_cp_mwn_dp_HHKDSANAJDB9XPFPYS1P&social_share=cm_sw_r_cso_cp_mwn_dp_HHKDSANAJDB9XPFPYS1P&rsd=DJFU6QzRVFKLYJQEMELlq1NOKA9FszOPeeOGrlQidJmBwQNzNpfUDwgTk1CJCc4CRsKYUMEOJWPquxP1x81hGUOjSzHp53CHe1AyMZiBbPR%2FKVABstPr98ENWrY%3D&edk=AQIDAHgOZZCMJvsAWWx2XENlCtOhnyGPYOfcOPZapfcvWNpQvQEJI9E5xlEY1tNoOduQCOmvAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMFyu8BtOcUJXFpZXQAgEQgDsrzu3drMp3EB2kv9tX3%2BodDk%2B6AlY8yDSdTBIqs5kkYUUl52KCdUDVf3GIp0P39uKK0jPO0qIChIytRA%3D%3D&ascsubtag=ppr-es-1059498278&tag=pepperegc0e-21"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Joma - Camiseta Deportiva Manga Corta Hombre , 6XS - 3XL - Transpirable y Secado Rápido, Ideal para Running y Gym - Comb",
+    "precio": 5.99,
+    "descuento": 0,
+    "temperatura": 295,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B00J28EAMU?ref=cm_sw_r_cso_cp_apan_dp_7T2FSCTJM3QNKB4YV995&ref_=cm_sw_r_cso_cp_apan_dp_7T2FSCTJM3QNKB4YV995&social_share=cm_sw_r_cso_cp_apan_dp_7T2FSCTJM3QNKB4YV995&rsd=FnuRepxPT3m3v2S97pOI4%2F7FXHSukDO0ufCMUYShNCDmnl%2Fic3COGt5aDchB6GXIQPR4l7LDa5sFA0IGeVe15NSEpmDGABkLjdcSshBPezaA%2FBpAcQfD2XFEvNCripjexw%3D%3D&edk=AQIDAHgOZZCMJvsAWWx2XENlCtOhnyGPYOfcOPZapfcvWNpQvQHAZq5Wz7eCzO9z8g7tL0boAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM3%2FquQ8z3%2BHY3rshTAgEQgDuinQDbhiyoIyAHi5nD8ygWMiOTgj8Pm0UtKyeQhuOrCOvNWfI4eyylbZmefU61TsAMmatFOmk5szn4rg%3D%3D&ascsubtag=ppr-es-1059498283&tag=pepperegc0e-21"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Levi's Free Normal Buckle Cinturón Hombre",
+    "precio": 17.5,
+    "descuento": 0,
+    "temperatura": 248,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B00BBS7B0W?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1059498290"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "INIU Power Bank, Pequeño 20000mAh 45W Carga Rapida Travel Batería Externa",
+    "precio": 15.29,
+    "descuento": 0,
+    "temperatura": 444,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0DCYR5VNR?ref=cm_sw_r_cso_cp_apin_dp_Q5KNYTTNZQJ25TQBCZ5X&ref_=cm_sw_r_cso_cp_apin_dp_Q5KNYTTNZQJ25TQBCZ5X&social_share=cm_sw_r_cso_cp_apin_dp_Q5KNYTTNZQJ25TQBCZ5X&rsd=VrXpI1zNstQ4nd70plfVuGC8eAHC9EbNz3tYx6mKoWNPbhS%2FTOYt40CJDWUS%2FoUiGui5wsgrSdx1z5y6eIMdREriloDVS6xySzO4nf7pTtGx0tt24x1Lh8Gja93XU3s%3D&edk=AQIDAHgOZZCMJvsAWWx2XENlCtOhnyGPYOfcOPZapfcvWNpQvQHzpCy3Fij4RWuO91OOSWceAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMuuGL%2Fe681ZzTwnrXAgEQgDscwTDFzjFCa9oqcUnHfhkXY6jD11tdRiHabRe8hSpVir60qUPvE8vvOZlRaK%2BFqFwJysvcTPHiVqdAxQ%3D%3D&ascsubtag=ppr-es-1059498294&tag=pepperegc0e-21"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "8BitDo 64 Bluetooth Controller for Analogue 3D, Switch, Switch 2, Windows, and Android",
+    "precio": 30.88,
+    "descuento": 0,
+    "temperatura": 478,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/dp/B00LG0I9ZQ?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1059498305"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "COLUMBIA - Sudadera con capucha Columbia Trek - Talla S, M y L",
+    "precio": 16.99,
+    "descuento": 0,
+    "temperatura": 262,
+    "perfil": "ropa",
+    "enlace": "https://www.chollometro.com/ofertas/columbia-sudadera-con-capucha-columbia-trek-talla-s-m-y-l-2138168?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=columbia-sudadera-con-capucha-columbia-trek-talla-s-m-y-l-2138168"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "BUGANI 6.0 IMPERMEABLE",
+    "precio": 49.99,
+    "descuento": 60,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://telegra.ph/Aplicar-cup%C3%B3n-07-09"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "PROYECTOR FULL HD SMART",
+    "precio": 359.99,
+    "descuento": 39,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0HCBBP23C?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "TABLET ANDROID 15 30GB RAM",
+    "precio": 299.99,
+    "descuento": 67,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0HN26PLV1?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "DRON FPV COMPACTO ACRO",
+    "precio": 149.99,
+    "descuento": 63,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0H9MB7878?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "ZAPATILLAS PEPE JEANS",
+    "precio": 34.95,
+    "descuento": 50,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0FWPDVGS7&o=tg"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "ADIDAS VS PACE",
+    "precio": 32.99,
+    "descuento": 40,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.ofertitas.es/tienda/?asin=B0BJL3NSVL&o=tg"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Pack de 3 camisetas Reebok Santo Lightweight. Confeccionadas en mezcla de algodón ligero, son ideales para vestir con to",
+    "precio": 30.1,
+    "descuento": 0,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B08VNNDR2T?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Auriculares TWS OnePlus Nord Buds 4. Disfruta de cancelación de ruido de hasta 52 dB y una brutal autonomía de hasta 54 ",
+    "precio": 31.1,
+    "descuento": 38,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://tidd.ly/4DyfcLW"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "Pack de 2 sudaderas Jack & Jones Jjrstart Hood. Dos prendas básicas para hombre en tonos beige y azul ideales para diari",
+    "precio": 43.9,
+    "descuento": 45,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://tidd.ly/4fH26S6"
+  },
+  {
+    "ts": "2026-12-31T22:50:25+00:00",
+    "titulo": "CHOLLAZO ZAPATILLAS RUNNING ADIDAS RESPONSE 2",
+    "precio": 36.99,
+    "descuento": 47,
+    "temperatura": 0,
+    "perfil": "ropa",
+    "enlace": "https://www.amazon.es/dp/B0FW432X6V/?tag=velardemp-21&psc=1"
   }
 ]
