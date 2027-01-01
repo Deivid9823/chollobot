@@ -1223,5 +1223,30 @@
     "min_price": 1100.0,
     "ts": "2027-01-01T03:45:28+00:00",
     "title": "CHOLLO CONSOLA PS5 SLIM 1TB CON LECTOR"
+  },
+  "asin:B0F6VRTY3N": {
+    "min_price": 28.8,
+    "ts": "2027-01-01T12:40:09+00:00",
+    "title": "Boss Seth-Boss 10261150 01 - Gorra Hombre"
+  },
+  "ali:3256812035489672": {
+    "min_price": 420.22,
+    "ts": "2027-01-01T12:40:09+00:00",
+    "title": "PRECIAZO DJI GOGGLES 3 FPV MICRO-OLED TRANSMISIÓN HD O4"
+  },
+  "ali:3256811398407358": {
+    "min_price": 63.59,
+    "ts": "2027-01-01T12:40:09+00:00",
+    "title": "CHOLLAZO: MANDO INALÁMBRICO SWITCH 2 PRO"
+  },
+  "asin:B01N4560BF": {
+    "min_price": 31.8,
+    "ts": "2027-01-01T12:40:09+00:00",
+    "title": "Tommy Hilfiger Zapatillas para Hombre Sneaker"
+  },
+  "ali:3256812284978059": {
+    "min_price": 37.48,
+    "ts": "2027-01-01T12:40:09+00:00",
+    "title": "CÁMARA SOLAR WIFI"
   }
 }
