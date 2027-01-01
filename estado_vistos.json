@@ -5,14 +5,6 @@
     "logitech mx master 4 for mac, raton bluetooth ergonomico": "2026-12-22T13:01:19+00:00",
     "battlefield 6 standard edition ps5": "2026-12-20T23:31:21+00:00",
     "hp chromebook plus x360 - ordenador portatil google 14\" fhd + suscripcion google ai pro con gemini pro y 5tb de almacenamiento durante 1 ano": "2026-12-23T08:01:24+00:00",
-    "adaptador con proteccion contra sobretensiones brennenstuhl 13.500 a": "2026-12-17T23:01:21+00:00",
-    "saga tomb raider, tomb raider adventure, tomb raider definitive survivor trilogy, new beginnings": "2026-12-17T23:01:21+00:00",
-    "logitech g astro a50 x estacion base multidispositivo hdmi 4k lightspeed": "2026-12-17T23:01:21+00:00",
-    "voidwrought - edicion coleccionista (ps5)": "2026-12-18T02:01:40+00:00",
-    "trust maxo 100w cargador usb": "2026-12-18T00:31:25+00:00",
-    "[super historico] chandal adidas essentials 3-stripes por 26,9€": "2026-12-18T00:31:25+00:00",
-    "televisor smart tv - h65m80gux - 36200213 mini-led, tamano de pantalla 65, google tv, resolucion 4k": "2026-12-18T01:31:37+00:00",
-    "portatil hp 15-fd1004nsx 15.6 intel core 5 120u 16gb 512gb ssd windows 11 home": "2026-12-18T03:31:42+00:00",
     "windjammers 2 ps4": "2026-12-18T05:01:15+00:00",
     "gafas con ia oakley meta vanguard negras, cristales prizm road, camara 12 mp y video 3k": "2026-12-18T06:31:23+00:00",
     "jbl charge 6, altavoz bluetooth portatil inalambrico, negro": "2026-12-18T06:31:23+00:00",
@@ -1043,51 +1035,6 @@
       "p": null,
       "t": "",
       "ts": "2026-12-23T13:01:19+00:00"
-    },
-    "asin:B07DVNMNWM": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-17T23:01:21+00:00"
-    },
-    "id:cm:2121176": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-17T23:01:21+00:00"
-    },
-    "id:cm:2121295": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-17T23:01:21+00:00"
-    },
-    "asin:B0FS7X413F": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-17T23:31:17+00:00"
-    },
-    "id:cm:2121307": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-18T00:31:25+00:00"
-    },
-    "asin:B0CZPNPGP9": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-18T00:31:25+00:00"
-    },
-    "id:cm:2120523": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-18T01:31:37+00:00"
-    },
-    "asin:B0FVB5GCG4": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-18T02:01:40+00:00"
-    },
-    "id:cm:2121512": {
-      "p": null,
-      "t": "",
-      "ts": "2026-12-18T03:31:42+00:00"
     },
     "asin:B09TSSBMVM": {
       "p": null,
@@ -8378,6 +8325,76 @@
       "p": 36.99,
       "t": "chollazo zapatillas running adidas response 2",
       "ts": "2026-12-31T22:50:25+00:00"
+    },
+    "id:cm:2138402": {
+      "p": 663.3,
+      "t": "smartphone vivo x300 pro 12 gb + 512 gb, version china, con cupon y 15 € de paypal si hay cupo (678,30 € solo con cupon)",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "asin:B08H99BPJN": {
+      "p": 54.99,
+      "t": "mando inalambrico dualsense white",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138429": {
+      "p": 204.22,
+      "t": "amd ryzen 7 7800x3d con cupon y 15 € de paypal si hay cupo (219,22 € solo con cupon)",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138363": {
+      "p": 257.82,
+      "t": "redmi note 17 pro max 5g 8/256 gb con cupon y 15 € de paypal si estan disponibles (272,82 € solo con cupon)",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "asin:B09HSXL913": {
+      "p": 40.43,
+      "t": "filtro de difusion polarpro quartzline fx mist 1/4 de 77 mm, cristal de cuarzo y montura de laton",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138371": {
+      "p": 267.21,
+      "t": "mini pc chuwi ubox ryzen 5 6600h 16/512 gb con cupon y 15 € de paypal si estan disponibles (282,21 € solo con cupon)",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "asin:B0G4BDXCCD": {
+      "p": 999.9,
+      "t": "xiaomi 17 ultra smartphone de 16+512gb teleobjetivo leica de 200 mp",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138355": {
+      "p": 109.49,
+      "t": "procesador amd ryzen 5 7500f, cpu r5 7500f, hasta 5,0 ghz, 6 nucleos, 12 hilos, 32mb, zocalo de cache de juego, am5, ddr5, 5200mhz",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138356": {
+      "p": 365.25,
+      "t": "nintendo switch 2 europea con bateria extraible y 15 € de paypal si estan disponibles (380,25 € solo con cupon)",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "id:cm:2138349": {
+      "p": 23.52,
+      "t": "playstation ratchet & clank: una dimension aparte",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "ali:3256812407880015": {
+      "p": 341.71,
+      "t": "#chollos",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "ali:3256813426779986": {
+      "p": 142.93,
+      "t": "#chollos",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "ali:3256812762249846": {
+      "p": 214.87,
+      "t": "ganga mini pc chuwi aubox r7 8745hs",
+      "ts": "2027-01-01T03:45:28+00:00"
+    },
+    "ali:3256811376501249": {
+      "p": 1100.0,
+      "t": "chollo consola ps5 slim 1tb con lector",
+      "ts": "2027-01-01T03:45:28+00:00"
     }
   },
   "falsos": {

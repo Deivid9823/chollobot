@@ -1,158 +1,5 @@
 [
   {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "TCL 65C7L 65 Pulgadas SQD-Mini LED",
-    "precio": 854.1,
-    "descuento": 0,
-    "temperatura": 211,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0GVSMZR1J?smid=A1AT7YVPFBWXBL&tag=pepperegc0e-21&ascsubtag=ppr-es-1058833921"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Teclado inalámbrico compacto Logitech MX Keys Mini (QWERTY Español, Retroiluminado, USB-C, Grafito)",
-    "precio": 70.93,
-    "descuento": 0,
-    "temperatura": 213,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B07W5JKWTF?smid=A28SSYCWX7O688&tag=pepperegc0e-21&ascsubtag=ppr-es-1058833928"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Portátil Tecno Megabook T15RA 15,6\" FHD (i5-13420H, 16 GB RAM, 512 GB SSD, Windows 11, sin cargador) + 100 € reembolso P",
-    "precio": 499.0,
-    "descuento": 0,
-    "temperatura": 247,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/portatil-tecno-megabook-t15ra-156-fhd-i5-13420h-16-gb-ram-512-gb-ssd-windows-11-sin-cargador-100-eur-reembolso-plan-renove-2135927?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=portatil-tecno-megabook-t15ra-156-fhd-i5-13420h-16-gb-ram-512-gb-ssd-windows-11-sin-cargador-100-eur-reembolso-plan-renove-2135927"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Botas de nieve, Aspiradora, Lámpara, Chaqueta, Pijamas y más (Factori LIDL)",
-    "precio": null,
-    "descuento": 0,
-    "temperatura": 2103,
-    "perfil": "ropa",
-    "enlace": "https://www.chollometro.com/ofertas/botas-de-nieve-aspiradora-lampara-chaqueta-pijamas-y-mas-factori-lidl-2133447?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=botas-de-nieve-aspiradora-lampara-chaqueta-pijamas-y-mas-factori-lidl-2133447"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "SSD Silicon Power Slim S55 de 240 GB SATA de 2,5 pulgadas",
-    "precio": 32.99,
-    "descuento": 0,
-    "temperatura": 200,
-    "perfil": "electronica",
-    "enlace": "https://www.chollometro.com/ofertas/ssd-silicon-power-slim-s55-de-240-gb-sata-de-25-pulgadas-2135875?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ssd-silicon-power-slim-s55-de-240-gb-sata-de-25-pulgadas-2135875"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "TRÍPODE ANXRE NT99",
-    "precio": 25.99,
-    "descuento": 31,
-    "temperatura": 0,
-    "perfil": "vip",
-    "enlace": "https://www.amazon.es/dp/B0F4CQVW6Z?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "GNCC 2K DOBLE PACK",
-    "precio": 58.99,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0GSZ23T7Z?tag=cholloterapia-21&linkCode=ogi&th=1&psc=1&keywords=Cholloterapia.com"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Skechers Slip-ins Parson",
-    "precio": 54.98,
-    "descuento": 30,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0BYB63W2B?tag=chollosauratg-21&ascsubtag=srctok-5e337cb1079f2c5c&btn_type=ss&btn_ref=srctok-5e337cb1079f2c5c"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Soundcore Anker Space One Pro Auriculares ANC",
-    "precio": 109.99,
-    "descuento": 21,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.amazon.es/dp/B0CZ8G716J?tag=chollosauratg-21&ascsubtag=srctok-658d5d7a48e16cc5&btn_type=ss&btn_ref=srctok-658d5d7a48e16cc5"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "OFERTÓN TRÍPODE MAGNÉTICO",
-    "precio": 5.0,
-    "descuento": 42,
-    "temperatura": 0,
-    "perfil": "vip",
-    "enlace": "https://www.amazon.es/dp/B0H1KK1MQ1?linkCode=ogi&th=1&psc=1&language=es_ES"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "ZAPATILLAS PUMA ST RUNNER",
-    "precio": 32.0,
-    "descuento": 47,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B0CKJ8S7RV&o=tg"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Zapatillas Adidas Barreda Decode. Diseño deportivo en color negro y blanco ideal para entrenar con total comodidad y est",
-    "precio": 42.5,
-    "descuento": 50,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0DMPDDS35?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Zapatillas Puma CAVEN III. Diseño unisex de piel en tonos negro y gris oscuro para un estilo versátil y diario.",
-    "precio": 30.0,
-    "descuento": 6,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0FTMN6V9Z?tag=fanstarwars-21&linkCode=ogi&th=1&psc=1"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Batería externa Xiaomi 33W Power Bank. Disfruta de carga rápida de hasta 33W, cable USB-C integrado y capacidad de 10000",
-    "precio": 19.6,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "vip",
-    "enlace": "https://tidd.ly/3YAxZG9"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "Precio mínimo histórico para este altavoz de Amazon con pantalla y Alexa: cuesta 75 euros menos",
-    "precio": null,
-    "descuento": 0,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.larazon.es/compras/nuestra-eleccion/precio-minimo-historico-este-altavoz-amazon-pantalla-alexa-cuesta-75-euros-menos_202612296b338f94182d56027dbc0e94.html"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "CHOLLAZO ZAPATILLAS PUMA MILENIO TECH",
-    "precio": 35.95,
-    "descuento": 49,
-    "temperatura": 0,
-    "perfil": "ropa",
-    "enlace": "https://www.amazon.es/dp/B0DJCGKVM7?th=1&psc=1&linkCode=sl2&tag=bot_ofer-21&linkId=652950cca8f9f0e82b90ac265753c5ed&gaOptInStatus=true&ref_=as_li_ss_tl&ascsubtag=srctok-2cc08b8833c3f111&btn_type=ss&btn_ref=srctok-2cc08b8833c3f111"
-  },
-  {
-    "ts": "2026-12-30T00:28:09+00:00",
-    "titulo": "MONITOR SAMSUNG ODYSSEY G3",
-    "precio": 89.99,
-    "descuento": 40,
-    "temperatura": 0,
-    "perfil": "electronica",
-    "enlace": "https://www.ofertitas.es/tienda/?asin=B0D2Y24JYL&o=tg"
-  },
-  {
     "ts": "2026-12-30T07:12:19+00:00",
     "titulo": "Hollow Knight Nintendo Switch 2 Edition ( +4 DLCs gratis, manual 28 págs., mapa de Hallownest y compatible Switch)",
     "precio": 35.99,
@@ -1096,5 +943,131 @@
     "temperatura": 0,
     "perfil": "ropa",
     "enlace": "https://www.amazon.es/dp/B0FW432X6V/?tag=velardemp-21&psc=1"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Smartphone Vivo X300 Pro 12 GB + 512 GB, versión china, con cupón y 15 € de PayPal si hay cupo (678,30 € solo con cupón)",
+    "precio": 663.3,
+    "descuento": 0,
+    "temperatura": 209,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/vivo-x300-pro-12gb-512gb-camaras-zeiss-6510-mah-carga-rapida-90w-inalambrica-40w-2138402?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vivo-x300-pro-12gb-512gb-camaras-zeiss-6510-mah-carga-rapida-90w-inalambrica-40w-2138402"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Mando inalámbrico DualSense white",
+    "precio": 54.99,
+    "descuento": 0,
+    "temperatura": 255,
+    "perfil": "vip",
+    "enlace": "https://www.amazon.es/PlayStation-5-Mando-inal%C3%A1mbrico-DualSense/dp/B08H99BPJN?th=1&tag=pepperegc0e-21&ascsubtag=ppr-es-1059548626"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "AMD Ryzen 7 7800X3D con cupón y 15 € de PayPal si hay cupo (219,22 € solo con cupón)",
+    "precio": 204.22,
+    "descuento": 0,
+    "temperatura": 235,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/amd-ryzen-7-7800x3d-por-20422-eur-procesador-gaming-con-3d-v-cache-2138429?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amd-ryzen-7-7800x3d-por-20422-eur-procesador-gaming-con-3d-v-cache-2138429"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Redmi Note 17 Pro Max 5G 8/256 GB con cupón y 15 € de PayPal si están disponibles (272,82 € solo con cupón)",
+    "precio": 257.82,
+    "descuento": 0,
+    "temperatura": 338,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/xiaomi-redmi-note-17-pro-max-5g-8gb256gb-2138363?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xiaomi-redmi-note-17-pro-max-5g-8gb256gb-2138363"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Filtro de difusión PolarPro QuartzLine FX Mist 1/4 de 77 mm, cristal de cuarzo y montura de latón",
+    "precio": 40.43,
+    "descuento": 0,
+    "temperatura": 219,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B09HSXL913?tag=pepperegc0e-21&ascsubtag=ppr-es-1059548631"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Mini PC Chuwi Ubox Ryzen 5 6600H 16/512 GB con cupón y 15 € de PayPal si están disponibles (282,21 € solo con cupón)",
+    "precio": 267.21,
+    "descuento": 0,
+    "temperatura": 345,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/chuwi-ubox-mini-pc-amd-ryzen-5-6600h-16-gb-ddr5-ssd-de-512-gb-windows-11-pro-decodificacion-4k-a-144-hz-wi-fi-6-bluetooth-52-2138371?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=chuwi-ubox-mini-pc-amd-ryzen-5-6600h-16-gb-ddr5-ssd-de-512-gb-windows-11-pro-decodificacion-4k-a-144-hz-wi-fi-6-bluetooth-52-2138371"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Xiaomi 17 Ultra Smartphone de 16+512GB Teleobjetivo Leica de 200 MP",
+    "precio": 999.9,
+    "descuento": 0,
+    "temperatura": 430,
+    "perfil": "electronica",
+    "enlace": "https://www.amazon.es/dp/B0G4BDXCCD?ref=cm_sw_r_cso_cp_apan_dp_G6WBX4756JT8Q6YDV6GX&ref_=cm_sw_r_cso_cp_apan_dp_G6WBX4756JT8Q6YDV6GX&social_share=cm_sw_r_cso_cp_apan_dp_G6WBX4756JT8Q6YDV6GX&rsd=6%2BzEcxGgksF3q6lWuyx%2FogUOKucowL1HyeV%2BmMB%2B4sW7x%2FCM6vtIoJjqCDaOQGs3vHwkMbMPvgMOZmnbdSA6uG%2F0T%2FwlPm7vLrSIQWi60u45IWhniv3j6qe%2BHmc%3D&edk=AQIDAHgOZZCMJvsAWWx2XENlCtOhnyGPYOfcOPZapfcvWNpQvQF7bZnEmC2S1qo8wZUirt%2BfAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMzgjw4Brx6EALAc%2FSAgEQgDvF8xIDZOI9BUYqDmEN6ZOax2XF0QbDkYfWYxHsZBiWqAdvuxQKZ36s1SrGPl5pga2AQCQzLebTbzsB2Q%3D%3D&ascsubtag=ppr-es-1059548632&tag=pepperegc0e-21"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "PROCESADOR AMD Ryzen 5 7500F, CPU R5 7500F, hasta 5,0 GHz, 6 núcleos, 12 hilos, 32MB, zócalo de caché de juego, AM5, DDR",
+    "precio": 109.49,
+    "descuento": 0,
+    "temperatura": 241,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/procesador-amd-ryzen-5-7500f-cpu-r5-7500f-hasta-50-ghz-6-nucleos-12-hilos-32mb-zocalo-de-cache-de-juego-am5-ddr5-5200mhz-2138355?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=procesador-amd-ryzen-5-7500f-cpu-r5-7500f-hasta-50-ghz-6-nucleos-12-hilos-32mb-zocalo-de-cache-de-juego-am5-ddr5-5200mhz-2138355"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Nintendo Switch 2 europea con batería extraíble y 15 € de PayPal si están disponibles (380,25 € solo con cupón)",
+    "precio": 365.25,
+    "descuento": 0,
+    "temperatura": 834,
+    "perfil": "vip",
+    "enlace": "https://www.chollometro.com/ofertas/nintendo-switch-2-consola-bateria-extraible-version-europea-garantia-local-2138356?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-consola-bateria-extraible-version-europea-garantia-local-2138356"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "Playstation Ratchet & Clank: Una Dimensión Aparte",
+    "precio": 23.52,
+    "descuento": 0,
+    "temperatura": 583,
+    "perfil": "electronica",
+    "enlace": "https://www.chollometro.com/ofertas/playstation-ratchet-clank-una-dimension-aparte-2138349?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-ratchet-clank-una-dimension-aparte-2138349"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "#chollos",
+    "precio": 341.71,
+    "descuento": 30,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://www.aliexpress.us/item/3256812407880015.html?aff_fcid=7ca372a1676b4abd8ea28d001e512bfe-1798775142561-07956-_c31r7DxQ&tt=CPS_NORMAL&aff_fsk=_c31r7DxQ&aff_platform=shareComponent-detail&sk=_c31r7DxQ&aff_trace_key=7ca372a1676b4abd8ea28d001e512bfe-1798775142561-07956-_c31r7DxQ&terminal_id=4c3e3493fad24b2aa0e79dc2b1366b4f&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "#chollos",
+    "precio": 142.93,
+    "descuento": 68,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://www.aliexpress.us/item/3256813426779986.html?aff_fcid=b24477f5104f4b6993987508d6c7b077-1798775143051-02804-_c3U9VrPQ&tt=CPS_NORMAL&aff_fsk=_c3U9VrPQ&aff_platform=shareComponent-detail&sk=_c3U9VrPQ&aff_trace_key=b24477f5104f4b6993987508d6c7b077-1798775143051-02804-_c3U9VrPQ&terminal_id=9796ac414c98452bb0b1344e9ced3f18&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "GANGA MINI PC CHUWI AUBOX R7 8745HS",
+    "precio": 214.87,
+    "descuento": 38,
+    "temperatura": 0,
+    "perfil": "electronica",
+    "enlace": "https://www.aliexpress.us/item/3256812762249846.html?aff_fcid=9e1416983ff54a8998c7629df849ada6-1798775143260-01075-_c3PMbYKg&tt=CPS_NORMAL&aff_fsk=_c3PMbYKg&aff_platform=shareComponent-detail&sk=_c3PMbYKg&aff_trace_key=9e1416983ff54a8998c7629df849ada6-1798775143260-01075-_c3PMbYKg&terminal_id=d6282fa15dcc467b8b2e2f2cb8f0b7d6&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US"
+  },
+  {
+    "ts": "2027-01-01T03:45:28+00:00",
+    "titulo": "CHOLLO CONSOLA PS5 SLIM 1TB CON LECTOR",
+    "precio": 1100.0,
+    "descuento": 33,
+    "temperatura": 0,
+    "perfil": "vip",
+    "enlace": "https://www.aliexpress.us/item/3256811376501249.html?aff_fcid=7d4697f7c4294c8dae335fe353b0f6a6-1798775143468-05618-_c3LijpU0&tt=CPS_NORMAL&aff_fsk=_c3LijpU0&aff_platform=shareComponent-detail&sk=_c3LijpU0&aff_trace_key=7d4697f7c4294c8dae335fe353b0f6a6-1798775143468-05618-_c3LijpU0&terminal_id=cd6b069dd61c472893622b25a444910f&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US"
   }
 ]
