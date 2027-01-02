@@ -1293,5 +1293,40 @@
     "min_price": 109.99,
     "ts": "2027-01-01T20:28:13+00:00",
     "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Gemini AI, Widevine L1 | FHD Tableta con Teclado + R"
+  },
+  "asin:B0GJ6DT68K": {
+    "min_price": 599.0,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "Samsung TV 75 Pulgadas Mini LED M73H 4K Smart TV con Vision AI Companion, Modo Football TV Plus, Dep"
+  },
+  "asin:B0CQ4BM7FH": {
+    "min_price": 28.78,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "SAGUARO Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr."
+  },
+  "asin:B0GFM31PMC": {
+    "min_price": 29.99,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "Disipador CPU ITX de 118 mm PCCOOLER RZ620M X (ARGB, Intel/AMD)"
+  },
+  "asin:B07BZSC7JS": {
+    "min_price": 7.99,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "Joma Camiseta Deportiva Manga Corta Hombre, 6XS - 3XL - Transpirable y Secado Rápido, ev verde, roja"
+  },
+  "asin:B0FM7XPDMW": {
+    "min_price": 109.99,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "Baseus Security S1 Lite [3-CAM] Camara"
+  },
+  "asin:B08N64CBKG": {
+    "min_price": 129.0,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "Xiaomi Watch S5"
+  },
+  "ali:3256811980590477": {
+    "min_price": 44.98,
+    "ts": "2027-01-02T01:36:17+00:00",
+    "title": "AURICULARES XIAOMI BUDS"
   }
 }
